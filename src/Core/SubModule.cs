@@ -49,6 +49,8 @@ namespace SeparatistCrisis
 
         internal static SubModule Instance { get; set; } = default!;
 
+        public static int SaveID = 0x5c0f75;
+
         private bool _hasLoaded;
 
         protected override void OnSubModuleLoad()

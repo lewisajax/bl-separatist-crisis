@@ -7,13 +7,17 @@ using System.Xml;
 using TaleWorlds.Core;
 using TaleWorlds.Library;
 using TaleWorlds.ObjectSystem;
+using TaleWorlds.SaveSystem;
 
 namespace SeparatistCrisis.ObjectTypes
 {
     public class SpaceShip: MBObjectBase
     {
+        [SaveableField(1)]
         public string _name;
+        [SaveableField(2)]
         public string _mesh;
+        [SaveableField(3)]
         public float _scaleMultiplier = 1f;
 
         public string Name

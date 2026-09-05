@@ -12,12 +12,15 @@ using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.Core;
 using TaleWorlds.Library;
 using TaleWorlds.ObjectSystem;
+using TaleWorlds.SaveSystem;
 
 namespace SeparatistCrisis.ObjectTypes
 {
     public class AssignedSpaceShip : MBObjectBase
     {
+        [SaveableField(1)]
         public CharacterObject _character;
+        [SaveableField(2)]
         public SpaceShip _ship;
 
         public CharacterObject Character
