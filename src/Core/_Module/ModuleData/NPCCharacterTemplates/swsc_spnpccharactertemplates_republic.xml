@@ -1,0 +1,3937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+	<NPCCharacter id="republic_prison_guard"
+		default_group="Infantry"
+		level="21"
+		culture="Culture.republic"
+		occupation="PrisonGuard"
+		name="{=XgjXfmM1}Prison Guard"
+		skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.human_male_base" />
+		</face>
+		<skills>
+			<skill id="OneHanded" value="50" />
+			<skill id="TwoHanded" value="50" />
+			<skill id="Polearm" value="50" />
+			<skill id="Crossbow" value="50" />
+			<skill id="Bow" value="50" />
+			<skill id="Throwing" value="50" />
+		</skills>
+		<upgrade_targets></upgrade_targets>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.tall_helmet" />
+				<equipment slot="Body" id="Item.mail_shirt" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Gloves" id="Item.mail_mitten" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.helmet_with_faceguard" />
+				<equipment slot="Body" id="Item.imperial_mail_vest" />
+				<equipment slot="Leg" id="Item.mail_chausses" />
+				<equipment slot="Gloves" id="Item.padded_mitten" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Body" id="Item.imperial_mail_over_stripped_leather" />
+				<equipment slot="Leg" id="Item.strapped_mail_chausses" />
+				<equipment slot="Cape" id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.tall_helmet" />
+				<equipment slot="Body" id="Item.mail_shirt" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Gloves" id="Item.mail_mitten" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.helmet_with_faceguard" />
+				<equipment slot="Body" id="Item.imperial_mail_vest" />
+				<equipment slot="Leg" id="Item.mail_chausses" />
+				<equipment slot="Gloves" id="Item.padded_mitten" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Body" id="Item.imperial_mail_over_stripped_leather" />
+				<equipment slot="Leg" id="Item.strapped_mail_chausses" />
+				<equipment slot="Cape" id="Item.scarf" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_blacksmith"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Blacksmith"
+		culture="Culture.republic"
+		name="{=bNnQt4jN}Blacksmith"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.human_male_base" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.empire_sword_2_t3" />
+				<equipment slot="Gloves" id="Item.leather_gloves" />
+				<equipment slot="Body" id="Item.leather_apron" />
+				<equipment slot="Leg" id="Item.battania_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.empire_sword_2_t3" />
+				<equipment slot="Body" id="Item.leather_apron" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Gloves" id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.empire_sword_2_t3" />
+				<equipment slot="Body" id="Item.leather_apron" />
+				<equipment slot="Gloves" id="Item.leather_gloves" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet id="republic_npc_wanderer_equipment_template" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_weaponsmith"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Weaponsmith"
+		culture="Culture.republic"
+		name="{=UaN2lfwi}Weaponsmith"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.human_male_base" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.empire_sword_4_t4" />
+				<equipment slot="Body" id="Item.leather_apron" />
+				<equipment slot="Leg" id="Item.battania_leather_boots" />
+				<equipment slot="Gloves" id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.empire_sword_5_t4" />
+				<equipment slot="Body" id="Item.leather_apron" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Gloves" id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.empire_sword_5_t4" />
+				<equipment slot="Body" id="Item.leather_apron" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+				<equipment slot="Gloves" id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentSet id="republic_npc_wanderer_equipment_template" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townswoman"
+		default_group="Infantry"
+		is_female="true"
+		level="1"
+		name="{=hxMpRxSX}Townswoman"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.republic_townswoman" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.empire_dress" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.vlandian_dress" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.empire_dress_b" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.plain_dress" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.dress_with_overall" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.laced_dress" />
+				<equipment slot="Cape" id="Item.female_scarf" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.empire_dress" />
+				<equipment slot="Cape" id="Item.female_scarf" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.vlandian_dress" />
+				<equipment slot="Cape" id="Item.female_scarf" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.empire_dress_b" />
+				<equipment slot="Cape" id="Item.female_scarf" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.plain_dress" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+				<equipment slot="Cape" id="Item.female_scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.dress_with_overall" />
+				<equipment slot="Cape" id="Item.female_scarf" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.laced_dress" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Body" id="Item.laced_dress" />
+				<equipment slot="Leg" id="Item.ladys_shoe" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townswoman_infant"
+		name="{=femaleinfant}Infant"
+		age="3"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.republic_townswoman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townswoman_child"
+		name="{=femalechild}Child"
+		age="6"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townswoman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townswoman_teenager"
+		name="{=femaleteenager}Teenager"
+		age="14"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townswoman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Head"
+					id="Item.headscarf" />
+				<equipment
+					slot="Body"
+					id="Item.empire_dress_b" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.empire_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Head"
+					id="Item.head_wrapped" />
+				<equipment
+					slot="Body"
+					id="Item.vlandian_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townsman"
+		default_group="Infantry"
+		name="{=muu5cofb}Townsman"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townsman" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Body"
+					id="Item.tundra_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.peasant_hatchet_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.hemp_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.burlap_waistcoat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townsman_infant"
+		name="{=maleinfant}Infant"
+		age="3"
+		is_female="false"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townsman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townsman_child"
+		name="{=malechild}Child"
+		age="6"
+		is_female="false"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townsman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.peasant_sickle_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_rolled_cloth" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.peasant_sickle_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_leather_water_flask" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_townsman_teenager"
+		name="{=maleteenager}Teenager"
+		age="14"
+		is_female="false"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townsman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.bandit_leather_water_flask" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_rolled_cloth" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_village_woman"
+		default_group="Infantry"
+		is_female="true"
+		level="1"
+		name="Republic Villager"
+		occupation="Villager"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townswoman" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.empire_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.vlandian_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.empire_dress_b" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.plain_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.dress_with_overall" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.laced_dress" />
+				<equipment
+					slot="Cape"
+					id="Item.female_scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.empire_dress" />
+				<equipment
+					slot="Cape"
+					id="Item.female_scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.vlandian_dress" />
+				<equipment
+					slot="Cape"
+					id="Item.female_scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.empire_dress_b" />
+				<equipment
+					slot="Cape"
+					id="Item.female_scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.plain_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+				<equipment
+					slot="Cape"
+					id="Item.female_scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.dress_with_overall" />
+				<equipment
+					slot="Cape"
+					id="Item.female_scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.laced_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Body"
+					id="Item.laced_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_village_woman_child"
+		name="{=femalechild}Child"
+		age="6"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Villager"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townswoman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.bandit_leather_water_flask" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.peasant_costume" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_village_woman_teenager"
+		name="{=femaleteenager}Teenager"
+		age="14"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Villager"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_townswoman" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.bandit_leather_water_flask" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_rolled_cloth" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_villager"
+		default_group="Infantry"
+		level="1"
+		name="Republic Villager"
+		occupation="Villager"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<upgrade_targets>
+			<upgrade_target id="NPCCharacter.republic_clone_recruit" />
+		</upgrade_targets>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.cloth_tunic" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+				<equipment slot="Cape" id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.tied_cloth_tunic" />
+				<equipment slot="Head" id="Item.merchants_hat" />
+				<equipment slot="Leg" id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Cape" id="Item.scarf" />
+				<equipment slot="Body" id="Item.tundra_tunic" />
+				<equipment slot="Leg" id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.peasant_sickle_1_t1" />
+				<equipment slot="Body" id="Item.hemp_tunic" />
+				<equipment slot="Cape" id="Item.scarf" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.tunic_with_shoulder_pads" />
+				<equipment slot="Head" id="Item.merchants_hat" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.fine_town_tunic" />
+				<equipment slot="Leg" id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.fine_town_tunic" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Head" id="Item.merchants_hat" />
+				<equipment slot="Cape" id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.burlap_waistcoat" />
+				<equipment slot="Leg" id="Item.strapped_leather_boots" />
+				<equipment slot="Gloves" id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.cloth_tunic" />
+				<equipment slot="Cape" id="Item.scarf" />
+				<equipment slot="Leg" id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_polearm_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.cloth_tunic" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+				<equipment slot="Cape" id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_hatchet_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.tied_cloth_tunic" />
+				<equipment slot="Head" id="Item.merchants_hat" />
+				<equipment slot="Leg" id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_polearm_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Cape" id="Item.scarf" />
+				<equipment slot="Body" id="Item.tundra_tunic" />
+				<equipment slot="Leg" id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_pitchfork_2_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.hemp_tunic" />
+				<equipment slot="Cape" id="Item.scarf" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_pitchfork_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.tunic_with_shoulder_pads" />
+				<equipment slot="Head" id="Item.merchants_hat" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_2haxe_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.fine_town_tunic" />
+				<equipment slot="Leg" id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_polearm_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.fine_town_tunic" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Head" id="Item.merchants_hat" />
+				<equipment slot="Cape" id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_polearm_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.burlap_waistcoat" />
+				<equipment slot="Leg" id="Item.strapped_leather_boots" />
+				<equipment slot="Gloves" id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.peasant_sickle_1_t1" />
+				<equipment slot="Item1" id="Item.sling_wool" />
+				<equipment slot="Item2" id="Item.sling_stoneammo" />
+				<equipment slot="Body" id="Item.cloth_tunic" />
+				<equipment slot="Cape" id="Item.scarf" />
+				<equipment slot="Leg" id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_villager_child"
+		name="{=malechild}Child"
+		age="6"
+		is_female="false"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Villager"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.republic_villager" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.bandit_leather_water_flask" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.peasant_costume" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_villager_teenager"
+		name="{=maleteenager}Teenager"
+		age="14"
+		is_female="false"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Villager"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.bandit_leather_water_flask" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_rolled_cloth" />
+				<equipment
+					slot="Leg"
+					id="Item.fine_town_boots" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_ransom_broker"
+		default_group="Infantry"
+		is_hero="false"
+		name="{=W2WXkiAh}Ransom Broker"
+		occupation="RansomBroker"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.falchion_sword_t2" />
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.falchion_sword_t2" />
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.falchion_sword_t2" />
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="republic_template_medium" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_gangleader_bodyguard"
+		default_group="Infantry"
+		name="{=LNNXiPyV}Gang Leader Bodyguard"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills"
+		level="16">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Head"
+					id="Item.pilgrim_hood" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_gambeson" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_fur_a" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Body"
+					id="Item.torn_bandit_clothes" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_envelope_dress_v1" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.small_spurred_axe_t2" />
+				<equipment
+					slot="Head"
+					id="Item.pilgrim_hood" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_gambeson" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_fur_a" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+				<equipment
+					slot="Body"
+					id="Item.torn_bandit_clothes" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_envelope_dress_v1" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_merchant_notary"
+		default_group="Infantry"
+		name="{=reoVAtrE}Merchant Notary"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Body"
+					id="Item.tundra_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.peasant_sickle_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.hemp_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.burlap_waistcoat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_artisan_notary"
+		default_group="Infantry"
+		name="{=ECxiXTbF}Artisan Notary"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Body"
+					id="Item.tundra_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.peasant_sickle_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.hemp_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.burlap_waistcoat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_preacher_notary"
+		default_group="Infantry"
+		name="{=bLMGbLF8}Preacher Notary"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Body"
+					id="Item.tundra_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.peasant_sickle_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.hemp_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.burlap_waistcoat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_rural_notable_notary"
+		default_group="Infantry"
+		name="{=AlmaRAib}Rural Notable Notary"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tied_cloth_tunic" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Body"
+					id="Item.tundra_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.peasant_hatchet_1_t1" />
+				<equipment
+					slot="Body"
+					id="Item.hemp_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.burlap_waistcoat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.highland_leg_wrappings" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_shop_worker"
+		default_group="Infantry"
+		name="{=275LD0Gh}Shop Worker"
+		occupation="ShopWorker"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Head"
+					id="Item.leather_cap" />
+				<equipment
+					slot="Body"
+					id="Item.half_apron" />
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_tavern_keeper"
+		default_group="Infantry"
+		is_hero="false"
+		name="{=CsjtWt1g}Tavern Keeper"
+		occupation="Tavernkeeper"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cloth_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.half_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_tavern_gamehost"
+		default_group="Infantry"
+		is_hero="false"
+		name="{=twCIejxn}Game Host"
+		occupation="TavernGameHost"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.footmans_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.tunic_with_shoulder_pads" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_musician"
+		default_group="Infantry"
+		is_hero="false"
+		name="{=zfCoeglY}Musician"
+		occupation="Musician"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Cape"
+					id="Item.scarf" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.fine_town_tunic" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_tavern_wench"
+		default_group="Infantry"
+		name="{=z6RMWTaA}Tavern Maid"
+		is_female="true"
+		is_hero="false"
+		occupation="TavernWench"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cut_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cut_dress_with_pouch" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_armorer"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Armorer"
+		culture="Culture.republic"
+		name="{=jx8ohENz}Armorer"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Gloves"
+					id="Item.leather_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.battania_leather_boots" />
+				<equipment
+					slot="Head"
+					id="Item.wrapped_headcloth" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Gloves"
+					id="Item.leather_gloves" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.ragged_armwraps" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Gloves"
+					id="Item.leather_gloves" />
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_horse_merchant"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="HorseTrader"
+		culture="Culture.republic"
+		name="{=79ElOr2x}Horse Trader"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.cloth_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.merchants_fur_coat" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.merchants_fur_coat" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_barber"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		name="{=WH7EGGIg}Barber"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.battania_leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.leather_boots" />
+				<equipment
+					slot="Gloves"
+					id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.leather_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Gloves"
+					id="Item.leather_gloves" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_merchant"
+		default_group="Infantry"
+		is_hero="true"
+		occupation="GoodsTrader"
+		culture="Culture.republic"
+		name="{=thbcgVVO}Trader"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.republic_villager" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.cloth_apron" />
+				<equipment
+					slot="Leg"
+					id="Item.strapped_shoes" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.merchants_fur_coat" />
+				<equipment
+					slot="Head"
+					id="Item.merchants_hat" />
+				<equipment
+					slot="Leg"
+					id="Item.wrapped_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Item0"
+					id="Item.short_sword_t3" />
+				<equipment
+					slot="Body"
+					id="Item.merchants_fur_coat" />
+				<equipment
+					slot="Leg"
+					id="Item.ragged_boots" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_beggar"
+		default_group="Infantry"
+		name="{=malebeggar}Beggar"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.beggar" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.torn_bandit_clothes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.torn_bandit_clothes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Head"
+					id="Item.aserai_villager_female_headdress" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_envelope_dress_v1" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Head"
+					id="Item.aserai_villager_female_headdress" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_envelope_dress_v2" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_female_beggar"
+		default_group="Infantry"
+		is_female="true"
+		level="1"
+		name="{=femalebeggar}Beggar"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.female_beggar" />
+		</face>
+		<skills></skills>
+		<!-- Uses village hair -->
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.torn_bandit_clothes" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.plain_dress" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Head"
+					id="Item.aserai_villager_female_headdress" />
+				<equipment
+					slot="Body"
+					id="Item.bandit_envelope_dress_v2" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_female_dancer"
+		default_group="Infantry"
+		name="{=X3KYysuv}Dancer"
+		is_female="true"
+		is_hero="false"
+		occupation="Townsfolk"
+		culture="Culture.republic"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cut_dress" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+				<equipment
+					slot="Head"
+					id="Item.head_wrapped" />
+			</EquipmentRoster>
+			<EquipmentRoster
+				civilian="true">
+				<equipment
+					slot="Body"
+					id="Item.cut_dress_with_pouch" />
+				<equipment
+					slot="Leg"
+					id="Item.ladys_shoe" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_weapon_practice_stage_1"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Special"
+		culture="Culture.republic"
+		name="Republic Weapon Dummy"
+		skill_template="SkillSet.weapon_practice_stage_1_empire">
+		<face>
+			<face_key_template
+				value="BodyProperty.guard" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.hunting_bow" />
+				<equipment
+					slot="Item3"
+					id="Item.default_arrows" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.hunting_bow" />
+				<equipment
+					slot="Item3"
+					id="Item.default_arrows" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.imperial_spear_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.imperial_spear_t2" />
+				<equipment
+					slot="Item1"
+					id="Item.western_kite_sparring_shield" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_1_t2" />
+				<equipment
+					slot="Item1"
+					id="Item.western_kite_sparring_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.imperial_spear_t2" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+				<equipment
+					slot="Item1"
+					id="Item.western_kite_sparring_shield" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_weapon_practice_stage_2"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Special"
+		culture="Culture.republic"
+		name="Republic Weapon Dummy"
+		skill_template="SkillSet.weapon_practice_stage_2_empire">
+		<face>
+			<face_key_template
+				value="BodyProperty.guard" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_3_t3" />
+				<equipment
+					slot="Item2"
+					id="Item.hunting_bow" />
+				<equipment
+					slot="Item3"
+					id="Item.tournament_arrows" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.light_mace_t3" />
+				<equipment
+					slot="Item2"
+					id="Item.hunting_bow" />
+				<equipment
+					slot="Item3"
+					id="Item.default_arrows" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_3_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.studded_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_3_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.western_kite_sparring_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.western_spear_3_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.western_kite_sparring_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.western_spear_3_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.studded_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.light_mace_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.studded_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.light_mace_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.light_mace_t3" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_3_t3" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_1_t2" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_weapon_practice_stage_3"
+		default_group="Infantry"
+		is_hero="false"
+		occupation="Special"
+		culture="Culture.republic"
+		name="Republic Weapon Dummy"
+		skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.guard" />
+		</face>
+		<skills></skills>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_5_t4" />
+				<equipment
+					slot="Item2"
+					id="Item.hunting_bow" />
+				<equipment
+					slot="Item3"
+					id="Item.default_arrows" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_2_t4" />
+				<equipment
+					slot="Item2"
+					id="Item.hunting_bow" />
+				<equipment
+					slot="Item3"
+					id="Item.tournament_arrows" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_5_t4" />
+				<equipment
+					slot="Item1"
+					id="Item.studded_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.western_spear_4_t4" />
+				<equipment
+					slot="Item1"
+					id="Item.leather_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.western_spear_4_t4" />
+				<equipment
+					slot="Item1"
+					id="Item.studded_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_2_t4" />
+				<equipment
+					slot="Item1"
+					id="Item.studded_bound_kite_shield" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_sword_5_t4" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.empire_mace_2_t4" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.hooked_axe_t4" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.hooked_axe_t4" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment
+					slot="Item0"
+					id="Item.hooked_axe_t4" />
+				<equipment
+					slot="Item1"
+					id="Item.western_javelin_1_t2" />
+				<equipment
+					slot="Item2"
+					id="Item.western_javelin_1_t2" />
+			</EquipmentRoster>
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+
+	<!-- Generic -->
+	<NPCCharacter id="republic_guard"
+		default_group="Infantry"
+		level="21"
+		occupation="Soldier"
+		culture="Culture.republic"
+		name="{=guardnoun}Guard"
+		skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills"
+		is_hidden_encyclopedia="true">
+		<face>
+			<face_key_template value="BodyProperty.human_male_base" />
+		</face>
+		<skills>
+			<skill id="OneHanded" value="50" />
+			<skill id="TwoHanded" value="50" />
+			<skill id="Polearm" value="50" />
+			<skill id="Crossbow" value="50" />
+			<skill id="Bow" value="50" />
+			<skill id="Throwing" value="50" />
+		</skills>
+		<Traits></Traits>
+		<upgrade_targets></upgrade_targets>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.ironlame_spiked_kettle_over_mail" />
+				<equipment slot="Body" id="Item.legionary_mail" />
+				<equipment slot="Leg" id="Item.leather_boots" />
+				<equipment slot="Cape" id="Item.studded_imperial_neckguard" />
+				<equipment slot="Gloves" id="Item.lordly_padded_mitten" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.leatherlame_roundkettle" />
+				<equipment slot="Body" id="Item.padded_cloth_with_strips" />
+				<equipment slot="Leg" id="Item.strapped_shoes" />
+				<equipment slot="Gloves" id="Item.padded_mitten" />
+				<equipment slot="Cape" id="Item.empire_warrior_padded_armor_shoulder" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Item0" id="Item.imperial_spear_t2" />
+				<equipment slot="Head" id="Item.leatherlame_nasalhelm_over_imperial_leather" />
+				<equipment slot="Cape" id="Item.empire_warrior_padded_armor_shoulder" />
+				<equipment slot="Body" id="Item.empire_warrior_padded_armor_g" />
+				<equipment slot="Leg" id="Item.eastern_leather_boots" />
+			</EquipmentRoster>
+			<EquipmentSet id="republic_npc_wanderer_equipment_template" />
+		</Equipments>
+	</NPCCharacter>
+
+	<!-- Special -->
+	<NPCCharacter id="republic_spc_notable_0"
+		name="{=!}Cautious imperial merchant"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_0"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_0" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_0b"
+		name="{=!}{FIRSTNAME} the Vintner"
+		is_template="true"
+		voice="ironic"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_0b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_0b" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_1"
+		name="{=!}Empire merchant 3, ruthless"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_1"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_1b"
+		name="{=!}Cold imperial merchant"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_1b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_2"
+		name="{=!}{FIRSTNAME} the Saltpanner"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_2"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_2b"
+		name="{=!}Empire merchant 6, cautious"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_2b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_3"
+		name="{=!}Empire merchant 7, selfmade"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_3"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_3b"
+		name="{=!}Empire merchant 8, jocular"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_3b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_4"
+		name="{=!}Empire merchant 9, heiress"
+		voice="curt"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_4"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_4b"
+		name="{=!}Empire merchant 10, devious"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_4b"
+		occupation="Merchant">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Commander"
+				value="4" />
+			<Trait
+				id="Manager"
+				value="10" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_5"
+		name="{=!}Messianic imperial preacher"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_5"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_5" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="republic_spc_notable_5" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_6"
+		name="{=!}Puritan imperial preacher"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_6"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_6" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="republic_spc_notable_6" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_7"
+		name="{=!}Female imperial mystic"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_7"
+		occupation="Preacher">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Mercy"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="0" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="republic_spc_notable_7" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_8"
+		name="{=!}Imperial gruff labor leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_female="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_8"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="republic_spc_notable_8" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_9"
+		name="{=!}Imperial outgoing labor leader"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_female="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_9"
+		occupation="Artisan">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_9" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="republic_spc_notable_9" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_gl1"
+		name="{=!}Protective imperial male gang leader"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_gl1"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_10" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_10"
+		name="{=!}Ironic imperial gang leader"
+		voice="ironic"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_10"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_10" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_11"
+		name="{=!}Intimidating male imperial gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_11"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_11" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_gl4"
+		name="{=!}Bestial male imperial gang leader"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_gl4"
+		occupation="GangLeader">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_11" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_12"
+		name="{=!}Female imperial gang leader"
+		voice="ironic"
+		is_template="true"
+		is_female="true"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_12"
+		occupation="GangLeader"
+		default_group="Infantry">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_12" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_13"
+		name="{=!}Menacing female imperial gang leader"
+		voice="softspoken"
+		is_template="true"
+		is_female="true"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_13"
+		occupation="GangLeader"
+		default_group="Infantry">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_13" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_21"
+		name="{=!}Empire gruff rural notable"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_21"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_21" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_notable_22"
+		name="{=!}Empire rural notable agreeable"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_notable_empire_22"
+		occupation="RuralNotable">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_notable_22" faction="Kingdom.empire" />-->
+		<Traits>
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_headman_1"
+		name="{=!}empire rebellious headman"
+		voice="earnest"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_empire_headman_1"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.fighter_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_4" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_headman_2"
+		name="{=!}empire conservative headman"
+		voice="curt"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_empire_headman_2"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_4" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_headman_3"
+		name="{=!}empire devious headman"
+		voice="softspoken"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		skill_template="SkillSet.spc_empire_headman_3"
+		occupation="Headman">
+		<face>
+			<face_key_template
+				value="BodyProperty.villager_empire" />
+		</face>
+		<!--<Hero id="spc_notable_empire_4" faction="Kingdom.empire" />-->
+		<skills></skills>
+		<Traits>
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_armed_wanderer_equipment_template_empire" />
+			<EquipmentSet
+				id="npc_wanderer_equipment_template_empire"
+				equipmentType="Civilian" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_0"
+		name="{=bvjFhiDr}{FIRSTNAME} the Scholar"
+		voice="curt"
+		age="25"
+		default_group="Infantry"
+		is_template="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_0_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Mercy"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_1"
+		name="{=xTQPfmS9}{FIRSTNAME} the Bull"
+		voice="earnest"
+		age="24"
+		is_template="true"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_1_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Calculating"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_2"
+		name="{=Ivx4uJVp}{FIRSTNAME} the Silent"
+		voice="softspoken"
+		age="22"
+		default_group="Infantry"
+		is_template="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_2_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_3"
+		name="{=1OZBZZCi}{FIRSTNAME} the Boar"
+		voice="ironic"
+		age="33"
+		default_group="Infantry"
+		is_template="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_3_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_4"
+		name="{=t9e34kgH}{FIRSTNAME} the Robber"
+		voice="ironic"
+		age="19"
+		default_group="Infantry"
+		is_hero="false"
+		is_template="true"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_4_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Mercy"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_5"
+		name="{=pZSAdyC0}{FIRSTNAME} the Butcher"
+		voice="curt"
+		age="28"
+		default_group="Infantry"
+		is_template="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_5_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<Trait
+				id="Mercy"
+				value="-1" />
+			<Trait
+				id="Honor"
+				value="-1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_6"
+		name="{=OArAImbM}{FIRSTNAME} of the Hills"
+		voice="curt"
+		age="19"
+		default_group="Infantry"
+		is_template="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_6_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_wanderer_6" faction="Kingdom.empire" is_template="true" />-->
+		<Traits>
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_7"
+		name="{=28tWEFNi}{FIRSTNAME} the Wanderer"
+		voice="ironic"
+		age="20"
+		is_template="true"
+		default_group="Infantry"
+		is_female="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_7_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_wanderer_7" faction="Kingdom.empire" />-->
+		<Traits>
+			<!-- <Trait id="HopliteFightingSkills" value="3" />
+      <Trait id="Blacksmith" value="4" /> -->
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_8"
+		name="{=PQkMcfAW}{FIRSTNAME} the Exile"
+		voice="curt"
+		age="20"
+		default_group="Infantry"
+		is_template="true"
+		is_female="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_8_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_wanderer_8" faction="Kingdom.empire" />-->
+		<Traits>
+			<!-- <Trait id="CrossbowmanStyle" value="3" />
+			<Trait id="RogueSkills" value="4" />
+			<Trait id="Trader" value="8" /> -->
+			<!--<Trait id="Manager" value="4" />-->
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="-1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_9"
+		name="{=7apnGFz7}{FIRSTNAME} the Black"
+		voice="curt"
+		age="18"
+		default_group="Infantry"
+		is_template="true"
+		is_female="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_9_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<!--<Hero id="republic_spc_wanderer_9" faction="Kingdom.empire" />-->
+		<Traits>
+			<!-- <Trait id="BalancedFightingSkills" value="3" />
+			<Trait id="RogueSkills" value="4" /> -->
+			<Trait
+				id="Valor"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+			<!--<Trait id="GangLeaderIsNemesis" value="1" />-->
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_10"
+		name="{=cud22JY1}{FIRSTNAME} the Surgeon"
+		voice="ironic"
+		is_template="true"
+		age="30"
+		default_group="Infantry"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_10_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townsman_empire" />
+		</face>
+		<Traits>
+			<!--
+		<Trait id="BalancedFightingSkills" value="3" />
+		<Trait id="Surgeon" value="7" /> -->
+			<Trait
+				id="Honor"
+				value="1" />
+			<Trait
+				id="Calculating"
+				value="1" />
+			<Trait
+				id="Generosity"
+				value="1" />
+			<Trait
+				id="Mercy"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="republic_spc_wanderer_11"
+		name="{=e84pvBYI}{FIRSTNAME} the Dispossessed"
+		voice="earnest"
+		age="23"
+		default_group="Infantry"
+		is_template="true"
+		is_female="true"
+		is_hero="false"
+		culture="Culture.republic"
+		occupation="Wanderer"
+		skill_template="SkillSet.spc_wanderer_empire_11_skills">
+		<face>
+			<face_key_template
+				value="BodyProperty.townswoman_empire" />
+		</face>
+		<Traits>
+			<!--<Trait id="LordIsNemesis" value="1" />-->
+			<!--
+      <Trait id="CavalryFightingSkills" value="4" />
+      <Trait id="Manager" value="7" />
+      <Trait id="Politician" value="6" /> -->
+			<Trait
+				id="Honor"
+				value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire"
+				equipmentType="Civilian" />
+			<EquipmentSet
+				id="npc_companion_equipment_template_empire" />
+		</Equipments>
+	</NPCCharacter>
+</NPCCharacters>
