@@ -101,8 +101,8 @@
 	    </Reference>
 	  
 	    <!-- If your UIExtender module is in the workshop folder, then use the UIExtender nuget package -->
-	    <Reference Include="$(GameFolder)\Modules\UIExtender\bin\Win64_Shipping_Client\*.dll">
-		    <HintPath>%(Identity)</HintPath>
+	    <Reference Include="Bannerlord.UIExtenderEx">
+		    <HintPath>$(GameFolder)\Modules\Bannerlord.UIExtenderEx\bin\Win64_Shipping_Client\Bannerlord.UIExtenderEx.dll</HintPath>
 		    <Private>False</Private>
 	    </Reference>
 	</ItemGroup>

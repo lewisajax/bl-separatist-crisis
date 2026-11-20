@@ -47,7 +47,7 @@ namespace SeparatistCrisis.Missions
                 ViewCreator.CreateMissionMainAgentEquipmentController(mission),
                 ViewCreator.CreateMissionMainAgentCheerBarkControllerView(mission),
                 ViewCreator.CreateMissionAgentLockVisualizerView(mission),
-                new MusicBattleMissionView(false),
+                new MusicBattleMissionView(false, false),
                 new DeploymentMissionView(),
                 new MissionDeploymentBoundaryMarker("swallowtail_banner", 2f),
                 ViewCreator.CreateMissionBoundaryCrossingView(),
@@ -61,7 +61,8 @@ namespace SeparatistCrisis.Missions
                 new MissionPreloadView(),
                 new MissionCampaignBattleSpectatorView(),
                 ViewCreator.CreatePhotoModeView(),
-                new MissionEntitySelectionUIHandler(new Action<WeakGameEntity>(((ISiegeDeploymentView)missionView).OnEntitySelection), new Action<WeakGameEntity>(((ISiegeDeploymentView)missionView).OnEntityHover)),ViewCreator.CreateMissionOrderOfBattleUIHandler(mission, new SPOrderOfBattleVM()),
+                // The editor-side siege entity selection view used by v1.4.6 is unavailable in v1.3.15.
+                ViewCreator.CreateMissionOrderOfBattleUIHandler(mission, new SPOrderOfBattleVM()),
                 
                 SCViewCreator.CreateMissionBlasterView(mission),
                 // new MissionGauntletBlasterMissileView(), // Custom
@@ -84,10 +85,10 @@ namespace SeparatistCrisis.Missions
             list.Add(ViewCreator.CreateMissionMainAgentEquipmentController(mission));
             list.Add(ViewCreator.CreateMissionMainAgentCheerBarkControllerView(mission));
             list.Add(ViewCreator.CreateMissionAgentLockVisualizerView(mission));
-            list.Add(new MusicBattleMissionView(false));
+            list.Add(new MusicBattleMissionView(false, false));
             list.Add(new DeploymentMissionView());
-            ISiegeDeploymentView @object = missionView as ISiegeDeploymentView;
-            list.Add(new MissionEntitySelectionUIHandler(new Action<WeakGameEntity>(@object.OnEntitySelection), new Action<WeakGameEntity>(@object.OnEntityHover)));
+            // v1.3.15 does not expose ISiegeDeploymentView / MissionEntitySelectionUIHandler.
+            // Keep the ordinary deployment view; omit only the unavailable entity selection UI.
             list.Add(new MissionFormationTargetSelectionHandler());
             list.Add(ViewCreator.CreateMissionBoundaryCrossingView());
             list.Add(new MissionBoundaryWallView());

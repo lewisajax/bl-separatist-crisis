@@ -1,4 +1,4 @@
-﻿using Bannerlord.UIExtenderEx;
+using Bannerlord.UIExtenderEx;
 using Newtonsoft.Json.Serialization;
 using SandBox;
 using SeparatistCrisis.Behaviors;
@@ -59,6 +59,9 @@ namespace SeparatistCrisis
 
             SubModule.Instance = this;
             PatchManager.ApplyMainPatches(MainHarmonyDomain);
+
+            // Optional cinematic video patch. Failures must never prevent Core from loading.
+            MenuBackground.MenuBackgroundIntegration.TryInstall();
 
             var extender = UIExtender.Create(Name);
             extender.Register(typeof(SubModule).Assembly);

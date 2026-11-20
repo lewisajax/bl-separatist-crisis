@@ -419,8 +419,9 @@ namespace SeparatistCrisis.ViewModels
             this._bindIsTracked = Campaign.Current.VisualTrackerManager.CheckTracked(this.Settlement);
             if (this.Settlement.IsHideout)
             {
-                ISpottable spottable = (ISpottable)this.Settlement.SettlementComponent;
-                this._bindIsInRange = (spottable != null && spottable.IsSpotted);
+                // The old ISpottable interface is not available in all Bannerlord versions.
+                // Read the hideout's spotted state directly, as the nameplate collection does.
+                this._bindIsInRange = SettlementVisibilityCompatibility.IsSpottedOrVisible(this.Settlement);
                 return;
             }
             this._bindIsInRange = this.Settlement.IsInspected;

@@ -7,7 +7,7 @@ using TaleWorlds.SaveSystem;
 
 namespace SeparatistCrisis.Components
 {
-    public class SettlementGroupComponent: SettlementComponent, ISpottable
+    public class SettlementGroupComponent: SettlementComponent
     {
         [SaveableField(10)]
         private bool _isSpotted = true;
