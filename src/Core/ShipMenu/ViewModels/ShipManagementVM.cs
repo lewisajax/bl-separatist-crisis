@@ -26,6 +26,7 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
     public class ShipManagementVM: ViewModel
     {
         private readonly Action _onClose;
+        private readonly ShipMenuState _shipMenuState;
         private readonly int _categoryCount;
         private int _currentCategory;
         private InputKeyItemVM _doneInputKey;
@@ -77,13 +78,26 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
 
         public ShipManagementVM(
           Action onClose,
-          Action<Hero> showHeroOnMap)
+          Action<Hero> showHeroOnMap,
+          ShipMenuState shipMenuState)
         {
             this._onClose = onClose;
+            this._shipMenuState = shipMenuState;
             this._categoryCount = 2;
             this.ActiveShip = new ActiveShipVM(new Action(this.RefreshCategoryValues));
-            this.DockedShips = new DockedShipsVM(new Action(this.RefreshCategoryValues));
-            this.SetSelectedCategory(0);
+
+            MobileParty party = shipMenuState.MenuLogic.Party;
+            if (shipMenuState.MenuMode == ShipMenuHelper.MenuMode.Settlement)
+            {
+                Settlement settlement = shipMenuState.MenuLogic.Settlement;
+                this.DockedShips = new DockedShipsVM(new Action(this.RefreshCategoryValues), party, settlement);
+                this.SetSelectedCategory(1);
+            } else
+            {
+                this.DockedShips = new DockedShipsVM(new Action(this.RefreshCategoryValues), party);
+                this.SetSelectedCategory(0);
+            }
+
             this.RefreshDailyValues();
         }
 

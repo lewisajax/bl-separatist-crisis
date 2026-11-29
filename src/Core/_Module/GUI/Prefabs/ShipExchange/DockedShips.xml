@@ -3,17 +3,20 @@
 		<Constant Name="Clan.Header.Width" BrushLayer="Default" BrushName="Clan.Header" BrushValueType="Width" />
 		<Constant Name="Clan.Header.Height" BrushLayer="Default" BrushName="Clan.Header" BrushValueType="Height" />
 
-		<Constant Name="Clan.Fiefs.Sort.1.Width" BrushLayer="Default" BrushName="Clan.Fiefs.Sort.1" BrushValueType="Width" />
-		<Constant Name="Clan.Fiefs.Sort.1.Height" BrushLayer="Default" BrushName="Clan.Fiefs.Sort.1" BrushValueType="Height" />
+		<Constant Name="ShipExchange.Docked.Sort.1.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.1" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Docked.Sort.1.Height" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.1" BrushValueType="Height" />
 
-		<Constant Name="Clan.Fiefs.Sort.2.Width" BrushLayer="Default" BrushName="Clan.Fiefs.Sort.2" BrushValueType="Width" />
-		<Constant Name="Clan.Fiefs.Sort.2.Height" BrushLayer="Default" BrushName="Clan.Fiefs.Sort.2" BrushValueType="Height" />
+		<Constant Name="ShipExchange.Docked.Sort.2.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.2" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Docked.Sort.2.Height" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.2" BrushValueType="Height" />
 
-		<Constant Name="Clan.Fiefs.Sort.3.Width" BrushLayer="Default" BrushName="Clan.Fiefs.Sort.3" BrushValueType="Width" />
-		<Constant Name="Clan.Fiefs.Sort.3.Height" BrushLayer="Default" BrushName="Clan.Fiefs.Sort.3" BrushValueType="Height" />
+		<Constant Name="ShipExchange.Docked.Sort.3.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.3" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Docked.Sort.3.Height" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.3" BrushValueType="Height" />
 
-		<Constant Name="Clan.Management.Collapser.Width" BrushLayer="Default" BrushName="Clan.Management.Collapser" BrushValueType="Width" />
-		<Constant Name="Clan.Management.Collapser.Height" BrushLayer="Default" BrushName="Clan.Management.Collapser" BrushValueType="Height" />
+		<Constant Name="ShipExchange.Scroll.Header.Width" BrushLayer="Default" BrushName="Scroll.Header" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Scroll.Header.Height" BrushLayer="Default" BrushName="Scroll.Header" BrushValueType="Height" />
+
+		<Constant Name="ShipExchange.Docked.Collapser.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Collapser" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Docked.Collapser.Height" BrushLayer="Default" BrushName="ShipExchange.Docked.Collapser" BrushValueType="Height" />
 
 		<Constant Name="Clan.Management.LeftTuple.Width" BrushLayer="Default" BrushName="Clan.Management.LeftTuple" BrushValueType="Width" />
 		<Constant Name="Clan.Management.LeftTuple.Height" BrushLayer="Default" BrushName="Clan.Management.LeftTuple" BrushValueType="Height" />
@@ -21,11 +24,8 @@
 		<Constant Name="Clan.Management.LeftTupleLocked.Width" BrushLayer="Default" BrushName="Clan.Management.LeftTupleLocked" BrushValueType="Width" />
 		<Constant Name="Clan.Management.LeftTupleLocked.Height" BrushLayer="Default" BrushName="Clan.Management.LeftTupleLocked" BrushValueType="Height" />
 
-		<Constant Name="Scroll.Header.Width" BrushLayer="Default" BrushName="Scroll.Header" BrushValueType="Width" />
-		<Constant Name="Scroll.Header.Height" BrushLayer="Default" BrushName="Scroll.Header" BrushValueType="Height" />
-
-		<Constant Name="Kingdom.Item.Tuple.Width" BrushLayer="Default" BrushName="Kingdom.Item.Tuple" BrushValueType="Width" />
-		<Constant Name="Kingdom.Item.Tuple.Height" BrushLayer="Default" BrushName="Kingdom.Item.Tuple" BrushValueType="Height" />
+		<Constant Name="ShipExchange.Item.Tuple.Width" BrushLayer="Default" BrushName="ShipExchange.Item.Tuple" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Item.Tuple.Height" BrushLayer="Default" BrushName="ShipExchange.Item.Tuple" BrushValueType="Height" />
 
 		<Constant Name="Party.Toggle.ExpandIndicator.Width" BrushLayer="Default" BrushName="Party.Toggle.ExpandIndicator" BrushValueType="Width" />
 		<Constant Name="Party.Toggle.ExpandIndicator.Height" BrushLayer="Default" BrushName="Party.Toggle.ExpandIndicator" BrushValueType="Height" />
@@ -34,11 +34,253 @@
 	<Window>
 		<Widget Id="ActiveShipWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsSelected" DoNotAcceptEvents="true">
 			<Children>
-				<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+				<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
 					<Children>
-						<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="200" Text="Docked Ship" />
+
+						<!--Left Panel-->
+						<BrushListPanel VisualDefinition="LeftPanel" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" VerticalAlignment="Bottom" MarginLeft="27" MarginTop="6" MarginBottom="9" PositionXOffset="0" Brush="Frame1Brush" StackLayout.LayoutMethod="VerticalTopToBottom">
+							<Children>
+
+								<NavigationScopeTargeter ScopeID="ShipsSortControllerScope" ScopeParent="..\ShipsSortController" ScopeMovements="Horizontal" HasCircularMovement="false" />
+								<NavigatableListPanel Id="ShipsSortController" DataSource="{ShipSortController}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" RenderLate="true">
+									<Children>
+
+										<SortButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Sort.1.Width" SuggestedHeight="!ShipExchange.Docked.Sort.1.Height" Brush="ShipExchange.Docked.Sort.1" Command.Click="ExecuteSortByName" IsSelected="@IsNameSelected" SortState="@NameState" SortVisualWidget="TextWidget\NameSortVisualWidget" UpdateChildrenStates="true">
+											<Children>
+												<TextWidget Id="TextWidget" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="ShipExchange.SortButtons.Text" ClipContents="false" Text="@NameText">
+													<Children>
+														<BrushWidget Id="NameSortVisualWidget" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Right" VerticalAlignment="Center" PositionXOffset="20" Brush="ArmyManagement.Sort.ArrowBrush" />
+													</Children>
+												</TextWidget>
+											</Children>
+										</SortButtonWidget>
+
+										<SortButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Sort.2.Width" SuggestedHeight="!ShipExchange.Docked.Sort.2.Height" Brush="ShipExchange.Docked.Sort.2" Command.Click="ExecuteSortByType" IsSelected="@IsTypeSelected" SortState="@TypeState" SortVisualWidget="TextWidget\TypeSortVisualWidget" UpdateChildrenStates="true">
+											<Children>
+												<TextWidget Id="TextWidget" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="ShipExchange.SortButtons.Text" ClipContents="false" Text="@TypeText">
+													<Children>
+														<BrushWidget Id="TypeSortVisualWidget" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Right" VerticalAlignment="Center" PositionXOffset="20" Brush="ArmyManagement.Sort.ArrowBrush" />
+													</Children>
+												</TextWidget>
+											</Children>
+										</SortButtonWidget>
+
+										<SortButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Sort.3.Width" SuggestedHeight="!ShipExchange.Docked.Sort.3.Height" Brush="ShipExchange.Docked.Sort.3" Command.Click="ExecuteSortByLocation" IsSelected="@IsLocationSelected" SortState="@LocationState" SortVisualWidget="TextWidget\LocationSortVisualWidget" UpdateChildrenStates="true">
+											<Children>
+												<TextWidget Id="TextWidget" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="ShipExchange.SortButtons.Text" ClipContents="false" Text="@LocationText">
+													<Children>
+														<BrushWidget Id="LocationSortVisualWidget" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Right" VerticalAlignment="Center" PositionXOffset="20" Brush="ArmyManagement.Sort.ArrowBrush" />
+													</Children>
+												</TextWidget>
+											</Children>
+										</SortButtonWidget>
+
+										<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Scroll.Header.Width" SuggestedHeight="!ShipExchange.Scroll.Header.Height" HorizontalAlignment="Right" Sprite="StdAssets\scroll_header" ExtendRight="3" ExtendTop="6" ExtendLeft="3" ExtendBottom="4" />
+
+									</Children>
+								</NavigatableListPanel>
+
+								<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent">
+									<Children>
+
+										<ScrollablePanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="3" MarginBottom="3" AutoHideScrollBars="true" ClipRect="ShipListClipRect" InnerPanel="ShipListClipRect\ShipElementsListPanel" VerticalScrollbar="..\ShipsListScrollbar\Scrollbar">
+											<Children>
+												<NavigationScopeTargeter ScopeID="DockedShipsListScope" ScopeParent="..\ShipListClipRect" ScopeMovements="Vertical" IsDefaultNavigationScope="true" HasCircularMovement="false" />
+												<Widget Id="ShipListClipRect" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" ClipContents="true">
+													<Children>
+														<NavigatableListPanel Id="ShipElementsListPanel" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MinIndex="0" StepSize="1000">
+															<Children>
+																<!-- For Sale Header-->
+																<NavigationAutoScrollWidget TrackedWidget="..\ForSaleHeader" />
+																<ScrollablePanelFixedHeaderWidget Id="ForSaleHeader" FixedHeader="..\..\..\ForSaleToggleButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Collapser.Width" HeaderHeight="!ShipExchange.Docked.Collapser.Height"/>
+
+																<NavigatableListPanel Id="SettlementShipList" DataSource="{SettlementShips}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" UseSelfIndexForMinimum="true">
+																	<ItemTemplate>
+																		<DockedShipTuple IsSelected="@IsSelected" />
+																	</ItemTemplate>
+																</NavigatableListPanel>
+
+																<!-- Owned Header-->
+																<NavigationAutoScrollWidget TrackedWidget="..\OwnedHeader" />
+																<ScrollablePanelFixedHeaderWidget Id="OwnedHeader" FixedHeader="..\..\..\OwnedToggleButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Collapser.Width" HeaderHeight="!ShipExchange.Docked.Collapser.Height"/>
+
+																<NavigatableListPanel Id="PlayerShipList" DataSource="{PlayerShips}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" UseSelfIndexForMinimum="true">
+																	<ItemTemplate>
+																		<DockedShipTuple IsSelected="@IsSelected" />
+																	</ItemTemplate>
+																</NavigatableListPanel>
+															</Children>
+														</NavigatableListPanel>
+													</Children>
+												</Widget>
+
+												<!-- Ships For Sale Collpaser Button -->
+												<PartyHeaderToggleWidget Id="ForSaleToggleButton" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Collapser.Width" SuggestedHeight="!ShipExchange.Docked.Collapser.Height" CollapseIndicator="ForSaleCollapser\ForSaleCollapseIndicator" ListPanel="..\ShipListClipRect\ShipListPanel\SettlementShipList" HorizontalAlignment="Left" VerticalAlignment="Top" Brush="ShipExchange.Docked.Collapser" RenderLate="true" WidgetToClose="..\ShipListClipRect\ShipElementsListPanel\SettlementShipList">
+													<Children>
+														<ListPanel Id="ForSaleCollapser" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" >
+															<Children>
+																<BrushWidget Id="ForSaleCollapseIndicator" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Party.Toggle.ExpandIndicator.Width" SuggestedHeight="!Party.Toggle.ExpandIndicator.Height" VerticalAlignment="Center" PositionYOffset="-2" MarginRight="5" Brush="Party.Toggle.ExpandIndicator" />
+																<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="ShipExchange.Docked.Collapser.Text" Text="@ForSaleCollapserText" />
+															</Children>
+														</ListPanel>
+													</Children>
+												</PartyHeaderToggleWidget>
+
+												<!-- Owned Ships Collpaser Button -->
+												<PartyHeaderToggleWidget Id="OwnedToggleButton" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Docked.Collapser.Width" SuggestedHeight="!ShipExchange.Docked.Collapser.Height" CollapseIndicator="OwnedCollapser\OwnedCollapseIndicator" ListPanel="..\ShipListClipRect\ShipListPanel\PlayerShipList" HorizontalAlignment="Left" VerticalAlignment="Top" Brush="ShipExchange.Docked.Collapser" RenderLate="true" WidgetToClose="..\ShipListClipRect\ShipElementsListPanel\PlayerShipList">
+													<Children>
+														<ListPanel Id="OwnedCollapser" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" >
+															<Children>
+																<BrushWidget Id="OwnedCollapseIndicator" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Party.Toggle.ExpandIndicator.Width" SuggestedHeight="!Party.Toggle.ExpandIndicator.Height" VerticalAlignment="Center" PositionYOffset="-2" MarginRight="5" Brush="Party.Toggle.ExpandIndicator" />
+																<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="ShipExchange.Docked.Collapser.Text" Text="@OwnedCollapserText" />
+															</Children>
+														</ListPanel>
+													</Children>
+												</PartyHeaderToggleWidget>
+
+											</Children>
+										</ScrollablePanel>
+
+										<Standard.VerticalScrollbar Id="ShipsListScrollbar" HeightSizePolicy="StretchToParent" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginBottom="3" />
+									</Children>
+								</ListPanel>
+
+							</Children>
+						</BrushListPanel>
+						
+						<!--Right Side-->
+						<Widget VisualDefinition="RightPanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" PositionXOffset="0">
+						  <Children>
+
+							<!-- <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="540" SuggestedHeight="923" HorizontalAlignment="Right" VerticalAlignment="Bottom" PositionYOffset="80" Sprite="SPGeneral\background_illustration_fiefs" AlphaFactor="0.7" /> -->
+
+							<ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="40" IsVisible="@IsAcceptableItemSelected" StackLayout.LayoutMethod="VerticalTopToBottom">
+							  <Children>
+                    
+								<!-- Ship Name -->
+								<TextWidget DataSource="{CurrentSelectedShip}" DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" PositionYOffset="-40" Brush="ShipExchange.TitleMedium.Text" Text="@NameText" ClipContents="false"/>
+
+								<!--Visual and Stats Horizontal Container-->
+								<ListPanel DataSource="{CurrentSelectedShip}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center">
+								  <Children>
+
+									<!--Settlement-->
+									<!--<NavigationScopeTargeter ScopeID="SettlementButtonScope" ScopeParent="..\SettlementButton" />
+									<ButtonWidget Id="SettlementButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="212" SuggestedHeight="400" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="5" MarginLeft="40" Brush="Encyclopedia.SubPage.Settlement.Image" Sprite="@ImageName" Command.Click="ExecuteLink" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" GamepadNavigationIndex="0" />
+									-->
+									<ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedHeight="360" SuggestedWidth="512" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" MarginLeft="40" MarginTop="10" DoNotAcceptEvents="true"/>
+
+									<!--Stats Container-->
+									<NavigationScopeTargeter ScopeID="StatsListScope" ScopeParent="..\StatsList" ScopeMovements="Vertical" ForceGainNavigationOnFirstChild="true" />
+									<NavigatableListPanel Id="StatsList" DataSource="{ItemProperties}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Center" MarginLeft="20" StackLayout.LayoutMethod="VerticalTopToBottom">
+										<ItemTemplate>
+											<ShipStatItem />
+										</ItemTemplate>
+									</NavigatableListPanel>
+
+								  </Children>
+								</ListPanel>
+
+							</Children>
+							</ListPanel>
+
+							<!-- Buttons -->
+							<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" PositionYOffset="-20" IsVisible="@IsAcceptableItemSelected">
+								  <Children>
+									  <NavigationScopeTargeter ScopeID="DockedShipsRightPanelActionButtonsScope" ScopeParent="..\." ScopeMovements="Horizontal" ExtendDiscoveryAreaRight="320" DiscoveryAreaOffsetY="-10" />
+
+									  <!-- Sell Ship -->
+									  <ListPanel DataSource="{CurrentSelectedShip}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginRight="50" VerticalAlignment="Top" IsVisible="@IsOwned">
+										  <Children>
+											  <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="ShipExchange.ParagraphSmall.Text" Text="@SellShipActionExplanationText" IsEnabled="@CanSellCurrentShip" DoNotAcceptEvents="true"/>
+
+											  <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" MarginTop="5">
+												  <Children>
+													  <!-- Sell Ship Button -->
+													  <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" Brush="ButtonBrush2" Command.Click="ExecuteSellCurrentShip" IsEnabled="@CanSellCurrentShip" UpdateChildrenStates="true" GamepadNavigationIndex="0">
+														  <Children>
+															  <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ShipExchange.GeneralButtons.Text" IsEnabled="@CanSellCurrentShip" Text="@SellShipActionText" />
+														  </Children>
+													  </ButtonWidget>
+
+													  <HintWidget DataSource="{SellShipHint}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false"/>
+												  </Children>
+											  </Widget>
+
+											  <ListPanel DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="10">
+												  <Children>
+													  <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" Brush="ShipExchange.GeneralButtons.Text" IntText="@SellShipCost" IsEnabled="@CanSellCurrentShip"/>
+													  <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="24" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" Sprite="sc_ship_cost" />
+												  </Children>
+											  </ListPanel>
+
+										  </Children>
+									  </ListPanel>
+
+									  <!-- Buy Ship -->
+									  <ListPanel DataSource="{CurrentSelectedShip}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginRight="50" VerticalAlignment="Top" IsVisible="@CanBuyCurrentShip">
+										  <Children>
+											  <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="ShipExchange.ParagraphSmall.Text" Text="@BuyShipActionExplanationText" IsEnabled="@CanBuyCurrentShip" DoNotAcceptEvents="true"/>
+
+											  <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" MarginTop="5">
+												  <Children>
+													  <!-- Buy Ship Button -->
+													  <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" Brush="ButtonBrush2" Command.Click="ExecuteBuyCurrentShip" IsEnabled="@CanBuyCurrentShip" UpdateChildrenStates="true" GamepadNavigationIndex="0">
+														  <Children>
+															  <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ShipExchange.GeneralButtons.Text" IsEnabled="@CanBuyCurrentShip" Text="@BuyShipActionText" />
+														  </Children>
+													  </ButtonWidget>
+
+													  <HintWidget DataSource="{BuyShipHint}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false"/>
+												  </Children>
+											  </Widget>
+
+											  <ListPanel DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="10">
+												  <Children>
+													  <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" Brush="ShipExchange.GeneralButtons.Text" IntText="@BuyShipCost" IsEnabled="@CanBuyCurrentShip"/>
+													  <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="24" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" Sprite="sc_ship_cost" />
+												  </Children>
+											  </ListPanel>
+
+										  </Children>
+									  </ListPanel>
+
+									  <!-- Make Active -->
+									  <ListPanel DataSource="{CurrentSelectedShip}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="50" VerticalAlignment="Top" IsVisible="@IsOwned">
+										  <Children>
+											  <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="ShipExchange.ParagraphSmall.Text" Text="@MakeActiveShipActionExplanationText" IsEnabled="@CanMakeActiveCurrentShip" DoNotAcceptEvents="true"/>
+
+											  <!-- Make Active Button -->
+											  <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" MarginTop="5">
+												  <Children>
+
+													  <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" Brush="ButtonBrush2" Command.Click="ExecuteMakeActiveShip" IsEnabled="@CanMakeActiveCurrentShip" UpdateChildrenStates="true" GamepadNavigationIndex="1">
+														  <Children>
+															  <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ShipExchange.GeneralButtons.Text" IsEnabled="@CanMakeActiveCurrentShip" Text="@MakeActiveShipActionText" />
+														  </Children>
+													  </ButtonWidget>
+
+													  <HintWidget DataSource="{MakeActiveShipHint}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false"/>
+												  </Children>
+											  </Widget>
+
+										  </Children>
+									  </ListPanel>
+									  
+									  <!-- Need a store button for owned ships when in a town -->
+
+
+								  </Children>
+							  </ListPanel>
+
+							<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="25" MarginRight="25" Brush.FontSize="40" IsHidden="@IsAcceptableItemSelected" Text="@NoItemSelectedText" />
+
+						  </Children>
+						</Widget>
+						
 					</Children>
 				</ListPanel>
+				
 			</Children>
 		</Widget>
 	</Window>

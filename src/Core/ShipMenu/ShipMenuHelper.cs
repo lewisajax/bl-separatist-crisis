@@ -9,6 +9,7 @@ using TaleWorlds.CampaignSystem.GameState;
 using TaleWorlds.CampaignSystem.Inventory;
 using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.CampaignSystem.Roster;
+using TaleWorlds.CampaignSystem.Settlements;
 using TaleWorlds.Core;
 using TaleWorlds.Library;
 using TaleWorlds.Localization;
@@ -25,20 +26,26 @@ namespace SeparatistCrisis.ShipMenu
             return (ShipMenuState)null;
         }
 
-        public static void OpenScreenAsShipMenuOfPlayer(MobileParty party, Action doneLogicExtrasDelegate)
+        public static void OpenScreenAsShipMenuOfPlayer(MobileParty party, Action doneLogicExtrasDelegate = null)
         {
             ShipMenuState menuState = Game.Current.GameStateManager.CreateState<ShipMenuState>();
-            Clan clan = party.LeaderHero.Clan;
             ShipMenuLogic menuLogic = new ShipMenuLogic();
             menuState.MenuMode = MenuMode.Default;
             menuState.MenuLogic = menuLogic;
             menuState.DoneLogicExtrasDelegate = doneLogicExtrasDelegate;
-            menuLogic.Initialize(menuState.MenuMode, clan);
+            menuLogic.Initialize(menuState.MenuMode, party);
             Game.Current.GameStateManager.PushState(menuState, 0);
         }
 
-        public static void OpenScreenAsShipMenuOfSettlement(MobileParty rightParty, MobileParty leftParty, Action doneLogicExtrasDelegate)
+        public static void OpenScreenAsShipMenuOfSettlement(MobileParty party, Settlement settlement, Action doneLogicExtrasDelegate = null)
         {
+            ShipMenuState menuState = Game.Current.GameStateManager.CreateState<ShipMenuState>();
+            ShipMenuLogic menuLogic = new ShipMenuLogic();
+            menuState.MenuMode = MenuMode.Settlement;
+            menuState.MenuLogic = menuLogic;
+            menuState.DoneLogicExtrasDelegate = doneLogicExtrasDelegate;
+            menuLogic.Initialize(menuState.MenuMode, party, settlement);
+            Game.Current.GameStateManager.PushState(menuState, 0);
         }
 
         public enum MenuMode

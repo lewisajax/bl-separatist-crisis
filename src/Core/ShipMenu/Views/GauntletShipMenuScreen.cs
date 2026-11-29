@@ -38,7 +38,8 @@ namespace SeparatistCrisis.ShipMenu.Views
         {
             return new ShipManagementVM(
                 new Action(this.CloseShipScreen), 
-                new Action<Hero>(this.ShowPlanetOnMap));
+                new Action<Hero>(this.ShowPlanetOnMap),
+                this._shipMenuState);
         }
 
         protected override void OnInitialize()
@@ -51,9 +52,8 @@ namespace SeparatistCrisis.ShipMenu.Views
         {
             base.OnFrameTick(dt);
             LoadingWindow.DisableGlobalLoadingWindow();
-            ShipManagementVM dataSource1 = this._dataSource;
-            dataSource1.CanSwitchTabs = true;
-            ShipManagementVM dataSource2 = this._dataSource;
+            ShipManagementVM dataSource = this._dataSource;
+            dataSource.CanSwitchTabs = true;
             
             if (this._gauntletLayer.Input.IsHotKeyReleased("Exit"))
             {
@@ -85,7 +85,7 @@ namespace SeparatistCrisis.ShipMenu.Views
         void IGameStateListener.OnActivate()
         {
             base.OnActivate();
-            this._clanCategory = UIResourceManager.LoadSpriteCategory("ui_clan");
+            this._clanCategory = UIResourceManager.LoadSpriteCategory("ui_sc_ship_exchange");
             this._gauntletLayer = new GauntletLayer("ShipScreen", 1, true);
             this._gauntletLayer.InputRestrictions.SetInputRestrictions();
             this._gauntletLayer.Input.RegisterHotKeyCategory(HotKeyManager.GetCategory("GenericPanelGameKeyCategory"));

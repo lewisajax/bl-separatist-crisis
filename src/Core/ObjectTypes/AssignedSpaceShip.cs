@@ -1,4 +1,5 @@
-﻿using SeparatistCrisis.PartyVisuals;
+﻿using SeparatistCrisis.CampaignSystem;
+using SeparatistCrisis.PartyVisuals;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,6 +19,8 @@ namespace SeparatistCrisis.ObjectTypes
 {
     public class AssignedSpaceShip : MBObjectBase
     {
+        public const uint TYPE_ID = 103U;
+
         [SaveableField(1)]
         public CharacterObject _character;
         [SaveableField(2)]
@@ -105,9 +108,19 @@ namespace SeparatistCrisis.ObjectTypes
         {
             DefaultShipAssignments Assignments = DefaultShipAssignments.Instance;
 
-            AssignedSpaceShip? assignedShip = Assignments.GetAssignment(character);
-            if (assignedShip != null)
-                return assignedShip.Ship;
+            if (character != null && character.IsHero)
+            {
+                if (SCCampaign.Current.CampaignObjectManager.HeroShips.TryGetValue(character.HeroObject, out MBList<SpaceShip> heroShips))
+                {
+                    SpaceShip? ship = heroShips.Find((e) => e.IsActive);
+                    if (ship != null) 
+                        return ship;
+                }
+            }
+
+            //AssignedSpaceShip? assignedShip = Assignments.GetAssignment(character);
+            //if (assignedShip != null)
+            //    return assignedShip.Ship;
 
             // If the clan prop is null on the hero object, then we have bigger problems
             Clan? clan = character?.HeroObject?.Clan;
@@ -149,13 +162,13 @@ namespace SeparatistCrisis.ObjectTypes
                 XmlNode? clansNode = node?.ParentNode?.SelectSingleNode(".//ClanSpaceShips");
 
                 if (culturesNode != null)
-                    Assignments.DeserializeDefaults<IFaction, IFactionAssignment>(objectManager, culturesNode, new CultureDefaults());
+                    Assignments.DeserializeDefaults<IFaction, IFactionAssignment>(objectManager, culturesNode, CultureDefaults.NodeName);
 
                 if (kingdomsNode != null)
-                    Assignments.DeserializeDefaults<Clan, ClanDefaults>(objectManager, kingdomsNode, new KingdomDefaults());
+                    Assignments.DeserializeDefaults<Clan, ClanDefaults>(objectManager, kingdomsNode, KingdomDefaults.NodeName);
 
                 if (clansNode != null)
-                    Assignments.DeserializeDefaults<CharacterObject, AssignedSpaceShip>(objectManager, clansNode, new ClanDefaults());
+                    Assignments.DeserializeDefaults<CharacterObject, AssignedSpaceShip>(objectManager, clansNode, ClanDefaults.NodeName);
 
                 Assignments.HasDeserializedDefaults = true;
             }
@@ -185,51 +198,78 @@ namespace SeparatistCrisis.ObjectTypes
                 Clan clan = character.HeroObject.Clan;
                 CultureObject culture = clan.MapFaction is Clan ? clan.Culture : clan.Kingdom.Culture;
 
-                // If there's no culture defaults then we make one
-                if (!Assignments.ShipDefaults.TryGetValue(culture, out CultureDefaults? cultureDefaults))
-                {
-                    CultureDefaults newCulDefaults = new CultureDefaults();
-                    newCulDefaults.Culture = culture;
-                    cultureDefaults = newCulDefaults;
-                    Assignments.ShipDefaults.Add(culture, cultureDefaults);
-                }
+                // We'll get the hero ship defaults from the object manager after they've all been parsed
 
-                // If the clan is a part of a kingdom and there's no kingdom defaults
-                if (clan.Kingdom != null && !cultureDefaults.Children.ContainsKey(clan.Kingdom))
-                {
-                    KingdomDefaults newKinDefaults = new KingdomDefaults();
-                    newKinDefaults.Kingdom = clan.Kingdom;
-                    cultureDefaults.Children.Add(clan.Kingdom, newKinDefaults);
-                }
+                //SCCampaignObjectManager campaingObjectManager = SCCampaign.Current.CampaignObjectManager;
+                //Dictionary<Hero, MBList<SpaceShip>> heroShips = campaingObjectManager.HeroShips;
+                //if (heroShips.TryGetValue(character.HeroObject, out MBList<SpaceShip> ships))
+                //{
+                //    if (ships.Find(e => e.IsActive == true) == null)
+                //    {
+                //        SpaceShip newShip = SpaceShip.CopyFrom(ship);
+                //        newShip.IsActive = true;
+                //        campaingObjectManager.AddSpaceShip(newShip);
+                //        ships.Add(newShip);
+                //    }
+                //} 
+                //else
+                //{
+                //    heroShips.Add(character.HeroObject, new MBList<SpaceShip>());
+                //    SpaceShip newShip = SpaceShip.CopyFrom(ship);
+                //    newShip.IsActive = true;
+                //    campaingObjectManager.AddSpaceShip(newShip);
+                //    heroShips[character.HeroObject].Add(newShip);
+                //}
 
-                // If the clan is a part of the kingdom but there's no clan assignment in the kingdom's
-                if (clan.Kingdom != null && !((KingdomDefaults)cultureDefaults[clan.Kingdom]).Children.ContainsKey(clan))
-                {
-                    ClanDefaults newClanDefaults = new ClanDefaults();
-                    newClanDefaults.Clan = clan;
-                    newClanDefaults.Children.Add(character, this);
-                    ((KingdomDefaults)cultureDefaults[clan.Kingdom]).Children.Add(clan, newClanDefaults);
-                }
-                else if (clan.Kingdom != null)
-                {
-                    // If the clan defaults is already in the kingdom's defaults, then just add it to the source
-                    ClanDefaults clanDefaults = ((KingdomDefaults)Assignments.ShipDefaults[culture][clan.Kingdom])[clan];
-                    clanDefaults.Children.Add(character, this);
-                }
 
-                // Independent clans
-                if (clan.Kingdom == null && !cultureDefaults.Children.ContainsKey(clan))
-                {
-                    ClanDefaults newClanDefaults = new ClanDefaults();
-                    newClanDefaults.Clan = clan;
-                    newClanDefaults.Children.Add(character, this);
-                    cultureDefaults.Children.Add(clan, newClanDefaults);
-                }
-                else if (clan.Kingdom == null)
-                {
-                    ClanDefaults clanDefaults = (ClanDefaults)Assignments.ShipDefaults[culture][clan];
-                    clanDefaults.Children.Add(character, this);
-                }
+
+                // We'll make use of this code again soon
+
+                //// If there's no culture defaults then we make one
+                //if (!Assignments.ShipDefaults.TryGetValue(culture, out CultureDefaults? cultureDefaults))
+                //{
+                //    CultureDefaults newCulDefaults = new CultureDefaults();
+                //    newCulDefaults.Culture = culture;
+                //    cultureDefaults = newCulDefaults;
+                //    Assignments.ShipDefaults.Add(culture, cultureDefaults);
+                //}
+
+                //// If the clan is a part of a kingdom and there's no kingdom defaults
+                //if (clan.Kingdom != null && !cultureDefaults.Children.ContainsKey(clan.Kingdom))
+                //{
+                //    KingdomDefaults newKinDefaults = new KingdomDefaults();
+                //    newKinDefaults.Kingdom = clan.Kingdom;
+                //    cultureDefaults.Children.Add(clan.Kingdom, newKinDefaults);
+                //}
+
+                //// If the clan is a part of the kingdom but there's no clan assignment in the kingdom's
+                //if (clan.Kingdom != null && !((KingdomDefaults)cultureDefaults[clan.Kingdom]).Children.ContainsKey(clan))
+                //{
+                //    ClanDefaults newClanDefaults = new ClanDefaults();
+                //    newClanDefaults.Clan = clan;
+                //    newClanDefaults.Children.Add(character, this);
+                //    ((KingdomDefaults)cultureDefaults[clan.Kingdom]).Children.Add(clan, newClanDefaults);
+                //}
+                //else if (clan.Kingdom != null)
+                //{
+                //    // If the clan defaults is already in the kingdom's defaults, then just add it to the source
+                //    ClanDefaults clanDefaults = ((KingdomDefaults)Assignments.ShipDefaults[culture][clan.Kingdom])[clan];
+                //    clanDefaults.Children.Add(character, this);
+                //}
+
+                //// Independent clans
+                //if (clan.Kingdom == null && !cultureDefaults.Children.ContainsKey(clan))
+                //{
+                //    ClanDefaults newClanDefaults = new ClanDefaults();
+                //    newClanDefaults.Clan = clan;
+                //    newClanDefaults.Children.Add(character, this);
+                //    cultureDefaults.Children.Add(clan, newClanDefaults);
+                //}
+                //else if (clan.Kingdom == null)
+                //{
+                //    ClanDefaults clanDefaults = (ClanDefaults)Assignments.ShipDefaults[culture][clan];
+                //    clanDefaults.Children.Add(character, this);
+                //}
             }
         }
     }

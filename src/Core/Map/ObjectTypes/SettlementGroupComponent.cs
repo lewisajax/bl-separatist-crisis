@@ -9,6 +9,8 @@ namespace SeparatistCrisis.Components
 {
     public class SettlementGroupComponent: SettlementComponent, ISpottable
     {
+        public const uint TYPE_ID = 101U;
+
         [SaveableField(10)]
         private bool _isSpotted = true;
 
