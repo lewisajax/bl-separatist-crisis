@@ -63,12 +63,20 @@
 
 						<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="35">
 							<Children>
+								<!--Gold-->
+								<ListPanel Id="GoldContainer" DoNotPassEventsToChildren="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" VerticalAlignment="Bottom" MarginLeft="30" MarginBottom="10" IsVisible="@InTown" >
+									<Children>
+										<TextWidget Id="Text" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MaxWidth="85" VerticalAlignment="Center" Brush="InventoryGoldFontBrush" Brush.FontSize="20" Brush.TextHorizontalAlignment="Right" IntText="@TownGold" />
+										<Widget Id="Image" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="32" SuggestedHeight="31" VerticalAlignment="Center" Sprite="sc_ship_cost" />
+									</Children>
+								</ListPanel>
+								
 								<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="887" SuggestedHeight="150" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="StdAssets\tabbar_long">
 									<Children>
 										<!--Ship Screen Title Container-->
 										<Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="10">
 											<Children>
-												<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MaxWidth="380" Brush="Kingdom.NameTitle.Text" Text="Ship" VerticalAlignment="Center" />
+												<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MaxWidth="380" Brush="Kingdom.NameTitle.Text" Text="@ScreenHeader" VerticalAlignment="Center" />
 											</Children>
 										</Widget>
 									</Children>

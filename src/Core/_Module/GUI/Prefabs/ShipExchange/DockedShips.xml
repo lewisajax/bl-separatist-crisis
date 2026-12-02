@@ -197,7 +197,7 @@
 											  <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" MarginTop="5">
 												  <Children>
 													  <!-- Sell Ship Button -->
-													  <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" Brush="ButtonBrush2" Command.Click="ExecuteSellCurrentShip" IsEnabled="@CanSellCurrentShip" UpdateChildrenStates="true" GamepadNavigationIndex="0">
+													  <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="227" SuggestedHeight="40" HorizontalAlignment="Center" Brush="ButtonBrush2" Command.Click="OnWantsToSellShip" IsEnabled="@CanSellCurrentShip" UpdateChildrenStates="true" GamepadNavigationIndex="0">
 														  <Children>
 															  <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ShipExchange.GeneralButtons.Text" IsEnabled="@CanSellCurrentShip" Text="@SellShipActionText" />
 														  </Children>

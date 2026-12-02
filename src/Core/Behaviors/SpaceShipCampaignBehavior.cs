@@ -23,6 +23,7 @@ using TaleWorlds.LinQuick;
 using TaleWorlds.Localization;
 using TaleWorlds.ObjectSystem;
 using TaleWorlds.SaveSystem;
+using static Helpers.InventoryScreenHelper;
 
 namespace SeparatistCrisis.Behaviors
 {
@@ -87,6 +88,7 @@ namespace SeparatistCrisis.Behaviors
         private void WeeklyTickEvent()
         {
             // Need to refresh ships for sale in each town
+
         }
 
         public void BuyShipFromSettlement(Settlement town, Hero hero, SpaceShip ship)
@@ -122,7 +124,7 @@ namespace SeparatistCrisis.Behaviors
             Dictionary<Settlement, MBList<SpaceShip>> setts = SCCampaign.Current.CampaignObjectManager.SettlementShips;
             Dictionary<Hero, MBList<SpaceShip>> heroes = SCCampaign.Current.CampaignObjectManager.HeroShips;
 
-            if (!SCCampaign.Current.CampaignObjectManager.Contains<SpaceShip>(ship.StringId))
+            if (SCCampaign.Current.CampaignObjectManager.Contains<SpaceShip>(ship.StringId))
                 SCCampaign.Current.CampaignObjectManager.RemoveSpaceShip(ship);
 
             if (heroes.TryGetValue(hero, out MBList<SpaceShip> heroShips))
@@ -135,7 +137,7 @@ namespace SeparatistCrisis.Behaviors
 
             ship.Location = town;
             ship.IsActive = false; // Should be false anyways
-            ship.IsDocked = true; 
+            ship.IsDocked = false; 
             setts[town].Add(ship);
 
             if (town != null && hero != null)
@@ -206,37 +208,8 @@ namespace SeparatistCrisis.Behaviors
             }
         }
 
-        private void OnNewGameCreated(CampaignGameStarter starter)
+        private void GenerateSettlementShips()
         {
-            // Get all the old assigned hero space ships and add them to our new system
-            // We'll need to get rid of the AssignedSpaceShip stuff at some point
-            // The player's ship will most likely have to be swapped out once they've chosen a culture
-            MBReadOnlyList<AssignedSpaceShip> assignedHeroShips = MBObjectManager.Instance.GetObjectTypeList<AssignedSpaceShip>();
-            foreach (AssignedSpaceShip assignedShip in assignedHeroShips)
-            {
-                Hero hero = assignedShip.Character.HeroObject;
-                SpaceShip shipTemplate = assignedShip.Ship;
-                SpaceShip newShip = SpaceShip.CopyFrom(shipTemplate);
-
-                Dictionary<Hero, MBList<SpaceShip>> heroShips = this._objectManager.HeroShips;
-                if (heroShips.TryGetValue(hero, out MBList<SpaceShip> ships))
-                {
-                    if (ships.Find(e => e.IsActive == true) == null)
-                    {
-                        newShip.IsActive = true;
-                        this._objectManager.AddSpaceShip(newShip);
-                        ships.Add(newShip);
-                    }
-                }
-                else
-                {
-                    heroShips.Add(hero, new MBList<SpaceShip>());
-                    newShip.IsActive = true;
-                    this._objectManager.AddSpaceShip(newShip);
-                    heroShips[hero].Add(newShip);
-                }
-            }
-
             // Now we do the ships that are for sale in towns
             List<SpaceShip> globalShips = new List<SpaceShip>();
             List<SpaceShip> cultureShips = new List<SpaceShip>();
@@ -295,6 +268,46 @@ namespace SeparatistCrisis.Behaviors
                     SCCampaign.Current.CampaignObjectManager.SettlementShips.Add(sett, settShips);
                 }
             }
+        }
+
+        private void UpdateActiveShips()
+        {
+            // Get all the old assigned hero space ships and add them to our new system
+            // We'll need to get rid of the AssignedSpaceShip stuff at some point
+            // The player's ship will most likely have to be swapped out once they've chosen a culture
+            MBReadOnlyList<AssignedSpaceShip> assignedHeroShips = MBObjectManager.Instance.GetObjectTypeList<AssignedSpaceShip>();
+            foreach (AssignedSpaceShip assignedShip in assignedHeroShips)
+            {
+                Hero hero = assignedShip.Character.HeroObject;
+                SpaceShip shipTemplate = assignedShip.Ship;
+                SpaceShip newShip = SpaceShip.CopyFrom(shipTemplate);
+
+                Dictionary<Hero, MBList<SpaceShip>> heroShips = this._objectManager.HeroShips;
+                if (heroShips.TryGetValue(hero, out MBList<SpaceShip> ships))
+                {
+                    if (ships.Find(e => e.IsActive == true) == null)
+                    {
+                        newShip.IsActive = true;
+                        this._objectManager.AddSpaceShip(newShip);
+                        ships.Add(newShip);
+                    }
+                }
+                else
+                {
+                    heroShips.Add(hero, new MBList<SpaceShip>());
+                    newShip.IsActive = true;
+                    this._objectManager.AddSpaceShip(newShip);
+                    heroShips[hero].Add(newShip);
+                }
+            }
+        }
+
+
+
+        private void OnNewGameCreated(CampaignGameStarter starter)
+        {
+            this.UpdateActiveShips();
+            this.GenerateSettlementShips();
         }
     }
 }

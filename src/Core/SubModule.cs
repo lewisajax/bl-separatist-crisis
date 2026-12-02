@@ -10,6 +10,7 @@ using SeparatistCrisis.InputSystem;
 using SeparatistCrisis.MissionManagers;
 using SeparatistCrisis.MissionManagers;
 using SeparatistCrisis.Missions;
+using SeparatistCrisis.Models;
 using SeparatistCrisis.ObjectTypes;
 using SeparatistCrisis.ObjectTypes;
 using SeparatistCrisis.PartyVisuals;
@@ -24,6 +25,7 @@ using System.Linq;
 using System.Reflection;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.ComponentInterfaces;
+using TaleWorlds.CampaignSystem.GameComponents;
 using TaleWorlds.Core;
 using TaleWorlds.Engine.InputSystem;
 using TaleWorlds.Engine.Options;
@@ -245,8 +247,17 @@ namespace SeparatistCrisis
             gameStarter.AddBehavior(new SpaceShipCampaignBehavior());
         }
 
-        private void AddModels(CampaignGameStarter campaignGameStarter)
+        private void AddModels(CampaignGameStarter gameStarter)
         {
+            // We have the benefit of not having to support any other mods' models so we can start with a clean slate
+            gameStarter.Models.RemoveAllOfType(typeof(InventoryCapacityModel));
+            gameStarter.AddModel(new SCInventoryCapacityModel(new DefaultInventoryCapacityModel()));
+
+            gameStarter.Models.RemoveAllOfType(typeof(PartySpeedModel));
+            gameStarter.AddModel(new SCPartySpeedModel(new DefaultPartySpeedCalculatingModel()));
+
+            gameStarter.Models.RemoveAllOfType(typeof(PartySizeLimitModel));
+            gameStarter.AddModel(new SCPartySizeLimitModel(new DefaultPartySizeLimitModel()));
         }
 
         public override void OnGameEnd(Game game)

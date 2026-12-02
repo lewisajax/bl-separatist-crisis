@@ -27,6 +27,7 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
     {
         private readonly Action _onClose;
         private readonly ShipMenuState _shipMenuState;
+        private readonly Settlement? _settlement;
         private readonly int _categoryCount;
         private int _currentCategory;
         private InputKeyItemVM _doneInputKey;
@@ -39,6 +40,9 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
         private bool _isDockedSelected;
         private ActiveShipVM _activeShip;
         private DockedShipsVM _dockedShips;
+        private int _townGold;
+        private bool _inTown;
+        private string _screenHeader;
 
         public InputKeyItemVM DoneInputKey
         {
@@ -83,6 +87,10 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
         {
             this._onClose = onClose;
             this._shipMenuState = shipMenuState;
+            this._settlement = shipMenuState?.MenuLogic.Settlement;
+            this._townGold = this._settlement != null ? this._settlement.SettlementComponent.Gold : 0;
+            this._inTown = this._settlement != null;
+            this._screenHeader = this._inTown ? "Shipyard" : "Fleet";
             this._categoryCount = 2;
             this.ActiveShip = new ActiveShipVM(new Action(this.RefreshCategoryValues));
 
@@ -98,7 +106,7 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
                 this.SetSelectedCategory(0);
             }
 
-            this.RefreshDailyValues();
+            this.RefreshCategoryValues();
         }
 
         [DataSourceProperty]
@@ -200,12 +208,53 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
             }
         }
 
+        [DataSourceProperty]
+        public string ScreenHeader
+        {
+            get => this._screenHeader;
+            set
+            {
+                if (!(value != this._screenHeader))
+                    return;
+                this._screenHeader = value;
+                this.OnPropertyChangedWithValue<string>(value, nameof(ScreenHeader));
+            }
+        }
+
+        [DataSourceProperty]
+        public bool InTown
+        {
+            get => this._inTown;
+            set
+            {
+                if (value == this._inTown)
+                    return;
+                this._inTown = value;
+                this.OnPropertyChangedWithValue(value, nameof(InTown));
+            }
+        }
+
+        [DataSourceProperty]
+        public int TownGold
+        {
+            get => this._townGold;
+            set
+            {
+                if (!(value != this._townGold))
+                    return;
+                this._townGold = value;
+                this.OnPropertyChangedWithValue(value, nameof(TownGold));
+            }
+        }
+
         public override void RefreshValues()
         {
-            // this.MembersText = GameTexts.FindText("str_members").ToString();
-            this.ActiveText = "Active";
-            this.DockedText = "Docked";
             base.RefreshValues();
+            // this.MembersText = GameTexts.FindText("str_members").ToString();
+            this.ActiveText = "Under Construction";
+            this.DockedText = "Docked";
+            if (this._settlement != null)
+                this.TownGold = this._settlement.SettlementComponent.Gold;
         }
 
         public void SelectPreviousCategory()
@@ -237,17 +286,13 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
             this.IsDockedSelected = this.DockedShips.IsSelected;
         }
 
-        public void RefreshDailyValues()
-        {
-        }
-
         public void RefreshCategoryValues()
         {
             //this.ClanFiefs.RefreshAllLists();
             //this.ClanMembers.RefreshMembersList();
             //this.ClanParties.RefreshPartiesList();
             //this.ClanIncome.RefreshList();
-            this.RefreshDailyValues();
+            this.RefreshValues();
         }
 
         public void ExecuteClose() => this._onClose();

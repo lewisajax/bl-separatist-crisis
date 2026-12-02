@@ -169,6 +169,7 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
             {
                 this.SetCurrentSelectedShip(ship);
             }
+            this._onRefresh();
         }
 
         private void SetCurrentSelectedShip(DockedShipsItemVM ship)
@@ -183,6 +184,7 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
                 this.CurrentSelectedShip.IsSelected = true;
                 this.IsAcceptableItemSelected = true;
             }
+            this._onRefresh();
         }
 
         private void ExecuteLink(string link) => Campaign.Current.EncyclopediaManager.GoToLink(link);

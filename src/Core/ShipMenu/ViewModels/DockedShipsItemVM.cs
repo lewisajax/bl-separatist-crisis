@@ -11,6 +11,7 @@ using System.Text;
 using System.Threading.Tasks;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.CampaignBehaviors;
+using TaleWorlds.CampaignSystem.Naval;
 using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.CampaignSystem.Settlements;
 using TaleWorlds.CampaignSystem.ViewModelCollection;
@@ -122,12 +123,12 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
             this.ItemProperties.Clear();
 
             //BasicTooltipViewModel hint = new BasicTooltipViewModel(() => CampaignUIHelper.GetTownWallsTooltip(this.Settlement.Town));
-            BasicTooltipViewModel hint1 = new BasicTooltipViewModel(() => "Ship Health");
-            this.ItemProperties.Add(new SelectableShipItemPropertyVM(
-                "Ship Health", "99%", 0,
-                SelectableShipItemPropertyVM.PropertyType.Health,
-                hint1, false
-            ));
+            //BasicTooltipViewModel hint1 = new BasicTooltipViewModel(() => "Ship Health");
+            //this.ItemProperties.Add(new SelectableShipItemPropertyVM(
+            //    "Ship Health", "99%", 0,
+            //    SelectableShipItemPropertyVM.PropertyType.Health,
+            //    hint1, false
+            //));
 
             BasicTooltipViewModel hint2 = new BasicTooltipViewModel(() => "Troop Capacity");
             this.ItemProperties.Add(new SelectableShipItemPropertyVM(
@@ -175,6 +176,7 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
 
         private void ExecuteBuyCurrentShip()
         {
+
             SpaceShipCampaignBehavior? shipBehavior = Campaign.Current.GetCampaignBehavior<SpaceShipCampaignBehavior>();
             if (shipBehavior != null && this.Ship.Location != null)
             {
@@ -183,6 +185,30 @@ namespace SeparatistCrisis.ShipMenu.ViewModels
                 Hero hero = Hero.MainHero; // This might affect coop if we try to support that
                 shipBehavior.BuyShipFromSettlement(town, hero, this.Ship);
                 this._refreshLists(this);
+            }
+        }
+
+        private void OnWantsToSellShip()
+        {
+            int sellCost = this._shipCampaignBehavior.CalcShipSellCost(this.Ship, Hero.MainHero, this._town);
+
+            if (this._town != null && this._town.SettlementComponent.Gold < sellCost)
+            {
+                InformationManager.ShowInquiry(new InquiryData(
+                    "Insufficient Funds",
+                    $"The shipyard has only got {this._town.SettlementComponent.Gold} gold. Do you want to sell your {this.Ship.Name} for this amount?",
+                    true, true,
+                    "Yes", "No",
+                    new Action(this.ExecuteSellCurrentShip), null), true);
+            }
+            else
+            {
+                InformationManager.ShowInquiry(new InquiryData(
+                    "Sell Ship",
+                    $"Are you sure that you want to sell your {this.Ship.Name} for {sellCost} gold?",
+                    true, true,
+                    "Yes", "No",
+                    new Action(this.ExecuteSellCurrentShip), null), true);
             }
         }
 

@@ -86,7 +86,7 @@ namespace SeparatistCrisis.Map.NavElements
 
         public override void OpenView(params object[] parameters)
         {
-            Debug.FailedAssert("Space ship menu shouldn't be opened with parameters from navigation", "C:\\BuildAgent\\work\\mb3\\Source\\Bannerlord\\SandBox.View\\Map\\Navigation\\NavigationElements\\EscapeMenuNavigationElement.cs", nameof(OpenView), 70);
+            Debug.FailedAssert("Space ship menu shouldn't be opened with parameters from navigation");
             this.OpenView();
         }
 
