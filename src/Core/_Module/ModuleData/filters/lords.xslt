@@ -8,19 +8,10 @@
 
     <!-- Deletes all the native lords except for the ids listed below -->
 
-    <xsl:template match="NPCCharacter[
-        @id='main_hero' or
-        @id='dead_lord_6_1' or
-        @id='lord_1_1' or
-        @id='lord_1_7' or
-        @id='lord_1_14' or
-        @id='lord_2_1' or
-        @id='lord_3_1' or
-        @id='lord_4_1' or
-        @id='lord_5_1' or
-        @id='lord_6_1']" >
+    <xsl:template match="NPCCharacter[@id='main_hero']" >
         <xsl:copy-of select="." />
     </xsl:template>
 
-    <!-- <xsl:template match="NPCCharacter" /> -->
+	<!-- and is_template!='true' - is_template was removed and I can't remember why we needed to do this -->
+    <xsl:template match="NPCCharacter[@occupation='Lord' and @id!='main_hero']" />
 </xsl:stylesheet>

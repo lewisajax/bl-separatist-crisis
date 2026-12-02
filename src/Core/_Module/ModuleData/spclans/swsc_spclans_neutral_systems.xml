@@ -2,8 +2,8 @@
 <!--You can add new or override old clan entries by adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spclans.xml.-->
 <Factions>
 
-	<Faction
-		id="new_mandalorians"
+	<Faction id="new_mandalorians"
+ 		initial_home_settlement="Settlement.town_GR1"
 		name="New Mandalorians"
 		tier="6"
 		owner="Hero.satine"
@@ -12,8 +12,8 @@
 		is_noble="true"
 		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
 
-	<Faction
-		id="rodia"
+	<Faction id="rodia"
+ 		initial_home_settlement="Settlement.town_GR1"
 		name="Grand Protectorate of Rodia"
 		tier="5"
 		owner="Hero.onaconda"
@@ -22,13 +22,505 @@
 		is_noble="true"
 		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
 
-	<Faction
-		id="taris"
+	<Faction id="taris"
+ 		initial_home_settlement="Settlement.town_GR1"
 		name="Republic of Taris"
 		tier="5"
 		owner="Hero.robb"
 		culture="Culture.new_mandalorians"
 		super_faction="Kingdom.neutral_systems"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="corporate_authority"
+ 		initial_home_settlement="Settlement.town_NS_CS1"
+		name="Corporate Authority"
+		tier="5"
+		owner="Hero.corporate_sector_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.corporate_sector"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="bothan_council"
+ 		initial_home_settlement="Settlement.town_NS_BO1"
+		name="Bothan Council"
+		tier="5"
+		owner="Hero.bothawui_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.bothawui"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="cerea"
+ 		initial_home_settlement="Settlement.town_NS_CE1"
+		name="Cerea"
+		tier="5"
+		owner="Hero.cerea_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.cerea"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="chiss_ascendancy"
+ 		initial_home_settlement="Settlement.town_NS_CA1"
+		name="Chiss Ascendancy"
+		tier="5"
+		owner="Hero.chiss_ascendancy_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.chiss_ascendancy"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="gand"
+ 		initial_home_settlement="Settlement.town_NS_GA1"
+		name="Gand"
+		tier="5"
+		owner="Hero.gand_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.gand"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="hapes"
+ 		initial_home_settlement="Settlement.town_NS_HC1"
+		name="Hapes Royal House"
+		tier="5"
+		owner="Hero.hapes_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.hapes"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="czerka_arms"
+ 		initial_home_settlement="Settlement.town_NS_CC1"
+		name="Cerka Arms"
+		tier="5"
+		owner="Hero.czerka_corporation_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.czerka_corporation"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="scarif"
+ 		initial_home_settlement="Settlement.town_NS_SF1"
+		name="Scarif"
+		tier="5"
+		owner="Hero.scarif_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.scarif"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="garwian_unity"
+ 		initial_home_settlement="Settlement.town_NS_GU1"
+		name="Garwian Unity"
+		tier="5"
+		owner="Hero.garwian_unity_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.garwian_unity"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+
+	<Faction id="yavin"
+ 		initial_home_settlement="Settlement.town_NS_YV1"
+		name="Yavin"
+		tier="5"
+		owner="Hero.yavin_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.yavin"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="barab"
+ 		initial_home_settlement="Settlement.castle_NS_BR1"
+		name="Barab"
+		tier="4"
+		owner="Hero.barab_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.barab"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="bahktov_council"
+ 		initial_home_settlement="Settlement.castle_NS_DO1"
+		name="Bahk-tov Council"
+		tier="4"
+		owner="Hero.dagoyan_order_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.dagoyan_order"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="bogano"
+ 		initial_home_settlement="Settlement.castle_NS_BG1"
+		name="Bogano"
+		tier="4"
+		owner="Hero.bogano_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.bogano"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="dqar"
+ 		initial_home_settlement="Settlement.castle_NS_DQ1"
+		name="D'Qar"
+		tier="4"
+		owner="Hero.dqar_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.dqar"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="dannamore"
+ 		initial_home_settlement="Settlement.castle_NS_DM1"
+		name="Orgo Harvesters"
+		tier="4"
+		owner="Hero.dannamore_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.dannamore"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="nightsisters"
+ 		initial_home_settlement="Settlement.castle_NS_NS1"
+		name="Mother Talzin's Clan"
+		tier="4"
+		owner="Hero.nightsisters_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.nightsisters"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="eiram"
+ 		initial_home_settlement="Settlement.castle_NS_EI1"
+		name="Eiram"
+		tier="4"
+		owner="Hero.eiram_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.eiram"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="gree"
+ 		initial_home_settlement="Settlement.castle_NS_GE1"
+		name="Gree Remnants"
+		tier="4"
+		owner="Hero.gree_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.gree"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="kesh"
+ 		initial_home_settlement="Settlement.castle_NS_KE1"
+		name="Circle of Lords"
+		tier="4"
+		owner="Hero.kesh_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.kesh"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<!-- <Faction id="ktathatn"
+ 		initial_home_settlement="Settlement.castle_NS_KT1"
+		name="Ktath'atn"
+		tier="4"
+		owner="Hero.ktathatn_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.ktathatn"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	 -->
+		
+	<Faction id="lannik"
+ 		initial_home_settlement="Settlement.castle_NS_LK1"
+		name="Lannik"
+		tier="4"
+		owner="Hero.lannik_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.lannik"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="santhe_corporation"
+ 		initial_home_settlement="Settlement.castle_NS_SC1"
+		name="Santhe Family"
+		tier="4"
+		owner="Hero.santhe_corporation_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.santhe_corporation"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="lioaoin"
+ 		initial_home_settlement="Settlement.castle_NS_LR1"
+		name="Lioaoin Regime"
+		tier="4"
+		owner="Hero.lioaoin_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.lioaoin"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="marleyvane"
+ 		initial_home_settlement="Settlement.castle_NS_ML1"
+		name="Marleyvane"
+		tier="4"
+		owner="Hero.marleyvane_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.marleyvane"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="nacronis"
+ 		initial_home_settlement="Settlement.castle_NS_NC1"
+		name="Nacronis"
+		tier="4"
+		owner="Hero.nacronis_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.nacronis"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="spaar"
+ 		initial_home_settlement="Settlement.castle_NS_YP1"
+		name="Spaar Clan"
+		tier="4"
+		owner="Hero.yevethan_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.yevethan"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="pabu"
+ 		initial_home_settlement="Settlement.castle_NS_PB1"
+		name="Pabu"
+		tier="4"
+		owner="Hero.pabu_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.pabu"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="pipada"
+ 		initial_home_settlement="Settlement.castle_NS_PP1"
+		name="Pipada"
+		tier="4"
+		owner="Hero.pipada_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.pipada"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="polis_massa"
+ 		initial_home_settlement="Settlement.castle_NS_PM1"
+		name="Polis Massa"
+		tier="4"
+		owner="Hero.polis_massa_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.polis_massa"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="vak_combine"
+ 		initial_home_settlement="Settlement.castle_NS_VC1"
+		name="Vak Combine"
+		tier="4"
+		owner="Hero.vak_combine_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.vak_combine"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="sesid"
+ 		initial_home_settlement="Settlement.castle_NS_SS1"
+		name="Sesid"
+		tier="4"
+		owner="Hero.sesid_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.sesid"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="stennaros"
+ 		initial_home_settlement="Settlement.castle_NS_ST1"
+		name="Stennaros"
+		tier="4"
+		owner="Hero.stennaros_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.stennaros"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="tund"
+ 		initial_home_settlement="Settlement.castle_NS_TU1"
+		name="Sorcerers of Tund"
+		tier="4"
+		owner="Hero.tund_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.tund"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="utapau"
+ 		initial_home_settlement="Settlement.castle_NS_UT1"
+		name="Utapauan Committee"
+		tier="4"
+		owner="Hero.utapau_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.utapau"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="virgillia"
+ 		initial_home_settlement="Settlement.castle_NS_VG1"
+		name="Virgillia"
+		tier="4"
+		owner="Hero.virgillia_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.virgillia"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="warlentta"
+ 		initial_home_settlement="Settlement.castle_NS_WR1"
+		name="Warlentta"
+		tier="4"
+		owner="Hero.warlentta_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.warlentta"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="orinda"
+ 		initial_home_settlement="Settlement.castle_NS_OR1"
+		name="Orinda"
+		tier="4"
+		owner="Hero.orinda_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.orinda"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<!-- NO KINGDOM -->
+	<Faction id="lira_san"
+ 		initial_home_settlement="Settlement.town_NS_LS1"
+		name="Lira San"
+		tier="5"
+		owner="Hero.lira_san_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.lira_san"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="adumar"
+ 		initial_home_settlement="Settlement.castle_NS_AD1"
+		name="Adumar"
+		tier="5"
+		owner="Hero.adumar_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.adumar"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="klytus"
+ 		initial_home_settlement="Settlement.castle_NS_KL1"
+		name="Klytus"
+		tier="5"
+		owner="Hero.klytus_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.klytus"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="ahch_to"
+ 		initial_home_settlement="Settlement.castle_NS_AT1"
+		name="Ahch-To"
+		tier="5"
+		owner="Hero.ahch_to_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.ahch_to"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="aynaboni"
+ 		initial_home_settlement="Settlement.castle_NS_AY1"
+		name="Aynaboni"
+		tier="5"
+		owner="Hero.aynaboni_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.aynaboni"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="bakura"
+ 		initial_home_settlement="Settlement.castle_NS_BK1"
+		name="Bakura"
+		tier="5"
+		owner="Hero.bakura_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.bakura"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="endor"
+ 		initial_home_settlement="Settlement.castle_NS_EN1"
+		name="Endor"
+		tier="5"
+		owner="Hero.endor_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.endor"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="kakra"
+ 		initial_home_settlement="Settlement.castle_NS_KA1"
+		name="Kakra"
+		tier="5"
+		owner="Hero.kakra_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.kakra"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="koke_frost"
+ 		initial_home_settlement="Settlement.castle_NS_KF1"
+		name="Koke Frost"
+		tier="5"
+		owner="Hero.koke_frost_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.koke_frost"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="griq"
+ 		initial_home_settlement="Settlement.castle_NS_GQ1"
+		name="Pits of Griq"
+		tier="5"
+		owner="Hero.griq_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.griq"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="parnassos"
+ 		initial_home_settlement="Settlement.castle_NS_PR1"
+		name="Scyre"
+		tier="5"
+		owner="Hero.parnassos_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.parnassos"
+		is_noble="true"
+		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+	
+	<Faction id="skye"
+ 		initial_home_settlement="Settlement.castle_NS_SK1"
+		name="Skye"
+		tier="5"
+		owner="Hero.skye_placeholder_1"
+		culture="Culture.neutral_systems"
+		super_faction="Kingdom.skye"
 		is_noble="true"
 		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
 

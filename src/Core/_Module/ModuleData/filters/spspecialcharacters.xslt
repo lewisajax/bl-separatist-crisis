@@ -5,10 +5,9 @@
             <xsl:apply-templates select="@*|node()"/>
         </xsl:copy>
     </xsl:template>
+	
+	<!-- It's the culture/lord_templates that is the issue -->
 
-	<xsl:template match="NPCCharacter[
-        @id='commander_1' or
-        @id='commander_2' or
-        @id='imperial_crossbowman']" />
-
+    <!-- Deletes all the native lord template characters except for the ids listed below -->
+	<xsl:template match="NPCCharacter[@occupation='Lord' and @is_template='true']" />
 </xsl:stylesheet>

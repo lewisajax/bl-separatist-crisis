@@ -1,0 +1,52 @@
+﻿<Prefab>
+	<Constants>
+
+		<Constant Name="ShipExchange.Item.Tuple.Width" BrushLayer="Default" BrushName="ShipExchange.Item.Tuple" BrushValueType="Width" />
+		<Constant Name="ShipExchange.Item.Tuple.Height" BrushLayer="Default" BrushName="ShipExchange.Item.Tuple" BrushValueType="Height" />
+
+		<Constant Name="ShipExchange.Docked.Sort.1.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.1" BrushValueType="Width" />
+
+		<Constant Name="ShipExchange.Docked.Sort.2.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.2" BrushValueType="Width" />
+
+		<Constant Name="ShipExchange.Docked.Sort.3.Width" BrushLayer="Default" BrushName="ShipExchange.Docked.Sort.3" BrushValueType="Width" />
+
+		<Constant Name="Banner.Width" BrushLayer="Default" BrushName="Flat.Tuple.Banner.Small" BrushValueType="Width" />
+		<Constant Name="Banner.Height" BrushLayer="Default" BrushName="Flat.Tuple.Banner.Small" BrushValueType="Height" />
+
+		<Constant Name="Banner.Width.Scaled" MultiplyResult="0.30" Value="!Banner.Width" />
+		<Constant Name="Banner.Height.Scaled" MultiplyResult="0.38" Value="!Banner.Height"/>
+
+	</Constants>
+	<Window>
+		<ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!ShipExchange.Item.Tuple.Width" SuggestedHeight="!ShipExchange.Item.Tuple.Height" Brush="ShipExchange.Item.Tuple" Command.Click="OnSelect" IsSelected="@IsSelected">
+			<Children>
+
+				<ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+					<Children>
+
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!ShipExchange.Docked.Sort.1.Width" VerticalAlignment="Center" IsEnabled="false">
+							<Children>
+								<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ArmyManagement.Army.Tuple.Name" Text="@NameText" />
+							</Children>
+						</Widget>
+
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!ShipExchange.Docked.Sort.2.Width" VerticalAlignment="Center" IsEnabled="false">
+							<Children>
+								<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ArmyManagement.Army.Tuple.Name" Text="@TypeText" />
+							</Children>
+						</Widget>
+
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!ShipExchange.Docked.Sort.3.Width" VerticalAlignment="Center" IsEnabled="false">
+							<Children>
+								<TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ArmyManagement.Army.Tuple.Name" Text="@LocationText" />
+							</Children>
+						</Widget>
+
+					</Children>
+				</ListPanel>
+
+
+			</Children>
+		</ButtonWidget>
+	</Window>
+</Prefab>

@@ -39,6 +39,72 @@
 		</SubModule>
     </SubModules>
 	<Xmls>
+		<!-- Filters -->
+		<XmlNode>
+			<XmlName id="SPCultures" path="Filters/spcultures"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Heroes" path="Filters/heroes"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="Filters/lords"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="Filters/npccharacters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="Filters/spspecialcharacters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Factions" path="Filters/spclans"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="Filters/spkingdoms"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		
+		<!-- Not Filters -->
 		<XmlNode>                
 			<XmlName id="EquipmentRosters" path="EquipmentSets/" />
 			<IncludedGameTypes>
@@ -72,6 +138,16 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="NPCCharacterTemplates/"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -79,6 +155,7 @@
 			<IncludedGameTypes>
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -87,6 +164,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -95,6 +173,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -103,6 +182,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -111,6 +191,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -119,6 +200,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -127,6 +209,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -135,6 +218,7 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -143,6 +227,16 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SettlementGroups" path="Additional/swsc_settlement_groups"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="EditorGame"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
@@ -151,6 +245,23 @@
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>
 				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SpaceShips" path="Additional/swsc_space_ships"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="EditorGame" />
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="AssignedSpaceShips" path="Additional/swsc_assigned_space_ships"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="EditorGame" />
 			</IncludedGameTypes>
 		</XmlNode>
 	</Xmls>

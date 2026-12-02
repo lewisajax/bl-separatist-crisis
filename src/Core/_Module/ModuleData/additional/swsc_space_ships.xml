@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- Ship Objects -->
+<!-- If we start to have very large ships with possible interiors, then we will need mesh variants for map icons and regular scenes -->
+<SpaceShips>
+	<SpaceShip id="v_wing" name="V-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" culture="Culture.republic"/>
+	<SpaceShip id="x_wing" name="X-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" culture="Culture.republic"
+			   base_fee="100" base_cost="1000" base_speed="2" troop_capacity="5" prisoner_capacity="2" cargo_load="500"/>
+	<SpaceShip id="z_wing" name="Z-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25"
+			   base_fee="50" base_cost="1500" base_speed="4" troop_capacity="10" prisoner_capacity="4" cargo_load="750"/>
+</SpaceShips>
