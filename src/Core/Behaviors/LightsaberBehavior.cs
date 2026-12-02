@@ -18,16 +18,12 @@ namespace SeparatistCrisis.Behaviors
     {
         public override MissionBehaviorType BehaviorType => MissionBehaviorType.Other;
 
-
         /***********   Variables   ***********/
         internal static readonly Color StdTextColor = Color.FromUint(0x00F16D26); // Orange
-
 
         //Game Options
         bool calculateDeflectChance_Enabled = true;
         bool calculateDeflectAccuracy_Enabled = true;
-
-
 
         //Dev Options
         public bool debugMode = true;
@@ -37,8 +33,6 @@ namespace SeparatistCrisis.Behaviors
         bool isSwinging = false;
         bool isIdleSaber = false;
 
-
-
         /*     "Master" Variables  - Used for tracking various original variables from agent's and weapons  */
         string lastWeaponDescriptionID = "";
         public string masterCurrentAgentsGuardDirection = "";   //We use this to store the original guarding action because over the course of all of these method's the action changes from "defending" to "staggering"
@@ -47,7 +41,6 @@ namespace SeparatistCrisis.Behaviors
 
         public bool masterWasGuarding = false;          //Used to store result of if Agent was in Guard Pose
         public bool masterDeflectChanceResult = false;  //Used to store result of Deflection Calculation
-
 
         public MissionWeapon masterMissile = new MissionWeapon();//This is the Missile/projectile we were hit with. ex) Arrow,Bolt,Javelin, etc. Stored here to access the copy of it over full hit logic (if agent was reloading it changes to empty)
         public MissionWeapon masterBow = new MissionWeapon();//This weapon used to SHOOT the missile we were hit with. ex) Bow/Crossbow. Stored here to access the copy of it over full hit logic (if agent was reloading it changes to empty) 
@@ -60,12 +53,8 @@ namespace SeparatistCrisis.Behaviors
             | WeaponFlags.NoBlood
             | WeaponFlags.AmmoCanBreakOnBounceBack;
 
-
         private delegate void OnAgentShootMissileDelegate(Agent shooterAgent, EquipmentIndex weaponIndex, Vec3 position, Vec3 velocity, Mat3 orientation, bool hasRigidBody, bool isPrimaryWeaponShot, int forcedMissileIndex);
         private OnAgentShootMissileDelegate AgentShootMissile = null!;
-
-
-
         private Dictionary<Agent, SoundEvent> idleSaberSoundsAgents = new();
 
         LightsaberSounds ls = new LightsaberSounds();
@@ -94,17 +83,13 @@ namespace SeparatistCrisis.Behaviors
                 {
                     if (attackInformation.VictimAgent?.WieldedWeapon.WeaponsCount > 0)
                     {
-
                         if (attackInformation.VictimAgent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "Lightsaber"
                                 || attackInformation.VictimAgent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberBastardSword"
                                 || attackInformation.VictimAgent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberTwoHanded")
                         {
-
-
                             //If We are looking at enemy
                             if (IsAgentLookingAtShooter(attackInformation.VictimAgent, attackCollisionData) == true)
                             {
-
                                 //If YES
                                 if (Mission.Current.GetMissionBehavior<LightsaberBehavior>().AgentGuardCheck(attackInformation.VictimAgent, "GetAttackCollisionResults") == true)  //THIS SETS masterWasGuarding
                                 {
@@ -113,31 +98,16 @@ namespace SeparatistCrisis.Behaviors
 
                                     attackCollisionData.BaseMagnitude = 0;
                                     attackCollisionData.InflictedDamage = 0;
-
-
-                                   
                                 }
                                 else
                                 {
                                     //Mission.Current.GetMissionBehavior<LightsaberBehavior>().masterWasGuarding = false;
                                 }
                                 //Else = Failed and DONT Overwrite anything
-
-
                             }
-      
-
-
-
                         }
-
-
-
                     }
-
                 }
-
-
 
                 //Mission.Current.GetMissionBehavior<LightsaberBehavior>().masterWasGuarding = result;
             }
@@ -150,44 +120,35 @@ namespace SeparatistCrisis.Behaviors
         [HarmonyPatch("MissileHitCallback")]
         private class MissileHitCallbackPatch
         {
-           
             private static void Postfix(
                 ref int extraHitParticleIndex
                 , ref AttackCollisionData collisionData, Vec3 missileStartingPosition, Vec3 missilePosition, Vec3 missileAngularVelocity, Vec3 movementVelocity, MatrixFrame attachGlobalFrame, MatrixFrame affectedShieldGlobalFrame, int numDamagedAgents, Agent attacker, Agent victim, GameEntity hitEntity
                 //,ref int __state
                 )
             {
-
-
                 LightsaberSounds ls = new LightsaberSounds();
 
-                                    //Use to track if extraHitParticleIndex is being overwritten by the method or not.
-                                    //If false, then we did Not Successfully enter our Method and change the particle.
-                                    //If true, We GOT into the method
-                                    //Set to true after manually setting extraHitParticleIndex to -1 or a specific particle system index, and then check if it remains that value after the method runs.
+                //Use to track if extraHitParticleIndex is being overwritten by the method or not.
+                //If false, then we did Not Successfully enter our Method and change the particle.
+                //If true, We GOT into the method
+                //Set to true after manually setting extraHitParticleIndex to -1 or a specific particle system index, and then check if it remains that value after the method runs.
 
                 if (victim?.IsHuman == true)
                 {
                     if (victim?.WieldedWeapon.WeaponsCount > 0) //if (wieldedWeaponIndex != EquipmentIndex.None)
                     {
-
                         if (victim.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "Lightsaber"
                                 || victim.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberBastardSword"
                                 || victim.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberTwoHanded")
                         {
-
-
                             if (ls.Anim_CheckAgentCurrentAction(Mission.Current.GetMissionBehavior<LightsaberBehavior>().masterCurrentAgentsGuardDirection //if our agent was guarding.
                                 , "MissileHitCallbackPatch") == true)
                             {
-
-                                 
                                 extraHitParticleIndex = -1; //No Hit Particles
 
                                 //Options if we wanted a particle to happen on collision going forward, like a smoke plume or something. (base game particles have sounds cooked in) 
                                 //extraHitParticleIndex = ParticleSystemManager.GetRuntimeIdByName("psys_burning_projectile_default_coll"); // HUGE boom lol
                                 //extraHitParticleIndex = ParticleSystemManager.GetRuntimeIdByName("psys_game_missile_metal_coll");
-
 
                                 //Extra fallback in case damage still came through to this point.
                                 collisionData.InflictedDamage = 0;
@@ -199,18 +160,12 @@ namespace SeparatistCrisis.Behaviors
 
                                 //success = true;
                             }
-                        
                         }
-                     
                     }
-
                 }
 
-
                 Mission.Current.GetMissionBehavior<LightsaberBehavior>().Reset_AllMasterVariables();
-
             }
-
         }
 
 
@@ -224,7 +179,6 @@ namespace SeparatistCrisis.Behaviors
             //Deflect Agents are esentially "shooters" borrowed from MissileBehavior.cs
             MethodInfo methodInfo = AccessTools.Method(typeof(Mission), "OnAgentShootMissile", new Type[] { typeof(Agent), typeof(EquipmentIndex), typeof(Vec3), typeof(Vec3), typeof(Mat3), typeof(bool), typeof(bool), typeof(int) });
             AgentShootMissile = (OnAgentShootMissileDelegate)methodInfo.CreateDelegate(typeof(OnAgentShootMissileDelegate), this.Mission);
-
         }
 
 
@@ -240,7 +194,6 @@ namespace SeparatistCrisis.Behaviors
 
             if (enabled == true)
             {
-
                 //the Min and Max bounds should be correlated to the deflecting agents Bow/Crossbow/throw skill (relevant skill for shooting weapon)
                 /*
                  relevantSkill:   Bow
@@ -249,14 +202,12 @@ namespace SeparatistCrisis.Behaviors
                 Range: 0 - 250
                  */
 
-                
                 ////1. Generate the Random Chance Ranges based off of the skill value
                 ////Bounds relative to the skill level being 0
                 float SkillValueMax = 150; //If the users bow skill >= 150, no accuracy modifiers will be applied
 
                 float accMin = -0.5f;       //-0.5f;  -50f
                 float accMax = 0.5f;        //      50f
-
 
                 float min = accMin;
                 float max = accMax;
@@ -286,20 +237,15 @@ namespace SeparatistCrisis.Behaviors
                     max = accMax * ((100 - (((float)deflectingAgent.Character.GetSkillValue(relevantSkill) / SkillValueMax) * 100)) / 100);
                 }
 
-
                 //2 Apply the transformations
                 direction.RotateAboutX(MBRandom.RandomFloatRanged(min, max));
                 direction.RotateAboutY(MBRandom.RandomFloatRanged(min, max));
                 direction.RotateAboutZ(MBRandom.RandomFloatRanged(min, max));
 
-                
                 //DebugMessage(dbg,dbg,debugOutputMode,debugMode);
             }
 
-
-
             return direction;
-
         }
 
         /// <summary>if enabled, will attempt to determine how likely agent will deflect or not based off their 1h/2h skill. 
@@ -310,9 +256,7 @@ namespace SeparatistCrisis.Behaviors
         private bool CalculateDeflectChance(bool enabled, Agent deflectingAgent)
         {
             bool result = false;
-
             string dbg = "";
-
 
             if (enabled == true)
             {
@@ -321,20 +265,16 @@ namespace SeparatistCrisis.Behaviors
                 //1. Calculate the value (using 2h skill) that the random number will have to be less than?
                 int deflectChance = 0;
 
-
                 SkillObject relevantSkill = deflectingAgent.WieldedWeapon.CurrentUsageItem.RelevantSkill;
                 float skillLvl = deflectingAgent.Character.GetSkillValue(relevantSkill);
 
-
                 // Formula =   ((currentSkillLevel / 250 ) * 100) + 25 minimum for skill min
                 deflectChance = (int)((skillLvl / 250f) * 100) + 25;
-
 
                 Random rnd = new Random();
 
                 //Get random choice from list
                 int r = rnd.Next(0, 101);
-
 
                 if (r < deflectChance)
                 {
@@ -342,9 +282,7 @@ namespace SeparatistCrisis.Behaviors
                     result = true;
                 }
 ;
-                dbg += "\n     [CalculateDeflectChance] - result = " + result.ToString() + "\n\n\n"
-                    ;
-
+                dbg += "\n     [CalculateDeflectChance] - result = " + result.ToString() + "\n\n\n";
                 DebugMessage(dbg, dbg, debugOutputMode, debugMode);
             }
             else
@@ -352,19 +290,13 @@ namespace SeparatistCrisis.Behaviors
                 result = true;
             }
 
-
-
-
             if (result == false)
             {                            
                 DebugMessage("[CalculateDeflectChance] - Accuracy failed.", "", debugOutputMode, debugMode);
             }
 
-
             return result;
         }
-
-
 
         /// <summary>Determines whether the Deflecting Agent was looking in the shooter's direction when they were hit. (Aka, if player, was the shooter visible on the players screen with default FOV) 
         /// If they were, then we can trigger the deflect behavior. If not, then we just do a normal hit with no deflect.</summary>
@@ -374,17 +306,11 @@ namespace SeparatistCrisis.Behaviors
         public static bool IsAgentLookingAtShooter(Agent victim, AttackCollisionData attackCollisionData)
         {
             bool result = false;
-
             Vec3 direction = victim.LookDirection;
             Vec3 missileStartPos = attackCollisionData.MissileStartingPosition;
-
-
             Vec3 testDirectionToTarget = attackCollisionData.MissileStartingPosition - victim.Position;
             float victimAngletoShooter = Vec3.AngleBetweenTwoVectors(direction, testDirectionToTarget); //Calculates the angle between shooters position and victim look direction
-
-
             float fieldOfView = 50f; // Allowed deviation angle; aka is the enemy withing the view of my agents screen
-
 
             //IF the Victim agent is Looking at the Missile's direction when hit, THEN deflect. Otherwise normalCollision 
             if (victimAngletoShooter.ToDegrees() < fieldOfView)
@@ -394,7 +320,6 @@ namespace SeparatistCrisis.Behaviors
             return result;
         }
 
-
         /// <summary>Heart and soul of Deflecting Feature. This method is what fires back the projectile. 
         /// This is done by creating a copy of the missile the agent was hit with, and shooting it back.</summary>
         /// <param name="deflectingAgent">The agent DOING the deflecting</param>
@@ -403,18 +328,12 @@ namespace SeparatistCrisis.Behaviors
         /// <param name="source">Used to track what method invoked this. Purely debugging help</param>
         public void DeflectProjectile(Agent deflectingAgent, Agent missileSourceAgent, MissionWeapon originalMissileWeapon, string source)
         {
-
             string dbg = "\n[DeflectProjectile()] Begin:  \n" + "Source = " + source + "\n";
-
             MissionWeapon weapon = masterBow; //Set Weapon to the original Bow/Crossbow
 
             //Set the Ammo to the copy of the missile you were shot with
             weapon.SetAmmo(masterMissile);
-
-
-
             EquipmentIndex equipIndex = missileSourceAgent.GetPrimaryWieldedItemIndex(); // This uses a loop
-
 
             //If we cant get the index of the shooter's weapon, exit
             if (equipIndex == EquipmentIndex.None)
@@ -422,13 +341,10 @@ namespace SeparatistCrisis.Behaviors
                 return;
             }
 
-
             // This would make it so the missile's position spawns near the main hand but when we send it to OnAgentShootMissile, it looks like it overwrites our pos and uses the eye position for the missile
             MatrixFrame boneEntitialFrameWithIndex = deflectingAgent.AgentVisuals.GetSkeleton().GetBoneEntitialFrameWithIndex(deflectingAgent.Monster.MainHandItemBoneIndex);
             MatrixFrame globalFrame = deflectingAgent.AgentVisuals.GetGlobalFrame();
             MatrixFrame matrixFrame = globalFrame.TransformToParent(boneEntitialFrameWithIndex);
-
-
 
             //Bow (Or the shooting weapon skill)
             SkillObject relevantSkill = WeaponComponentData.GetRelevantSkillFromWeaponClass(weapon.CurrentUsageItem.WeaponClass);       //deflectingAgent.WieldedWeapon.CurrentUsageItem.RelevantSkill; // < For 2h
@@ -437,23 +353,18 @@ namespace SeparatistCrisis.Behaviors
             //If enabled, Add on the Inaccuracy modifier to deflection.
             direction = CalculateDeflectAccuracy(calculateDeflectAccuracy_Enabled, deflectingAgent, direction, relevantSkill);
 
-
             Vec3 position = matrixFrame.origin;
             Mat3 orientation = Mat3.CreateMat3WithForward(direction);
             float baseSpeed = weapon.GetModifiedMissileSpeedForCurrentUsage();
-
 
             // We just add the skill level on to the speed rating. So 200 in a skill would probably shoot lightning fast missiles. Who says hard work doesn't pay off.            
             float speed = baseSpeed + deflectingAgent.Character.GetSkillValue(relevantSkill);
             Vec3 velocity = direction * speed;
 
-
             if (this.AgentShootMissile != null
                 && weapon.CurrentUsageItem.IsRangedWeapon
                 )
             {
-
-
                 MissionWeapon blankweapon = new MissionWeapon();//use a new empty mission weapon for reference to compare to what we're trying to equip
 
                 if (originalMissileWeapon.AmmoWeapon.Equals(blankweapon) == true)
@@ -462,16 +373,13 @@ namespace SeparatistCrisis.Behaviors
                     return;
                 }
 
-
                 //Temporarily Equip the Bow/Crossbow to "Deflect" back the missile shot with
                 deflectingAgent.EquipWeaponWithNewEntity(EquipmentIndex.ExtraWeaponSlot
                     , ref weapon
                     );
 
-
                 //FINAL VERSION *************************************************** Shooot the Missile
                 this.AgentShootMissile.Invoke(deflectingAgent, EquipmentIndex.ExtraWeaponSlot, position, velocity, orientation, true, true, -1);    //WORKING**************************************************************************
-
 
                 if (originalMissileWeapon.AmmoWeapon.CurrentUsageItem is null
                     && weapon.AmmoWeapon.CurrentUsageItem is null
@@ -481,24 +389,15 @@ namespace SeparatistCrisis.Behaviors
                     DebugMessage(dbg, dbg, debugOutputMode, debugMode);
                 }
 
-
-
                 //Change the Agent's Animation
                 ls.ChangeGuardDirection(deflectingAgent, masterCurrentAgentsGuardDirection);          
                 dbg = "\n[DeflectProjectile] - New GetCurrentActionDirection = " + deflectingAgent.GetDefendMovementFlag().ToString();
 
-
-
                 //Play Block Sound
                 Get_LightsaberSounds_CheckAgentActions(deflectingAgent, "Deflect");
 
-
-
-
-
                 //Remove temporary shooting weapon from spare slot
                 deflectingAgent.RemoveEquippedWeapon(EquipmentIndex.ExtraWeaponSlot); 
-
 
                 // Don't even know if these do anything yet, havent gotten around to messing with the AI
                 // The AI agents do use this logic its just that there's no code to keep them aiming yet.
@@ -527,36 +426,25 @@ namespace SeparatistCrisis.Behaviors
         {       
 
             string dbg = "";
-
             AttackCollisionData atd = new AttackCollisionData();
-
-
             if (victim is not null && victim.IsHuman)
             {
-
                 MissionWeapon mw = new MissionWeapon();
                 mw = victim.WieldedWeapon;
 
                 if (mw.Item != null)
                 {
-
                     ///If the victim is wielding a lightsaber
                     if (IsWieldingLightsaber(victim) == true
                         && IsUsingShield(victim) == false
                         )
-                    {
-                                          
+                    {         
                         if (collisionData.IsMissile == true)///If the hit was from a missile
                         {
-
-
                             if (AgentGuardCheck(victim, "OnMissileHit") == true)  //if (victim.CurrentGuardMode != GuardMode.None)
                             {
                                 dbg += "\n[OnMissileHit] - " + victim.Name + " is in Guard Mode: " + victim.GetCurrentActionType(1).ToString() + " [3]";
-
-
                                 MissionWeapon originalMissile = attacker.WieldedWeapon.AmmoWeapon;  //KEY passed to DeflectProjectile()
-
                                 deflectHealth = collisionData.InflictedDamage;
 
                                 // Set Damage to 0
@@ -565,12 +453,10 @@ namespace SeparatistCrisis.Behaviors
                                 collisionData.DefenderStunPeriod = 0;                               
                                 collisionData.AbsorbedByArmor = 0;
 
-
                                 Blow b = new Blow();//Created temporary Blow w 0 damage
 
                                 //Tried to Overwrite the data in atd
                                 b = GenerateNewDummyMeleeBlow(victim, "Melee", null, atd);
-
 
                                 //This stuff is mostly to try and catch if for some reason damage has passed to this point when it shouldnt have
                                 // Set Damage to 0  
@@ -595,17 +481,10 @@ namespace SeparatistCrisis.Behaviors
                         }
 
                         DebugMessage(dbg, dbg, debugOutputMode, debugMode);
-
                     }
-                   
                 }
-                
             }
             
-           
-
-
-
             if (victim is not null &&
                 victim.IsHuman == true &&
 
@@ -630,13 +509,11 @@ namespace SeparatistCrisis.Behaviors
                 }
 
                 DebugMessage(dbg, dbg, debugOutputMode, debugMode);
-               
             }
             else
             {
                 base.OnMissileHit(attacker, victim, isCanceled, collisionData); //Fall back to base method.
             }
-
         }
 
 
@@ -664,7 +541,7 @@ namespace SeparatistCrisis.Behaviors
 
                 if (mw.Item != null)
                 {
-                  
+
                     if (IsWieldingLightsaber(victim) == true
                         && IsUsingShield(victim) == false
                         )
@@ -672,7 +549,7 @@ namespace SeparatistCrisis.Behaviors
 
                         if (collisionData.IsMissile == true)
                         {
-                       
+
 
                             if (AgentGuardCheck(victim, "OnRegisterBlow") == true)
                             {
@@ -684,7 +561,7 @@ namespace SeparatistCrisis.Behaviors
 
                                 //  NEED THIS TO STOP EXECUTIONS AT ALL STAGES if FALSE (masterDeflectChanceResult set in GuardCheck from different source method)
                                 if (masterDeflectChanceResult == false)
-                                {                                   
+                                {
                                     DebugMessage("DEFLECT CHANCE FAILED (OnRegisterBlow)", dbg, debugOutputMode, debugMode);
                                     return;
                                 }
@@ -722,7 +599,7 @@ namespace SeparatistCrisis.Behaviors
 
                                 //Set Blows flags to the master flags instead of it's original
                                 b.WeaponRecord.WeaponFlags = masterNewFlags;
-                                
+
                                 atd = AttackCollisionData.GetAttackCollisionDataForDebugPurpose(false, false, false, true, false, true, true, true, false, false, false, false
                                     , CombatCollisionResult.Parried | CombatCollisionResult.Blocked, collisionData.AffectorWeaponSlotOrMissileIndex, collisionData.StrikeType, collisionData.DamageType
                                     , collisionData.CollisionBoneIndex
@@ -744,7 +621,7 @@ namespace SeparatistCrisis.Behaviors
 
                                 //Dummy blow passing in the new collision atd
                                 b = GenerateNewDummyMeleeBlow(victim, "Melee", null, atd);      //MAY NOT NEED THESE TWO
-                                b.WeaponRecord.WeaponFlags = masterNewFlags;                              
+                                b.WeaponRecord.WeaponFlags = masterNewFlags;
 
 
 
@@ -754,13 +631,13 @@ namespace SeparatistCrisis.Behaviors
 
                             }
                             else
-                            {                              
+                            {
                                 base.OnRegisterBlow(attacker, victim, realHitEntity, b, ref atd, attackerWeapon);
                             }
 
                         }
                         else
-                        {                           
+                        {
                             base.OnRegisterBlow(attacker, victim, realHitEntity, b, ref atd, attackerWeapon);
                         }
 
@@ -769,21 +646,17 @@ namespace SeparatistCrisis.Behaviors
                     {
                         base.OnRegisterBlow(attacker, victim, realHitEntity, b, ref atd, attackerWeapon);
                     }
-
                 }
                 else
-                {                    
+                {
                     base.OnRegisterBlow(attacker, victim, realHitEntity, b, ref atd, attackerWeapon);
                 }
-
             }
             else
-            {                
+            {
                 base.OnRegisterBlow(attacker, victim, realHitEntity, b, ref atd, attackerWeapon);
             }
-
         }
-
 
         /// <summary>Checks whether this agent was doing a guard action while wielding a lightsaber. 
         /// if source = GetAttackCollisionResults: We determine deflect chance (whether deflect actually triggers via CalculateDeflectChance)
@@ -792,37 +665,28 @@ namespace SeparatistCrisis.Behaviors
         /// <param name="source"></param>
         public bool AgentGuardCheck(Agent agent, string source)
         {
-            bool result = false;//Default
-
-            
+            bool result = false; //Default
             if (source == "GetAttackCollisionResults")
             {
                 string dbg = "";
-
                 if (ls.Anim_CheckAgentCurrentAction(agent.GetCurrentAction(1).GetName().ToString(), "AgentGuardCheck(GetAttackCollisionResults)") == true)
                 {
-                    
-
                     //DETERMINE IF DEFLECT OCCURS Chance To Even Deflect
                     masterDeflectChanceResult = CalculateDeflectChance(calculateDeflectChance_Enabled, agent);
-
 
                     //If We calculated deflect chance and returned false, set masterwas guarding = false
                     if (masterDeflectChanceResult == false)
                     {
                         dbg += "\n\n    [AgentGuardCheck]  - DEFLECT CHANCE FAILED (GetAttackCollisionResults)  \n\n";
                         masterWasGuarding = false;
-
                     }
                     else
                     {
-
                         // WE DETERMINED THAT THE AGENT WAS GUARDING, AND passed the deflect chance ALL TRUE;
                         masterWasGuarding = true;
                         masterCurrentAgentsGuardDirection = agent.GetCurrentAction(1).GetName().ToString();
                         dbg += "\n\n    [AgentGuardCheck]  - DEFLECT CHANCE SUCCEEDED (GetAttackCollisionResults)  \n\n";
                     }
-
                 }
                 else
                 {
@@ -873,25 +737,20 @@ namespace SeparatistCrisis.Behaviors
                     {
                         if (AgentGuardCheck(attachedAgent, "OnMissileCollisionReaction") == true)  //if (victim.CurrentGuardMode != GuardMode.None)
                         {
-
                             string dbg = "";
                             // Try to set the Collision reaction to Bounce the Projectile
                             collisionReaction = Mission.MissileCollisionReaction.BounceBack;
-
 
                             /*  Try to Deflect the Projectile if missile collided and we passed all the checks*/                         
                             try
                             {
                                 DeflectProjectile(attachedAgent, attackerAgent, masterBow, "OnMissileCollisionReaction()");
-
                             }
                             catch (Exception e)
                             {
-
                                 dbg += "     [OnMissileCollisionReaction] - <ERROR> FAILED TO FIRE THE DEFLECTED PROJECTILE  <ERROR>";
                                 dbg += "        StackTrace: " + e.StackTrace;
                                 dbg += "        Error Msg:  " + e.Message.ToString();
-
                             }
 
 
@@ -906,19 +765,12 @@ namespace SeparatistCrisis.Behaviors
 
                             //Play Block Sound
                             Get_LightsaberSounds_CheckAgentActions(attachedAgent, "Deflect");
-
                             DebugMessage(dbg, dbg, debugOutputMode, debugMode);
-
-
                         }
                     }
-
                 }
-
             }
-
             base.OnMissileCollisionReaction(collisionReaction, attackerAgent, attachedAgent, attachedBoneIndex);
-
         }
 
 
@@ -995,9 +847,7 @@ namespace SeparatistCrisis.Behaviors
         public override void OnAgentBuild(Agent agent, Banner banner)
         {
             base.OnAgentBuild(agent, banner);
-
             string dbg = "";
-
 
             // hook into this action and add my logic
             agent.OnAgentWieldedItemChange += () =>
@@ -1103,14 +953,11 @@ namespace SeparatistCrisis.Behaviors
         /// <param name="agent">Target agent to play the sound at their position</param>
         public void Get_LightsaberSounds_CheckAgentActions(Agent agent, string source)
         {
-
             string dbg = "";
-
             if (agent is not null && agent.IsHuman)
             {
                 if (agent.WieldedWeapon.WeaponsCount > 0) 
                 {
-
                     if (agent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "Lightsaber"
                             || agent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberBastardSword"
                             || agent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberTwoHanded")
@@ -1156,23 +1003,18 @@ namespace SeparatistCrisis.Behaviors
                         {
                             PlaySound(ls.RandomSaberSound(ls.saberDeflectList), Mission, agent);
                         }                    
-
                     }
                     else
                     {
                         //dbg = "Actor equipped a non Lightsaber";
                     }
-
                 }
                 else
                 {
-
-
                     int rightHandSlotIndex;
                     int rightHandUsageIndex;
                     int leftHandSlotIndex;
                     int leftHandUsageIndex;
-
                     agent.GetOldWieldedItemInfo(out rightHandSlotIndex, out rightHandUsageIndex, out leftHandSlotIndex, out leftHandUsageIndex);
 
                     //Determine which weapon was previously equipped using the rightHandSlotIndex                  
@@ -1181,7 +1023,6 @@ namespace SeparatistCrisis.Behaviors
                     {
                         EquipmentIndex ei = EquipmentIndex.None;
                         ei = (EquipmentIndex)rightHandSlotIndex; //Convert int to
-
                         string lastWeaponDesc = "";
 
                         try
@@ -1196,16 +1037,12 @@ namespace SeparatistCrisis.Behaviors
                             lastWeaponDesc = lastWeaponDescriptionID;
                         }
 
-
-                      
                         if (lastWeaponDesc == "Lightsaber" || lastWeaponDesc == "LightsaberBastardSword" || lastWeaponDesc == "LightsaberTwoHanded")
                         {
-
                             PlaySound(ls.saberOff, Mission, agent);
                             dbg = "Agent sheathed lightsaber";
                             dbg += ":  " + agent.Name + "  |  lastWeaponDescriptionID = " + lastWeaponDescriptionID;
                             DebugMessage(dbg, dbg, 3, debugMode);
-
                         }
 
                     }
@@ -1213,16 +1050,9 @@ namespace SeparatistCrisis.Behaviors
                     {
                         //dbg = "Actor did not have an item equipped";
                     }
-
                 }
-
             }
-
         }
-
-
-
-
 
         /// <summary>Handles Agent Actions used in Mission Tick</summary>        
         /// <param name="agent"></param>
@@ -1231,25 +1061,17 @@ namespace SeparatistCrisis.Behaviors
             if (agent.GetCurrentActionType(1) == ActionCodeType.ReleaseMelee)
             {
                 Get_LightsaberSounds_CheckAgentActions(agent, "Swing"); //Saber Swing Sound
-
             }
            
             SaberIdleHumHandler();
-
         }
 
 
         public Blow GenerateNewDummyMeleeBlow(Agent victim, string meleeOrMissile, MissionWeapon? missileWeapon, AttackCollisionData attackCollisionData)
         {
-
             Blow blow = new Blow(victim.Index);
-
-            if (meleeOrMissile == "Melee"
-                || missileWeapon == null
-                )
+            if (meleeOrMissile == "Melee" || missileWeapon == null)
             {
-
-                
                 blow.DamageType = DamageTypes.Blunt;
                 blow.BoneIndex = victim.Monster.HeadLookDirectionBoneIndex; //Original
                 blow.BaseMagnitude = 0;// 10f;
@@ -1263,13 +1085,9 @@ namespace SeparatistCrisis.Behaviors
                 blow.DamageCalculated = true;
                 sbyte mainHandItemBoneIndex = victim.Monster.MainHandItemBoneIndex;
 
-
                 blow.WeaponRecord.WeaponFlags = masterNewFlags;   //may crash
-
-
                 blow.VictimBodyPart = BoneBodyPartType.None;
                 blow.BoneIndex = victim.Monster.MainHandItemBoneIndex;
-
 
                 AttackCollisionData collisionData = AttackCollisionData.GetAttackCollisionDataForDebugPurpose(_attackBlockedWithShield: true, _correctSideShieldBlock: true, _isAlternativeAttack: false
                 , _isColliderAgent: true, _collidedWithShieldOnBack: false, _isMissile: true, _isMissileBlockedWithWeapon: true, _missileHasPhysics: true, _entityExists: false, _thrustTipHit: false
@@ -1298,11 +1116,9 @@ namespace SeparatistCrisis.Behaviors
                     Vec3 acceleration = new Vec3(0f, 0f, -20f);
                     victim.AddAcceleration(in acceleration);
                 }
-
             }
             
             //DebugMessage(dbg, dbg, debugOutputMode, debugMode);
-
             return blow;
         }
 
@@ -1316,10 +1132,7 @@ namespace SeparatistCrisis.Behaviors
             {
                 GetAgentAction_OnTick(Mission.MainAgent); //Probably need to change for Not Main Agent.
             }
-
         }
-
-
 
         /// <summary>This result if true is telling you that 
         ///     a) Agent IS wielding a lightsaber
@@ -1337,19 +1150,16 @@ namespace SeparatistCrisis.Behaviors
                     if (agent?.WieldedWeapon != null &&
                         agent?.WieldedWeapon.WeaponsCount > 0)
                     {
-
                         if (agent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "Lightsaber"
                                 || agent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberBastardSword"
                                 || agent.WieldedWeapon.Item.WeaponComponent.PrimaryWeapon.WeaponDescriptionId == "LightsaberTwoHanded")
                         {
                             result = true;  //they ARE wielding a lightsaber
-
                         }
                         else
                         {
                             result = false;  //they are NOT wielding a lightsaber
                         }
-
                     }
                 }
             }
@@ -1368,27 +1178,21 @@ namespace SeparatistCrisis.Behaviors
         public bool IsUsingShield(Agent agent)
         {
             bool result = false; 
-
             if (agent?.IsHuman == true)
             {
-
                 if (agent?.WieldedOffhandWeapon.WeaponsCount > 0) 
                 {
                     try
                     {
-
                         if (//agent?.WieldedOffhandWeapon.WeaponsCount > 0 &&
                             agent.WieldedOffhandWeapon.IsShield() == true)
                         {                       
                             result = true; //Agent IS wielding a shield in thier offhand
-
                         }
                         else
                         {
                             result = false; //Agent is NOT wielding a shield in offhand
                         }
-
-
                     }
                     catch (Exception e)
                     {
@@ -1433,17 +1237,12 @@ namespace SeparatistCrisis.Behaviors
 
         public void Reset_AllMasterVariables()
         {
-            masterWasGuarding = false;//Reset the Master variable 
+            masterWasGuarding = false; //Reset the Master variable 
 
-
-            //UPDATING NOW AT END OF HARMONY MissileCollisionReaction
-            masterCurrentAgentsGuardDirection = ""; //Reset Stored Animation after all executions 
-
-
+            // UPDATING NOW AT END OF HARMONY MissileCollisionReaction
+            masterCurrentAgentsGuardDirection = ""; // Reset Stored Animation after all executions 
             originalWeaponFlags = WeaponFlags.Consumable;
-
-
-            masterBow = new MissionWeapon();        //BE CAREFUL OF THIS ERASING THE ORIGINAL
+            masterBow = new MissionWeapon();        // BE CAREFUL OF THIS ERASING THE ORIGINAL
             masterMissile = new MissionWeapon();
         }
 

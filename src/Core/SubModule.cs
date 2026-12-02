@@ -58,7 +58,6 @@ namespace SeparatistCrisis
 
         public static readonly string SaberHarmonyDomain = MainHarmonyDomain + ".behaviors"; //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs
 
-        internal static readonly Color StdTextColor = Color.FromUint(0x00F16D26); // Orange
         private bool _hasLoaded;
 
         internal static SubModule Instance { get; set; } = default!;
