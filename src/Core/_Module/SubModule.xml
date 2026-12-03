@@ -142,6 +142,15 @@
 			</IncludedGameTypes>
 		</XmlNode>
 		<XmlNode>
+			<XmlName id="NPCCharacters" path="NPCCharacterTemplates/"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame" />
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
 			<XmlName id="partyTemplates" path="PartyTemplates/"/>
 			<IncludedGameTypes>
 				<GameType value="Campaign"/>

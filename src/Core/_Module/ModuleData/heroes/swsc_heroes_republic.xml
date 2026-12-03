@@ -178,6 +178,237 @@
 		faction="Faction.quellor"
 		text="Placeholder" />
 	
+	<!-- Tirahnn -->
+	<Hero id="tirahnn_placeholder_1"
+		faction="Faction.tirahnn"
+		text="Placeholder" />
+	
+	<!-- Tayan League -->
+	<Hero id="tayan_placeholder_1"
+		faction="Faction.tayan_league"
+		text="Placeholder" />
+	
+	<!-- Kal Shebbol -->
+	<Hero id="kal_shebbol_placeholder_1"
+		faction="Faction.kal_shebbol"
+		text="Placeholder" />
+	
+	<!-- Celanon -->
+	<Hero id="celanon_placeholder_1"
+		faction="Faction.celanon"
+		text="Placeholder" />
+
+	<!-- Uviuy Exen -->
+	<Hero id="uviuy_exen_placeholder_1"
+		faction="Faction.uviuy_exen"
+		text="Placeholder" />
+	
+	<!-- Corellia -->
+	<Hero id="corellia_placeholder_1"
+		faction="Faction.corellia"
+		text="Placeholder" />
+	
+	<!-- Malastare -->
+	<Hero id="malastare_placeholder_1"
+		faction="Faction.malastare"
+		text="Placeholder" />
+	
+	<!-- Manda -->
+	<Hero id="manda_placeholder_1"
+		faction="Faction.manda"
+		text="Placeholder" />
+	
+	<!-- Kashyyyk -->
+	<Hero id="kashyyyk_placeholder_1"
+		faction="Faction.kashyyyk"
+		text="Placeholder" />
+	<Hero id="kashyyyk_placeholder_2"
+		faction="Faction.bimmisaari"
+		text="Placeholder" />
+	<Hero id="kashyyyk_placeholder_3"
+		faction="Faction.durkteel"
+		text="Placeholder" />
+	
+	<!-- Bestine -->
+	<Hero id="bestine_placeholder_1"
+		faction="Faction.bestine"
+		text="Placeholder" />
+
+	<!-- Mon Cala -->
+	<Hero id="mon_cala_placeholder_1"
+		faction="Faction.mon_cala"
+		text="Placeholder" />
+	
+	<!-- Dorin -->
+	<Hero id="dorin_placeholder_1"
+		faction="Faction.dorin"
+		text="Placeholder" />
+
+	<!-- Glee Anselm -->
+	<Hero id="glee_anselm_placeholder_1"
+		faction="Faction.glee_anselm"
+		text="Placeholder" />
+
+	<!-- Eriadu -->
+	<Hero id="eriadu_placeholder_1"
+		faction="Faction.eriadu"
+		text="Placeholder" />
+
+	<!-- Ferrix -->
+	<Hero id="ferrix_placeholder_1"
+		faction="Faction.ferrix"
+		text="Placeholder" />
+
+	<!-- Lantillies -->
+	<Hero id="lantillies_placeholder_1"
+		faction="Faction.lantillies"
+		text="Placeholder" />
+
+	<!-- Pantora -->
+	<Hero id="pantora_placeholder_1"
+		faction="Faction.pantora"
+		text="Placeholder" />
+	
+	<!-- Quermia -->
+	<Hero id="quermia_placeholder_1"
+		faction="Faction.quermia"
+		text="Placeholder" />
+	
+	<!-- Belsavis -->
+	<Hero id="belsavis_placeholder_1"
+		faction="Faction.belsavis"
+		text="Placeholder" />
+
+	<!-- Shili -->
+	<Hero id="shili_placeholder_1"
+		faction="Faction.shili"
+		text="Placeholder" />
+
+	<!-- Byblos -->
+	<Hero id="byblos_placeholder_1"
+		faction="Faction.byblos"
+		text="Placeholder" />
+	
+	<!-- Carida -->
+	<Hero id="carida_placeholder_1"
+		faction="Faction.carida"
+		text="Placeholder" />
+	
+	<!-- Chardaan -->
+	<Hero id="chardaan_placeholder_1"
+		faction="Faction.chardaan"
+		text="Placeholder" />
+	
+	<!-- Commenor -->
+	<Hero id="commenor_placeholder_1"
+		faction="Faction.commenor"
+		text="Placeholder" />
+	
+	<!-- Umbara -->
+	<Hero id="umbara_placeholder_1"
+		faction="Faction.umbara"
+		text="Placeholder" />
+	
+	<!-- Cyclor -->
+	<Hero id="cyclor_placeholder_1"
+		faction="Faction.cyclor"
+		text="Placeholder" />
+	
+	<!-- Ephemera -->
+	<Hero id="ephemera_placeholder_1"
+		faction="Faction.ephemera"
+		text="Placeholder" />
+	
+	<!-- Espirion -->
+	<Hero id="espirion_placeholder_1"
+		faction="Faction.espirion"
+		text="Placeholder" />
+	
+	<!-- Kelen Biolabs -->
+	<Hero id="kelen_biolabs_placeholder_1"
+		faction="Faction.kelen_biolabs"
+		text="Placeholder" />
+
+	<!-- Fondor -->
+	<Hero id="fondor_placeholder_1"
+		faction="Faction.fondor"
+		text="Placeholder" />
+	
+	<!-- Gwongdeen -->
+	<Hero id="gwongdeen_placeholder_1"
+		faction="Faction.gwongdeen"
+		text="Placeholder" />
+	
+	<!-- Hynestia -->
+	<Hero id="hynestia_placeholder_1"
+		faction="Faction.hynestia"
+		text="Placeholder" />
+	
+	<!-- Kuat -->
+	<Hero id="kuat_placeholder_1"
+		faction="Faction.kuat"
+		text="Placeholder" />
+
+	<!-- Mikkia -->
+	<Hero id="mikkia_placeholder_1"
+		faction="Faction.mikkia"
+		text="Placeholder" />
+	
+	<!-- Nouane -->
+	<Hero id="nouane_placeholder_1"
+		faction="Faction.nouane"
+		text="Placeholder" />
+	
+	<!-- Palanhi -->
+	<Hero id="palanhi_placeholder_1"
+		faction="Faction.palanhi"
+		text="Placeholder" />
+	
+	<!-- Phatrong -->
+	<Hero id="phatrong_placeholder_1"
+		faction="Faction.phatrong"
+		text="Placeholder" />
+	
+	<!-- Rendili -->
+	<Hero id="rendili_placeholder_1"
+		faction="Faction.rendili"
+		text="Placeholder" />
+
+	<!-- Kafrene -->
+	<Hero id="kafrene_placeholder_1"
+		faction="Faction.kafrene"
+		text="Placeholder" />
+
+	<!-- Rodia -->
+	<Hero id="rodia_placeholder_1"
+		faction="Faction.rodia"
+		text="Placeholder" />
+	
+	<!-- Stobar -->
+	<Hero id="stobar_placeholder_1"
+		faction="Faction.stobar"
+		text="Placeholder" />
+	
+	<!-- Taris -->
+	<Hero id="taris_placeholder_1"
+		faction="Faction.taris"
+		text="Placeholder" />
+	
+	<!-- Thyferra -->
+	<Hero id="thyferra_placeholder_1"
+		faction="Faction.thyferra"
+		text="Placeholder" />
+	
+	<!-- Arakyd Industries -->
+	<Hero id="arakyd_industries_placeholder_1"
+		faction="Faction.arakyd_industries"
+		text="Placeholder" />
+
+	<!-- Wayland -->
+	<Hero id="wayland_placeholder_1"
+		faction="Faction.wayland"
+		text="Placeholder" />
+	
 	<!--Royal House of Naboo-->
 	<Hero id="jamillia"
 		faction="Faction.naboo"
@@ -197,7 +428,6 @@
 		father="Hero.thooraki"
 		faction="Faction.chiss"
 		text="Placeholder" />
-
 	<Hero id="thrawn"
 		father="Hero.thooraki"
 		faction="Faction.chiss"

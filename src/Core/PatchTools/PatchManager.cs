@@ -83,6 +83,9 @@ namespace SeparatistCrisis.PatchTools
             // new OpenCustomBattleMissionPatch(),
             new MapScreenPatches(),
             new TradeBoundPatch(),
+            new CampaignObjectManagerOnGameLoadedPatch(),
+            new CampaignObjectManagerOnInitPatch(),
+            new CampaignSetLoadingParamsPatch(),
         };
 
         // REGISTER ALL ACTIVE HARMONY PATCH CLASSES TO USE OnGameStart HERE:

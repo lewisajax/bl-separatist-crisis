@@ -1,22 +1,17 @@
 //WARNING : This is a generated file
 //WARNING : Do not change this file.
 
-// The game will sometimes generate related source files (_gbuffer, overdraw etc) when they're not present. 
-// But it also overwrites the #define Diffuse2 Texture line wrong in already created files. 
-// It writes Diffuse 2 instead but your game won't catch it until u delete the .sacx files and recompile the shaders.
-
-#define DiffuseMap	texture0
-#define Diffuse2Map	texture1
-#define NormalMap	texture2
-#define DetailNormalMap	texture3
-#define SpecularMap	texture4
+#define Diffuse Texture	texture0
+#define Diffuse2 Texture	texture1
+#define Normalmap Texture	texture2
+#define Detail Normalmap Texture	texture3
+#define Specular Texture	texture4
+#define Envmap Texture	texture5
 #define Heightmap	texture6
 #define DecalDiffuseMap	texture7
 #define DecalNormalMap	texture8
 #define DecalSpecularMap	texture9
-
-// If there's already a compiled shader .sacx file under ProgramData/Bannerlord/Shader... Then it won't read from a missing or corrupted .rs file.
-// We might be able to just copy the .sacx file and put that in the ProgramData Shader folder but it's most likely generated for that user's device.
+#define TableauMaskMap	texture10
 
 #define Vertex_shader_output_type VS_OUTPUT_STANDART
 
@@ -32,11 +27,6 @@
 
 #define Per_pixel_auxiliary_variables standart_auxiliary_values
 
-// We can have nested folders in the Shaders/Sources dir but inside the actual source file, 
-// our imports should use relative paths as if our source files are under Shader/Sources instead of Shader/Sources/SepCrisis.
-
-// Inside our Shader in the resource browser, the file name will use the nested dir i.e. SepCrisis/source_file
-
 #include "../shader_configuration.h" 
 #include "definitions.rsh" 
 #include "modular_struct_definitions.rsh" 
@@ -49,8 +39,6 @@
 #include "pbr_shading_functions.rsh" 
 
 #include "pbr_standart_functions.rsh" 
-
-// If we include header files that are also in the shared nested folder, the relative import path for it in the source folder, should use the nested dir
 
 #include "./SepCrisis/sc_pixel_functions.rsh"
 #include "./SepCrisis/sc_vertex_functions.rsh"
