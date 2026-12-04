@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="solution">
+  <file id="soln_sound_files" name="ModuleData/soundfiles.xml" type="sound_files" />
+  <file id="soln_sound_event_data" name="ModuleData/sound_event_data.gen.xml" type="sound_event_data" />
+  <file id="soln_sound_parameter_data" name="ModuleData/sound_params.gen.xml" type="sound_parameter_data" />
+  <file id="soln_module_sound" name="ModuleData/module_sounds.xml" type="module_sound" />
+</base>

@@ -29,12 +29,12 @@ namespace SeparatistCrisis.SetOverride
             // Unrecruited companions etc don't have a BattleCombatant object.
             // We can assume that an agent without a bc obj shouldn't be affected by the set overrides as no one owns them
             // Will guards in a lord's town be affected by the sets? We will need them to be.
-            if (origin.BattleCombatant == null)
+            if (origin?.BattleCombatant == null)
                 return;
 
             BasicCultureObject culture = origin.BattleCombatant.BasicCulture;
             BasicCharacterObject? leader = origin.BattleCombatant.General;
-            if (leader == null && agentBuildData.AgentTeam.Leader != null) leader = agentBuildData.AgentTeam.Leader.Character;
+            if (leader == null && agentBuildData.AgentTeam?.Leader != null) leader = agentBuildData.AgentTeam.Leader.Character;
 
             // If a troop does not allow for fixed sets
             // I can't see the AssignedSet list growing to high numbers so we probably don't need to cache the char object
@@ -46,7 +46,7 @@ namespace SeparatistCrisis.SetOverride
                 int setIndex = SetAssignments.Instance.GetSetIndex(leader, culture);
 
                 MBReadOnlyList<Equipment> allEquipment = (MBReadOnlyList<Equipment>)EquipmentSetOverride.AllEquipments.Invoke(agentBuildData.AgentCharacter, new object[] { });
-                Equipment? equipmentSet = allEquipment?.Count >= setIndex ? allEquipment[setIndex].Clone() : null;
+                Equipment? equipmentSet = allEquipment != null && setIndex >= 0 && setIndex < allEquipment.Count ? allEquipment[setIndex].Clone() : null;
                 if (equipmentSet != null)
                 {
                     agentBuildData.Equipment(equipmentSet);

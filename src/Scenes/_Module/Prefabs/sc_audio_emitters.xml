@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='utf-8'?>
+<prefabs>
+  <game_entity name="sc_sound_republic_droid_probe_a" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" scale="5.000, 5.000, 5.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/republic_droid_probe_a" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="true" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+  <game_entity name="sc_sound_universal_door_open_a" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" scale="5.000, 5.000, 5.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/universal_door_open_a" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="true" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+  <game_entity name="sc_sound_universal_electricity_fan_a" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/universal_electricity_fan_a" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="false" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+  <game_entity name="sc_sound_universal_electricity_hum_a" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/universal_electricity_hum_a" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="false" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+  <game_entity name="sc_sound_universal_ship_engine_a" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/universal_ship_engine_a" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="false" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+  <game_entity name="sc_sound_universal_ship_engine_b" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/universal_ship_engine_b" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="false" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+  <game_entity name="sc_sound_universal_steam_burst_a" old_prefab_name="" mobility="0">
+    <transform position="0.000, 0.000, 0.000" rotation_euler="0.000, 0.000, 0.000" scale="5.000, 5.000, 5.000" />
+    <physics mass="1.000" />
+    <scripts>
+      <script name="AmbientSoundEmitter">
+        <variables>
+          <variable name="Event Path" value="event:/sc/effects/universal_steam_burst_a" />
+          <variable name="Overrided Parameters" value="false" />
+          <variable name="Play On Startup" value="true" />
+          <variable name="Overrided Max Distance" value="0.000000" />
+          <variable name="Overrided Min Distance" value="0.000000" />
+          <variable name="Overrided Volume Multiplier" value="0.000000" />
+          <variable name="Overrided Pitch" value="1.000000" />
+          <variable name="Overrided Event Path (Spring)" value="" />
+          <variable name="Overrided Event Path (Summer)" value="" />
+          <variable name="Overrided Event Path (Fall)" value="" />
+          <variable name="Overrided Event Path (Winter)" value="" />
+          <variable name="Overrided Event Path (Siege)" value="" />
+          <variable name="Is Master Sound" value="false" />
+          <variable name="Is Master Supressor" value="false" />
+          <variable name="Is Triggered" value="true" />
+          <variable name="Trigger Shape" value="Sphere" />
+        </variables>
+      </script>
+    </scripts>
+    <additional_features>
+      <feature name="apply_factor_color_to_all_components" value="false" />
+    </additional_features>
+  </game_entity>
+</prefabs>

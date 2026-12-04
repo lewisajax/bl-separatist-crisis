@@ -33,6 +33,9 @@ namespace SeparatistCrisis.PartyVisuals
 
         public override void OnTick(float realDt, float dt)
         {
+            // Size before parallel workers write into the dirty array.
+            if (this._dirtyPartiesList.Length < this._visualsFlattened.Count)
+                Array.Resize(ref this._dirtyPartiesList, this._visualsFlattened.Count);
             this._dirtyPartyVisualCount = -1;
             TWParallel.For(0, this._visualsFlattened.Count, (TWParallel.ParallelForAuxPredicate)((startInclusive, endExclusive) =>
             {
@@ -118,7 +121,9 @@ namespace SeparatistCrisis.PartyVisuals
 
         public SCMobilePartyVisual GetPartyVisual(PartyBase partyBase)
         {
-            return this._partiesAndVisuals[partyBase];
+            if (partyBase == null) return null;
+            this._partiesAndVisuals.TryGetValue(partyBase, out SCMobilePartyVisual visual);
+            return visual;
         }
 
         public void RegisterFadingVisual(SCMobilePartyVisual visual)
@@ -148,6 +153,9 @@ namespace SeparatistCrisis.PartyVisuals
             this._visualsFlattened.Add(SCMobilePartyVisual);
             if (!shouldTick)
                 return;
+            if (this._dirtyPartiesList.Length < this._visualsFlattened.Count)
+                Array.Resize(ref this._dirtyPartiesList, this._visualsFlattened.Count);
+            this._dirtyPartyVisualCount = -1;
             SCMobilePartyVisual.Tick(0.1f, 0.1f, ref this._dirtyPartyVisualCount, ref this._dirtyPartiesList);
         }
 

@@ -73,7 +73,8 @@ namespace SeparatistCrisis.Behaviors
                 return;
 
             Ability? abiOptions = null;
-            if (this._abilityView.WieldedIndex != null && this._abilityView.WieldedIndex != -1)
+            if (this._abilityView != null && this._abilityView.WieldedIndex >= 0 &&
+                this._abilityView.WieldedIndex < abiAgent.Hero.Abilities.Count)
             {
                 abiOptions = abiAgent.Hero.Abilities[(int)this._abilityView.WieldedIndex];
                 this._prevWieldedIndex = this._abilityView?.WieldedIndex ?? -1;

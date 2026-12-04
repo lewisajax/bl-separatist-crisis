@@ -183,16 +183,16 @@ namespace SeparatistCrisis.CustomBattle
             this.MinArmySize = 1;
             this.MaxArmySize = BannerlordConfig.MaxBattleSize;
             foreach (BasicCharacterObject item in from c in Game.Current.ObjectManager.GetObjectTypeList<BasicCharacterObject>()
-                                                  where c.IsSoldier && !c.IsObsolete
+                                                  where c.IsSoldier && !c.IsObsolete && SCContentCatalog.IsCharacter(c)
                                                   select c)
             {
                 this._allCharacterObjects.Add(item);
             }
             this.CompositionValues = new int[4];
-            this.CompositionValues[0] = 25;
-            this.CompositionValues[1] = 25;
-            this.CompositionValues[2] = 25;
-            this.CompositionValues[3] = 25;
+            this.CompositionValues[0] = 50;
+            this.CompositionValues[1] = 50;
+            this.CompositionValues[2] = 0;
+            this.CompositionValues[3] = 0;
             this.ItemListVM = new SCTroopSelectionItemListVM();
             this.MeleeInfantryComposition = new SCArmyCompositionItemVM(SCArmyCompositionItemVM.CompositionType.MeleeInfantry, this._allCharacterObjects, this._allSkills, new Action<int, int>(this.UpdateSliders), new Action(this.OnPopUpDone), troopTypeSelectionPopUp, this.ItemListVM, this.CompositionValues);
             this.RangedInfantryComposition = new SCArmyCompositionItemVM(SCArmyCompositionItemVM.CompositionType.RangedInfantry, this._allCharacterObjects, this._allSkills, new Action<int, int>(this.UpdateSliders), new Action(this.OnPopUpDone), troopTypeSelectionPopUp, this.ItemListVM, this.CompositionValues);
@@ -272,6 +272,7 @@ namespace SeparatistCrisis.CustomBattle
                 this.RangedInfantryComposition.SetCurrentSelectedCulture(selectedCulture);
                 this.MeleeCavalryComposition.SetCurrentSelectedCulture(selectedCulture);
                 this.RangedCavalryComposition.SetCurrentSelectedCulture(selectedCulture);
+                SetFootComposition(50);
                 this._selectedCulture = selectedCulture;
             }
         }
@@ -393,22 +394,25 @@ namespace SeparatistCrisis.CustomBattle
             composition.RefreshCompositionValue();
         }
 
+        // Mounted categories remain zero while the mod has no mount assets.
+        private void SetFootComposition(int meleePercent)
+        {
+            bool melee = MeleeInfantryComposition.TroopTypes.Count > 0;
+            bool ranged = RangedInfantryComposition.TroopTypes.Count > 0;
+            int infantry = melee ? (ranged ? meleePercent : 100) : 0;
+            SetArmyCompositionValue(0, infantry, MeleeInfantryComposition);
+            SetArmyCompositionValue(1, ranged ? 100 - infantry : 0, RangedInfantryComposition);
+            SetArmyCompositionValue(2, 0, MeleeCavalryComposition);
+            SetArmyCompositionValue(3, 0, RangedCavalryComposition);
+        }
+
         public void ExecuteRandomize()
         {
-            this.ArmySize = MBRandom.RandomInt(this.MinArmySize, this.MaxArmySize);
-            int num = MBRandom.RandomInt(100);
-            int num2 = MBRandom.RandomInt(100);
-            int num3 = MBRandom.RandomInt(100);
-            int num4 = MBRandom.RandomInt(100);
-            int num5 = num + num2 + num3 + num4;
-            int num6 = TaleWorlds.Library.MathF.Round(100f * ((float)num / (float)num5));
-            int num7 = TaleWorlds.Library.MathF.Round(100f * ((float)num2 / (float)num5));
-            int num8 = TaleWorlds.Library.MathF.Round(100f * ((float)num3 / (float)num5));
-            int compositionValue = 100 - (num6 + num7 + num8);
-            this.MeleeInfantryComposition.ExecuteRandomize(num6);
-            this.RangedInfantryComposition.ExecuteRandomize(num7);
-            this.MeleeCavalryComposition.ExecuteRandomize(num8);
-            this.RangedCavalryComposition.ExecuteRandomize(compositionValue);
+            ArmySize = MBRandom.RandomInt(MinArmySize, MaxArmySize + 1);
+            int infantry = MBRandom.RandomInt(1, 100);
+            MeleeInfantryComposition.ExecuteRandomize(infantry);
+            RangedInfantryComposition.ExecuteRandomize(100 - infantry);
+            SetFootComposition(infantry);
         }
 
         public void OnPlayerTypeChange(CustomBattlePlayerType playerType)

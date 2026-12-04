@@ -26,12 +26,22 @@ namespace SeparatistCrisis.Entities
             }
             set
             {
+                if (this.WeaponOptions == null || !this.WeaponOptions.HasValidFiringModes ||
+                    value < 0 || value >= this.WeaponOptions.FiringModeFlags.Count)
+                {
+                    this._currFiringModeIndex = 0;
+                    this.CurrentFiringMode = FiringMode.NONE;
+                    this.ShootInterval = 1f;
+                    this.CanFire = false;
+                    return;
+                }
                 this._currFiringModeIndex = value;
 
                 if (this.WeaponOptions != null)
                 {
                     this.ShootInterval = this.WeaponOptions.ShootIntervals[value];
                     this.CurrentFiringMode = this.WeaponOptions.FiringModeFlags[value];
+                    this.CanFire = true;
                 }
             }
         }
@@ -44,11 +54,8 @@ namespace SeparatistCrisis.Entities
             }
             set
             {
-                this._weaponOptions = value;
+                this._weaponOptions = value != null && value.HasValidFiringModes ? value : null;
                 this.CurrentFiringModeIndex = 0;
-
-                if (value != null)
-                    this.CurrentFiringMode = value.FiringModeFlags[0];
             }
         }
 

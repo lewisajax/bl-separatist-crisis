@@ -2,7 +2,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Numerics;
 using System.Text;
 using System.Threading.Tasks;
 using TaleWorlds.GauntletUI;
@@ -23,7 +22,7 @@ namespace SeparatistCrisis.Widgets
         private SCNameplateWidget.TutorialAnimState _tutorialAnimState;
         private float _lerpThreshold = 5E-05f;
         private float _lerpModifier = 10f;
-        private Vector2 _cachedItemSize;
+        private (float X, float Y) _cachedItemSize;
         private bool _lateUpdateActionAdded;
         private Vec2 _position;
         private bool _isVisibleOnMap;
@@ -67,9 +66,10 @@ namespace SeparatistCrisis.Widgets
             base.OnParallelUpdate(dt);
             SCNameplateItemWidget currentNameplate = this._currentNameplate;
             currentNameplate?.ParallelUpdate(dt);
-            if (currentNameplate != null && this._cachedItemSize != currentNameplate.Size)
+            if (currentNameplate != null &&
+                (this._cachedItemSize.X != currentNameplate.Size.X || this._cachedItemSize.Y != currentNameplate.Size.Y))
             {
-                this._cachedItemSize = currentNameplate.Size;
+                this._cachedItemSize = (currentNameplate.Size.X, currentNameplate.Size.Y);
                 ListPanel eventsListPanel = this._eventsListPanel;
                 ListPanel notificationListPanel = this._notificationListPanel;
                 if (eventsListPanel != null)
@@ -181,7 +181,7 @@ namespace SeparatistCrisis.Widgets
                     if (this.IsTracked && !flag2)
                     {
                         Vec2 vec2_1 = new Vec2(a, b);
-                        Vector2 vector2 = this.Context.EventManager.PageSize - this.Size;
+                        var vector2 = this.Context.EventManager.PageSize - this.Size;
                         vector2.X -= this.ScaledMarginLeft + this.ScaledMarginRight;
                         vector2.Y -= this.ScaledMarginTop + this.ScaledMarginBottom;
                         Vec2 vec2_2 = (Vec2)(vector2 / 2f);

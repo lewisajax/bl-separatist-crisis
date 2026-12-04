@@ -11,7 +11,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		culture="Culture.hutt"
 		super_faction="Kingdom.hutt_cartel"
 		is_noble="true"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<Faction id="council_of_elders"
 		initial_home_settlement="Settlement.town_HC4"
@@ -21,7 +21,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		culture="Culture.hutt"
 		super_faction="Kingdom.hutt_cartel"
 		is_noble="true"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<Faction id="gorensla_kajidic"
 		initial_home_settlement="Settlement.town_HC5"
@@ -31,7 +31,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		culture="Culture.hutt"
 		super_faction="Kingdom.hutt_cartel"
 		is_noble="true"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<Faction id="huun_kajidic"
 		initial_home_settlement="Settlement.castle_HC6"
@@ -41,7 +41,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		culture="Culture.hutt"
 		super_faction="Kingdom.hutt_cartel"
 		is_noble="true"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<Faction id="roolas_gang"
 		initial_home_settlement="Settlement.castle_HC8"
@@ -51,7 +51,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		culture="Culture.hutt"
 		super_faction="Kingdom.hutt_cartel"
 		is_noble="true"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Black Sun -->
 	<Faction id="black_sun"
@@ -61,7 +61,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.grunseit"
 		culture="Culture.hutt"
 		super_faction="Kingdom.black_sun"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Pyke Syndicate -->
 	<Faction id="pyke_syndicate"
@@ -71,7 +71,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.lom"
 		culture="Culture.hutt"
 		super_faction="Kingdom.pyke_syndicate"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Niima's Outpost -->
 	<Faction id="niimas"
@@ -81,7 +81,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.niimas_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.niimas"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Socorro -->
 	<Faction id="socorro"
@@ -91,7 +91,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.socorro_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.socorro"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Toydaria -->
 	<Faction id="toydaria"
@@ -101,7 +101,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.toydaria_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.toydaria"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Rinnrivin Di's Cartel -->
 	<Faction id="rinnrivin"
@@ -111,7 +111,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.rinnrivin_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.rinnrivin"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 	<!-- Andelm -->
 	<Faction id="andelm"
@@ -121,7 +121,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.andelm_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.andelm"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Nar Kanji -->
 	<Faction id="narkanji"
@@ -131,7 +131,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.narkanji_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.narkanji"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Hidden Hand -->
 	<Faction id="hidden_hand"
@@ -141,7 +141,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.hidden_hand_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.hidden_hand"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Offworld Mining Corporation -->
 	<Faction id="offworld_mining_corp"
@@ -151,7 +151,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.offworld_mining_corp_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.offworld_mining_corp"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Batuu -->
 	<Faction id="batuu"
@@ -161,7 +161,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.batuu_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.batuu"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Cyban Front -->
 	<Faction id="cyban_front"
@@ -171,7 +171,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.cyban_front_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.cyban_front"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Daiyu -->
 	<Faction id="daiyu"
@@ -181,7 +181,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.daiyu_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.daiyu"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- The Hammers Syndicate -->
 	<Faction id="hammers_syndicate"
@@ -191,7 +191,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.hammers_syndicate_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.hammers_syndicate"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Entropian Hive -->
 	<Faction id="entropian_hive"
@@ -201,7 +201,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.entropian_hive_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.entropian_hive"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Ohnaka Gang -->
 	<Faction id="ohnaka_gang"
@@ -211,7 +211,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.ohnaka_gang_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.ohnaka_gang"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Gamorr -->
 	<Faction id="gamorr"
@@ -221,7 +221,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.gamorr_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.gamorr"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Serolonis -->
 	<Faction id="serolonis"
@@ -231,7 +231,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.serolonis_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.serolonis"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Son-tuul Pride -->
 	<Faction id="son_tuul"
@@ -241,7 +241,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.son_tuul_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.son_tuul"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Hyloban Enforcers -->
 	<Faction id="hyloban_enforcers"
@@ -251,7 +251,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.hyloban_enforcers_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.hyloban_enforcers"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Ashiga Clan -->
 	<Faction id="ashiga"
@@ -261,7 +261,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.ashiga_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.ashiga"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Bedlam Raiders -->
 	<Faction id="bedlam_raiders"
@@ -271,7 +271,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.bedlam_raiders_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.bedlam_raiders"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Carpo Syndicate -->
 	<Faction id="carpo_syndicate"
@@ -281,7 +281,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.carpo_syndicate_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.carpo_syndicate"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Quarzite -->
 	<Faction id="quarzite"
@@ -291,7 +291,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.quarzite_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.quarzite"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Borgo Prime -->
 	<Faction id="borgo_prime"
@@ -301,7 +301,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.borgo_prime_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.borgo_prime"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Spice Mining Guild -->
 	<Faction id="spice_guild"
@@ -311,7 +311,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.spice_guild_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.spice_guild"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Vorlag -->
 	<Faction id="vorlag"
@@ -321,7 +321,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.vorlag_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.vorlag"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Vranki's Gang -->
 	<Faction id="vrankis_gang"
@@ -331,7 +331,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.vrankis_gang_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.vrankis_gang"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 	
 	<!-- Takodana -->
 	<Faction id="takodana"
@@ -341,7 +341,7 @@ adding nodes to this xml. For examples please refer to: SandBox/ModuleData/spcla
 		owner="Hero.takodana_placeholder_1"
 		culture="Culture.hutt"
 		super_faction="Kingdom.takodana"
-		banner_key="11.24.4.4922.4922.764.764.1.0.0.529.5.0.152.152.872.873.0.0.0.419.5.0.510.510.764.764.0.0.0.526.5.0.152.152.656.873.0.0.0.527.5.0.152.152.651.654.0.0.0.528.5.0.152.152.877.654.0.0.0" />
+		banner_key="11.9004.9004.4345.4345.764.764.1.0.0.9104.9005.9005.512.512.764.764.1.0.0" />
 
 
 </Factions>

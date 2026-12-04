@@ -61,6 +61,10 @@
     </ItemGroup>
 
 	<!-- Use supported-game-versions.txt if u want to build the mod for different versions of the game -->
+    <PropertyGroup Condition="'$(OverrideGameVersion)' == '' And ('$(Configuration)' == '' Or '$(Configuration)' == 'Debug' Or '$(Configuration)' == 'Release')">
+        <OverrideGameVersion>v1.3.15</OverrideGameVersion>
+    </PropertyGroup>
+
     <PropertyGroup Condition="$(OverrideGameVersion) == ''">
         <!-- Parsing  supported-game-versions.txt -->
         <SGVLineCount>$([System.Text.RegularExpressions.Regex]::Split($(SGVFile), `\r\n|\r|\n`).Length)</SGVLineCount>
@@ -93,8 +97,10 @@
     <!-- Game Folder(s) -->
     <PropertyGroup>
         <!--Bannerlord's Root Folder. Leave empty if you want it to be tried to be autoresolved.-->
-        <GameFolder Condition="$(IsStable)">$(BANNERLORD_STABLE_DIR)</GameFolder>
-        <GameFolder Condition="$(IsBeta)">$(BANNERLORD_BETA_DIR)</GameFolder>
+        <GameFolder Condition="'$(GameFolder)' == '' And '$(IsStable)' == 'true'">$(BANNERLORD_STABLE_DIR)</GameFolder>
+        <GameFolder Condition="'$(GameFolder)' == '' And '$(IsBeta)' == 'true'">$(BANNERLORD_BETA_DIR)</GameFolder>
         <GameFolder Condition="$(GameFolder) == ''">$(BANNERLORD_GAME_DIR)</GameFolder>
+        <GameFolder Condition="'$(GameFolder)' == '' And Exists('$(MSBuildThisFileDirectory)../bannerlord_path.txt')">$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)../bannerlord_path.txt').Trim())</GameFolder>
     </PropertyGroup>
 </Project>
+

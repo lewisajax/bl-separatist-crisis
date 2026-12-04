@@ -180,7 +180,7 @@
       <Village id="castle_village_comp_GR3_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_GR3" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -193,7 +193,7 @@
       <Village id="castle_village_comp_GR3_2" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_GR3" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -780,7 +780,7 @@
       <Village id="castle_village_comp_GR14_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_GR14" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" max_prosperity="70" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -3274,7 +3274,7 @@
       <Village id="village_comp_GR_NB1_1" village_type="VillageType.fisherman" hearth="646" gate_rotation="0.008" bound="Settlement.town_GR_NB1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_x" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -3287,7 +3287,7 @@
       <Village id="village_comp_GR_NB1_2" village_type="VillageType.fisherman" hearth="646" gate_rotation="0.008" bound="Settlement.town_GR_NB1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_x" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -3300,7 +3300,7 @@
       <Village id="village_comp_GR_NB1_3" village_type="VillageType.fisherman" hearth="646" gate_rotation="0.008" bound="Settlement.town_GR_NB1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_x" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -3313,7 +3313,7 @@
       <Village id="village_comp_GR_NB1_4" village_type="VillageType.fisherman" hearth="646" gate_rotation="0.008" bound="Settlement.town_GR_NB1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_x" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -4472,7 +4472,7 @@
       <Village id="castle_village_comp_GR_KF1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_GR_KF1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -4733,7 +4733,7 @@
       <Village id="castle_village_comp_GR_WY1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_GR_WY1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -4746,7 +4746,7 @@
       <Village id="castle_village_comp_GR_WY1_2" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_GR_WY1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -4795,7 +4795,7 @@
       <Village id="village_comp_NS1_1" village_type="VillageType.wheat_farm" hearth="825" gate_rotation="0.408" bound="Settlement.town_NS1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -4808,7 +4808,7 @@
       <Village id="village_comp_NS1_2" village_type="VillageType.salt_mine" hearth="655" bound="Settlement.town_NS1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_x" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -6296,7 +6296,7 @@
       <Village id="castle_village_comp_NS_YP1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_YP1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -6920,7 +6920,7 @@
       <Village id="castle_village_comp_NS_KL1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_KL1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7044,7 +7044,7 @@
       <Village id="castle_village_comp_NS_BK1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_BK1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7081,7 +7081,7 @@
       <Village id="castle_village_comp_NS_EN1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_EN1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7205,7 +7205,7 @@
       <Village id="castle_village_comp_NS_GQ1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_GQ1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7242,7 +7242,7 @@
       <Village id="castle_village_comp_NS_PR1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_PR1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7255,7 +7255,7 @@
       <Village id="castle_village_comp_NS_PR1_2" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_NS_PR1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7554,7 +7554,7 @@
       <Village id="castle_village_comp_SA3_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_SA3" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" max_prosperity="70" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7567,7 +7567,7 @@
       <Village id="castle_village_comp_SA3_2" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_SA3" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" max_prosperity="70" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7841,7 +7841,7 @@
       <Village id="castle_village_comp_SA_TF3_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_SA_TF3" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7939,7 +7939,7 @@
       <Village id="village_comp_SA_GN1_1" village_type="VillageType.salt_mine" hearth="502" gate_rotation="0.208" bound="Settlement.town_SA_GN1" background_crop_position="0.308" background_mesh="menu_aserai_village_3" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="aserai_village_l" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7952,7 +7952,7 @@
       <Village id="village_comp_SA_GN1_2" village_type="VillageType.salt_mine" hearth="502" gate_rotation="0.208" bound="Settlement.town_SA_GN1" background_crop_position="0.308" background_mesh="menu_aserai_village_3" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="aserai_village_l" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -7965,7 +7965,7 @@
       <Village id="village_comp_SA_GN1_3" village_type="VillageType.salt_mine" hearth="502" gate_rotation="0.208" bound="Settlement.town_SA_GN1" background_crop_position="0.308" background_mesh="menu_aserai_village_3" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="aserai_village_l" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -10203,7 +10203,7 @@
       <Village id="village_comp_SA_RK1_1" village_type="VillageType.salt_mine" hearth="502" gate_rotation="0.208" bound="Settlement.town_SA_RK1" background_crop_position="0.308" background_mesh="menu_aserai_village_3" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="aserai_village_l" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -10216,7 +10216,7 @@
       <Village id="village_comp_SA_RK1_2" village_type="VillageType.salt_mine" hearth="502" gate_rotation="0.208" bound="Settlement.town_SA_RK1" background_crop_position="0.308" background_mesh="menu_aserai_village_3" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="aserai_village_l" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -10229,7 +10229,7 @@
       <Village id="village_comp_SA_RK1_3" village_type="VillageType.salt_mine" hearth="502" gate_rotation="0.208" bound="Settlement.town_SA_RK1" background_crop_position="0.308" background_mesh="menu_aserai_village_3" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="aserai_village_l" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -10353,7 +10353,7 @@
       <Village id="castle_village_comp_SA_YD2_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_SA_YD2" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11099,7 +11099,7 @@
       <Village id="castle_village_comp_SA_SC1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_SA_SC1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11112,7 +11112,7 @@
       <Village id="castle_village_comp_SA_SC1_2" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_SA_SC1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11849,7 +11849,7 @@
       <Village id="village_comp_HC1_1" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11862,7 +11862,7 @@
       <Village id="village_comp_HC1_2" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11875,7 +11875,7 @@
       <Village id="village_comp_HC1_3" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11923,7 +11923,7 @@
       <Village id="village_comp_HC2_1" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC2" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -11936,7 +11936,7 @@
       <Village id="village_comp_HC2_2" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC2" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12071,7 +12071,7 @@
       <Village id="village_comp_HC4_1" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC4" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12084,7 +12084,7 @@
       <Village id="village_comp_HC4_2" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC4" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12097,7 +12097,7 @@
       <Village id="village_comp_HC4_3" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC4" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12110,7 +12110,7 @@
       <Village id="village_comp_HC4_4" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC4" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12123,7 +12123,7 @@
       <Village id="village_comp_HC4_5" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_HC4" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12371,7 +12371,7 @@
       <Village id="castle_village_comp_HC9_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_HC9" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12456,7 +12456,7 @@
       <Village id="village_comp_CS_NO1_1" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_NO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12469,7 +12469,7 @@
       <Village id="village_comp_CS_NO1_2" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_NO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12482,7 +12482,7 @@
       <Village id="village_comp_CS_NO1_3" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_NO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12530,7 +12530,7 @@
       <Village id="village_comp_CS_SO1_1" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_SO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12543,7 +12543,7 @@
       <Village id="village_comp_CS_SO1_2" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_SO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12556,7 +12556,7 @@
       <Village id="village_comp_CS_SO1_3" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_SO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12569,7 +12569,7 @@
       <Village id="village_comp_CS_SO1_4" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_SO1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_desert_01" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12704,7 +12704,7 @@
       <Village id="village_comp_CS_TY1_1" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_TY1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12717,7 +12717,7 @@
       <Village id="village_comp_CS_TY1_2" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_TY1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -12730,7 +12730,7 @@
       <Village id="village_comp_CS_TY1_3" village_type="VillageType.vineyard" hearth="488" gate_rotation="0.008" bound="Settlement.town_CS_TY1" background_crop_position="0.0" background_mesh="gui_bg_village_vlanda" wait_mesh="wait_vlandia_village" castle_background_mesh="gui_bg_castle_vlanda" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="vlandia_village_g" />
+      <Location id="village_center" scene_name="sc_village_swamp_01" scene_name_1="sc_village_swamp_01" scene_name_2="sc_village_swamp_01" scene_name_3="sc_village_swamp_01"/>
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -13091,7 +13091,7 @@
       <Village id="castle_village_comp_CS_BT1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_CS_BT1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -13328,7 +13328,7 @@
       <Village id="castle_village_comp_CS_OG1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_CS_OG1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -13341,7 +13341,7 @@
       <Village id="castle_village_comp_CS_OG1_2" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_CS_OG1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -13354,7 +13354,7 @@
       <Village id="castle_village_comp_CS_OG1_3" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_CS_OG1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />
@@ -14252,7 +14252,7 @@
       <Village id="castle_village_comp_DW1_1" village_type="VillageType.silk_plant" hearth="322" gate_rotation="0.008" bound="Settlement.castle_DW1" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
     </Components>
     <Locations complex_template="LocationComplexTemplate.village_complex">
-      <Location id="village_center" scene_name="empire_village_003" max_prosperity="70" />
+      <Location id="village_center" scene_name="sc_village_desert_01" max_prosperity="70" scene_name_1="sc_village_desert_01" scene_name_2="sc_village_desert_01" scene_name_3="sc_village_desert_01" />
     </Locations>
     <CommonAreas>
       <Area type="Pasture" name="{=fOUsLdZR}Pasture" />

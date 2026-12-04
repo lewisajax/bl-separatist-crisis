@@ -46,6 +46,7 @@ namespace SeparatistCrisis.Behaviors
         public override void OnMissionTick(float dt)
         {
             base.OnMissionTick(dt);
+            if (GameNetwork.IsMultiplayer || this._missileAgents == null) return;
             
             for (int i = 0; i < base.Mission.Agents.Count; i++)
             {
@@ -61,7 +62,7 @@ namespace SeparatistCrisis.Behaviors
                         continue;
 
                     // This will make it so the _lastShot and _canFire dictionaries dont get bloated
-                    if (!agent.WieldedWeapon.CurrentUsageItem.IsRangedWeapon)
+                    if (agent.WieldedWeapon.CurrentUsageItem == null || !agent.WieldedWeapon.CurrentUsageItem.IsRangedWeapon)
                         continue;
 
                     // Double look up on first go around but then its just the 1 from there on
@@ -93,8 +94,9 @@ namespace SeparatistCrisis.Behaviors
 
                     // Checks and balances baby!
                     if (missileAgent.CanFire && agent.GetCurrentActionType(1) == Agent.ActionCodeType.ReadyRanged && agent.GetCurrentActionStage(1) == Agent.ActionStage.AttackReady &&
-                        agent.GetActionChannelCurrentActionWeight(1) >= 1f && Mission.Current.CurrentTime - missileAgent.LastShot > missileAgent.ShootInterval &&
-                        !agent.WieldedWeapon.IsEmpty && agent.Equipment.GetAmmoAmount(agent.GetPrimaryWieldedItemIndex()) > 0)
+                        agent.GetActionChannelCurrentActionWeight(1) >= 1f && this.Mission.CurrentTime - missileAgent.LastShot > missileAgent.ShootInterval &&
+                        !agent.WieldedWeapon.IsEmpty && agent.GetPrimaryWieldedItemIndex() != EquipmentIndex.None &&
+                        agent.Equipment.GetAmmoAmount(agent.GetPrimaryWieldedItemIndex()) > 0)
                     {
                         // There is a hard crash with no exception happening that only happens every now and again
                         // I think its a race condition issue since if we run it without any breakpoints, then 25% of the time it hard crashes.
@@ -125,12 +127,13 @@ namespace SeparatistCrisis.Behaviors
         {
             MissileAgent missileAgent = this._missileAgents[agent];
 
-            missileAgent.CanFire = false;
             MissionWeapon weapon = agent.WieldedWeapon;
             EquipmentIndex equipIndex = agent.GetPrimaryWieldedItemIndex(); // This uses a loop
 
-            if (equipIndex == EquipmentIndex.None)
+            if (equipIndex == EquipmentIndex.None || weapon.IsEmpty || weapon.CurrentUsageItem == null ||
+                weapon.AmmoWeapon.IsEmpty || agent.AgentVisuals == null || agent.AgentVisuals.GetSkeleton() == null)
                 return;
+            missileAgent.CanFire = false;
 
             // This would make it so the missile's position spawns near the main hand but when we send it to OnAgentShootMissile, it looks like it overwrites our pos and uses the eye position for the missile
             MatrixFrame boneEntitialFrameWithIndex = agent.AgentVisuals.GetSkeleton().GetBoneEntitialFrameWithIndex(agent.Monster.MainHandItemBoneIndex);
@@ -173,12 +176,13 @@ namespace SeparatistCrisis.Behaviors
         {
             MissileAgent missileAgent = this._missileAgents[agent];
 
-            missileAgent.CanFire = false;
             MissionWeapon weapon = agent.WieldedWeapon;
             EquipmentIndex equipIndex = agent.GetPrimaryWieldedItemIndex(); // This uses a loop
 
-            if (equipIndex == EquipmentIndex.None)
+            if (equipIndex == EquipmentIndex.None || weapon.IsEmpty || weapon.CurrentUsageItem == null ||
+                weapon.AmmoWeapon.IsEmpty || agent.AgentVisuals == null || agent.AgentVisuals.GetSkeleton() == null)
                 return;
+            missileAgent.CanFire = false;
 
             // This would make it so the missile's position spawns near the main hand but when we send it to OnAgentShootMissile, it looks like it overwrites our pos and uses the eye position for the missile
             MatrixFrame boneEntitialFrameWithIndex = agent.AgentVisuals.GetSkeleton().GetBoneEntitialFrameWithIndex(agent.Monster.MainHandItemBoneIndex);
@@ -206,9 +210,9 @@ namespace SeparatistCrisis.Behaviors
                 int numBullets = agent.Equipment.GetAmmoAmount(equipIndex);
                 short spentBullets = 0;
 
-                for (int i = 3; i > 0; i--)
+                for (int i = 0; i < Math.Min(3, numBullets); i++)
                 {
-                    if (numBullets - i > 0) 
+                    if (numBullets > i)
                     {
                         Vec3 dir = new Vec3(direction.x, direction.y, direction.z, direction.w);
 
@@ -239,7 +243,9 @@ namespace SeparatistCrisis.Behaviors
 
         private void ConsumeAmmo(Agent agent, EquipmentIndex weaponSlot, short amount)
         {
-            if (agent.Equipment[weaponSlot].CurrentUsageItem.IsRangedWeapon)
+            if (weaponSlot == EquipmentIndex.None || amount <= 0) return;
+            var usage = agent.Equipment[weaponSlot].CurrentUsageItem;
+            if (usage != null && usage.IsRangedWeapon)
             {
                 // This uses a loop, only goes up to 5 but a loop is a loop, even more so when it's in another loop
                 agent.Equipment.GetAmmoCountAndIndexOfType(agent.WieldedWeapon.Item.ItemType, out int _, out EquipmentIndex ammoSlot);
@@ -247,10 +253,11 @@ namespace SeparatistCrisis.Behaviors
                 // This works for multiple ammo slots of same type
                 // It doesnt play the reload animation to switch over to the other ammoSlot, it just continues on
                 // If u need the character to reload after using up a quiver, then u can probably do a remainder on maxAmmo
-                int ammoCount = agent.Equipment[ammoSlot].Amount;
-
                 if (ammoSlot == EquipmentIndex.None)
                     return;
+                int ammoCount = agent.Equipment[ammoSlot].Amount;
+                amount = (short)Math.Min(amount, Math.Max(0, ammoCount));
+                if (amount == 0) return;
 
                 // agent.Equipment.SetConsumedAmmoOfSlot(weaponSlot, 1);
                 // agent.Equipment.SetAmountOfSlot(ammoSlot, (short)(ammoCount - amount));
@@ -286,6 +293,18 @@ namespace SeparatistCrisis.Behaviors
             // We're bypassing all the callbacks but all these callbacks tend to update agent props at the end
             // Do we need it? I don't know
             agent.UpdateAgentProperties();
+        }
+
+        public override void OnAgentRemoved(Agent affectedAgent, Agent affectorAgent, AgentState agentState, KillingBlow killingBlow)
+        {
+            if (affectedAgent != null) _missileAgents?.Remove(affectedAgent);
+        }
+
+        public override void OnRemoveBehavior()
+        {
+            _missileAgents?.Clear();
+            AgentShootMissile = null!;
+            base.OnRemoveBehavior();
         }
     }
 }

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<EquipmentRosters>
+  <EquipmentRoster id="sc_default_stealth_equipment_roster" culture="Culture.republic">
+    <EquipmentSet equipmentType="Stealth">
+      <Equipment slot="Item0" id="Item.swept_vibrodagger" />
+      <Equipment slot="Item1" id="falchion_sword_t2" />
+      <Equipment slot="Item2" id="Item.thermal_detonator" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+    </EquipmentSet>
+  </EquipmentRoster>
+</EquipmentRosters>

@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="sc_republic_defence_volunteer" name="Republic Defence Volunteer" level="6" occupation="Soldier" default_group="Ranged" culture="Culture.republic" is_basic_troop="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="30" />
+      <skill id="Athletics" value="30" />
+      <skill id="OneHanded" value="30" />
+      <skill id="Riding" value="10" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_republic_defence_trooper" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_republic_defence_trooper" name="Republic Defence Trooper" level="11" occupation="Soldier" default_group="Ranged" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="55" />
+      <skill id="Athletics" value="50" />
+      <skill id="OneHanded" value="50" />
+      <skill id="Riding" value="15" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_republic_defence_corporal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_republic_defence_corporal" name="Republic Defence Corporal" level="16" occupation="Soldier" default_group="Ranged" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="80" />
+      <skill id="Athletics" value="70" />
+      <skill id="OneHanded" value="70" />
+      <skill id="Riding" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_republic_defence_sergeant" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_republic_defence_sergeant" name="Republic Defence Sergeant" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="105" />
+      <skill id="Athletics" value="90" />
+      <skill id="OneHanded" value="90" />
+      <skill id="Riding" value="25" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_republic_defence_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_republic_defence_veteran" name="Republic Defence Veteran" level="26" occupation="Soldier" default_group="Ranged" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="130" />
+      <skill id="Athletics" value="110" />
+      <skill id="OneHanded" value="110" />
+      <skill id="Riding" value="30" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_republic_defence_officer" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_republic_defence_officer" name="Republic Defence Officer" level="31" occupation="Soldier" default_group="Ranged" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="155" />
+      <skill id="Athletics" value="130" />
+      <skill id="OneHanded" value="130" />
+      <skill id="Riding" value="35" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_major" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.p1_clone_armor_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_major" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

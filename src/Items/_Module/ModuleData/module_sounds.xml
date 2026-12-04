@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="module_sound">
+  <module_sounds>
+    <module_sound name="sc/voice/silence" sound_category="mission_voice" path="sc_voice/silence.wav" />
+    <module_sound name="sc/voice/clone_hurt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_hurt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_hurt_b.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_hurt_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_negative_response" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_negative_response_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_negative_response_b.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_retreat" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_retreat_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_retreat_b.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_statement" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_statement_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_statement_b.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_statement_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_taunt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_taunt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_taunt_b.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_taunt_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/b1_droid_acknowledge" sound_category="mission_voice_shout">
+      <variation path="sc_voice/b1_droid_acknowledge_a.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_acknowledge_b.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_acknowledge_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/b1_droid_hurt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/b1_droid_hurt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_hurt_b.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_hurt_c.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_hurt_d.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/b1_droid_taunt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/b1_droid_taunt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_taunt_b.ogg" weight="1.0" />
+    </module_sound>
+  </module_sounds>
+</base>

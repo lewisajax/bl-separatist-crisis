@@ -25,11 +25,25 @@ namespace SeparatistCrisis.GUI
              SuggestedWidth=""400"" SuggestedHeight=""161""
              HorizontalAlignment=""Center"" VerticalAlignment=""Top""
              MarginTop=""100"" Brush=""SC.Menu.InitialMenu.Logo""
-             IsHidden=""@IsNavalDLCEnabled""
+             IsVisible=""true""
              ForcePixelPerfectRenderPlacement=""true"" />");
         }
 
         public override XmlDocument GetPrefabExtension() => _replacement;
+    }
+
+
+    // The vanilla War Sails logo becomes visible when the DLC flag is enabled.
+    // Hide it so the custom Separatist Crisis logo is the only logo displayed.
+    [PrefabExtension(
+        "InitialScreen",
+        "descendant::BrushWidget[@Brush='InitialMenu.Logo.WarSails']"
+    )]
+    internal class SCMainMenuWarSailsLogoHidePatch : PrefabExtensionSetAttributePatch
+    {
+        public override string Id => "SCMainMenuWarSailsLogoHide";
+        public override string Attribute => "IsVisible";
+        public override string Value => "false";
     }
 
     // Existing typography patch.

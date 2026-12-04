@@ -1,0 +1,2283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<EquipmentRosters>
+  <EquipmentRoster id="mother_char_creation_retainer_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_retainer_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_merchant_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_merchant_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_farmer_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_farmer_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_artisan_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_artisan_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_hunter_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_hunter_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_vagabond_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_vagabond_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_retainer_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_retainer_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_retainer_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_retainer_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_merchant_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_merchant_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_merchant_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_merchant_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_farmer_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_farmer_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_farmer_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_farmer_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_artisan_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_artisan_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_artisan_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_artisan_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_hunter_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_hunter_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_hunter_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_hunter_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_vagabond_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_vagabond_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_republic_vagabond_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_republic_vagabond_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_retainer_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_retainer_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_mercenary_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_mercenary_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_guard_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_guard_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_hunter_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_hunter_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_infantry_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_infantry_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_skirmisher_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_skirmisher_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_bard_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_bard_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_6_m" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_republic_6_f" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_show_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.dc_15a_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_none_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_none_republic" culture="Culture.republic">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_retainer_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_retainer_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_merchant_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_merchant_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_farmer_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_farmer_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_artisan_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_artisan_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_hunter_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_hunter_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_vagabond_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_vagabond_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_retainer_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_retainer_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_retainer_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_retainer_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_merchant_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_merchant_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_merchant_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_merchant_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_farmer_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_farmer_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_farmer_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_farmer_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_artisan_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_artisan_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_artisan_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_artisan_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_hunter_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_hunter_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_hunter_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_hunter_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_vagabond_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_vagabond_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_separatist_vagabond_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_separatist_vagabond_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_retainer_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_retainer_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_mercenary_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_mercenary_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_guard_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_guard_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_hunter_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_hunter_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_infantry_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_infantry_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_skirmisher_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_skirmisher_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_bard_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_bard_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_6_m" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_separatist_6_f" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_show_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_none_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_none_separatist" culture="Culture.separatist">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_retainer_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_retainer_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_merchant_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_merchant_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_farmer_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_farmer_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_artisan_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_artisan_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_hunter_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_hunter_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_vagabond_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_vagabond_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_retainer_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_retainer_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_retainer_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_retainer_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_merchant_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_merchant_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_merchant_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_merchant_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_farmer_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_farmer_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_farmer_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_farmer_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_artisan_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_artisan_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_artisan_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_artisan_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_hunter_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_hunter_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_hunter_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_hunter_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_vagabond_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_vagabond_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_new_mandalorians_vagabond_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_new_mandalorians_vagabond_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_retainer_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_retainer_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_mercenary_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_mercenary_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_guard_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_guard_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_hunter_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_hunter_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_infantry_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_infantry_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_skirmisher_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_skirmisher_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_bard_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_bard_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_6_m" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_new_mandalorians_6_f" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_show_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_none_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_none_new_mandalorians" culture="Culture.new_mandalorians">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_retainer_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_retainer_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_merchant_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_merchant_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_farmer_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_farmer_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_artisan_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_artisan_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_hunter_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_hunter_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_vagabond_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_vagabond_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_retainer_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_retainer_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_retainer_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_retainer_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_merchant_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_merchant_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_merchant_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_merchant_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_farmer_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_farmer_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_farmer_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_farmer_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_artisan_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_artisan_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_artisan_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_artisan_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_hunter_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_hunter_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_hunter_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_hunter_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_vagabond_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_vagabond_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_childhood_age_hutt_vagabond_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_education_age_hutt_vagabond_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_retainer_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_retainer_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_mercenary_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_mercenary_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_guard_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_guard_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_hunter_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_hunter_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_infantry_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_infantry_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_skirmisher_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_skirmisher_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_bard_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_bard_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_6_m" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_hutt_6_f" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="player_char_creation_show_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Item0" id="Item.e_5_rifle" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+      <Equipment slot="Horse" id="Item.saddle_horse" />
+      <Equipment slot="HorseHarness" id="Item.stripped_leather_harness" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.clone_riot_baton" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+  <EquipmentRoster id="mother_char_creation_none_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+    <Flags IsFemaleTemplate="true" />
+  </EquipmentRoster>
+  <EquipmentRoster id="father_char_creation_none_hutt" culture="Culture.hutt">
+    <EquipmentSet>
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+    </EquipmentSet>
+  </EquipmentRoster>
+</EquipmentRosters>

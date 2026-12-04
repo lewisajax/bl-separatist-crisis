@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="sc_guard_republic" name="Republic Clone Guard" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="120" />
+      <skill id="OneHanded" value="120" />
+      <skill id="Athletics" value="120" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Item0" id="Item.dc_15a_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_guard_separatist" name="Separatist Security Droid" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="120" />
+      <skill id="OneHanded" value="120" />
+      <skill id="Athletics" value="120" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Item0" id="Item.e_5_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Item0" id="Item.e_5_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_guard_mandalorian" name="Mandalorian Guard" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="120" />
+      <skill id="OneHanded" value="120" />
+      <skill id="Athletics" value="120" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_guard_hutt" name="Hutt Security Enforcer" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="120" />
+      <skill id="OneHanded" value="120" />
+      <skill id="Athletics" value="120" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.model_73_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.model_73_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

@@ -1,0 +1,330 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items>
+  <Item id="sc_civilian_suit" name="Spacer Utility Suit" mesh="clone_bodysuit" weight="2.3" appearance="1" Type="BodyArmor" value="120" is_merchandise="true">
+    <ItemComponent>
+      <Armor body_armor="6" leg_armor="2" arm_armor="2" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_civilian_boots" name="Spacer Utility Boots" mesh="clone_cadet_boots" weight="1.8" appearance="1" Type="LegArmor" value="45" is_merchandise="true">
+    <ItemComponent>
+      <Armor leg_armor="6" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="true" />
+  </Item>
+  <Item id="sc_civilian_gloves" name="Spacer Utility Gloves" mesh="clone_cadet_gauntlets" weight="3" appearance="1" Type="HandArmor" is_merchandise="true" value="35">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="true" />
+  </Item>
+  <Item id="sc_civilian_cap" name="Spacer Service Cap" mesh="republic_officer_hat" weight="0.3" appearance="1" Type="HeadArmor" value="30" is_merchandise="true">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="false" hair_cover_type="all" modifier_group="cloth" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_transport_supplies" name="Transport Supplies" mesh="beskar_ingot" item_category="duraplast_container" IsFood="false" value="120" weight="10" Type="Goods" is_merchandise="true">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_command_beacon_standard_of_fury_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedMeleeDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_standard_of_rage_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedMeleeDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_standard_of_wrath_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedMeleeDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_deer_bane_flag_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_boar_bane_flag_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_horse_bane_flag_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_spear_bracing_banner_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_spear_wall_banner_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_pike_wall_banner_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_archers_flag_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedRangedDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_bowmans_flag_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedRangedDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_marksmans_flag_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedRangedDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_faris_falcon_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedRangedAccuracyPenalty" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_emirs_hawk_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedRangedAccuracyPenalty" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_sultans_eagle_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedRangedAccuracyPenalty" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_tug_of_wooden_arrow_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedRangedAccuracyPenalty" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_tug_of_bone_arrow_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedRangedAccuracyPenalty" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_tug_of_whistling_arrow_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedRangedAccuracyPenalty" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_the_horseman_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedChargeDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_the_squire_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedChargeDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_the_knight_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedChargeDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_standard_of_duty_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedMoraleShock" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_standard_of_courage_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedMoraleShock" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_standard_of_discipline_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedMoraleShock" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_stone_banner_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedMeleeAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_iron_banner_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedMeleeAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_steel_banner_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedMeleeAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_phalanx_standard_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedRangedAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_fulcum_standard_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedRangedAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_testudo_standard_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedRangedAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_close_shields_banner_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedRangedAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_shield_wall_banner_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedRangedAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_locked_shields_banner_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedRangedAttackDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_oaken_shields_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedShieldDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_iron_shields_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="DecreasedShieldDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_steel_shields_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="DecreasedShieldDamage" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_desert_winds_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedTroopMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_shifting_sands_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedTroopMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_banner_of_dust_devils_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedTroopMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_scouts_flag_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedTroopMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_rangers_flag_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedTroopMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_striders_flag_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedTroopMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_tug_of_the_roaming_horse_t1" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="IncreasedMountMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_tug_of_the_boundless_horde_t2" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="2" weapon_class="Banner" effect="IncreasedMountMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_tug_of_the_endless_steppe_t3" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="3" weapon_class="Banner" effect="IncreasedMountMovementSpeed" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_campaign_banner_small" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" weight="0.2" Type="Banner" using_tableau="false" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" weapon_class="Banner" effect="DecreasedMoraleShock" weapon_balance="100" thrust_speed="78" speed_rating="82" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="wood_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_dragon_banner" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" effect="IncreasedMeleeDamageAgainstMountedTroops" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_dragon_banner_center" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" effect="dragon_banner_effect" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_dragon_banner_dragonhead" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" effect="dragon_banner_effect" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+  <Item id="sc_command_beacon_dragon_banner_handle" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
+    <ItemComponent>
+      <Banner banner_level="1" effect="dragon_banner_effect" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+    </ItemComponent>
+    <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
+  </Item>
+</Items>

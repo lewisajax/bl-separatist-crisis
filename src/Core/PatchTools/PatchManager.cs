@@ -1,4 +1,4 @@
-﻿using SeparatistCrisis.Patches;
+using SeparatistCrisis.Patches;
 using SeparatistCrisis.Utils;
 
 using HarmonyLib;
@@ -86,6 +86,9 @@ namespace SeparatistCrisis.PatchTools
         };
 
         // REGISTER ALL ACTIVE HARMONY PATCH CLASSES TO USE OnGameStart HERE:
-        private static readonly PatchClass[] _campaignPatchClasses = Array.Empty<PatchClass>();
+        private static readonly PatchClass[] _campaignPatchClasses = new PatchClass[]
+        {
+            new PlayerIsAtSeaConversationPatch(),
+        };
     }
 }

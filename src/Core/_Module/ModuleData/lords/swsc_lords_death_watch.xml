@@ -1,326 +1,276 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <NPCCharacters>
-	<!--House Vizsla-->
-	<NPCCharacter id="vizsla"
-		default_group="Cavalry"
-		age="50"
-		voice="earnest"
-		is_hero="true"
-		culture="Culture.death_watch"
-		occupation="Lord"
-		skill_template="SkillSet.spc_sc_tactician_skills"
-		name="Pre Vizsla"
-		face_mesh_cache="true">
-		<face>
-			<hair_tags>
-				<hair_tag
-					name="battania" />
-			</hair_tags>
-			<beard_tags>
-				<beard_tag
-					name="battania" />
-			</beard_tags>
-			<tattoo_tags>
-				<tattoo_tag
-					name="Cleanface" />
-			</tattoo_tags>
-			<BodyProperties version="4" key="0005C80000BC214266EA9979568444848885462866B3674479986B98949492360007465707678747000000000000000000000000000000000000000001440081" />
-		</face>
-		<skills></skills>
-		<Traits>
-			<Trait id="BalancedFightingSkills" value="7" />
-			<Trait id="Commander" value="14" />
-			<Trait id="Politician" value="18" />
-			<Trait id="Manager" value="12" />
-			<Trait id="Mercy" value="-1" />
-			<Trait id="Honor" value="-1" />
-			<Trait id="Calculating" value="1" />
-			<Trait id="Generosity" value="1" />
-			<Trait id="Authoritarian" value="1" />
-		</Traits>
-		<Equipments>
-			<EquipmentRoster>
-				<equipment slot="Item0" id="Item.vlandia_sword_2_t3" />
-				<equipment slot="Item1" id="Item.fortified_kite_shield" />
-				<equipment slot="Head" id="Item.pointed_skullcap_over_cloth_headwrap" />
-				<equipment slot="Body" id="Item.imperial_lamellar_over_leather" />
-				<equipment slot="Cape" id="Item.wrapped_scarf" />
-				<equipment slot="Leg" id="Item.leather_cavalier_boots" />
-				<equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
-			</EquipmentRoster>
-			<EquipmentSet id="bat_civ_template_default" equipmentType="Civilian" />
-			<equipment  slot="Horse" id="Item.noble_horse" />
-			<equipment slot="HorseHarness" id="Item.battania_horse_harness_scaled" />
-		</Equipments>
-	</NPCCharacter>
-
-	<!--House Kryze-->
-	<NPCCharacter id="katan"
-		default_group="Cavalry"
-		age="50"
-		voice="earnest"
-		is_hero="true"
-		culture="Culture.death_watch"
-		occupation="Lord"
-		skill_template="SkillSet.spc_sc_tactician_skills"
-		name="Bo-Katan Kryze"
-		face_mesh_cache="true">
-		<face>
-			<hair_tags>
-				<hair_tag
-					name="battania" />
-			</hair_tags>
-			<beard_tags>
-				<beard_tag
-					name="battania" />
-			</beard_tags>
-			<tattoo_tags>
-				<tattoo_tag
-					name="Cleanface" />
-			</tattoo_tags>
-			<BodyProperties version="4" key="0005C80000BC214266EA9979568444848885462866B3674479986B98949492360007465707678747000000000000000000000000000000000000000001440081" />
-		</face>
-		<skills></skills>
-		<Traits>
-			<Trait id="BalancedFightingSkills" value="7" />
-			<Trait id="Commander" value="14" />
-			<Trait id="Politician" value="18" />
-			<Trait id="Manager" value="12" />
-			<Trait id="Mercy" value="-1" />
-			<Trait id="Honor" value="-1" />
-			<Trait id="Calculating" value="1" />
-			<Trait id="Generosity" value="1" />
-			<Trait id="Authoritarian" value="1" />
-		</Traits>
-		<Equipments>
-			<EquipmentRoster>
-				<equipment slot="Item0" id="Item.vlandia_sword_2_t3" />
-				<equipment slot="Item1" id="Item.fortified_kite_shield" />
-				<equipment slot="Head" id="Item.pointed_skullcap_over_cloth_headwrap" />
-				<equipment slot="Body" id="Item.imperial_lamellar_over_leather" />
-				<equipment slot="Cape" id="Item.wrapped_scarf" />
-				<equipment slot="Leg" id="Item.leather_cavalier_boots" />
-				<equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
-			</EquipmentRoster>
-			<EquipmentSet id="bat_civ_template_default" equipmentType="Civilian" />
-			<equipment  slot="Horse" id="Item.noble_horse" />
-			<equipment slot="HorseHarness" id="Item.battania_horse_harness_scaled" />
-		</Equipments>
-	</NPCCharacter>
-
-	<!--Clan Wren-->
-	<NPCCharacter id="ursa"
-		default_group="Cavalry"
-		age="50"
-		voice="earnest"
-		is_hero="true"
-		culture="Culture.death_watch"
-		occupation="Lord"
-		skill_template="SkillSet.spc_sc_tactician_skills"
-		name="Ursa Wren"
-		face_mesh_cache="true">
-		<face>
-			<hair_tags>
-				<hair_tag
-					name="battania" />
-			</hair_tags>
-			<beard_tags>
-				<beard_tag
-					name="battania" />
-			</beard_tags>
-			<tattoo_tags>
-				<tattoo_tag
-					name="Cleanface" />
-			</tattoo_tags>
-			<BodyProperties version="4" key="0005C80000BC214266EA9979568444848885462866B3674479986B98949492360007465707678747000000000000000000000000000000000000000001440081" />
-		</face>
-		<skills></skills>
-		<Traits>
-			<Trait id="BalancedFightingSkills" value="7" />
-			<Trait id="Commander" value="14" />
-			<Trait id="Politician" value="18" />
-			<Trait id="Manager" value="12" />
-			<Trait id="Mercy" value="-1" />
-			<Trait id="Honor" value="-1" />
-			<Trait id="Calculating" value="1" />
-			<Trait id="Generosity" value="1" />
-			<Trait id="Authoritarian" value="1" />
-		</Traits>
-		<Equipments>
-			<EquipmentRoster>
-				<equipment slot="Item0" id="Item.vlandia_sword_2_t3" />
-				<equipment slot="Item1" id="Item.fortified_kite_shield" />
-				<equipment slot="Head" id="Item.pointed_skullcap_over_cloth_headwrap" />
-				<equipment slot="Body" id="Item.imperial_lamellar_over_leather" />
-				<equipment slot="Cape" id="Item.wrapped_scarf" />
-				<equipment slot="Leg" id="Item.leather_cavalier_boots" />
-				<equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
-			</EquipmentRoster>
-			<EquipmentSet id="bat_civ_template_default" equipmentType="Civilian" />
-			<equipment  slot="Horse" id="Item.noble_horse" />
-			<equipment slot="HorseHarness" id="Item.battania_horse_harness_scaled" />
-		</Equipments>
-	</NPCCharacter>
-
-	<!--Clan Fett-->
-	<NPCCharacter id="boba"
-		default_group="Cavalry"
-		age="50"
-		voice="earnest"
-		is_hero="true"
-		culture="Culture.death_watch"
-		occupation="Lord"
-		skill_template="SkillSet.spc_sc_tactician_skills"
-		name="Boba Fett"
-		face_mesh_cache="true">
-		<face>
-			<hair_tags>
-				<hair_tag
-					name="battania" />
-			</hair_tags>
-			<beard_tags>
-				<beard_tag
-					name="battania" />
-			</beard_tags>
-			<tattoo_tags>
-				<tattoo_tag
-					name="Cleanface" />
-			</tattoo_tags>
-			<BodyProperties version="4" key="0005C80000BC214266EA9979568444848885462866B3674479986B98949492360007465707678747000000000000000000000000000000000000000001440081" />
-		</face>
-		<skills></skills>
-		<Traits>
-			<Trait id="BalancedFightingSkills" value="7" />
-			<Trait id="Commander" value="14" />
-			<Trait id="Politician" value="18" />
-			<Trait id="Manager" value="12" />
-			<Trait id="Mercy" value="-1" />
-			<Trait id="Honor" value="-1" />
-			<Trait id="Calculating" value="1" />
-			<Trait id="Generosity" value="1" />
-			<Trait id="Authoritarian" value="1" />
-		</Traits>
-		<Equipments>
-			<EquipmentRoster>
-				<equipment slot="Item0" id="Item.vlandia_sword_2_t3" />
-				<equipment slot="Item1" id="Item.fortified_kite_shield" />
-				<equipment slot="Head" id="Item.pointed_skullcap_over_cloth_headwrap" />
-				<equipment slot="Body" id="Item.imperial_lamellar_over_leather" />
-				<equipment slot="Cape" id="Item.wrapped_scarf" />
-				<equipment slot="Leg" id="Item.leather_cavalier_boots" />
-				<equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
-			</EquipmentRoster>
-			<EquipmentSet id="bat_civ_template_default" equipmentType="Civilian" />
-			<equipment  slot="Horse" id="Item.noble_horse" />
-			<equipment slot="HorseHarness" id="Item.battania_horse_harness_scaled" />
-		</Equipments>
-	</NPCCharacter>
-
-	<!--House Kast-->
-	<NPCCharacter id="rook"
-		default_group="Cavalry"
-		age="50"
-		voice="earnest"
-		is_hero="true"
-		culture="Culture.death_watch"
-		occupation="Lord"
-		skill_template="SkillSet.spc_sc_tactician_skills"
-		name="Rook Kast"
-		face_mesh_cache="true">
-		<face>
-			<hair_tags>
-				<hair_tag
-					name="battania" />
-			</hair_tags>
-			<beard_tags>
-				<beard_tag
-					name="battania" />
-			</beard_tags>
-			<tattoo_tags>
-				<tattoo_tag
-					name="Cleanface" />
-			</tattoo_tags>
-			<BodyProperties version="4" key="0005C80000BC214266EA9979568444848885462866B3674479986B98949492360007465707678747000000000000000000000000000000000000000001440081" />
-		</face>
-		<skills></skills>
-		<Traits>
-			<Trait id="BalancedFightingSkills" value="7" />
-			<Trait id="Commander" value="14" />
-			<Trait id="Politician" value="18" />
-			<Trait id="Manager" value="12" />
-			<Trait id="Mercy" value="-1" />
-			<Trait id="Honor" value="-1" />
-			<Trait id="Calculating" value="1" />
-			<Trait id="Generosity" value="1" />
-			<Trait id="Authoritarian" value="1" />
-		</Traits>
-		<Equipments>
-			<EquipmentRoster>
-				<equipment slot="Item0" id="Item.vlandia_sword_2_t3" />
-				<equipment slot="Item1" id="Item.fortified_kite_shield" />
-				<equipment slot="Head" id="Item.pointed_skullcap_over_cloth_headwrap" />
-				<equipment slot="Body" id="Item.imperial_lamellar_over_leather" />
-				<equipment slot="Cape" id="Item.wrapped_scarf" />
-				<equipment slot="Leg" id="Item.leather_cavalier_boots" />
-				<equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
-			</EquipmentRoster>
-			<EquipmentSet id="bat_civ_template_default" equipmentType="Civilian" />
-			<equipment  slot="Horse" id="Item.noble_horse" />
-			<equipment slot="HorseHarness" id="Item.battania_horse_harness_scaled" />
-		</Equipments>
-	</NPCCharacter>
-
-	<!--Clan Saxon-->
-	<NPCCharacter id="gar"
-		default_group="Cavalry"
-		age="50"
-		voice="earnest"
-		is_hero="true"
-		culture="Culture.death_watch"
-		occupation="Lord"
-		skill_template="SkillSet.spc_sc_tactician_skills"
-		name="Gar Saxon"
-		face_mesh_cache="true">
-		<face>
-			<hair_tags>
-				<hair_tag
-					name="battania" />
-			</hair_tags>
-			<beard_tags>
-				<beard_tag
-					name="battania" />
-			</beard_tags>
-			<tattoo_tags>
-				<tattoo_tag
-					name="Cleanface" />
-			</tattoo_tags>
-			<BodyProperties version="4" key="0005C80000BC214266EA9979568444848885462866B3674479986B98949492360007465707678747000000000000000000000000000000000000000001440081" />
-		</face>
-		<skills></skills>
-		<Traits>
-			<Trait id="BalancedFightingSkills" value="7" />
-			<Trait id="Commander" value="14" />
-			<Trait id="Politician" value="18" />
-			<Trait id="Manager" value="12" />
-			<Trait id="Mercy" value="-1" />
-			<Trait id="Honor" value="-1" />
-			<Trait id="Calculating" value="1" />
-			<Trait id="Generosity" value="1" />
-			<Trait id="Authoritarian" value="1" />
-		</Traits>
-		<Equipments>
-			<EquipmentRoster>
-				<equipment slot="Item0" id="Item.vlandia_sword_2_t3" />
-				<equipment slot="Item1" id="Item.fortified_kite_shield" />
-				<equipment slot="Head" id="Item.pointed_skullcap_over_cloth_headwrap" />
-				<equipment slot="Body" id="Item.imperial_lamellar_over_leather" />
-				<equipment slot="Cape" id="Item.wrapped_scarf" />
-				<equipment slot="Leg" id="Item.leather_cavalier_boots" />
-				<equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
-			</EquipmentRoster>
-			<EquipmentSet id="bat_civ_template_default" equipmentType="Civilian" />
-			<equipment  slot="Horse" id="Item.noble_horse" />
-			<equipment slot="HorseHarness" id="Item.battania_horse_harness_scaled" />
-		</Equipments>
-	</NPCCharacter>
+  <NPCCharacter id="vizsla" default_group="Infantry" age="30" voice="earnest" is_hero="true" culture="Culture.death_watch" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Pre Vizsla" face_mesh_cache="true" is_female="false">
+    <face>
+      <BodyProperties version="4" weight="0.25" build="0.45" key="001CD40A00001582C9823315378118F46C84843482727016978A6A088D2B4E480487B04608774A7100000000000000000000000000000000000000003F182083" age="30" />
+      <hair_tags>
+        <hair_tag name="aserai" />
+      </hair_tags>
+      <beard_tags>
+        <beard_tag name="aserai" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <skills />
+    <Traits>
+      <Trait id="BalancedFightingSkills" value="7" />
+      <Trait id="Commander" value="14" />
+      <Trait id="Politician" value="18" />
+      <Trait id="Manager" value="12" />
+      <Trait id="Mercy" value="-1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Calculating" value="1" />
+      <Trait id="Generosity" value="1" />
+      <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="katan" default_group="Infantry" age="36" voice="earnest" is_hero="true" culture="Culture.death_watch" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Bo-Katan Kryze" face_mesh_cache="true" is_female="true">
+    <face>
+      <BodyProperties version="4" weight="0.56" build="0.45" key="0005400151143004747C738A7A775752715CC25D4B5787956D76849495A949330177761307C5ADB800000000000000000000000000000000000000002EEC2043" age="36" />
+      <hair_tags>
+        <hair_tag name="sturgia" />
+      </hair_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <skills />
+    <Traits>
+      <Trait id="BalancedFightingSkills" value="7" />
+      <Trait id="Commander" value="14" />
+      <Trait id="Politician" value="18" />
+      <Trait id="Manager" value="12" />
+      <Trait id="Mercy" value="-1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Calculating" value="1" />
+      <Trait id="Generosity" value="1" />
+      <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="ursa" default_group="Infantry" age="41" voice="earnest" is_hero="true" culture="Culture.death_watch" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Ursa Wren" face_mesh_cache="true" is_female="true">
+    <face>
+      <BodyProperties version="4" age="41" weight="0.46" build="0.25" key="000B940FC0CC300B5E978629B4A6CA781483E65C40AD89896542A3579A64759501977613098AC7B500000000000000000000000000000000000000000D3C20C3" />
+      <hair_tags>
+        <hair_tag name="vlandia" />
+      </hair_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <skills />
+    <Traits>
+      <Trait id="BalancedFightingSkills" value="7" />
+      <Trait id="Commander" value="14" />
+      <Trait id="Politician" value="18" />
+      <Trait id="Manager" value="12" />
+      <Trait id="Mercy" value="-1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Calculating" value="1" />
+      <Trait id="Generosity" value="1" />
+      <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="boba" default_group="Infantry" age="13" voice="earnest" is_hero="true" culture="Culture.death_watch" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Boba Fett" face_mesh_cache="true" is_female="false">
+    <face>
+      <BodyProperties version="4" weight="0.42" build="0.27" key="000570058000038185611D291633E7A8434977A39731567986A7574582060843049CC04609797871000000000000000000000000000000000000000027285004" age="13" />
+      <hair_tags>
+        <hair_tag name="battania" />
+      </hair_tags>
+      <beard_tags>
+        <beard_tag name="battania" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <skills />
+    <Traits>
+      <Trait id="BalancedFightingSkills" value="7" />
+      <Trait id="Commander" value="14" />
+      <Trait id="Politician" value="18" />
+      <Trait id="Manager" value="12" />
+      <Trait id="Mercy" value="-1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Calculating" value="1" />
+      <Trait id="Generosity" value="1" />
+      <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="rook" default_group="Infantry" age="37" voice="earnest" is_hero="true" culture="Culture.death_watch" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Rook Kast" face_mesh_cache="true" is_female="true">
+    <face>
+      <BodyProperties version="4" weight="0.27" build="0.63" key="00113C0891880002654AAC95A9972C89D33975D5959CC9D4C9754C08398B35770177761307A5606700000000000000000000000000000000000000003EDC0083" age="37" />
+      <hair_tags>
+        <hair_tag name="vlandia" />
+      </hair_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <skills />
+    <Traits>
+      <Trait id="BalancedFightingSkills" value="7" />
+      <Trait id="Commander" value="14" />
+      <Trait id="Politician" value="18" />
+      <Trait id="Manager" value="12" />
+      <Trait id="Mercy" value="-1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Calculating" value="1" />
+      <Trait id="Generosity" value="1" />
+      <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="gar" default_group="Infantry" age="42" voice="earnest" is_hero="true" culture="Culture.death_watch" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Gar Saxon" face_mesh_cache="true" is_female="false">
+    <face>
+      <BodyProperties version="4" weight="0.32" build="0.39" key="00164C02C0882342BAB7B9566DA53AD368A6628171B9A586A7883546559D974501977613094979CE000000000000000000000000000000000000000041341002" age="42" />
+      <hair_tags>
+        <hair_tag name="sturgia" />
+      </hair_tags>
+      <beard_tags>
+        <beard_tag name="sturgia" />
+      </beard_tags>
+      <tattoo_tags>
+        <tattoo_tag name="Cleanface" />
+      </tattoo_tags>
+    </face>
+    <skills />
+    <Traits>
+      <Trait id="BalancedFightingSkills" value="7" />
+      <Trait id="Commander" value="14" />
+      <Trait id="Politician" value="18" />
+      <Trait id="Manager" value="12" />
+      <Trait id="Mercy" value="-1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Calculating" value="1" />
+      <Trait id="Generosity" value="1" />
+      <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
 </NPCCharacters>

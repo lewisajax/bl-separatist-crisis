@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="collision_infos">
+  <collision_infos>
+    <monster sound_and_collision_info_class="sc_clone">
+      <collision_info second_material="default">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_default_col" trail_particle="" splash_atlas_start_index="12" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/walk/default" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_default_col" trail_particle="psys_game_step_dust_on_default" decal="" sound="event:/mission/movement/footsteps/human/run/default" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_default_col" decal="" sound="event:/mission/movement/footsteps/human/jump/default" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_default_col" decal="" sound="event:/mission/movement/footsteps/human/land/default" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_default_col" decal="" sound="event:/physics/bodyfall/human" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_default_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/default" />
+      </collision_info>
+      <collision_info second_material="wood">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/wood" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="psys_game_step_dust_on_default" decal="" sound="event:/mission/movement/footsteps/human/run/wood" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/wood" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/wood" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/wood" />
+      </collision_info>
+      <collision_info second_material="wood_nonstick" fallback_material_for_effects="wood" />
+      <collision_info second_material="pot" fallback_material_for_effects="wood" />
+      <collision_info second_material="siege_engines" fallback_material_for_effects="wood" />
+      <collision_info second_material="grass">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/default" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/default" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/jump/default" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/land/default" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_grass_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/default" />
+      </collision_info>
+      <collision_info second_material="rustle">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/rustle" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/rustle" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/jump/rustle" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/land/rustle" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_grass_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/rustle" />
+      </collision_info>
+      <collision_info second_material="stone">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_stone_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/stone" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_stone_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/stone" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_stone_col" decal="" sound="event:/mission/movement/footsteps/human/jump/stone" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_stone_col" decal="" sound="event:/mission/movement/footsteps/human/land/stone" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_stone_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_stone_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/stone" />
+      </collision_info>
+      <collision_info second_material="sand">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_sand_col" trail_particle="psys_game_step_dust_on_sand" decal="" sound="event:/mission/movement/footsteps/human/walk/sand" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_sand_col" trail_particle="psys_game_step_dust_on_sand" decal="" sound="event:/mission/movement/footsteps/human/run/sand" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_sand_col" decal="" sound="event:/mission/movement/footsteps/human/jump/sand" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_sand_col" decal="" sound="event:/mission/movement/footsteps/human/land/sand" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_sand_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_sand_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/sand" />
+      </collision_info>
+      <collision_info second_material="path" fallback_material_for_effects="stone" />
+      <collision_info second_material="snow">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/snow" />
+        <collision_effect effect_type="pace_2" particle="psys_game_hoof_dust_snow" trail_particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/run/snow" />
+        <collision_effect effect_type="jump" particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/jump/snow" />
+        <collision_effect effect_type="land" particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/land/snow" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_hoof_dust_snow" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/sneak/snow" />
+      </collision_info>
+      <collision_info second_material="ice" fallback_material_for_effects="snow" />
+      <collision_info second_material="adobe">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/sand" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/sand" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/stone" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/stone" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/stone" />
+      </collision_info>
+      <collision_info second_material="straw" fallback_material_for_effects="default" />
+      <collision_info second_material="fabric">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/fabric" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/fabric" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/fabric" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/fabric" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/fabric" />
+      </collision_info>
+      <collision_info second_material="metal">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/sand" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/sand" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/stone" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/stone" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/stone" />
+      </collision_info>
+      <collision_info second_material="mud">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_mud_col" trail_particle="" splash_atlas_start_index="12" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/walk/default" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_mud_col" trail_particle="" splash_atlas_start_index="12" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/run/default" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_mud_col" decal="" sound="event:/mission/movement/footsteps/human/jump/default" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_mud_col" decal="" sound="event:/mission/movement/footsteps/human/land/default" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_mud_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_mud_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/default" />
+      </collision_info>
+      <collision_info second_material="soil">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_default_col" trail_particle="" decal="" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_default_col" trail_particle="psys_game_step_dust_on_default" decal="" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_default_col" decal="" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_default_col" decal="" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_default_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_default_col" decal="" />
+      </collision_info>
+      <collision_info second_material="water">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" splash_atlas_start_index="15" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/walk/water" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" splash_atlas_start_index="15" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/run/water" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/water" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/water" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/water" />
+        <collision_effect effect_type="pass_through" sound="event:/physics/water" do_not_send_armor_parameter_to_sound="true" upper_bound_of_size_parameter_for_sound="1000" />
+        <collision_effect effect_type="swim" particle="" decal="" sound="event:/mission/movement/foley/swim/swim_forward" do_not_send_armor_parameter_to_sound="true" />
+        <collision_effect effect_type="dive" particle="" decal="" sound="event:/mission/movement/foley/swim/swim_dive_forward" do_not_send_armor_parameter_to_sound="true" />
+        <collision_effect effect_type="swim_idle" particle="" decal="" sound="event:/mission/movement/foley/swim/swim_idle" do_not_send_armor_parameter_to_sound="true" />
+      </collision_info>
+    </monster>
+    <monster sound_and_collision_info_class="sc_b1">
+      <collision_info second_material="default">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_default_col" trail_particle="" splash_atlas_start_index="12" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/walk/default" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_default_col" trail_particle="psys_game_step_dust_on_default" decal="" sound="event:/mission/movement/footsteps/human/run/default" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_default_col" decal="" sound="event:/mission/movement/footsteps/human/jump/default" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_default_col" decal="" sound="event:/mission/movement/footsteps/human/land/default" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_default_col" decal="" sound="event:/physics/bodyfall/human" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_default_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/default" />
+      </collision_info>
+      <collision_info second_material="wood">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/wood" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="psys_game_step_dust_on_default" decal="" sound="event:/mission/movement/footsteps/human/run/wood" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/wood" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/wood" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/wood" />
+      </collision_info>
+      <collision_info second_material="wood_nonstick" fallback_material_for_effects="wood" />
+      <collision_info second_material="pot" fallback_material_for_effects="wood" />
+      <collision_info second_material="siege_engines" fallback_material_for_effects="wood" />
+      <collision_info second_material="grass">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/default" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/default" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/jump/default" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/land/default" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_grass_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/default" />
+      </collision_info>
+      <collision_info second_material="rustle">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/rustle" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_grass_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/rustle" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/jump/rustle" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/land/rustle" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_grass_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_grass_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/rustle" />
+      </collision_info>
+      <collision_info second_material="stone">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_stone_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/stone" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_stone_col" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/stone" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_stone_col" decal="" sound="event:/mission/movement/footsteps/human/jump/stone" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_stone_col" decal="" sound="event:/mission/movement/footsteps/human/land/stone" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_stone_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_stone_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/stone" />
+      </collision_info>
+      <collision_info second_material="sand">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_sand_col" trail_particle="psys_game_step_dust_on_sand" decal="" sound="event:/mission/movement/footsteps/human/walk/sand" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_sand_col" trail_particle="psys_game_step_dust_on_sand" decal="" sound="event:/mission/movement/footsteps/human/run/sand" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_sand_col" decal="" sound="event:/mission/movement/footsteps/human/jump/sand" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_sand_col" decal="" sound="event:/mission/movement/footsteps/human/land/sand" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_sand_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_sand_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/sand" />
+      </collision_info>
+      <collision_info second_material="path" fallback_material_for_effects="stone" />
+      <collision_info second_material="snow">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/snow" />
+        <collision_effect effect_type="pace_2" particle="psys_game_hoof_dust_snow" trail_particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/run/snow" />
+        <collision_effect effect_type="jump" particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/jump/snow" />
+        <collision_effect effect_type="land" particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/land/snow" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_hoof_dust_snow" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_hoof_dust_snow" decal="" sound="event:/mission/movement/footsteps/human/sneak/snow" />
+      </collision_info>
+      <collision_info second_material="ice" fallback_material_for_effects="snow" />
+      <collision_info second_material="adobe">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/sand" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/sand" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/stone" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/stone" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/stone" />
+      </collision_info>
+      <collision_info second_material="straw" fallback_material_for_effects="default" />
+      <collision_info second_material="fabric">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/fabric" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/fabric" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/fabric" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/fabric" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/fabric" />
+      </collision_info>
+      <collision_info second_material="metal">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/walk/sand" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" decal="" sound="event:/mission/movement/footsteps/human/run/sand" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/stone" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/stone" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/stone" />
+      </collision_info>
+      <collision_info second_material="mud">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_mud_col" trail_particle="" splash_atlas_start_index="12" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/walk/default" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_mud_col" trail_particle="" splash_atlas_start_index="12" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/run/default" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_mud_col" decal="" sound="event:/mission/movement/footsteps/human/jump/default" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_mud_col" decal="" sound="event:/mission/movement/footsteps/human/land/default" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_mud_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_mud_col" decal="" sound="event:/mission/movement/footsteps/human/sneak/default" />
+      </collision_info>
+      <collision_info second_material="soil">
+        <collision_effect effect_type="pace_1" particle="psys_game_infantry_default_col" trail_particle="" decal="" />
+        <collision_effect effect_type="pace_2" particle="psys_game_infantry_default_col" trail_particle="psys_game_step_dust_on_default" decal="" />
+        <collision_effect effect_type="jump" particle="psys_game_infantry_default_col" decal="" />
+        <collision_effect effect_type="land" particle="psys_game_infantry_default_col" decal="" />
+        <collision_effect effect_type="bodyfall" particle="psys_game_infantry_default_col" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="psys_game_infantry_default_col" decal="" />
+      </collision_info>
+      <collision_info second_material="water">
+        <collision_effect effect_type="pace_1" particle="" trail_particle="" splash_atlas_start_index="15" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/walk/water" />
+        <collision_effect effect_type="pace_2" particle="" trail_particle="" splash_atlas_start_index="15" splash_atlas_end_index="15" decal="" sound="event:/mission/movement/footsteps/human/run/water" />
+        <collision_effect effect_type="jump" particle="" decal="" sound="event:/mission/movement/footsteps/human/jump/water" />
+        <collision_effect effect_type="land" particle="" decal="" sound="event:/mission/movement/footsteps/human/land/water" />
+        <collision_effect effect_type="bodyfall" particle="" decal="" sound="" />
+        <collision_effect effect_type="sneak" particle="" decal="" sound="event:/mission/movement/footsteps/human/sneak/water" />
+        <collision_effect effect_type="pass_through" sound="event:/physics/water" do_not_send_armor_parameter_to_sound="true" upper_bound_of_size_parameter_for_sound="1000" />
+        <collision_effect effect_type="swim" particle="" decal="" sound="event:/mission/movement/foley/swim/swim_forward" do_not_send_armor_parameter_to_sound="true" />
+        <collision_effect effect_type="dive" particle="" decal="" sound="event:/mission/movement/foley/swim/swim_dive_forward" do_not_send_armor_parameter_to_sound="true" />
+        <collision_effect effect_type="swim_idle" particle="" decal="" sound="event:/mission/movement/foley/swim/swim_idle" do_not_send_armor_parameter_to_sound="true" />
+      </collision_info>
+    </monster>
+  </collision_infos>
+</base>

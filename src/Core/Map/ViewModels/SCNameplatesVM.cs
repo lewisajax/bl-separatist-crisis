@@ -139,8 +139,6 @@ namespace SeparatistCrisis.ViewModels
 
         public void Update()
         {
-            InformationManager.DisplayMessage(new InformationMessage($"CameraDistance: {MapScreen.Instance.MapCameraView.CameraDistance}"));
-            InformationManager.DisplayMessage(new InformationMessage($"CameraPosZ: {MapScreen.Instance.MapCameraView.Camera.Position.Z}"));
             this._cachedCameraPosition = this._mapCamera.Position;
             TWParallel.For(0, this.Nameplates.Count, this.UpdateNameplateAuxMTPredicate);
             for (int index = 0; index < this.Nameplates.Count; ++index)

@@ -24,6 +24,9 @@ namespace SeparatistCrisis.CustomBattle
 
         public int Compare(SCTroopSelectionListItemVM? x, SCTroopSelectionListItemVM? y)
         {
+            if (ReferenceEquals(x, y)) return 0;
+            if (x == null) return 1;
+            if (y == null) return -1;
             int bookmarkComparison = this.GetBookmarkComparison(x, y);
             if (bookmarkComparison != 0)
             {

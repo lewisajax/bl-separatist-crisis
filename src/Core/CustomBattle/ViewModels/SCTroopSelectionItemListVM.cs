@@ -251,12 +251,11 @@ namespace SeparatistCrisis.CustomBattle
             List<EncyclopediaFilterItem> classes = new List<EncyclopediaFilterItem>();
             classes.Add(new EncyclopediaFilterItem(FilterClassInfantry, (f) => !((BasicCharacterObject)f).IsRanged && !((BasicCharacterObject)f).IsMounted));
             classes.Add(new EncyclopediaFilterItem(FilterClassRanged, (f) => ((BasicCharacterObject)f).IsRanged && !((BasicCharacterObject)f).IsMounted));
-            classes.Add(new EncyclopediaFilterItem(FilterClassCavalary, (f) => !((BasicCharacterObject)f).IsRanged && ((BasicCharacterObject)f).IsMounted));
-            classes.Add(new EncyclopediaFilterItem(FilterClassMountedArcher, (f) => ((BasicCharacterObject)f).IsRanged && ((BasicCharacterObject)f).IsMounted));
             filterGroups.Add(new EncyclopediaFilterGroup(classes, new TextObject("Classes")));
 
             List<EncyclopediaFilterItem> cultures = new List<EncyclopediaFilterItem>();
             using (List<BasicCultureObject>.Enumerator enumerator = (from x in Game.Current.ObjectManager.GetObjectTypeList<BasicCultureObject>()
+                                                                where SCContentCatalog.IsCulture(x)
                                                                 orderby !x.IsMainCulture descending
                                                                 select x).ThenBy((f) => f.Name.ToString()).ToList().GetEnumerator())
             {
@@ -300,7 +299,7 @@ namespace SeparatistCrisis.CustomBattle
 
         public bool IsValidEncyclopediaItem(BasicCharacterObject? characterObject)
         {
-            return characterObject != null;
+            return SCContentCatalog.IsCharacter(characterObject);
         }
 
         public override void RefreshValues()

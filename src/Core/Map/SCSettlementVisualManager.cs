@@ -69,6 +69,8 @@ namespace SeparatistCrisis.Map
         // Try changing SettVis.OnTick to SCOnTick
         public override void OnTick(float realDt, float dt)
         {
+            if (this._dirtyPartiesList.Length < this._visualsFlattened.Count)
+                Array.Resize(ref this._dirtyPartiesList, this._visualsFlattened.Count);
             this._dirtyPartyVisualCount = -1;
             TWParallel.For(0, this._visualsFlattened.Count, delegate (int startInclusive, int endExclusive)
             {
@@ -133,7 +135,7 @@ namespace SeparatistCrisis.Map
 
                     if (PlayerSiege.PlayerSiegeEvent != null && ScreenManager.FirstHitLayer == MapScreen.Instance.SceneLayer)
                     {
-                        Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(this, new object[] { });
+                        Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(MapScreen.Instance, Array.Empty<object>());
                         if (engFramesAndVisuals.ContainsKey(uintPtr))
                         {
                             flag = true;
@@ -154,11 +156,13 @@ namespace SeparatistCrisis.Map
             bool result = false;
             if (MapScreen.Instance.MapState.AtMenu && this._hoveredSiegeEntityID != UIntPtr.Zero)
             {
-                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(this, new object[] { });
+                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(MapScreen.Instance, Array.Empty<object>());
 
-                Tuple<MatrixFrame, SettlementVisual> tuple = engFramesAndVisuals[this._hoveredSiegeEntityID];
-                MapScreen.Instance.OnSiegeEngineFrameClick(tuple.Item1);
-                result = true;
+                if (engFramesAndVisuals.TryGetValue(this._hoveredSiegeEntityID, out Tuple<MatrixFrame, SettlementVisual> tuple))
+                {
+                    MapScreen.Instance.OnSiegeEngineFrameClick(tuple.Item1);
+                    result = true;
+                }
             }
             return result;
         }
@@ -186,8 +190,8 @@ namespace SeparatistCrisis.Map
             Tuple<MatrixFrame, SettlementVisual> tuple = null;
             if (this._hoveredSiegeEntityID != UIntPtr.Zero)
             {
-                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(this, new object[] { });
-                tuple = engFramesAndVisuals[this._hoveredSiegeEntityID];
+                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(MapScreen.Instance, Array.Empty<object>());
+                engFramesAndVisuals.TryGetValue(this._hoveredSiegeEntityID, out tuple);
             }
             for (int i = 0; i < settlementVisual.SCGetDefenderRangedSiegeEngineFrames().Length; i++)
             {
@@ -530,11 +534,13 @@ namespace SeparatistCrisis.Map
         {
             if (this._hoveredSiegeEntityID != newID)
             {
-                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(this, new object[] { });
-                this._hoveredSiegeEntityID = newID;
-                Tuple<MatrixFrame, SettlementVisual> tuple = engFramesAndVisuals[this._hoveredSiegeEntityID];
-                SCSettlementVisual setVis = (SCSettlementVisual)tuple.Item2;
-                setVis.OnMapHoverSiegeEngine(tuple.Item1);
+                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(MapScreen.Instance, Array.Empty<object>());
+                if (engFramesAndVisuals.TryGetValue(newID, out Tuple<MatrixFrame, SettlementVisual> tuple) &&
+                    tuple.Item2 is SCSettlementVisual setVis)
+                {
+                    this._hoveredSiegeEntityID = newID;
+                    setVis.OnMapHoverSiegeEngine(tuple.Item1);
+                }
             }
         }
 
@@ -542,9 +548,10 @@ namespace SeparatistCrisis.Map
         {
             if (this._hoveredSiegeEntityID != UIntPtr.Zero)
             {
-                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(this, new object[] { });
-                SCSettlementVisual settVis = (SCSettlementVisual)engFramesAndVisuals[this._hoveredSiegeEntityID].Item2;
-                settVis.OnMapHoverSiegeEngineEnd();
+                Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>> engFramesAndVisuals = (Dictionary<UIntPtr, Tuple<MatrixFrame, SettlementVisual>>)FrameAndVisualOfEnginesGetter.Invoke(MapScreen.Instance, Array.Empty<object>());
+                if (engFramesAndVisuals.TryGetValue(this._hoveredSiegeEntityID, out Tuple<MatrixFrame, SettlementVisual> tuple) &&
+                    tuple.Item2 is SCSettlementVisual settVis)
+                    settVis.OnMapHoverSiegeEngineEnd();
                 this._hoveredSiegeEntityID = UIntPtr.Zero;
             }
         }

@@ -11,7 +11,6 @@ namespace SeparatistCrisis.Scenes.ScriptComponents
 {
     public class SCRotateSubMesh: ScriptComponentBehavior
     {
-        private Mat3 _currentRotaton;
 
         [EditableScriptComponentVariable(true, "X")]
         private float _xRotation;
@@ -31,6 +30,8 @@ namespace SeparatistCrisis.Scenes.ScriptComponents
 
         protected override void OnInit()
         {
+            base.OnInit();
+            InitializeMeshes();
             base.SetScriptComponentToTick(this.GetTickRequirement());
         }
 
@@ -38,32 +39,26 @@ namespace SeparatistCrisis.Scenes.ScriptComponents
         {
             if (this.Meshes != null && this.Meshes.Length > 0)
             {
-                Mesh baseMesh = this.Meshes[0].GetBaseMesh();
-
-                this._currentRotaton.RotateAboutForward(this._yRotation * dt);
-                this._currentRotaton.RotateAboutSide(this._xRotation * dt);
-                this._currentRotaton.RotateAboutUp(this._zRotation * dt);
-
-                //MatrixFrame frame = baseMesh.GetLocalFrame();
-                //frame.rotation.RotateAboutForward(this._yRotation * dt);
-                //frame.rotation.RotateAboutSide(this._xRotation * dt);
-                //frame.rotation.RotateAboutUp(this._zRotation * dt);
-
-                for (int i = 0; i < this.Meshes.Length; i++)
+                foreach (Mesh mesh in this.Meshes)
                 {
-                    this.Meshes[i].SetLocalFrame(new MatrixFrame(this._currentRotaton, baseMesh.GetLocalFrame().origin));
+                    // Preserve each mesh's own origin and orientation. Using the
+                    // first base mesh's frame collapses separate submeshes together.
+                    MatrixFrame frame = mesh.GetLocalFrame();
+                    frame.rotation.RotateAboutForward(this._yRotation * dt);
+                    frame.rotation.RotateAboutSide(this._xRotation * dt);
+                    frame.rotation.RotateAboutUp(this._zRotation * dt);
+                    mesh.SetLocalFrame(frame);
                 }
 
-                base.GameEntity.UpdateTriadFrameForEditorForAllChildren();
             }
         }
 
         public override ScriptComponentBehavior.TickRequirement GetTickRequirement()
         {
-            return base.GetTickRequirement() | ScriptComponentBehavior.TickRequirement.TickParallel;
+            return base.GetTickRequirement() | ScriptComponentBehavior.TickRequirement.Tick;
         }
 
-        protected override void OnTickParallel(float dt)
+        protected override void OnTick(float dt)
         {
             if (this.IsEntityVisible)
             {
@@ -74,7 +69,7 @@ namespace SeparatistCrisis.Scenes.ScriptComponents
         protected override void OnEditorInit()
         {
             base.OnEditorInit();
-            this.IsEntityVisible = true;
+            InitializeMeshes();
         }
 
         protected override void OnEditorTick(float dt)
@@ -89,17 +84,15 @@ namespace SeparatistCrisis.Scenes.ScriptComponents
         protected override void OnEditorVariableChanged(string variableName)
         {
             base.OnEditorVariableChanged(variableName);
-            if (variableName == "Mesh Tag")
-            {
-                if (this.GameEntity != null)
-                {
-                    IEnumerable<Mesh> meshes = base.GameEntity.GetAllMeshesWithTag(this._subMeshTag);
-                    this.Meshes = meshes.ToArray();
+            if (variableName == "Mesh Tag" || variableName == nameof(_subMeshTag))
+                InitializeMeshes();
+        }
 
-                    if (this.Meshes.Length > 0)
-                        this._currentRotaton = this.Meshes[0].GetBaseMesh().GetLocalFrame().rotation.ToQuaternion().ToMat3();
-                }
-            }
+        private void InitializeMeshes()
+        {
+            this.Meshes = string.IsNullOrWhiteSpace(_subMeshTag) || this.GameEntity == null
+                ? Array.Empty<Mesh>() : this.GameEntity.GetAllMeshesWithTag(_subMeshTag).ToArray();
+            this.IsEntityVisible = true;
         }
     }
 }
