@@ -46,7 +46,7 @@ namespace SeparatistCrisis.BountyHunting
         private readonly HashSet<string> _bountySpawnedThisMission = new HashSet<string>();
 
         private const int MaxActiveBounties = 15;
-        private const float DailyBountySpawnChance = 0.15f;
+        private const float DailyBountySpawnChance = 0.4f;
         private const float HideoutResolutionChancePerSettlementEntry = 0.15f;
         private const int MinBountyValue = 500;
         private const int MaxBountyValue = 5000;
