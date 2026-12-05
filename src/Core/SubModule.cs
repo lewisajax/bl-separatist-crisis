@@ -1,4 +1,5 @@
 using Bannerlord.UIExtenderEx;
+using HarmonyLib;
 using Newtonsoft.Json.Serialization;
 using SandBox;
 using SeparatistCrisis.Behaviors;
@@ -287,7 +288,6 @@ namespace SeparatistCrisis
         private void AddBehaviors(CampaignGameStarter gameStarter, Game game)
         {
             gameStarter.AddBehavior(new SeparatistCrisis.Character.SCCreationFallbackBehavior());
-            gameStarter.AddBehavior(new InitCampaignBehavior());
             gameStarter.AddBehavior(new SCMarketStockBehavior());
             gameStarter.AddBehavior(new SCSettlementGuardBehavior());
             gameStarter.AddBehavior(new SCRecruitmentBehavior());

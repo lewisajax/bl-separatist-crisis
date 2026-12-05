@@ -1,4 +1,4 @@
-﻿using SeparatistCrisis.CampaignSystem;
+using SeparatistCrisis.CampaignSystem;
 using SeparatistCrisis.ObjectTypes;
 using System;
 using System.Collections.Generic;
@@ -149,7 +149,7 @@ namespace SeparatistCrisis.PartyVisuals
             HasDeserializedDefaults = false;
         }
 
-        public void DeserializeDefaults<TObject, TAssignment>(MBObjectManager objectManager, XmlNode parentNode, DefaultAssignment<TObject, TAssignment> assignment)
+        public void DeserializeDefaults<TObject, TAssignment>(MBObjectManager objectManager, XmlNode parentNode, string nodeName)
         {
             if (parentNode == null) return;
 
@@ -311,11 +311,6 @@ namespace SeparatistCrisis.PartyVisuals
             }
         }
 
-        public void Dispose()
-        {
-            this.ShipDefaults.Clear();
-            this.HasDeserializedDefaults = false;
-        }
     }
 
     public interface IAssignment
@@ -333,7 +328,6 @@ namespace SeparatistCrisis.PartyVisuals
             get => this.Children[obj];
         }
 
-        public abstract string NodeName { get; }
         public virtual SpaceShip? LordDefault { get; set; }
 
         public virtual SpaceShip? PatrolDefault { get; set; }
