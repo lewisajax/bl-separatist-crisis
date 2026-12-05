@@ -1,44 +1,42 @@
 <?xml version='1.0' encoding='utf-8'?>
 <base type="module_sound">
   <module_sounds>
+    <module_sound name="sabersounds/ltsaberon01" sound_category="mission_combat_trivial" path="ltsaberon01.wav" />
+    <module_sound name="sabersounds/ltsaberoff01" sound_category="mission_combat_trivial" path="ltsaberoff01.wav" />
+    <module_sound name="sabersounds/ltsaberswing04" sound_category="mission_foley" path="ltsaberswing04.wav" />
+    <module_sound name="sabersounds/ltsaberswing01" sound_category="mission_foley" path="ltsaberswing01.wav" />
+    <module_sound name="sabersounds/ltsaberswing02" sound_category="mission_foley" path="ltsaberswing02.wav" />
+    <module_sound name="sabersounds/ltsaberswing03" sound_category="mission_foley" path="ltsaberswing03.wav" />
+    <module_sound name="sabersounds/ltsaberswing05" sound_category="mission_foley" path="ltsaberswing05.wav" />
+    <module_sound name="sabersounds/ltsaberswing06" sound_category="mission_foley" path="ltsaberswing06.wav" />
+    <module_sound name="sabersounds/ltsaberswing07" sound_category="mission_foley" path="ltsaberswing07.wav" />
+    <module_sound name="sabersounds/ltsaberswing08" sound_category="mission_foley" path="ltsaberswing08.wav" />
+    <module_sound name="sabersounds/ltsaberswingdbl01" sound_category="mission_foley" path="ltsaberswingdbl01.wav" />
+    <module_sound name="sabersounds/ltsaberhit02" sound_category="mission_combat" path="ltsaberhit02.wav" />
+    <module_sound name="sabersounds/ltsaberhit03" sound_category="mission_combat" path="ltsaberhit03.wav" />
+    <module_sound name="sabersounds/ltsaberhit07" sound_category="mission_combat" path="ltsaberhit07.wav" />
+    <module_sound name="sabersounds/ltsaberhit15" sound_category="mission_combat" path="ltsaberhit15.wav" />
+    <module_sound name="sabersounds/ltsaberbodyhit01" sound_category="mission_combat" path="ltsaberbodyhit01.wav" />
+    <module_sound name="sabersounds/lightsaberpulse" sound_category="mission_ambient_3d_small" path="lightsaberpulse.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect01" sound_category="mission_combat_trivial" path="ltsaberdeflect01.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect02" sound_category="mission_combat_trivial" path="ltsaberdeflect02.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect03" sound_category="mission_combat_trivial" path="ltsaberdeflect03.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect04" sound_category="mission_combat_trivial" path="ltsaberdeflect04.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect05" sound_category="mission_combat_trivial" path="ltsaberdeflect05.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect06" sound_category="mission_combat_trivial" path="ltsaberdeflect06.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect07" sound_category="mission_combat_trivial" path="ltsaberdeflect07.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect08" sound_category="mission_combat_trivial" path="ltsaberdeflect08.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect09" sound_category="mission_combat_trivial" path="ltsaberdeflect09.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect10" sound_category="mission_combat_trivial" path="ltsaberdeflect10.wav" />
+    <module_sound name="sabersounds/ltsaberhum01" sound_category="mission_ambient_3d_small" path="ltsaberhum01.wav" />
     <module_sound name="sc/voice/silence" sound_category="mission_voice" path="sc_voice/silence.wav" />
-    <module_sound name="sc/voice/clone_hurt" sound_category="mission_voice_shout">
-      <variation path="sc_voice/clone_hurt_a.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_hurt_b.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_hurt_c.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/clone_negative_response" sound_category="mission_voice_shout">
-      <variation path="sc_voice/clone_negative_response_a.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_negative_response_b.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/clone_retreat" sound_category="mission_voice_shout">
-      <variation path="sc_voice/clone_retreat_a.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_retreat_b.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/clone_statement" sound_category="mission_voice_shout">
-      <variation path="sc_voice/clone_statement_a.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_statement_b.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_statement_c.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/clone_taunt" sound_category="mission_voice_shout">
-      <variation path="sc_voice/clone_taunt_a.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_taunt_b.ogg" weight="1.0" />
-      <variation path="sc_voice/clone_taunt_c.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/b1_droid_acknowledge" sound_category="mission_voice_shout">
-      <variation path="sc_voice/b1_droid_acknowledge_a.ogg" weight="1.0" />
-      <variation path="sc_voice/b1_droid_acknowledge_b.ogg" weight="1.0" />
-      <variation path="sc_voice/b1_droid_acknowledge_c.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/b1_droid_hurt" sound_category="mission_voice_shout">
-      <variation path="sc_voice/b1_droid_hurt_a.ogg" weight="1.0" />
-      <variation path="sc_voice/b1_droid_hurt_b.ogg" weight="1.0" />
-      <variation path="sc_voice/b1_droid_hurt_c.ogg" weight="1.0" />
-      <variation path="sc_voice/b1_droid_hurt_d.ogg" weight="1.0" />
-    </module_sound>
-    <module_sound name="sc/voice/b1_droid_taunt" sound_category="mission_voice_shout">
-      <variation path="sc_voice/b1_droid_taunt_a.ogg" weight="1.0" />
-      <variation path="sc_voice/b1_droid_taunt_b.ogg" weight="1.0" />
-    </module_sound>
+    <module_sound name="sc/voice/clone_hurt" sound_category="mission_voice_shout"><variation path="sc_voice/clone_hurt_a.ogg" weight="1.0" /><variation path="sc_voice/clone_hurt_b.ogg" weight="1.0" /><variation path="sc_voice/clone_hurt_c.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/clone_negative_response" sound_category="mission_voice_shout"><variation path="sc_voice/clone_negative_response_a.ogg" weight="1.0" /><variation path="sc_voice/clone_negative_response_b.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/clone_retreat" sound_category="mission_voice_shout"><variation path="sc_voice/clone_retreat_a.ogg" weight="1.0" /><variation path="sc_voice/clone_retreat_b.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/clone_statement" sound_category="mission_voice_shout"><variation path="sc_voice/clone_statement_a.ogg" weight="1.0" /><variation path="sc_voice/clone_statement_b.ogg" weight="1.0" /><variation path="sc_voice/clone_statement_c.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/clone_taunt" sound_category="mission_voice_shout"><variation path="sc_voice/clone_taunt_a.ogg" weight="1.0" /><variation path="sc_voice/clone_taunt_b.ogg" weight="1.0" /><variation path="sc_voice/clone_taunt_c.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/b1_droid_acknowledge" sound_category="mission_voice_shout"><variation path="sc_voice/b1_droid_acknowledge_a.ogg" weight="1.0" /><variation path="sc_voice/b1_droid_acknowledge_b.ogg" weight="1.0" /><variation path="sc_voice/b1_droid_acknowledge_c.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/b1_droid_hurt" sound_category="mission_voice_shout"><variation path="sc_voice/b1_droid_hurt_a.ogg" weight="1.0" /><variation path="sc_voice/b1_droid_hurt_b.ogg" weight="1.0" /><variation path="sc_voice/b1_droid_hurt_c.ogg" weight="1.0" /><variation path="sc_voice/b1_droid_hurt_d.ogg" weight="1.0" /></module_sound>
+    <module_sound name="sc/voice/b1_droid_taunt" sound_category="mission_voice_shout"><variation path="sc_voice/b1_droid_taunt_a.ogg" weight="1.0" /><variation path="sc_voice/b1_droid_taunt_b.ogg" weight="1.0" /></module_sound>
   </module_sounds>
 </base>

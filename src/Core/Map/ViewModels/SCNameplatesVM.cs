@@ -90,7 +90,7 @@ namespace SeparatistCrisis.ViewModels
             {
                 if (group.Item1.SettlementComponent is SettlementGroupComponent settlementComponent)
                 {
-                    if (settlementComponent.IsSpotted)
+                    if (settlementComponent.Settlement.IsVisible)
                         this.Nameplates.Add(new SCNameplateVM(group.Item1, group.Item2, this._mapCamera, this._fastMoveCameraToPosition, true));
                 }
                 else

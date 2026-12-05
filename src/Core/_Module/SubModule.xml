@@ -1,1012 +1,153 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Module>
-  <Name value="$modulename$" />
-  <Id value="$modulename$" />
-  <Version value="v$version$" />
-  <ModuleType value="Community" />
-  <Official value="false" />
-  <DefaultModule value="false" />
-  <SingleplayerModule value="true" />
-  <MultiplayerModule value="false" />
-  <DependedModules>
-    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v$harmonyversion$" />
-    <DependedModule Id="Bannerlord.UIExtenderEx" DependentVersion="v$uiextenderexversion$" />
-    <DependedModule Id="Native" DependentVersion="$gameversion$" />
-    <DependedModule Id="SandBoxCore" DependentVersion="$gameversion$" />
-    <DependedModule Id="Sandbox" DependentVersion="$gameversion$" />
-    <DependedModule Id="StoryMode" DependentVersion="$gameversion$" />
-    <DependedModule Id="SeparatistCrisis.Items" DependentVersion="v1.0.0" />
-    <DependedModule Id="SeparatistCrisis.Scenes" DependentVersion="v1.0.0" />
-  </DependedModules>
-  <DependedModuleMetadatas>
-    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" version="v$harmonyversion$" />
-    <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" version="v$uiextenderexversion$" />
-    <DependedModuleMetadata id="Native" order="LoadBeforeThis" version="$gameversion$.*" />
-    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" version="$gameversion$.*" />
-    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" version="$gameversion$.*" />
-    <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" version="$gameversion$.*" />
-    <DependedModuleMetadata id="CustomBattle" order="LoadBeforeThis" version="$gameversion$.*" optional="true" />
-    <DependedModuleMetadata id="BirthAndDeath" order="LoadBeforeThis" version="$gameversion$.*" optional="true" />
-    <DependedModuleMetadata id="SeparatistCrisis.Items" order="LoadBeforeThis" version="v1.0.0.*" optional="false" />
-    <DependedModuleMetadata id="SeparatistCrisis.Scenes" order="LoadBeforeThis" version="v1.0.0.*" optional="false" />
-  </DependedModuleMetadatas>
-  <SubModules>
-    <SubModule>
-      <Name value="$modulename$" />
-      <DLLName value="$modulename$.dll" />
-      <SubModuleClassType value="$modulename$.SubModule" />
-      <Tags />
-    </SubModule>
-  </SubModules>
-  <Xmls>
-    <XmlNode>
-      <XmlName id="SPCultures" path="Filters/spcultures" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Heroes" path="Filters/heroes" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="Filters/lords" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="Filters/npccharacters" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="Filters/spspecialcharacters" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Factions" path="Filters/spclans" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Kingdoms" path="Filters/spkingdoms" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="EquipmentSets/" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SkillSets" path="swsc_skill_sets" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="BodyProperties" path="swsc_bodyproperties" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="NPCCharacters/" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="PartyTemplates/" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="Lords/" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Heroes" path="Heroes/" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="swsc_spcultures" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Factions" path="SPClans/" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Kingdoms" path="swsc_spkingdoms" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Blasters" path="Additional/swsc_blaster_types" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Abilities" path="Additional/swsc_ability_types" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="AbilityHeroes" path="Additional/swsc_hero_abilities" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SettlementGroups" path="Additional/swsc_settlement_groups" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="AssignedSets" path="Additional/swsc_assigned_sets" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SpaceShips" path="Additional/swsc_space_ships" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="AssignedSpaceShips" path="Additional/swsc_assigned_space_ships" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="GameText" path="sc_culture_strings" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="BannerIcons" path="sc_faction_banner_colors" />
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_0" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_1" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_2" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_3" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_4" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_5" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_6" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_7" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_8" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_9" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_10" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_11" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_12" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_13" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_14" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_15" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_16" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_17" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_18" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_19" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_20" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_21" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_22" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_23" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_24" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_25" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_26" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_27" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_28" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_29" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_30" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_31" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_32" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="NPCCharacters" path="sc_content/characters_33" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_0" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_1" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_2" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_3" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_4" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_5" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_6" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_7" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_8" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_9" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_10" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_11" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_12" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_13" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_14" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="SPCultures" path="sc_content/cultures_15" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_0" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_1" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_2" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_3" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_4" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_5" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_6" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_7" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_8" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_9" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_10" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_11" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_12" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_13" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_14" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="EquipmentRosters" path="sc_content/equipment_15" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_0" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_1" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_2" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_3" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_4" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_5" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_6" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_7" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_8" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_9" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_10" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_11" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_12" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_13" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_14" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="partyTemplates" path="sc_content/parties_15" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
-      <XmlName id="Settlements" path="sc_content/settlements" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-  </Xmls>
+    <Name value="$modulename$" />
+    <Id value="$modulename$" />
+    <Version value="v$version$" />
+    <ModuleType value="Community" />
+    <Official value="false" />
+    <DefaultModule value="false" />
+    <SingleplayerModule value="true" />
+    <MultiplayerModule value="false" />
+    <DependedModules>
+        <DependedModule Id="Bannerlord.Harmony" DependentVersion="v$harmonyversion$" />
+        <DependedModule Id="Bannerlord.UIExtenderEx" DependentVersion="v$uiextenderexversion$" />
+        <DependedModule Id="Native" DependentVersion="$gameversion$" />
+        <DependedModule Id="SandBoxCore" DependentVersion="$gameversion$" />
+        <DependedModule Id="Sandbox" DependentVersion="$gameversion$" />
+        <DependedModule Id="StoryMode" DependentVersion="$gameversion$" />
+        <DependedModule Id="SeparatistCrisis.Items" DependentVersion="$itemsversion$" />
+        <DependedModule Id="SeparatistCrisis.Scenes" DependentVersion="$scenesversion$" />
+    </DependedModules>
+    <DependedModuleMetadatas>
+        <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" version="v$harmonyversion$" />
+        <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" version="v$uiextenderexversion$" />
+        <DependedModuleMetadata id="Native" order="LoadBeforeThis" version="$gameversion$.*" />
+        <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" version="$gameversion$.*" />
+        <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" version="$gameversion$.*" />
+        <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" version="$gameversion$.*" />
+        <DependedModuleMetadata id="CustomBattle" order="LoadBeforeThis" version="$gameversion$.*" optional="true" />
+        <DependedModuleMetadata id="BirthAndDeath" order="LoadBeforeThis" version="$gameversion$.*" optional="true" />
+        <DependedModuleMetadata id="SeparatistCrisis.Items" order="LoadBeforeThis" version="$itemsversion$.*" optional="false" />
+        <DependedModuleMetadata id="SeparatistCrisis.Scenes" order="LoadBeforeThis" version="$scenesversion$.*" optional="false" />
+    </DependedModuleMetadatas>
+    <SubModules>
+        <SubModule>
+            <Name value="$modulename$" />
+            <DLLName value="$modulename$.dll" />
+            <SubModuleClassType value="$modulename$.SubModule" />
+            <Tags />
+        </SubModule>
+    </SubModules>
+    <Xmls>
+        <XmlNode><XmlName id="SPCultures" path="Filters/spcultures" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Heroes" path="Filters/heroes" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="Filters/lords" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="Filters/npccharacters" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="Filters/spspecialcharacters" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Factions" path="Filters/spclans" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Kingdoms" path="Filters/spkingdoms" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="EquipmentSets/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SkillSets" path="swsc_skill_sets" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="BodyProperties" path="swsc_bodyproperties" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="NPCCharacters/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="NPCCharacterTemplates/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="PartyTemplates/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="Lords/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Heroes" path="Heroes/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="swsc_spcultures" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Factions" path="SPClans/" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Kingdoms" path="swsc_spkingdoms" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Blasters" path="Additional/swsc_blaster_types" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Abilities" path="Additional/swsc_ability_types" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="AbilityHeroes" path="Additional/swsc_hero_abilities" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SettlementGroups" path="Additional/swsc_settlement_groups" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="AssignedSets" path="Additional/swsc_assigned_sets" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SpaceShips" path="Additional/swsc_space_ships" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="AssignedSpaceShips" path="Additional/swsc_assigned_space_ships" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="GameText" path="sc_culture_strings" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="BannerIcons" path="sc_faction_banner_colors" /></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_0" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_1" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_2" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_3" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_4" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_5" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_6" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_7" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_8" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_9" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_10" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_11" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_12" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_13" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_14" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_15" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_16" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_17" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_18" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_19" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_20" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_21" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_22" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_23" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_24" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_25" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_26" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_27" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_28" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_29" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_30" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_31" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_32" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="NPCCharacters" path="sc_content/characters_33" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_0" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_1" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_2" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_3" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_4" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_5" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_6" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_7" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_8" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_9" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_10" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_11" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_12" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_13" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_14" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="SPCultures" path="sc_content/cultures_15" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_0" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_1" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_2" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_3" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_4" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_5" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_6" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_7" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_8" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_9" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_10" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_11" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_12" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_13" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_14" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="EquipmentRosters" path="sc_content/equipment_15" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_0" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_1" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_2" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_3" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_4" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_5" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_6" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_7" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_8" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_9" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_10" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_11" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_12" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_13" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_14" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="partyTemplates" path="sc_content/parties_15" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+        <XmlNode><XmlName id="Settlements" path="sc_content/settlements" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /><GameType value="EditorGame" /></IncludedGameTypes></XmlNode>
+    </Xmls>
 </Module>

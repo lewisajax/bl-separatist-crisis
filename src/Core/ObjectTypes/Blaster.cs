@@ -35,6 +35,8 @@ namespace SeparatistCrisis.ObjectTypes
     // Could just call it BlasterOptions, most of the ranged weapons will probably shoot lasers
     public class Blaster : MBObjectBase
     {
+        public const uint TYPE_ID = 104U;
+
         public string WeaponId { get; private set; } = null!;
 
         public List<FiringMode> FiringModeFlags { get; private set; } = new List<FiringMode>();

@@ -416,7 +416,10 @@ namespace SeparatistCrisis.ViewModels
                 this._bindIsInRange = SettlementVisibilityCompatibility.IsSpottedOrVisible(this.Settlement);
                 return;
             }
-            this._bindIsInRange = this.Settlement.IsInspected;
+            else
+            {
+                this._bindIsInRange = this.Settlement.IsInspected;
+            }
         }
 
         public override void RefreshRelationStatus()

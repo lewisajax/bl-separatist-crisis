@@ -27,53 +27,78 @@
 	<!--Militia Templates-->
 	<MBPartyTemplate id="republic_militia_template" >
 		<stacks>
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_melee_militia" />
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_ranged_militia" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_riot_police" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_trooper" />
 		</stacks>
 	</MBPartyTemplate>
 	<!--Rebel Templates-->
 	<MBPartyTemplate id="republic_rebels_template" >
 		<stacks>
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_cadet" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_recruit" />
 		</stacks>
 	</MBPartyTemplate>
     <!-- Vassal Reward Troops-->
 	<MBPartyTemplate id="republic_vassal_reward_troops" >
 		<stacks>
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_commando_major" />
-			<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.republic_shadow_trooper" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_officer_1st_lt" />
+			<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.republic_clone_trooper" />
 		</stacks>
 	</MBPartyTemplate>
 	<!--Lord Party Templates-->
 	<MBPartyTemplate id="republic_kingdom_hero_party_template" >
 		<stacks>
-			<PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_cadet" />
-			<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.republic_clone_shock_trooper" />
+			<PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_recruit" />
 			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_trooper" />
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_shock_corporal" />
 			<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_clone_corporal" />
-			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_sniper" />
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_vanguard_sergeant" />
 			<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_clone_sergeant" />
-			<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.republic_clone_marksman" />
-			<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_clone_shock_sergeant_major" />
-			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_vanguard_sergeant_major" />
-			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_sergeant_major" />
-			<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_veteran_marksman" />
+			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_veteran" />
+			<PartyTemplateStack min_value="1" max_value="2" troop="NPCCharacter.republic_officer_1st_lt" />
+			<PartyTemplateStack min_value="0" max_value="1" troop="NPCCharacter.republic_officer_captain" />
+			<PartyTemplateStack min_value="0" max_value="1" troop="NPCCharacter.republic_officer_major" />
 		</stacks>
 	</MBPartyTemplate>
 	<!--Minor Faction Party Template-->
     <MBPartyTemplate id="republic_kingdom_hero_party_mercenary_template" >
         <stacks>
-        <PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.republic_second_lt" />
-        <PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_cadet" />
+        <PartyTemplateStack min_value="1" max_value="3" troop="NPCCharacter.republic_officer_2nd_lt" />
+        <PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_trooper" />
         </stacks>
     </MBPartyTemplate>
 	<!--Outlaw Minor Faction Party Templates-->
     <MBPartyTemplate id="republic_kingdom_hero_party_outlaw_template" >
         <stacks>
-        <PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_cadet" />
-        <PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.republic_second_lt" />
+        <PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_recruit" />
+        <PartyTemplateStack min_value="2" max_value="4" troop="NPCCharacter.republic_officer_recruit" />
         </stacks>
     </MBPartyTemplate>
+	<MBPartyTemplate id="republic_patrol_party_template_level_1">
+		<stacks>
+			<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.republic_clone_recruit" />
+			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_trooper" />
+			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_riot_police" />
+			<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_clone_speeder" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_speeder_sergeant" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="republic_patrol_party_template_level_2">
+		<stacks>
+			<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.republic_clone_recruit" />
+			<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.republic_clone_trooper" />
+			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_riot_police" />
+			<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.republic_clone_speeder" />
+			<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_clone_corporal" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_clone_speeder_sergeant" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="republic_patrol_party_template_level_3">
+		<stacks>
+			<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.republic_clone_trooper" />
+			<PartyTemplateStack min_value="6" max_value="6" troop="NPCCharacter.republic_clone_riot_police" />
+			<PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.republic_clone_riot_police_sergeant" />
+			<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.republic_clone_speeder" />
+			<PartyTemplateStack min_value="3" max_value="5" troop="NPCCharacter.republic_clone_corporal" />
+			<PartyTemplateStack min_value="1" max_value="3" troop="NPCCharacter.republic_clone_sergeant" />
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.republic_officer_1st_lt" />
+		</stacks>
+	</MBPartyTemplate>
 </partyTemplates>

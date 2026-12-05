@@ -1,5 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <base type="solution">
+  <outputDirectory>../MBModule/MBModule/</outputDirectory>
+  <XMLDirectory>../WOTS/Modules/TOR_Core/</XMLDirectory>
+  <ModuleAssemblyDirectory>../WOTS/bin/</ModuleAssemblyDirectory>
   <file id="soln_sound_files" name="ModuleData/soundfiles.xml" type="sound_files" />
   <file id="soln_sound_event_data" name="ModuleData/sound_event_data.gen.xml" type="sound_event_data" />
   <file id="soln_sound_parameter_data" name="ModuleData/sound_params.gen.xml" type="sound_parameter_data" />

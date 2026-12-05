@@ -63,7 +63,6 @@ namespace SeparatistCrisis.Missions
                 ViewCreator.CreatePhotoModeView(),
                 // The editor-side siege entity selection view used by v1.4.6 is unavailable in v1.3.15.
                 ViewCreator.CreateMissionOrderOfBattleUIHandler(mission, new SPOrderOfBattleVM()),
-                
                 SCViewCreator.CreateMissionBlasterView(mission),
                 // new MissionGauntletBlasterMissileView(), // Custom
             };

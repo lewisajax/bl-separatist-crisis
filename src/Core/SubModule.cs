@@ -2,19 +2,25 @@ using Bannerlord.UIExtenderEx;
 using Newtonsoft.Json.Serialization;
 using SandBox;
 using SeparatistCrisis.Behaviors;
+using SeparatistCrisis.CampaignSystem;
 using SeparatistCrisis.Components;
 using SeparatistCrisis.Extensions;
 using SeparatistCrisis.InputSystem;
 using SeparatistCrisis.MissionManagers;
 using SeparatistCrisis.Missions;
+using SeparatistCrisis.Models;
 using SeparatistCrisis.ObjectTypes;
+using SeparatistCrisis.PartyVisuals;
 using SeparatistCrisis.PatchTools;
 using SeparatistCrisis.SetOverride;
+using SeparatistCrisis.ShipMenu;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.ComponentInterfaces;
+using TaleWorlds.CampaignSystem.GameComponents;
 using TaleWorlds.Core;
 using TaleWorlds.Engine.InputSystem;
 using TaleWorlds.Engine.Options;
@@ -25,7 +31,10 @@ using TaleWorlds.MountAndBlade;
 using TaleWorlds.MountAndBlade.ComponentInterfaces;
 using TaleWorlds.MountAndBlade.CustomBattle;
 using TaleWorlds.MountAndBlade.GameKeyCategory;
+using TaleWorlds.MountAndBlade.View.Tableaus;
+using TaleWorlds.MountAndBlade.View.Tableaus.Thumbnails;
 using TaleWorlds.ObjectSystem;
+using TaleWorlds.SaveSystem.Load;
 using TaleWorlds.ScreenSystem;
 
 namespace SeparatistCrisis
@@ -38,12 +47,15 @@ namespace SeparatistCrisis
         public static readonly string MainHarmonyDomain = "bannerlord." + Name.ToLower(System.Globalization.CultureInfo.CurrentCulture);
         public static readonly string CampaignHarmonyDomain = MainHarmonyDomain + ".campaign";
         public static readonly string WidgetHarmonyDomain = MainHarmonyDomain + ".widgets";
-
         internal static readonly Color StdTextColor = Color.FromUint(0x00F16D26); // Orange
+
+        public static readonly string SaberHarmonyDomain = MainHarmonyDomain + ".behaviors"; //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs
+
+        private bool _hasLoaded;
 
         internal static SubModule Instance { get; set; } = default!;
 
-        private bool _hasLoaded;
+        public const int SAVE_ID = 0x5c0f75;
 
         // MBGUID lookup uses the numeric type ID across the whole object manager.
         // Campaign and combat objects coexist, so these IDs must never overlap.
@@ -81,6 +93,13 @@ namespace SeparatistCrisis
             // Optional cinematic video patch. Failures must never prevent Core from loading.
             MenuBackground.MenuBackgroundIntegration.TryInstall();
 
+            //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs 
+            Harmony swHarmony = new Harmony(SaberHarmonyDomain);
+            swHarmony.UnpatchAll(swHarmony.Id);
+            swHarmony.PatchAll();
+            //-----------------------------------------------------------------
+
+
             var extender = UIExtender.Create(Name);
             extender.Register(typeof(SubModule).Assembly);
             extender.Enable();
@@ -110,9 +129,26 @@ namespace SeparatistCrisis
         public override void OnMissionBehaviorInitialize(Mission mission)
         {
             base.OnMissionBehaviorInitialize(mission);
+            mission.AddMissionBehavior(new LightsaberBehavior());   //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs
 
             //if (mission != null)
             //    mission.AddMissionBehavior(new ForceAtmosphereLogic());
+        }
+
+        // When a new campaign has started or we continue a previous campaign
+        protected override void OnBeforeGameStart(MBGameManager mbGameManager, List<string> disabledModules)
+        {
+            base.OnBeforeGameStart(mbGameManager, disabledModules);
+        }
+
+        public override void OnGameLoaded(Game game, object initializerObject)
+        {
+            // This would go into the GameType.OnGameLoaded but we're not gonna create our own GameType
+            // Should be fine here
+            //SCCampaignObjectManager.Current.PreAfterLoad();
+            //SCCampaignObjectManager.Current.AfterLoad();
+
+            base.OnGameLoaded(game, initializerObject);
         }
 
         protected override void OnBeforeInitialModuleScreenSetAsRoot()
@@ -124,20 +160,22 @@ namespace SeparatistCrisis
                 _hasLoaded = true;
 
                 InformationManager.DisplayMessage(new InformationMessage(new TextObject($"{{=hPERH3u4}}Loaded {{NAME}}").SetTextVariable("NAME", DisplayName).ToString(), StdTextColor));
+
+                //ThumbnailCacheManager.InitializeManager();                
+                ThumbnailCacheManager.Current.RegisterThumbnailCache(new ShipThumbnailCache(75));
             }
         }
 
         protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
         {
             base.OnGameStart(game, gameStarterObject);
-
             if (game != null && game.GameType is Campaign)
             {
                 PatchManager.ApplyCampaignPatches(CampaignHarmonyDomain);
                 SeparatistCrisis.Character.SCNarrativeInjector.Install();
                 SeparatistCrisis.Map.SCGalaxyEnvironment.Install();
                 SCSettlementGuardBehavior.Install();
-                var gameStarter = (CampaignGameStarter) gameStarterObject;
+                var gameStarter = (CampaignGameStarter)gameStarterObject;
                 this.OnRegisterTypes();
 
             }
@@ -160,7 +198,7 @@ namespace SeparatistCrisis
 
         public override void BeginGameStart(Game game)
         {
-            if (game?.ObjectManager != null) 
+            if (game?.ObjectManager != null)
             {
                 if (game.GameType is CustomGame || game.GameType is Campaign)
                 {
@@ -256,20 +294,30 @@ namespace SeparatistCrisis
             gameStarter.AddBehavior(new SCFactionIdentityBehavior());
             gameStarter.AddBehavior(new SCDesertVillageBehavior());
             gameStarter.AddBehavior(new SCSwampVillageBehavior());
+            gameStarter.AddBehavior(new BountyHunting.BountyHunterBehavior());
+            gameStarter.AddBehavior(new SCCampaignBehavior());
+            gameStarter.AddBehavior(new SpaceShipCampaignBehavior());
         }
 
-        private void AddModels(CampaignGameStarter campaignGameStarter)
+        private void AddModels(CampaignGameStarter gameStarter)
         {
-            campaignGameStarter.AddModel(new SCVolunteerModel());
+            gameStarter.Models.RemoveAllOfType(typeof(InventoryCapacityModel));
+            gameStarter.AddModel(new SCInventoryCapacityModel(new DefaultInventoryCapacityModel()));
+            gameStarter.Models.RemoveAllOfType(typeof(PartySpeedModel));
+            gameStarter.AddModel(new SCPartySpeedModel(new DefaultPartySpeedCalculatingModel()));
+            gameStarter.Models.RemoveAllOfType(typeof(PartySizeLimitModel));
+            gameStarter.AddModel(new SCPartySizeLimitModel(new DefaultPartySizeLimitModel()));
+            gameStarter.AddModel(new SCVolunteerModel());
         }
 
         public override void OnGameEnd(Game game)
         {
             base.OnGameEnd(game);
 
-            if (game != null &&  game.GameType is Campaign)
+            if (game != null && game.GameType is Campaign)
             {
                 //PatchManager.RemoveCampaignPatches();// Not sure we should do this...
+                SCCampaign.Current.OnDestroy();
             }
 
             // We could send out an event so the submodule doesn't need to know about the singletons

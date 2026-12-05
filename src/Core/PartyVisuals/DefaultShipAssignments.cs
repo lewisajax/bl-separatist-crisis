@@ -1,8 +1,10 @@
-﻿using SeparatistCrisis.ObjectTypes;
+﻿using SeparatistCrisis.CampaignSystem;
+using SeparatistCrisis.ObjectTypes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Xml;
 using TaleWorlds.CampaignSystem;
@@ -12,7 +14,10 @@ namespace SeparatistCrisis.PartyVisuals
 {
     public class DefaultShipAssignments
     {
-        public static DefaultShipAssignments Instance { get; } = new DefaultShipAssignments();
+        // Now that we have our own CampaignObjectsManager class setup, we'll need to move this stuff into there
+        public static DefaultShipAssignments Instance { get; set; } = null!;
+
+        public SCCampaignObjectManager? ObjectManager { get; set; }
 
         public bool HasDeserializedDefaults { get; set; }
 
@@ -63,9 +68,77 @@ namespace SeparatistCrisis.PartyVisuals
                 ClanDefaults? clanDefaults = this.GetAssignment(character.HeroObject.Clan);
                 if (clanDefaults != null && clanDefaults.Children.TryGetValue(character, out AssignedSpaceShip? assignment))
                     return assignment;
+            }
+            return null;
+        }
 
+        //    if (character != null && character.HeroObject.Clan != null)
+        //    {
+        //        ClanDefaults? clanDefaults = this.GetAssignment(character.HeroObject.Clan);
+        //        if (clanDefaults != null && clanDefaults.Children.TryGetValue(character, out AssignedSpaceShip? assignment))
+        //            return assignment;
+        //    }
+        //    return null;
+        //}
+
+        public CultureDefaults? AddAssignment(CultureObject culture, SpaceShip lordDefault = null, SpaceShip patrolDefault = null)
+        {
+            if (!this.ShipDefaults.ContainsKey(culture))
+            {
+                CultureDefaults cultureDefaults = new CultureDefaults();
+                cultureDefaults.Culture = culture;
+                cultureDefaults.LordDefault = lordDefault;
+                cultureDefaults.PatrolDefault = patrolDefault;
+                this.ShipDefaults.Add(culture, cultureDefaults);
+                return cultureDefaults;
             }
 
+            return null;
+        }
+
+        public KingdomDefaults? AddAssignment(Kingdom kingdom, SpaceShip lordDefault = null, SpaceShip patrolDefault = null)
+        {
+            CultureDefaults? cultureDefaults = this.AddAssignment(kingdom.Culture, lordDefault, patrolDefault);
+            if (cultureDefaults != null && !cultureDefaults.Children.ContainsKey(kingdom))
+            {
+                KingdomDefaults kingdomDefaults = new KingdomDefaults();
+                kingdomDefaults.Kingdom = kingdom;
+                kingdomDefaults.LordDefault = lordDefault;
+                kingdomDefaults.PatrolDefault = patrolDefault;
+                cultureDefaults.Children.Add(kingdom, kingdomDefaults);
+                return kingdomDefaults;
+            }
+            return null;
+        }
+
+        public ClanDefaults? AddAssignment(Clan clan, SpaceShip lordDefault = null, SpaceShip patrolDefault = null)
+        {
+            if (clan.Kingdom != null)
+            {
+                KingdomDefaults? kingdomDefaults = this.AddAssignment(clan.Kingdom, lordDefault, patrolDefault);
+                if (kingdomDefaults != null && !kingdomDefaults.Children.ContainsKey(clan))
+                {
+                    ClanDefaults clanDefaults = new ClanDefaults();
+                    clanDefaults.Clan = clan;
+                    clanDefaults.LordDefault = lordDefault;
+                    clanDefaults.PatrolDefault = patrolDefault;
+                    kingdomDefaults.Children.Add(clan, clanDefaults);
+                    return clanDefaults;
+                }
+            }
+            else
+            {
+                CultureDefaults? cultureDefaults = this.AddAssignment(clan.Culture, lordDefault, patrolDefault);
+                if (cultureDefaults != null && !cultureDefaults.Children.ContainsKey(clan))
+                {
+                    ClanDefaults clanDefaults = new ClanDefaults();
+                    clanDefaults.Clan = clan;
+                    clanDefaults.LordDefault = lordDefault;
+                    clanDefaults.PatrolDefault = patrolDefault;
+                    cultureDefaults.Children.Add(clan, clanDefaults);
+                    return clanDefaults;
+                }
+            }
             return null;
         }
 
@@ -82,7 +155,7 @@ namespace SeparatistCrisis.PartyVisuals
 
             foreach (XmlNode node in parentNode.ChildNodes)
             {
-                if (node.Name != assignment?.NodeName)
+                if (node.Name != nodeName)
                     continue;
 
                 char[] entitySplit = new char[] { '.' };
@@ -90,21 +163,21 @@ namespace SeparatistCrisis.PartyVisuals
                 XmlAttributeCollection? attributes = node?.Attributes;
                 if (attributes != null)
                 {
-                    if (assignment is CultureDefaults)
+                    if (nodeName == CultureDefaults.NodeName)
                     {
-                        this.DeserializeCultureDefaults(attributes, assignment as CultureDefaults);
+                        this.DeserializeCultureDefaults(attributes, new CultureDefaults());
                         continue;
                     }
 
-                    if (assignment is KingdomDefaults)
+                    if (nodeName == KingdomDefaults.NodeName)
                     {
-                        this.DeserializeKingdomDefaults(attributes, assignment as KingdomDefaults);
+                        this.DeserializeKingdomDefaults(attributes, new KingdomDefaults());
                         continue;
                     }
 
-                    if (assignment is ClanDefaults)
+                    if (nodeName == ClanDefaults.NodeName)
                     {
-                        this.DeserializeClanDefaults(attributes, assignment as ClanDefaults);
+                        this.DeserializeClanDefaults(attributes, new ClanDefaults());
                         continue;
                     }
                 }
@@ -232,14 +305,21 @@ namespace SeparatistCrisis.PartyVisuals
                         existingClanAss.Clan = clan;
                         existingClanAss.LordDefault = lordShip;
                     }
+
+                    this.ShipDefaults.Keys.ElementAt(0);
                 }
             }
+        }
+
+        public void Dispose()
+        {
+            this.ShipDefaults.Clear();
+            this.HasDeserializedDefaults = false;
         }
     }
 
     public interface IAssignment
     {
-        public abstract string NodeName { get; }
         public SpaceShip? LordDefault { get; set; }
         public SpaceShip? PatrolDefault { get; set; }
     }
@@ -268,7 +348,7 @@ namespace SeparatistCrisis.PartyVisuals
 
     public class CultureDefaults : DefaultAssignment<IFaction, IFactionAssignment>
     {
-        public override string NodeName
+        public static string NodeName
         {
             get => "CultureSpaceShip";
         }
@@ -284,7 +364,7 @@ namespace SeparatistCrisis.PartyVisuals
     // If the clan has it's own defaults, it would fall back to their new kingdom's defaults if we don't update the assignment dict
     public class KingdomDefaults : DefaultAssignment<Clan, ClanDefaults>, IFactionAssignment
     {
-        public override string NodeName
+        public static string NodeName
         {
             get => "KingdomSpaceShip";
         }
@@ -295,7 +375,7 @@ namespace SeparatistCrisis.PartyVisuals
 
     public class ClanDefaults : DefaultAssignment<CharacterObject, AssignedSpaceShip>, IFactionAssignment
     {
-        public override string NodeName
+        public static string NodeName
         {
             get => "ClanSpaceShip";
         }

@@ -83,12 +83,21 @@ namespace SeparatistCrisis.PatchTools
             // new OpenCustomBattleMissionPatch(),
             new MapScreenPatches(),
             new TradeBoundPatch(),
+            new CampaignObjectManagerOnGameLoadedPatch(),
+            new CampaignObjectManagerOnInitPatch(),
+            new CampaignSetLoadingParamsPatch(),
         };
 
         // REGISTER ALL ACTIVE HARMONY PATCH CLASSES TO USE OnGameStart HERE:
         private static readonly PatchClass[] _campaignPatchClasses = new PatchClass[]
         {
             new PlayerIsAtSeaConversationPatch(),
+            new BountyHunting.Patches.AiPatrollingBehaviorSafetyPatch(),
+            new BountyHunting.Patches.DoCaptureHeroesPatch(),
+            new BountyHunting.Patches.AlleyModelPatch(),
+            new BountyHunting.Patches.AlleyFightEndPatch(),
+            new BountyHunting.Patches.AlleyThugConversationPatch(),
+            new BountyHunting.Patches.MapBarBountyButtonPatch(),
         };
     }
 }
