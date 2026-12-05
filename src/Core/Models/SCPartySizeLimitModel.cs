@@ -75,9 +75,9 @@ namespace SeparatistCrisis.Models
             return size;
         }
 
-        public override ExplainedNumber GetPartyMemberSizeLimit(PartyBase party, bool includeDescriptions = false)
+        public override ExplainedNumber GetPartyMemberSizeLimit(PartyBase party, bool isCurrentlyAtSea, bool includeDescriptions = false)
         {
-            ExplainedNumber limit = this._prevModel.GetPartyMemberSizeLimit(party, includeDescriptions);
+            ExplainedNumber limit = this._prevModel.GetPartyMemberSizeLimit(party, isCurrentlyAtSea, includeDescriptions);
 
             SpaceShip? activeShip = AssignedSpaceShip.GetShip(party.Owner.CharacterObject);
             if (activeShip != null)

@@ -419,11 +419,12 @@ namespace SeparatistCrisis.ViewModels
             this._bindIsTracked = Campaign.Current.VisualTrackerManager.CheckTracked(this.Settlement);
             if (this.Settlement.IsHideout)
             {
-                ISpottable spottable = (ISpottable)this.Settlement.SettlementComponent;
-                this._bindIsInRange = (spottable != null && spottable.IsSpotted);
-                return;
+                this._bindIsInRange = this.Settlement.IsVisible;
             }
-            this._bindIsInRange = this.Settlement.IsInspected;
+            else
+            {
+                this._bindIsInRange = this.Settlement.IsInspected;
+            }
         }
 
         public override void RefreshRelationStatus()

@@ -48,5 +48,11 @@ namespace SeparatistCrisis.Models
 
             return explainedSpeed;
         }
+
+        public override int GetSkeletalCrewCount(MobileParty party)
+        {
+            int count = this._prevModel.GetSkeletalCrewCount(party);
+            return count;
+        }
     }
 }

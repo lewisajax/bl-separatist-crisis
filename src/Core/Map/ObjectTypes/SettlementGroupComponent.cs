@@ -7,24 +7,9 @@ using TaleWorlds.SaveSystem;
 
 namespace SeparatistCrisis.Components
 {
-    public class SettlementGroupComponent: SettlementComponent, ISpottable
+    public class SettlementGroupComponent: SettlementComponent
     {
         public const uint TYPE_ID = 101U;
-
-        [SaveableField(10)]
-        private bool _isSpotted = true;
-
-        public bool IsSpotted
-        {
-            get
-            {
-                return this._isSpotted;
-            }
-            set
-            {
-                this._isSpotted = value;
-            }
-        }
 
         public override IFaction MapFaction => null;
 

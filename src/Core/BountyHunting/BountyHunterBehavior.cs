@@ -261,9 +261,9 @@ namespace SeparatistCrisis.BountyHunting
                     return;
                 }
 
-                Campaign.Current.MapMarkerManager.RemoveAllMapMarkersByQuestId(bounty.TrackerId);
+                Campaign.Current.MapTrackerManager.RemoveAllMapMarkersByQuestId(bounty.TrackerId);
 
-                var settlementMarker = Campaign.Current.MapMarkerManager.CreateMapMarker(
+                var settlementMarker = Campaign.Current.MapTrackerManager.CreateMapMarker(
                     settlement.Party.Banner,
                     new TextObject("{=BountyMarkerSettlement}Bounty: {HERO_NAME} (near {SETTLEMENT_NAME})")
                         .SetTextVariable("HERO_NAME", bounty.TargetHero?.Name)
@@ -283,9 +283,9 @@ namespace SeparatistCrisis.BountyHunting
                 return;
             }
 
-            Campaign.Current.MapMarkerManager.RemoveAllMapMarkersByQuestId(bounty.TrackerId);
+            Campaign.Current.MapTrackerManager.RemoveAllMapMarkersByQuestId(bounty.TrackerId);
 
-            var newMarker = Campaign.Current.MapMarkerManager.CreateMapMarker(
+            var newMarker = Campaign.Current.MapTrackerManager.CreateMapMarker(
                 party.Banner,
                 new TextObject("{=BountyMarker}Bounty: {HERO_NAME}").SetTextVariable("HERO_NAME", bounty.TargetHero.Name),
                 party.GetPositionAsVec3(),
@@ -567,7 +567,7 @@ namespace SeparatistCrisis.BountyHunting
 
             leaderHero.IsKnownToPlayer = true;
 
-            hideout.IsSpotted = true;
+            hideout.Settlement.IsVisible = true;
 
             int value = MBRandom.RandomInt(definition.MinValue, definition.MaxValue);
             int expiryDays = MBRandom.RandomInt(definition.MinExpiryDays, definition.MaxExpiryDays);
@@ -2635,7 +2635,7 @@ namespace SeparatistCrisis.BountyHunting
                     return;
                 }
 
-                var settlementMarker = Campaign.Current.MapMarkerManager.CreateMapMarker(
+                var settlementMarker = Campaign.Current.MapTrackerManager.CreateMapMarker(
                     settlement.Party.Banner,
                     new TextObject("{=BountyMarkerSettlement}Bounty: {HERO_NAME} (near {SETTLEMENT_NAME})")
                         .SetTextVariable("HERO_NAME", bounty.TargetHero?.Name)
@@ -2661,7 +2661,7 @@ namespace SeparatistCrisis.BountyHunting
                 return;
             }
 
-            var marker = Campaign.Current.MapMarkerManager.CreateMapMarker(
+            var marker = Campaign.Current.MapTrackerManager.CreateMapMarker(
                 party.Banner,
                 new TextObject("{=BountyMarker}Bounty: {HERO_NAME}").SetTextVariable("HERO_NAME", bounty.TargetHero.Name),
                 party.GetPositionAsVec3(),
@@ -2712,7 +2712,7 @@ namespace SeparatistCrisis.BountyHunting
         {
             if (bounty == null || !bounty.IsTracked) return;
 
-            Campaign.Current.MapMarkerManager.RemoveAllMapMarkersByQuestId(bounty.TrackerId);
+            Campaign.Current.MapTrackerManager.RemoveAllMapMarkersByQuestId(bounty.TrackerId);
             bounty.IsTracked = false;
 
             BountyLogger.Log($"Stopped tracking bounty: {bounty.TargetHero?.Name}.");
