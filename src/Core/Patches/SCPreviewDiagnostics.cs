@@ -1,5 +1,6 @@
 using System;
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using HarmonyLib;
 using TaleWorlds.Library;
 using TaleWorlds.MountAndBlade;
@@ -7,12 +8,14 @@ using TaleWorlds.MountAndBlade.View;
 
 namespace SeparatistCrisis.Patches
 {
-    // Read-only, bounded tracing for the unresolved setup-screen preview defect.
+    // Shared action fallback and bounded tracing for menu character previews.
     internal static class SCPreviewDiagnostics
     {
         private const string Domain = "separatistcrisis.preview.diagnostics";
         private static Harmony? _harmony;
         private static int _remaining;
+        private static readonly ConditionalWeakTable<AgentVisuals, object> MenuVisuals = new();
+        private static readonly object MenuVisual = new();
         internal static void Install()
         {
             if (_harmony != null) return;
@@ -20,7 +23,8 @@ namespace SeparatistCrisis.Patches
             _harmony = new Harmony(Domain);
             _harmony.Patch(AccessTools.Method(typeof(AgentVisuals), "Create",
                 new[] { typeof(AgentVisualsData), typeof(string), typeof(bool), typeof(bool), typeof(bool) }),
-                prefix: new HarmonyMethod(typeof(SCPreviewDiagnostics), nameof(BeforeCreate)));
+                prefix: new HarmonyMethod(typeof(SCPreviewDiagnostics), nameof(BeforeCreate)),
+                postfix: new HarmonyMethod(typeof(SCPreviewDiagnostics), nameof(AfterCreate)));
             _harmony.Patch(AccessTools.Method(typeof(AgentVisuals), "Refresh",
                 new[] { typeof(bool), typeof(AgentVisualsData), typeof(bool) }),
                 prefix: new HarmonyMethod(typeof(SCPreviewDiagnostics), nameof(BeforeRefresh)));
@@ -30,8 +34,40 @@ namespace SeparatistCrisis.Patches
             _harmony?.UnpatchAll(Domain);
             _harmony = null;
         }
-        private static void BeforeCreate(AgentVisualsData __0, string __1) => Trace(__0, __1);
-        private static void BeforeRefresh(AgentVisualsData __1) => Trace(__1, "Refresh");
+        private static void BeforeCreate(AgentVisualsData __0, string __1, out bool __state)
+        {
+            __state = Mission.Current == null && IsMenuPreview(__1);
+            if (__state)
+                SupplyStandingAction(__0);
+            Trace(__0, __1);
+        }
+
+        private static void AfterCreate(AgentVisuals __result, bool __state)
+        {
+            if (__state && __result != null)
+                MenuVisuals.GetValue(__result, _ => MenuVisual);
+        }
+
+        private static void BeforeRefresh(AgentVisuals __instance, AgentVisualsData __1)
+        {
+            if (Mission.Current == null && MenuVisuals.TryGetValue(__instance, out _))
+                SupplyStandingAction(__1);
+            Trace(__1, "Refresh");
+        }
+
+        private static bool IsMenuPreview(string name) =>
+            name == "CharacterTableau" || name == "TableauCharacterAgentVisuals" ||
+            name == "BannerEditorChar" || name == "facegenvisual";
+
+        private static void SupplyStandingAction(AgentVisualsData data)
+        {
+            if (data == null || data.ActionCodeData.Index >= 0)
+                return;
+
+            var stand = ActionIndexCache.Create("act_run_idle_unarmed");
+            if (stand.Index >= 0 && MBActionSet.CheckActionAnimationClipExists(data.ActionSetData, in stand))
+                data.ActionCode(in stand);
+        }
         private static void Trace(AgentVisualsData data, string name)
         {
             if (data == null || _remaining <= 0 || Mission.Current != null) return;
@@ -54,3 +90,4 @@ namespace SeparatistCrisis.Patches
         }
     }
 }
+
