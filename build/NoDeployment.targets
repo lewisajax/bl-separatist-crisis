@@ -1,6 +1,0 @@
-<Project>
-  <Target Name="PostBuildCopyToModules" />
-  <Target Name="CopyBinariesWindows" />
-  <Target Name="CopyBinariesWindowsStore" />
-  <Target Name="CopyModule" />
-</Project>

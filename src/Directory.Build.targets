@@ -1,4 +1,3 @@
 <Project>
-    <Import Project="../build/common.targets" />
-    <Import Project="../build/NoDeployment.targets" Condition="'$(AllowModuleDeployment)' != 'true'" />
+	<Import Project="../build/*.targets" />
 </Project>

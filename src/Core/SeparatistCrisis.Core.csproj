@@ -92,7 +92,7 @@
 		    <Private>False</Private>
 	    </Reference>
 
-	  <!-- Vectors	-->
+		<!-- Vectors	-->
 	    <Reference Include="System.Numerics">
 		    <HintPath>$(GameFolder)\bin\Win64_Shipping_Client\Microsoft.NETCore.App\System.Numerics.dll</HintPath>
 	    </Reference>
@@ -100,12 +100,19 @@
 		    <HintPath>$(GameFolder)\bin\Win64_Shipping_Client\System.Numerics.Vectors.dll</HintPath>
 	    </Reference>
 	  
-	    <!-- If your UIExtender module is in the workshop folder, then use the UIExtender nuget package -->
-	    <Reference Include="Bannerlord.UIExtenderEx">
-		    <HintPath>$(GameFolder)\Modules\Bannerlord.UIExtenderEx\bin\Win64_Shipping_Client\Bannerlord.UIExtenderEx.dll</HintPath>
-		    <Private>False</Private>
-	    </Reference>
+	    <!-- If your UIExtender module is in the workshop folder, then assign the steam mod's path to the BANNERLORD_UIEXTENDER_DIR environment variable  -->
+	    <!-- If your UIExtender folder is not called 'UIExtender' then assign ur UIExtender folder's path to that env variable -->
+		<Reference Condition="$(BANNERLORD_UIEXTENDER_DIR) != ''" Include="$(UIExtenderFolder)\bin\Win64_Shipping_Client\*.dll">
+			<HintPath>%(Identity)</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<!-- If there's no env variable for the UIExtender folder path, then we'll assume the folder is called UIExtender  -->
+		<Reference Condition="$(BANNERLORD_UIEXTENDER_DIR) == ''" Include="$(GameFolder)\Modules\UIExtender\bin\Win64_Shipping_Client\*.dll">
+			<HintPath>%(Identity)</HintPath>
+			<Private>False</Private>
+		</Reference>
 	</ItemGroup>
+
 
 	<!-- We use a task from Bannerlord.BuildResources, this is just so I can see the file -->
 	<ItemGroup>

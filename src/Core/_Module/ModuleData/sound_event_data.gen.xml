@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <base>
   <events>
-    <event path="event:/sc/music/main_music" guid="{763efceb-c28b-4128-8c3c-a4e182023837}" length="-1" max_distance="100000" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
   </events>
 </base>

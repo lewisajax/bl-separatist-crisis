@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <base>
   <events>
+	<event path="event:/sc/music/main_music" guid="{763efceb-c28b-4128-8c3c-a4e182023837}" length="-1" max_distance="100000" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
     <event path="event:/sc/items/clone_armor_rattle_a" guid="{9ca17d67-a24c-41e5-ac7c-2edf27e8626f}" length="1.0472083333333333" max_distance="12" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
     <event path="event:/sc/items/clone_armor_rattle_b" guid="{87349487-a076-45ab-bf85-54633d7bcc8c}" length="1.2012083333333334" max_distance="12" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
     <event path="event:/sc/items/clone_armor_rattle_c" guid="{cd37715f-3c24-449a-9f6b-3a65d3f3a2f1}" length="1.1704166666666667" max_distance="12" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />

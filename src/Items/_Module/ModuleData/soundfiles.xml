@@ -3,5 +3,6 @@
   <asset_files>
     <file name="sc_items.bank" decompress_samples="false" />
     <file name="sc_items_master.strings.bank" decompress_samples="false" />
+	<file name="sc_core.bank" decompress_samples="false" />
   </asset_files>
 </base>
