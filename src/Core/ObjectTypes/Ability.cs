@@ -21,6 +21,8 @@ namespace SeparatistCrisis.ObjectTypes
 {
     public class Ability: MBObjectBase
     {
+        public const uint TYPE_ID = 105U;
+
         private static Dictionary<string, Type>? _abilityTypes;
 
         public string Name { get; private set; } = null!;
