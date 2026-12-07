@@ -1,6 +1,4 @@
-using TaleWorlds.CampaignSystem;
-using TaleWorlds.Core;
-using TaleWorlds.Library;
+﻿using TaleWorlds.Library;
 using TaleWorlds.Localization;
 using TaleWorlds.MountAndBlade;
 
@@ -22,30 +20,16 @@ namespace SeparatistCrisis.Items
         {
             base.OnSubModuleLoad();
             SubModule.Instance = this;
-            SCNarrativePreview.Install();
-            // Custom voice monster substitution is suspended pending native-crash isolation.
-            SCVoiceRequests.Install();
         }
 
         protected override void OnSubModuleUnloaded()
         {
-            SCVoiceRequests.Uninstall();
-            SCNarrativePreview.Uninstall();
             base.OnSubModuleUnloaded();
-        }
-
-        protected override void OnGameStart(Game game, IGameStarter gameStarter)
-        {
-            base.OnGameStart(game, gameStarter);
-            if (gameStarter is CampaignGameStarter campaign)
-                campaign.AddBehavior(new SCMountMarketBehavior());
         }
 
         public override void OnMissionBehaviorInitialize(Mission mission)
         {
             base.OnMissionBehaviorInitialize(mission);
-            if (mission != null && !GameNetwork.IsMultiplayer) mission.AddMissionBehavior(new SCBattleAudio());
-            if (mission != null && !GameNetwork.IsMultiplayer) mission.AddMissionBehavior(new SCBattleVoice());
         }
 
         protected override void OnBeforeInitialModuleScreenSetAsRoot()
@@ -61,5 +45,3 @@ namespace SeparatistCrisis.Items
         }
     }
 }
-
-

@@ -17,11 +17,6 @@ namespace SeparatistCrisis.MissionManagers
 {
     public sealed class SCCampaignMissionManager: CampaignMission.ICampaignMissionManager
     {
-        private readonly CampaignMission.ICampaignMissionManager _native;
-        public SCCampaignMissionManager(CampaignMission.ICampaignMissionManager native)
-        {
-            _native = native ?? throw new ArgumentNullException(nameof(native));
-        }
         IMission CampaignMission.ICampaignMissionManager.OpenSiegeMissionWithDeployment(string scene, float[] wallHitPointsPercentages, bool hasAnySiegeTower, List<MissionSiegeWeapon> siegeWeaponsOfAttackers, List<MissionSiegeWeapon> siegeWeaponsOfDefenders, bool isPlayerAttacker, int upgradeLevel, bool isSallyOut, bool isReliefForceAttack)
         {
             return SandBoxMissions.OpenSiegeMissionWithDeployment(scene, wallHitPointsPercentages, hasAnySiegeTower, siegeWeaponsOfAttackers, siegeWeaponsOfDefenders, isPlayerAttacker, upgradeLevel, isSallyOut, isReliefForceAttack);
@@ -119,7 +114,7 @@ namespace SeparatistCrisis.MissionManagers
 
         IMission CampaignMission.ICampaignMissionManager.OpenRetirementMission(string scene, Location location, CharacterObject talkToChar, string sceneLevels, string unconsciousMenuId)
         {
-            return _native.OpenRetirementMission(scene, location, talkToChar, sceneLevels, unconsciousMenuId);
+            throw new NotImplementedException();
         }
 
         IMission CampaignMission.ICampaignMissionManager.OpenHideoutAmbushMission(string sceneName, FlattenedTroopRoster playerTroops, Location location)
@@ -132,16 +127,16 @@ namespace SeparatistCrisis.MissionManagers
             return SandBoxMissions.OpenDisguiseMission(scene, willSetUpContact, fromLocation, sceneLevels);
         }
 
-        public IMission OpenNavalBattleMission(MissionInitializerRecord rec) => _native.OpenNavalBattleMission(rec);
+        public IMission OpenNavalBattleMission(MissionInitializerRecord rec) => null;
 
         public IMission OpenNavalSetPieceBattleMission(MissionInitializerRecord rec, MBList<IShipOrigin> playerShips, MBList<IShipOrigin> playerAllyShips, MBList<IShipOrigin> enemyShips)
         {
-            return _native.OpenNavalSetPieceBattleMission(rec, playerShips, playerAllyShips, enemyShips);
+            return null;
         }
 
         public IMission OpenNavalRaidMission(TroopRoster navalRaidTroops, BattleSideEnum navalSide, List<Ship> allShips)
         {
-            return _native.OpenNavalRaidMission(navalRaidTroops, navalSide, allShips);
+            return null;
         }
     }
 }

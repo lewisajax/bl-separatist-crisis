@@ -376,14 +376,22 @@ namespace SeparatistCrisis.ViewModels
         public override void RefreshDynamicProperties(bool forceUpdate)
         {
             base.RefreshDynamicProperties(forceUpdate);
-            // Group settlements are display containers. Ownership comes from
-            // the primary real settlement, including after a conquest.
-            Settlement effectiveSettlement = this.IsGroup && this.SettlementGroup != null
-                ? this.SettlementGroup.PrimarySettlement : this.Settlement;
-            Clan? ownerClan = effectiveSettlement.OwnerClan;
-            IFaction? mapFaction = effectiveSettlement.MapFaction;
-            if ((this._bindIsVisibleOnMap && this._currentFaction != mapFaction) || forceUpdate)
+            if ((this._bindIsVisibleOnMap && this._currentFaction != this.Settlement.MapFaction) || forceUpdate)
             {
+                // We use the primary settlement as the cover faction for the group's nameplate
+                Clan? ownerClan = null;
+                IFaction? mapFaction = null;
+                if (this.IsGroup && this.SettlementGroup != null)
+                {
+                    ownerClan = this.SettlementGroup.PrimarySettlement.OwnerClan;
+                    mapFaction = this.SettlementGroup.PrimarySettlement.MapFaction;
+                }
+                else
+                {
+                    ownerClan = this.Settlement.OwnerClan;
+                    mapFaction = this.Settlement.MapFaction;
+                }
+
                 string str = "#";
                 this._bindFactionColor = str + Color.UIntToColorString((mapFaction != null) ? mapFaction.Color : uint.MaxValue);
                 if (mapFaction != null)
@@ -399,7 +407,7 @@ namespace SeparatistCrisis.ViewModels
                         }
                     }
                     int num = (banner != null) ? banner.GetVersionNo() : 0;
-                    if ((this._latestBanner != banner && (this._latestBanner == null || !this._latestBanner.IsContentsSameWith(banner))) || this._latestBannerVersionNo != num)
+                    if ((this._latestBanner != banner && !this._latestBanner.IsContentsSameWith(banner)) || this._latestBannerVersionNo != num)
                     {
                         this._bindBanner = ((banner != null) ? new BannerImageIdentifierVM(banner, true) : new BannerImageIdentifierVM(null, false));
                         this._latestBannerVersionNo = num;

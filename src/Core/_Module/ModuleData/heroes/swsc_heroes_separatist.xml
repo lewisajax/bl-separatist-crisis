@@ -1,70 +1,312 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Heroes>
-  <Hero id="dooku" faction="Faction.separatist_council" text="Count Dooku serves with Executive Separatist Council during the Clone Wars." />
-  <Hero id="nudo" faction="Faction.separatist_council" text="Po Nudo serves with Executive Separatist Council during the Clone Wars." />
-  <Hero id="tikkes" faction="Faction.separatist_council" text="Tikkes serves with Executive Separatist Council during the Clone Wars." />
-  <Hero id="lawise" faction="Faction.separatist_senate" text="Bec Lawise serves with Separatist Senate during the Clone Wars." />
-  <Hero id="mina" faction="Faction.separatist_senate" text="Mina Bonteri serves with Separatist Senate during the Clone Wars." />
-  <Hero id="grievous" faction="Faction.separatist_army" text="Supreme Commander Grievous serves with Separatist Droid Army during the Clone Wars." />
-  <Hero id="trench" faction="Faction.separatist_army" text="Admiral Trench serves with Separatist Droid Army during the Clone Wars." />
-  <Hero id="kalani" faction="Faction.separatist_army" text="Kalani serves with Separatist Droid Army during the Clone Wars." />
-  <Hero id="ventress" faction="Faction.separatist_army" text="Asajj Ventress serves with Separatist Droid Army during the Clone Wars." />
-  <Hero id="spar" faction="Faction.mandalorian_protectors" text="Alpha-02 Spar serves with Mandalorian Protectors during the Clone Wars." />
-  <Hero id="tambor" faction="Faction.techno_union" text="Wat Tambor serves with Baktoid Armor Workshop during the Clone Wars." />
-  <Hero id="techno_union_placeholder_2" faction="Faction.blastech" text="Vela Orrel is an original Separatist Crisis regional representative serving BlasTech during the Clone Wars." />
-  <Hero id="techno_union_placeholder_3" faction="Faction.merchant_guild" text="Celia Dane is an original Separatist Crisis regional representative serving Merchant Guild during the Clone Wars." />
-  <Hero id="gunray" faction="Faction.trade_defence_force" text="Nute Gunray serves with Trade Defence Force during the Clone Wars." />
-  <Hero id="dod" faction="Faction.neimoidian_faction" text="Lott Dod serves with Neimoidian Faction during the Clone Wars." />
-  <Hero id="shu" faction="Faction.commerce_guild" text="Shu Mai serves with Commerce Guild during the Clone Wars." />
-  <Hero id="commerce_guild_placeholder_2" faction="Faction.mining_guild" text="Kira Rallis is an original Separatist Crisis regional representative serving Mining Guild during the Clone Wars." />
-  <Hero id="commerce_guild_placeholder_3" faction="Faction.guild_enforcers" text="Lysa Korr is an original Separatist Crisis regional representative serving Guild Enforcers during the Clone Wars." />
-  <Hero id="dassyne" faction="Faction.corporate_alliance" text="Oro Dassyne serves with Corporate Alliance during the Clone Wars." />
-  <Hero id="poggle" faction="Faction.geonosis" text="Poggle the Lesser serves with Geonosian Hive during the Clone Wars." />
-  <Hero id="scintel" faction="Faction.zygerria" text="Miraj Scintel serves with Zygerrian Slave Empire during the Clone Wars." />
-  <Hero id="deechi" faction="Faction.umbara" text="Mee Deechi serves with Umbaran Government during the Clone Wars." />
-  <Hero id="sy_myrth_placeholder_1" faction="Faction.sy_myrth" text="Toonbuck Toora serves with Sy Myrth during the Clone Wars." />
-  <Hero id="agamar_placeholder_1" faction="Faction.agamar" text="Neris Orrel is an original Separatist Crisis regional representative serving Agamar during the Clone Wars." />
-  <Hero id="agamar_placeholder_2" faction="Faction.agamar" text="Ressa Rallis is an original Separatist Crisis regional representative serving Agamar during the Clone Wars." />
-  <Hero id="ciutric_placeholder_1" faction="Faction.ciutric" text="Cassian Dane is an original Separatist Crisis regional representative serving Pestage Family during the Clone Wars." />
-  <Hero id="retail_caucus_placeholder_1" faction="Faction.retail_caucus" text="Elian Korr is an original Separatist Crisis regional representative serving Retail Caucus during the Clone Wars." />
-  <Hero id="karfeddion_placeholder_1" faction="Faction.karfeddion" text="Tovan Merin is an original Separatist Crisis regional representative serving Karfeddion during the Clone Wars." />
-  <Hero id="banking_clan_placeholder_1" faction="Faction.banking_clan" text="San Hill serves with Banking Clan during the Clone Wars." />
-  <Hero id="banking_clan_placeholder_2" faction="Faction.ord_trasi" text="Neris Kest is an original Separatist Crisis regional representative serving Ord Trasi during the Clone Wars." />
-  <Hero id="sluis_van_placeholder_1" faction="Faction.sluis_van" text="Lysa Venn is an original Separatist Crisis regional representative serving Sluis Van during the Clone Wars." />
-  <Hero id="botajef_placeholder_1" faction="Faction.botajef" text="Kira Senn is an original Separatist Crisis regional representative serving Botajef Shipyards during the Clone Wars." />
-  <Hero id="centares_placeholder_1" faction="Faction.centares" text="Neris Venn is an original Separatist Crisis regional representative serving Centares during the Clone Wars." />
-  <Hero id="nanthri_placeholder_1" faction="Faction.nanthri" text="Ressa Korr is an original Separatist Crisis regional representative serving Nanth'ri during the Clone Wars." />
-  <Hero id="nanthri_placeholder_2" faction="Faction.daalang" text="Corvin Merin is an original Separatist Crisis regional representative serving Daalang during the Clone Wars." />
-  <Hero id="rattatak_placeholder_1" faction="Faction.rattatak" text="Soren Orrel is an original Separatist Crisis regional representative serving Rattatak during the Clone Wars." />
-  <Hero id="yagdhul_placeholder_1" faction="Faction.yagdhul" text="Tarin Senn is an original Separatist Crisis regional representative serving Yag'Dhul during the Clone Wars." />
-  <Hero id="vondarc_placeholder_1" faction="Faction.vondarc" text="Kira Torren is an original Separatist Crisis regional representative serving Vondarc during the Clone Wars." />
-  <Hero id="gerrenthum_placeholder_1" faction="Faction.figg_conglomerate" text="Vanna Tann is an original Separatist Crisis regional representative serving Figg Conglomerate during the Clone Wars." />
-  <Hero id="gerrenthum_placeholder_2" faction="Faction.incom_industries" text="Kael Merin is an original Separatist Crisis regional representative serving Incom Industries during the Clone Wars." />
-  <Hero id="corporate_alliance_placeholder_1" faction="Faction.murkhana" text="Alia Varek is an original Separatist Crisis regional representative serving Murkhana during the Clone Wars." />
-  <Hero id="corporate_alliance_placeholder_2" faction="Faction.bomis_koori" text="Venn Damar is an original Separatist Crisis regional representative serving Bomis Koori during the Clone Wars." />
-  <Hero id="corporate_alliance_placeholder_3" faction="Faction.kooriva" text="Rina Voss is an original Separatist Crisis regional representative serving Kooriva during the Clone Wars." />
-  <Hero id="charros_placeholder_1" faction="Faction.charros" text="Kira Norr is an original Separatist Crisis regional representative serving Charros during the Clone Wars." />
-  <Hero id="charros_placeholder_2" faction="Faction.boz_pity" text="Tarin Torren is an original Separatist Crisis regional representative serving Boz Pity during the Clone Wars." />
-  <Hero id="charros_placeholder_3" faction="Faction.randon" text="Varen Selan is an original Separatist Crisis regional representative serving Randon during the Clone Wars." />
-  <Hero id="christophsis_placeholder_1" faction="Faction.christophsis" text="Tarin Norr is an original Separatist Crisis regional representative serving Christophsis during the Clone Wars." />
-  <Hero id="dantooine_placeholder_1" faction="Faction.dantooine" text="Ressa Kest is an original Separatist Crisis regional representative serving Dantooine during the Clone Wars." />
-  <Hero id="vallt_placeholder_1" faction="Faction.vallt" text="Sera Rallis is an original Separatist Crisis regional representative serving Vallt during the Clone Wars." />
-  <Hero id="tynna_placeholder_1" faction="Faction.tynna" text="Marek Senn is an original Separatist Crisis regional representative serving Tynna during the Clone Wars." />
-  <Hero id="toong_l_placeholder_1" faction="Faction.toong_l" text="Cassian Dray is an original Separatist Crisis regional representative serving Toong'l during the Clone Wars." />
-  <Hero id="sullust_placeholder_1" faction="Faction.sullust" text="Orlan Tann is an original Separatist Crisis regional representative serving Sullust during the Clone Wars." />
-  <Hero id="sevarcos_placeholder_1" faction="Faction.sevarcos" text="Jalen Venn is an original Separatist Crisis regional representative serving Sevari Spice Lords during the Clone Wars." />
-  <Hero id="ryloth_placeholder_1" faction="Faction.ryloth" text="Bran Valis is an original Separatist Crisis regional representative serving Ryloth during the Clone Wars." />
-  <Hero id="quell_placeholder_1" faction="Faction.quell" text="Davin Damar is an original Separatist Crisis regional representative serving Quell during the Clone Wars." />
-  <Hero id="kabal_placeholder_1" faction="Faction.kabal" text="Talia Tann is an original Separatist Crisis regional representative serving Kabal during the Clone Wars." />
-  <Hero id="lothal_placeholder_1" faction="Faction.lothal" text="Davin Venn is an original Separatist Crisis regional representative serving Lothal during the Clone Wars." />
-  <Hero id="gyndine_placeholder_1" faction="Faction.gyndine" text="Arven Kest is an original Separatist Crisis regional representative serving Gyndine during the Clone Wars." />
-  <Hero id="gizer_placeholder_1" faction="Faction.gizer" text="Cassian Korr is an original Separatist Crisis regional representative serving Gizer during the Clone Wars." />
-  <Hero id="mirial_placeholder_1" faction="Faction.mirial" text="Tovan Dray is an original Separatist Crisis regional representative serving Mirial during the Clone Wars." />
-  <Hero id="karkaris_placeholder_1" faction="Faction.karkaris" text="Venn Dane is an original Separatist Crisis regional representative serving Karkaris during the Clone Wars." />
-  <Hero id="riflor_placeholder_1" faction="Faction.riflor" text="Cassian Merin is an original Separatist Crisis regional representative serving Riflor during the Clone Wars." />
-  <Hero id="monastery_placeholder_1" faction="Faction.monastery" text="Bran Kest is an original Separatist Crisis regional representative serving Order of the Sacred Circle during the Clone Wars." />
-  <Hero id="onderon_placeholder_1" faction="Faction.house_bonteri" text="Davin Corda is an original Separatist Crisis regional representative serving House Bonteri during the Clone Wars." />
-  <Hero id="nakadia_placeholder_1" faction="Faction.nakadia" text="Davin Orrel is an original Separatist Crisis regional representative serving Nakadia during the Clone Wars." />
-  <Hero id="saleucami_placeholder_1" faction="Faction.saleucami" text="Davin Senn is an original Separatist Crisis regional representative serving Saleucami during the Clone Wars." />
-  <Hero id="jabiim_placeholder_1" faction="Faction.jabiim" text="Vanna Kest is an original Separatist Crisis regional representative serving Jabiim during the Clone Wars." />
+	<!--Executive Separatist Council-->
+	<Hero id="dooku"
+		faction="Faction.separatist_council"
+		text="Placeholder" />
+
+	<Hero id="nudo"
+		faction="Faction.separatist_council"
+		text="Placeholder" />
+
+	<Hero id="tikkes"
+		faction="Faction.separatist_council"
+		text="Placeholder" />
+
+	<!--Separatist Senate-->
+	<Hero id="lawise"
+		faction="Faction.separatist_senate"
+		text="Placeholder" />
+
+	<Hero id="mina"
+		faction="Faction.separatist_senate"
+		text="Placeholder" />
+
+	<!--Separatist Droid Army-->
+	<Hero id="grievous"
+		faction="Faction.separatist_army"
+		text="Placeholder" />
+
+	<Hero id="trench"
+		faction="Faction.separatist_army"
+		text="Placeholder" />
+
+	<Hero id="kalani"
+		faction="Faction.separatist_army"
+		text="Placeholder" />
+
+	<Hero id="ventress"
+		faction="Faction.separatist_army"
+		text="Placeholder" />
+
+	<!--Mandalorian Protectors-->
+	<Hero id="spar"
+		faction="Faction.mandalorian_protectors"
+		text="Placeholder" />
+
+	<!--Techno Union-->
+	<Hero id="tambor"
+		faction="Faction.techno_union"
+		text="Placeholder" />
+
+	<Hero id="techno_union_placeholder_2"
+		faction="Faction.blastech"
+		text="Placeholder" />
+
+	<Hero id="techno_union_placeholder_3"
+		faction="Faction.merchant_guild"
+		text="Placeholder" />
+	
+	<!--Trade Federation-->
+	<Hero id="gunray"
+		faction="Faction.trade_defence_force"
+		text="Placeholder" />
+
+	<Hero id="dod"
+		faction="Faction.neimoidian_faction"
+		text="Placeholder" />
+
+	<!--Commerce Guild-->
+	<Hero id="shu"
+		faction="Faction.commerce_guild"
+		text="Placeholder" />
+
+	<Hero id="commerce_guild_placeholder_2"
+		faction="Faction.mining_guild"
+		text="Placeholder" />
+
+	<Hero id="commerce_guild_placeholder_3"
+		faction="Faction.guild_enforcers"
+		text="Placeholder" />
+
+	<!--Corporate Alliance-->
+	<Hero id="dassyne"
+		faction="Faction.corporate_alliance"
+		text="Placeholder" />
+
+	<!--Geonosian Hive-->
+	<Hero id="poggle"
+		faction="Faction.geonosis"
+		text="Placeholder" />
+
+	<!--Zygerrian Slave Empire-->
+	<Hero id="scintel"
+		faction="Faction.zygerria"
+		text="Placeholder" />
+
+	<!--Umbaran Government-->
+	<Hero id="deechi"
+		faction="Faction.umbara"
+		text="Placeholder" />
+
+	<!-- Sy Myrth -->
+	<Hero id="sy_myrth_placeholder_1"
+		faction="Faction.sy_myrth"
+		text="Placeholder" />
+
+	<!-- Agamar -->
+	<Hero id="agamar_placeholder_1"
+		faction="Faction.agamar"
+		text="Placeholder" />
+	
+	<Hero id="agamar_placeholder_2"
+		faction="Faction.agamar"
+		text="Placeholder" />
+
+	<!-- Ciutric Hegemony -->
+	<Hero id="ciutric_placeholder_1"
+		faction="Faction.ciutric"
+		text="Placeholder" />
+
+	<!-- Retail Caucus -->
+	<Hero id="retail_caucus_placeholder_1"
+		faction="Faction.retail_caucus"
+		text="Placeholder" />
+	
+	<!-- Karfeddion -->
+	<Hero id="karfeddion_placeholder_1"
+		faction="Faction.karfeddion"
+		text="Placeholder" />
+
+	<!-- InterGalactic Banking Clan -->
+	<Hero id="banking_clan_placeholder_1"
+		faction="Faction.banking_clan"
+		text="Placeholder" />
+	<Hero id="banking_clan_placeholder_2"
+		faction="Faction.ord_trasi"
+		text="Placeholder" />
+
+	<!-- Sluis Van -->
+	<Hero id="sluis_van_placeholder_1"
+		faction="Faction.sluis_van"
+		text="Placeholder" />
+
+	<!-- Botajef -->
+	<Hero id="botajef_placeholder_1"
+		faction="Faction.botajef"
+		text="Placeholder" />
+	
+	<!-- Centares -->
+	<Hero id="centares_placeholder_1"
+		faction="Faction.centares"
+		text="Placeholder" />
+	
+	<!-- Nanth'ri -->
+	<Hero id="nanthri_placeholder_1"
+		faction="Faction.nanthri"
+		text="Placeholder" />
+	<Hero id="nanthri_placeholder_2"
+		faction="Faction.daalang"
+		text="Placeholder" />
+
+	<!-- Rattatak -->
+	<Hero id="rattatak_placeholder_1"
+		faction="Faction.rattatak"
+		text="Placeholder" />
+	
+	<!-- Yag'Dhul -->
+	<Hero id="yagdhul_placeholder_1"
+		faction="Faction.yagdhul"
+		text="Placeholder" />
+
+	<!-- Vondarc -->
+	<Hero id="vondarc_placeholder_1"
+		faction="Faction.vondarc"
+		text="Placeholder" />
+	
+	<!-- Gerrenthum -->
+	<Hero id="gerrenthum_placeholder_1"
+		faction="Faction.figg_conglomerate"
+		text="Placeholder" />
+	<Hero id="gerrenthum_placeholder_2"
+		faction="Faction.incom_industries"
+		text="Placeholder" />
+
+	<!-- Corporate Alliance -->
+	<Hero id="corporate_alliance_placeholder_1"
+		faction="Faction.murkhana"
+		text="Placeholder" />
+	<Hero id="corporate_alliance_placeholder_2"
+		faction="Faction.bomis_koori"
+		text="Placeholder" />
+	<Hero id="corporate_alliance_placeholder_3"
+		faction="Faction.kooriva"
+		text="Placeholder" />
+
+	<!-- Charros -->
+	<Hero id="charros_placeholder_1"
+		faction="Faction.charros"
+		text="Placeholder" />
+	<Hero id="charros_placeholder_2"
+		faction="Faction.boz_pity"
+		text="Placeholder" />
+	<Hero id="charros_placeholder_3"
+		faction="Faction.randon"
+		text="Placeholder" />
+
+	<!-- Christophsis -->
+	<Hero id="christophsis_placeholder_1"
+		faction="Faction.christophsis"
+		text="Placeholder" />
+
+	<!-- Dantooine -->
+	<Hero id="dantooine_placeholder_1"
+		faction="Faction.dantooine"
+		text="Placeholder" />
+	
+	<!-- Vallt -->
+	<Hero id="vallt_placeholder_1"
+		faction="Faction.vallt"
+		text="Placeholder" />
+
+	<!-- Tynna -->
+	<Hero id="tynna_placeholder_1"
+		faction="Faction.tynna"
+		text="Placeholder" />
+
+	<!-- Toong'l -->
+	<Hero id="toong_l_placeholder_1"
+		faction="Faction.toong_l"
+		text="Placeholder" />
+
+	<!-- Sullust -->
+	<Hero id="sullust_placeholder_1"
+		faction="Faction.sullust"
+		text="Placeholder" />
+
+	<!-- Sevarcos -->
+	<Hero id="sevarcos_placeholder_1"
+		faction="Faction.sevarcos"
+		text="Placeholder" />
+
+	<!-- Ryloth -->
+	<Hero id="ryloth_placeholder_1"
+		faction="Faction.ryloth"
+		text="Placeholder" />
+
+	<!-- Quell -->
+	<Hero id="quell_placeholder_1"
+		faction="Faction.quell"
+		text="Placeholder" />
+	
+	<!-- Kabal -->
+	<Hero id="kabal_placeholder_1"
+		faction="Faction.kabal"
+		text="Placeholder" />
+	
+	<!-- Lothal -->
+	<Hero id="lothal_placeholder_1"
+		faction="Faction.lothal"
+		text="Placeholder" />
+
+	<!-- Gyndine -->
+	<Hero id="gyndine_placeholder_1"
+		faction="Faction.gyndine"
+		text="Placeholder" />
+
+	<!-- Gizer -->
+	<Hero id="gizer_placeholder_1"
+		faction="Faction.gizer"
+		text="Placeholder" />
+	
+	<!-- Mirial -->
+	<Hero id="mirial_placeholder_1"
+		faction="Faction.mirial"
+		text="Placeholder" />
+
+	<!-- Karkaris -->
+	<Hero id="karkaris_placeholder_1"
+		faction="Faction.karkaris"
+		text="Placeholder" />
+
+	<!-- Riflor -->
+	<Hero id="riflor_placeholder_1"
+		faction="Faction.riflor"
+		text="Placeholder" />
+
+	<!-- Monastery -->
+	<Hero id="monastery_placeholder_1"
+		faction="Faction.monastery"
+		text="Placeholder" />
+
+	<!-- Onderon -->
+	<Hero id="onderon_placeholder_1"
+		faction="Faction.house_bonteri"
+		text="Placeholder" />
+
+	<!-- Nakadia -->
+	<Hero id="nakadia_placeholder_1"
+		faction="Faction.nakadia"
+		text="Placeholder" />
+	
+	<!-- Saleucami -->
+	<Hero id="saleucami_placeholder_1"
+		faction="Faction.saleucami"
+		text="Placeholder" />
+	
+	<!-- Jabiim -->
+	<Hero id="jabiim_placeholder_1"
+		faction="Faction.jabiim"
+		text="Placeholder" />
+	
 </Heroes>

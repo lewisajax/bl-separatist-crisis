@@ -63,7 +63,7 @@ namespace SeparatistCrisis.PartyVisuals
 
         public AssignedSpaceShip? GetAssignment(CharacterObject character)
         {
-            if (character?.HeroObject?.Clan != null)
+            if (character != null && character.HeroObject.Clan != null)
             {
                 ClanDefaults? clanDefaults = this.GetAssignment(character.HeroObject.Clan);
                 if (clanDefaults != null && clanDefaults.Children.TryGetValue(character, out AssignedSpaceShip? assignment))
@@ -150,6 +150,7 @@ namespace SeparatistCrisis.PartyVisuals
         }
 
         public void DeserializeDefaults<TObject, TAssignment>(MBObjectManager objectManager, XmlNode parentNode, string nodeName)
+        public void DeserializeDefaults<TObject, TAssignment>(MBObjectManager objectManager, XmlNode parentNode, DefaultAssignment<TObject, TAssignment> assignment)
         {
             if (parentNode == null) return;
 
@@ -328,6 +329,7 @@ namespace SeparatistCrisis.PartyVisuals
             get => this.Children[obj];
         }
 
+        public abstract string NodeName { get; set; }
         public virtual SpaceShip? LordDefault { get; set; }
 
         public virtual SpaceShip? PatrolDefault { get; set; }
@@ -345,6 +347,7 @@ namespace SeparatistCrisis.PartyVisuals
         public static string NodeName
         {
             get => "CultureSpaceShip";
+            set => throw new NotImplementedException();
         }
 
         public CultureObject Culture { get; set; } = null!;
@@ -361,6 +364,7 @@ namespace SeparatistCrisis.PartyVisuals
         public static string NodeName
         {
             get => "KingdomSpaceShip";
+            set => throw new NotImplementedException();
         }
         public Kingdom Kingdom { get; set; } = null!;
 
@@ -372,6 +376,7 @@ namespace SeparatistCrisis.PartyVisuals
         public static string NodeName
         {
             get => "ClanSpaceShip";
+            set => throw new NotImplementedException();
         }
 
         public Clan Clan { get; set; } = null!;

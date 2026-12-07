@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using Helpers;
@@ -1749,7 +1749,7 @@ namespace SeparatistCrisis.Character
     //         {
     //             "act_childhood_militia"
     //         });
-    //         this.RefreshPropsAndClothing(characterCreation, false, "clone_riot_baton", true);
+    //         this.RefreshPropsAndClothing(characterCreation, false, "peasant_hammer_1_t1", true);
     //     }
 
     //     protected void RuralAdolescenceRepairmanOnConsequence(CharacterCreation characterCreation)
@@ -1776,7 +1776,7 @@ namespace SeparatistCrisis.Character
     //         {
     //             "act_childhood_sharp"
     //         });
-    //         this.RefreshPropsAndClothing(characterCreation, false, "model_73_pistol", true);
+    //         this.RefreshPropsAndClothing(characterCreation, false, "composite_bow", true);
     //     }
 
     //     protected void RuralAdolescenceHelperOnConsequence(CharacterCreation characterCreation)

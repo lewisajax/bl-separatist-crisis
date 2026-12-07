@@ -1,4 +1,4 @@
-using SeparatistCrisis.Patches;
+﻿using SeparatistCrisis.Patches;
 using SeparatistCrisis.Utils;
 
 using HarmonyLib;
@@ -99,5 +99,6 @@ namespace SeparatistCrisis.PatchTools
             new BountyHunting.Patches.AlleyThugConversationPatch(),
             new BountyHunting.Patches.MapBarBountyButtonPatch(),
         };
+        private static readonly PatchClass[] _campaignPatchClasses = Array.Empty<PatchClass>();
     }
 }

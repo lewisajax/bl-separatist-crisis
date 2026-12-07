@@ -59,10 +59,10 @@ namespace SeparatistCrisis.Patches
         // This might be a performance issue
         private static bool StepSoundsPrefix(MapScreen __instance, MobileParty party)
         {
-            if (party != null && party.IsVisible && party.MemberRoster.TotalManCount > 0)
+            if (party.IsVisible && party.MemberRoster.TotalManCount > 0)
             {
-                SCMobilePartyVisual partyVisual = SCMobilePartyVisualManager.Current?.GetPartyVisual(party.Party);
-                if (partyVisual?.HumanAgentVisuals != null)
+                SCMobilePartyVisual partyVisual = SCMobilePartyVisualManager.Current.GetPartyVisual(party.Party);
+                if (partyVisual.HumanAgentVisuals != null)
                 {
                     TerrainType faceTerrainType = Campaign.Current.MapSceneWrapper.GetFaceTerrainType(party.CurrentNavigationFace);
                     AgentVisuals agentVisuals = null;
