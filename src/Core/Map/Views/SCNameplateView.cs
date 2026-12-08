@@ -71,8 +71,11 @@ namespace SeparatistCrisis.Views
         {
             base.OnMapScreenUpdate(dt);
             this._dataSource.Update();
+            // 1.5.7: parley highlighting is driven by the "MapParleyModifier" hotkey (vanilla
+            // GauntletMapSettlementNameplateView), not game key 5 (ShowIndicators) as in 1.4.x.
+            bool parleyModifierDown = this.MapScreen.SceneLayer.Input.IsHotKeyDown("MapParleyModifier");
             foreach (SCNameplateVM nameplate in (Collection<SCNameplateVM>)this._dataSource.Nameplates)
-                nameplate.CanParley = this.MapScreen.SceneLayer.Input.IsGameKeyDown(5) && Campaign.Current.Models.EncounterModel.CanMainHeroDoParleyWithParty(nameplate.Settlement.Party, out TextObject _);
+                nameplate.CanParley = parleyModifierDown && Campaign.Current.Models.EncounterModel.CanMainHeroDoParleyWithParty(nameplate.Settlement.Party, out TextObject _);
         }
 
         protected override void OnFinalize()

@@ -376,21 +376,23 @@ namespace SeparatistCrisis.ViewModels
         public override void RefreshDynamicProperties(bool forceUpdate)
         {
             base.RefreshDynamicProperties(forceUpdate);
-            if ((this._bindIsVisibleOnMap && this._currentFaction != this.Settlement.MapFaction) || forceUpdate)
+            // 1.5.7: the base SettlementNameplateVM ctor calls this virtual (forceUpdate: true) before our
+            // ctor body runs, so IsGroup/SettlementGroup are not set yet on that first call; everything
+            // below must tolerate that (it falls back to the plain settlement path).
+            if (this.Settlement == null)
+                return;
+
+            // We use the primary settlement as the cover faction for the group's nameplate
+            Settlement? coverSettlement = (this.IsGroup && this.SettlementGroup?.PrimarySettlement != null)
+                ? this.SettlementGroup!.PrimarySettlement!
+                : this.Settlement;
+            IFaction? targetFaction = coverSettlement.MapFaction;
+            // Compare against the faction we actually display, otherwise group nameplates (whose own
+            // Settlement has no MapFaction) re-run the banner refresh every frame.
+            if ((this._bindIsVisibleOnMap && this._currentFaction != targetFaction) || forceUpdate)
             {
-                // We use the primary settlement as the cover faction for the group's nameplate
-                Clan? ownerClan = null;
-                IFaction? mapFaction = null;
-                if (this.IsGroup && this.SettlementGroup != null)
-                {
-                    ownerClan = this.SettlementGroup.PrimarySettlement.OwnerClan;
-                    mapFaction = this.SettlementGroup.PrimarySettlement.MapFaction;
-                }
-                else
-                {
-                    ownerClan = this.Settlement.OwnerClan;
-                    mapFaction = this.Settlement.MapFaction;
-                }
+                Clan? ownerClan = coverSettlement.OwnerClan;
+                IFaction? mapFaction = targetFaction;
 
                 string str = "#";
                 this._bindFactionColor = str + Color.UIntToColorString((mapFaction != null) ? mapFaction.Color : uint.MaxValue);
