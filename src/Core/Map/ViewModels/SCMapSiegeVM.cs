@@ -15,7 +15,7 @@ namespace SeparatistCrisis.Map.ViewModels
 {
     public class SCMapSiegeVM: ViewModel
     {
-        private bool IsPlayerLeaderOfSiegeEvent
+        internal bool IsPlayerLeaderOfSiegeEvent
         {
             get
             {
@@ -53,8 +53,19 @@ namespace SeparatistCrisis.Map.ViewModels
                 this.PointsOfInterest.Add(new MapSiegePOIVM(MapSiegePOIVM.POIType.WallSection, breachableWallFrames[m], this._mapCamera, m, new Action<MapSiegePOIVM>(this.OnPOISelection)));
             }
             this.ProductionController = new MapSiegeProductionVM();
+
+            // The slot spots are inside the planet model, so the player's side also gets a screen-space panel (movie "SCMapSiegePanel").
+            if (SCMapSiegePanelVM.IsShownForSide(PlayerSiege.PlayerSide))
+            {
+                this.DefencePanel = new SCMapSiegePanelVM(MapSiegePOIVM.POIType.DefenderSiegeMachine, defenderSiegeEngineFrames, this._mapCamera, this.ProductionController, new Action<MapSiegePOIVM>(this.OnPOISelection), () => this.IsPlayerLeaderOfSiegeEvent);
+            }
             this.RefreshValues();
         }
+
+        /// <summary>
+        /// Siege engine panel for the player's side, or null when the panel is not shown for that side.
+        /// </summary>
+        public SCMapSiegePanelVM? DefencePanel { get; }
 
         public override void RefreshValues()
         {
@@ -67,6 +78,7 @@ namespace SeparatistCrisis.Map.ViewModels
             {
                 x.RefreshValues();
             });
+            this.DefencePanel?.RefreshValues();
         }
 
         private void OnPOISelection(MapSiegePOIVM poi)
@@ -142,6 +154,7 @@ namespace SeparatistCrisis.Map.ViewModels
             {
                 mapSiegePOIVM.RefreshBinding();
             }
+            this.DefencePanel?.Update();
             this.ProductionController.Update();
             this.PointsOfInterest.Sort(this._poiDistanceComparer);
         }

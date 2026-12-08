@@ -283,8 +283,8 @@ namespace SeparatistCrisis
             }
 
             // We could send out an event so the submodule doesn't need to know about the singletons
-            SetAssignments.Instance.Dispose();
-            DefaultShipAssignments.Instance.Dispose();
+            SetAssignments.Instance?.Dispose();
+            DefaultShipAssignments.Instance?.Dispose();
         }
 
         public static void OnError(object sender, UnhandledExceptionEventArgs args)

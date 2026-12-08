@@ -1,0 +1,90 @@
+<Prefab>
+  <!--
+    Siege engine panel (SCMapSiegePanelVM), loaded next to the vanilla MapSiegeOverlay movie by SCMapSiegeOverlayView.
+    The settlement is inside the planet model, so the vanilla siege POIs can't be clicked. This panel lists the slots as
+    cards and shows the vanilla production popup (MapSiegeProductionVM) above the clicked card.
+    Card width + horizontal margins (150 + 4 + 4) must match SCMapSiegePanelVM.CardPitch.
+  -->
+  <Window>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="640" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="180" IsVisible="@IsPanelVisible" StackLayout.LayoutMethod="VerticalTopToBottom">
+          <Children>
+
+            <!--Production popup (same item template as the vanilla MapSiegeOverlay popup), centred over the selected card-->
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginBottom="6" IsVisible="@IsPopupVisible">
+              <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" PositionXOffset="@PopupPositionXOffset">
+                  <Children>
+                    <ListPanel DataSource="{ProductionController\PossibleProductionMachines}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                      <ItemTemplate>
+                        <MapSiegeMachineButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="61" SuggestedHeight="61" MarginBottom="2" Brush="MapSiege.Construction.Button" Command.Click="OnSelection" Command.HoverBegin="ExecuteShowTooltip" Command.HoverEnd="ExecuteHideTooltip" MachineID="@MachineID">
+                          <Children>
+                            <OrderSiegeMachineItemButtonWidget Id="MachineIconWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="5" MarginRight="5" MarginTop="5" MarginBottom="5" IsHidden="@IsReserveOption" MachineIconWidget="..\MachineIconWidget" MachineClass="@MachineID" Brush="CustomBattle.Siege.MachineIcon" IsEnabled="false">
+                              <Children>
+                                <AutoHideZeroTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" MarginLeft="3" Brush="MapSiege.Reserve.Number.Text" IntText="@NumberOfMachines" />
+                              </Children>
+                            </OrderSiegeMachineItemButtonWidget>
+                            <TextWidget Id="ReserveCancelTextWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="5" MarginRight="5" MarginTop="5" MarginBottom="5" Text="@ActionText" Brush.FontSize="15" IsVisible="@IsReserveOption" />
+                          </Children>
+                        </MapSiegeMachineButtonWidget>
+                      </ItemTemplate>
+                    </ListPanel>
+                  </Children>
+                </Widget>
+              </Children>
+            </Widget>
+
+            <!--Title bar: collapse / expand-->
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" Brush="SC.SiegePanel.TitleBar" Command.Click="ExecuteToggleExpanded">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="40" Brush="SC.SiegePanel.Title.Text" Text="@TitleText" />
+                <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="20" HorizontalAlignment="Right" MarginRight="8" Brush="SC.SiegePanel.Title.Text" Text="@ToggleText" />
+              </Children>
+            </ButtonWidget>
+
+            <!--Slot cards-->
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Sprite="BlankWhiteSquare_9" Color="#0B0D12C8" IsVisible="@IsExpanded" StackLayout.LayoutMethod="VerticalTopToBottom">
+              <Children>
+                <ListPanel DataSource="{Slots}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="5" MarginBottom="5" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <ItemTemplate>
+                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="72" MarginLeft="4" MarginRight="4" Brush="SC.SiegePanel.Card" IsSelected="@IsSelected" Command.Click="ExecuteSelect" Command.HoverBegin="ExecuteShowTooltip" Command.HoverEnd="ExecuteHideTooltip">
+                      <Children>
+                        <OrderSiegeMachineItemButtonWidget Id="MachineIconWidget" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="34" MarginLeft="4" MarginTop="10" MachineIconWidget="..\MachineIconWidget" MachineClass="@MachineID" Brush="CustomBattle.Siege.MachineIcon" IsEnabled="false" IsVisible="@HasMachine" />
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="16" MarginLeft="42" MarginRight="4" MarginTop="3" Brush="SC.SiegePanel.Small.Text" Text="@SlotText" />
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginLeft="42" MarginRight="4" MarginTop="19" Brush="SC.SiegePanel.Name.Text" Text="@NameText" />
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="16" MarginLeft="42" MarginRight="4" MarginTop="39" Brush="SC.SiegePanel.Small.Text" Text="@StatusText" />
+
+                        <!--Progress / hit point bar (same construction as the vanilla POI slider)-->
+                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="7" VerticalAlignment="Bottom" MarginLeft="6" MarginRight="6" MarginBottom="5" Sprite="BlankWhiteSquare" Color="#272624FF" IsEnabled="false" IsVisible="@HasMachine">
+                          <Children>
+                            <SliderWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="1" MarginRight="1" MarginTop="1" MarginBottom="1" Filler="Filler" Handle="Handle" MaxValueFloat="1" MinValueFloat="0" ValueFloat="@BarValue" IsEnabled="false">
+                              <Children>
+                                <Widget Id="Filler" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="1" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="BlankWhiteSquare" Color="@BarColor" />
+                                <Widget Id="Handle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="1" HorizontalAlignment="Left" VerticalAlignment="Center" IsEnabled="false" IsVisible="false" />
+                              </Children>
+                            </SliderWidget>
+                          </Children>
+                        </Widget>
+                      </Children>
+                    </ButtonWidget>
+                  </ItemTemplate>
+                </ListPanel>
+
+                <!--Shown when the player is not the leader of the siege side (vanilla rule)-->
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginBottom="4" IsVisible="@IsReadOnly">
+                  <Children>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" Brush="SC.SiegePanel.Small.Text" Text="@ReadOnlyText" />
+                  </Children>
+                </Widget>
+              </Children>
+            </ListPanel>
+
+          </Children>
+        </ListPanel>
+
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

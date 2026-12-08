@@ -28,6 +28,8 @@ namespace SeparatistCrisis.Map.Views
 
         private GauntletMovieIdentifier _movie;
 
+        private GauntletMovieIdentifier? _panelMovie;
+
         protected override void CreateLayout()
         {
             base.CreateLayout();
@@ -43,6 +45,10 @@ namespace SeparatistCrisis.Map.Views
                 settlementVisual.SCGetBreachableWallFrames());
             CampaignEvents.SiegeEngineBuiltEvent.AddNonSerializedListener(this, new Action<SiegeEvent, BattleSideEnum, SiegeEngineType>(this.OnSiegeEngineBuilt));
             this._movie = this._layerAsGauntletLayer.LoadMovie("MapSiegeOverlay", this._dataSource);
+            if (this._dataSource.DefencePanel != null)
+            {
+                this._panelMovie = this._layerAsGauntletLayer.LoadMovie("SCMapSiegePanel", this._dataSource.DefencePanel);
+            }
         }
 
         protected override void OnMapScreenUpdate(float dt)
@@ -58,6 +64,11 @@ namespace SeparatistCrisis.Map.Views
 
         protected override void OnFinalize()
         {
+            if (this._panelMovie != null)
+            {
+                this._layerAsGauntletLayer.ReleaseMovie(this._panelMovie);
+                this._panelMovie = null;
+            }
             this._layerAsGauntletLayer.ReleaseMovie(this._movie);
             this._movie = null;
             this._dataSource = null;

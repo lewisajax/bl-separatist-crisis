@@ -76,6 +76,7 @@ namespace SeparatistCrisis.PatchTools
         {
             new OnNewGameCreatedPatch(),
             new OnNewGameCreatedPartialFollowUpPatch(),
+            new HeroSpawnNewGameBatchPatch(),
             new InitializeSandboxXMLsPatch(),
             // new OpenCustomBattleMissionPatch(),
             new GetGameKeyCategoriesListPatch(),
