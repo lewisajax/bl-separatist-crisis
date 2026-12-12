@@ -93,8 +93,14 @@
     <!-- Game Folder(s) -->
     <PropertyGroup>
         <!--Bannerlord's Root Folder. Leave empty if you want it to be tried to be autoresolved.-->
-        <GameFolder Condition="$(IsStable)">$(BANNERLORD_STABLE_DIR)</GameFolder>
-        <GameFolder Condition="$(IsBeta)">$(BANNERLORD_BETA_DIR)</GameFolder>
-        <GameFolder Condition="$(GameFolder) == ''">$(BANNERLORD_GAME_DIR)</GameFolder>
-    </PropertyGroup>
+		<GameFolder Condition="$(IsStable)">$(BANNERLORD_STABLE_DIR)</GameFolder>
+		<GameFolder Condition="$(IsBeta)">$(BANNERLORD_BETA_DIR)</GameFolder>
+		<GameFolder Condition="$(GameFolder) == ''">$(BANNERLORD_GAME_DIR)</GameFolder>
+	</PropertyGroup>
+
+	<!-- UIExtender's Folder -->
+	<PropertyGroup>
+		<UIExtenderFolder Condition="$(UIExtenderFolder) == ''">$(BANNERLORD_UIEXTENDER_DIR)</UIExtenderFolder>
+	</PropertyGroup>
 </Project>
+

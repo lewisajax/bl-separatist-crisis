@@ -7,21 +7,16 @@ using SeparatistCrisis.CampaignSystem;
 using SeparatistCrisis.Components;
 using SeparatistCrisis.Extensions;
 using SeparatistCrisis.InputSystem;
-using SeparatistCrisis.InputSystem;
-using SeparatistCrisis.MissionManagers;
 using SeparatistCrisis.MissionManagers;
 using SeparatistCrisis.Missions;
 using SeparatistCrisis.Models;
 using SeparatistCrisis.ObjectTypes;
-using SeparatistCrisis.PartyVisuals;
-=======
 using SeparatistCrisis.ObjectTypes;
-using SeparatistCrisis.PatchTools;
+using SeparatistCrisis.PartyVisuals;
 using SeparatistCrisis.PatchTools;
 using SeparatistCrisis.SetOverride;
 using SeparatistCrisis.ShipMenu;
 using System;
-using System.Collections.Generic;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
@@ -31,7 +26,6 @@ using TaleWorlds.CampaignSystem.GameComponents;
 using TaleWorlds.Core;
 using TaleWorlds.Engine.InputSystem;
 using TaleWorlds.Engine.Options;
-using TaleWorlds.InputSystem;
 using TaleWorlds.InputSystem;
 using TaleWorlds.Library;
 using TaleWorlds.Localization;
@@ -65,22 +59,6 @@ namespace SeparatistCrisis
 
         public const int SAVE_ID = 0x5c0f75;
 
-        // MBGUID lookup uses the numeric type ID across the whole object manager.
-        // Campaign and combat objects coexist, so these IDs must never overlap.
-        // Combat IDs changed in the sandbox stabilization update: start a fresh
-        // campaign; saves made with the old colliding IDs are not migrated.
-        private static class ObjectTypeIds
-        {
-            internal const uint SettlementGroup = 100U;
-            internal const uint SettlementGroupComponent = 101U;
-            internal const uint SpaceShip = 102U;
-            internal const uint AssignedSpaceShip = 103U;
-            internal const uint Blaster = 104U;
-            internal const uint Ability = 105U;
-            internal const uint AbilityHero = 106U;
-            internal const uint AssignedSet = 107U;
-        }
-
         protected override void OnSubModuleLoad()
         {
             base.OnSubModuleLoad();
@@ -88,10 +66,12 @@ namespace SeparatistCrisis
             AppDomain.CurrentDomain.UnhandledException += SubModule.OnError;
 
             SubModule.Instance = this;
+            SeparatistCrisis.GUI.SCSharedUITheme.Install();
+            SeparatistCrisis.GUI.SCBannerCatalog.Install();
             PatchManager.ApplyMainPatches(MainHarmonyDomain);
-
-            // Optional cinematic video patch. Failures must never prevent Core from loading.
-            MenuBackground.MenuBackgroundIntegration.TryInstall();
+            SeparatistCrisis.Patches.SCMenuMusic.Install();
+            SeparatistCrisis.Patches.SCBannerPreviewSafety.Install();
+            SeparatistCrisis.Patches.SCPreviewDiagnostics.Install();
 
             //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs 
             Harmony swHarmony = new Harmony(SaberHarmonyDomain);
@@ -100,9 +80,18 @@ namespace SeparatistCrisis
             //-----------------------------------------------------------------
 
 
+            // Register the four SC starting cultures before character creation is initialized.
+            SeparatistCrisis.Patches.SCCultureRegistration.Install();
+
+            // Optional cinematic video patch. Failures must never prevent Core from loading.
+            MenuBackground.MenuBackgroundIntegration.TryInstall();
+
             var extender = UIExtender.Create(Name);
             extender.Register(typeof(SubModule).Assembly);
             extender.Enable();
+
+            // Configure XML authority for exported Gauntlet prefabs.
+            SeparatistCrisis.GUI.SCMainMenuXmlAuthority.Apply(extender);
 
             this.InitializeHotKeyManager();
 
@@ -114,6 +103,12 @@ namespace SeparatistCrisis
 
         protected override void OnSubModuleUnloaded()
         {
+            AppDomain.CurrentDomain.UnhandledException -= SubModule.OnError;
+            Input.OnControllerTypeChanged -= this.OnControllerTypeChanged;
+            NativeOptions.OnNativeOptionChanged -= this.OnNativeOptionChanged;
+            SeparatistCrisis.Patches.SCMenuMusic.Uninstall();
+            SeparatistCrisis.Patches.SCBannerPreviewSafety.Uninstall();
+            SeparatistCrisis.Patches.SCPreviewDiagnostics.Uninstall();
             base.OnSubModuleUnloaded();
         }
 
@@ -163,15 +158,10 @@ namespace SeparatistCrisis
             if (game != null && game.GameType is Campaign)
             {
                 PatchManager.ApplyCampaignPatches(CampaignHarmonyDomain);
-<<<<<<< HEAD
                 SeparatistCrisis.Character.SCNarrativeInjector.Install();
                 SeparatistCrisis.Map.SCGalaxyEnvironment.Install();
                 SCSettlementGuardBehavior.Install();
-                var gameStarter = (CampaignGameStarter)gameStarterObject;
-=======
-
                 var gameStarter = (CampaignGameStarter) gameStarterObject;
->>>>>>> parent of 1146921 (All of my latest changes)
                 this.OnRegisterTypes();
 
             }
@@ -179,10 +169,10 @@ namespace SeparatistCrisis
 
         private void OnRegisterTypes()
         {
-            MBObjectManager.Instance.RegisterType<SettlementGroup>("SettlementGroup", "SettlementGroups", 100U);
-            MBObjectManager.Instance.RegisterType<SettlementGroupComponent>("SettlementGroupComponent", "SettlementGroupComponents", 101U);
-            MBObjectManager.Instance.RegisterType<SpaceShip>("SpaceShip", "SpaceShips", 102U);
-            MBObjectManager.Instance.RegisterType<AssignedSpaceShip>("AssignedSpaceShip", "AssignedSpaceShips", 103U);
+            MBObjectManager.Instance.RegisterType<SettlementGroup>("SettlementGroup", "SettlementGroups", SettlementGroup.TYPE_ID);
+            MBObjectManager.Instance.RegisterType<SettlementGroupComponent>("SettlementGroupComponent", "SettlementGroupComponents", SettlementGroupComponent.TYPE_ID);
+            MBObjectManager.Instance.RegisterType<SpaceShip>("SpaceShip", "SpaceShips", SpaceShip.TYPE_ID);
+            MBObjectManager.Instance.RegisterType<AssignedSpaceShip>("AssignedSpaceShip", "AssignedSpaceShips", AssignedSpaceShip.TYPE_ID);
         }
 
         public override void RegisterSubModuleObjects(bool isSavedCampaign)
@@ -196,10 +186,10 @@ namespace SeparatistCrisis
         {
             if (game?.ObjectManager != null)
             {
-                if (game.GameType.GetType() == typeof(CustomGame) || game.GameType.GetType() == typeof(Campaign))
+                if (game.GameType is CustomGame || game.GameType is Campaign)
                 {
-                    game.ObjectManager.RegisterType<Blaster>("Blaster", "Blasters", 100U, true);
-                    game.ObjectManager.RegisterType<Ability>("Ability", "Abilities", 101U, true);
+                    game.ObjectManager.RegisterType<Blaster>("Blaster", "Blasters", Blaster.TYPE_ID, true);
+                    game.ObjectManager.RegisterType<Ability>("Ability", "Abilities", Ability.TYPE_ID, true);
                     MBObjectManager.Instance.LoadXML("Blasters", false);
                     MBObjectManager.Instance.LoadXML("Abilities", false);
                 }
@@ -222,18 +212,19 @@ namespace SeparatistCrisis
             if (game?.ObjectManager != null)
             {
                 // CustomGame loads the NPCCharacters near the end of the pipeline. We need to go after it for BasicCharacterObjects
-                if (game.GameType.GetType() == typeof(CustomGame) || game.GameType.GetType() == typeof(Campaign))
+                if (game.GameType is CustomGame || game.GameType is Campaign)
                 {
-                    game.ObjectManager.RegisterType<AbilityHero>("AbilityHero", "AbilityHeroes", 102U, true);
-                    game.ObjectManager.RegisterType<AssignedSet>("AssignedSet", "AssignedSets", 103U, true);
+                    game.ObjectManager.RegisterType<AbilityHero>("AbilityHero", "AbilityHeroes", AbilityHero.TYPE_ID, true);
+                    game.ObjectManager.RegisterType<AssignedSet>("AssignedSet", "AssignedSets", AssignedSet.TYPE_ID, true);
                     MBObjectManager.Instance.LoadXML("AbilityHeroes", false);
                     MBObjectManager.Instance.LoadXML("AssignedSets", false);
                 }
 
                 // We override SandBoxSubModule's CampaignMissionManager assignment since our mod loads after SandBox
-                if (game.GameType.GetType() == typeof(Campaign))
+                if (game.GameType is Campaign)
                 {
-                    ((Campaign)game.GameType).CampaignMissionManager = new SCCampaignMissionManager();
+                    var campaign = (Campaign)game.GameType;
+                    campaign.CampaignMissionManager = new SCCampaignMissionManager(campaign.CampaignMissionManager);
                 }
             }
         }
@@ -281,7 +272,6 @@ namespace SeparatistCrisis
 
         private void AddBehaviors(CampaignGameStarter gameStarter, Game game)
         {
-<<<<<<< HEAD
             gameStarter.AddBehavior(new SeparatistCrisis.Character.SCCreationFallbackBehavior());
             gameStarter.AddBehavior(new SCMarketStockBehavior());
             gameStarter.AddBehavior(new SCSettlementGuardBehavior());
@@ -292,23 +282,20 @@ namespace SeparatistCrisis
             gameStarter.AddBehavior(new BountyHunting.BountyHunterBehavior());
             gameStarter.AddBehavior(new SCCampaignBehavior());
             gameStarter.AddBehavior(new SpaceShipCampaignBehavior());
-=======
-            gameStarter.AddBehavior(new InitCampaignBehavior());
->>>>>>> parent of 1146921 (All of my latest changes)
         }
 
         private void AddModels(CampaignGameStarter gameStarter)
         {
-<<<<<<< HEAD
+            // We have the benefit of not having to support any other mods' models so we can start with a clean slate
             gameStarter.Models.RemoveAllOfType(typeof(InventoryCapacityModel));
             gameStarter.AddModel(new SCInventoryCapacityModel(new DefaultInventoryCapacityModel()));
+
             gameStarter.Models.RemoveAllOfType(typeof(PartySpeedModel));
             gameStarter.AddModel(new SCPartySpeedModel(new DefaultPartySpeedCalculatingModel()));
+
             gameStarter.Models.RemoveAllOfType(typeof(PartySizeLimitModel));
             gameStarter.AddModel(new SCPartySizeLimitModel(new DefaultPartySizeLimitModel()));
             gameStarter.AddModel(new SCVolunteerModel());
-=======
->>>>>>> parent of 1146921 (All of my latest changes)
         }
 
         public override void OnGameEnd(Game game)
@@ -324,7 +311,7 @@ namespace SeparatistCrisis
             // We could send out an event so the submodule doesn't need to know about the singletons
             SeparatistCrisis.Map.SCGalaxyEnvironment.Reset();
             SetAssignments.Instance.Dispose();
-            PartyVisuals.DefaultShipAssignments.Instance.Dispose();
+            DefaultShipAssignments.Instance.Dispose();
         }
 
         public static void OnError(object sender, UnhandledExceptionEventArgs args)
@@ -340,6 +327,4 @@ namespace SeparatistCrisis
             SeparatistCrisis.GUI.SCLayoutRuntimeOverrides.Tick(dt);
         }
 }
-}
-    }
 }

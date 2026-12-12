@@ -63,6 +63,7 @@ namespace SeparatistCrisis.Missions
                 ViewCreator.CreatePhotoModeView(),
                 // The editor-side siege entity selection view used by v1.4.6 is unavailable in v1.3.15.
                 ViewCreator.CreateMissionOrderOfBattleUIHandler(mission, new SPOrderOfBattleVM()),
+                
                 SCViewCreator.CreateMissionBlasterView(mission),
                 // new MissionGauntletBlasterMissileView(), // Custom
             };
@@ -86,8 +87,6 @@ namespace SeparatistCrisis.Missions
             list.Add(ViewCreator.CreateMissionAgentLockVisualizerView(mission));
             list.Add(new MusicBattleMissionView(false, false));
             list.Add(new DeploymentMissionView());
-            // v1.3.15 does not expose ISiegeDeploymentView / MissionEntitySelectionUIHandler.
-            // Keep the ordinary deployment view; omit only the unavailable entity selection UI.
             list.Add(new MissionFormationTargetSelectionHandler());
             list.Add(ViewCreator.CreateMissionBoundaryCrossingView());
             list.Add(new MissionBoundaryWallView());

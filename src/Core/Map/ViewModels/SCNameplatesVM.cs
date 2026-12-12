@@ -100,7 +100,7 @@ namespace SeparatistCrisis.ViewModels
             // Hideouts
             foreach (Tuple<Settlement, GameEntity> hideout in this._allHideouts)
             {
-                if (SettlementVisibilityCompatibility.IsSpottedOrVisible(hideout.Item1))
+                if (hideout.Item1.IsVisible)
                     this.Nameplates.Add(new SCNameplateVM(hideout.Item1, hideout.Item2, this._mapCamera, this._fastMoveCameraToPosition));
             }
 
@@ -109,7 +109,7 @@ namespace SeparatistCrisis.ViewModels
             {
                 if (retreat.Item1.SettlementComponent is RetirementSettlementComponent settlementComponent)
                 {
-                    if (SettlementVisibilityCompatibility.IsSpottedOrVisible(retreat.Item1))
+                    if (settlementComponent.Settlement.IsVisible)
                         this.Nameplates.Add(new SCNameplateVM(retreat.Item1, retreat.Item2, this._mapCamera, this._fastMoveCameraToPosition));
                 }
                 else
@@ -139,8 +139,6 @@ namespace SeparatistCrisis.ViewModels
 
         public void Update()
         {
-            InformationManager.DisplayMessage(new InformationMessage($"CameraDistance: {MapScreen.Instance.MapCameraView.CameraDistance}"));
-            InformationManager.DisplayMessage(new InformationMessage($"CameraPosZ: {MapScreen.Instance.MapCameraView.Camera.Position.Z}"));
             this._cachedCameraPosition = this._mapCamera.Position;
             TWParallel.For(0, this.Nameplates.Count, this.UpdateNameplateAuxMTPredicate);
             for (int index = 0; index < this.Nameplates.Count; ++index)
