@@ -9,20 +9,7 @@ namespace SeparatistCrisis.Components
 {
     public class SettlementGroupComponent: SettlementComponent
     {
-        [SaveableField(10)]
-        private bool _isSpotted = true;
-
-        public bool IsSpotted
-        {
-            get
-            {
-                return this._isSpotted;
-            }
-            set
-            {
-                this._isSpotted = value;
-            }
-        }
+        public const uint TYPE_ID = 101U;
 
         public override IFaction MapFaction => null;
 

@@ -56,6 +56,8 @@ namespace SeparatistCrisis.ObjectTypes
     */
     public class AbilityHero: MBObjectBase
     {
+        public const uint TYPE_ID = 106U;
+
         public BasicCharacterObject? Character { get; private set; }
 
         public MBReadOnlyList<Ability> Abilities { get; private set; } = null!;

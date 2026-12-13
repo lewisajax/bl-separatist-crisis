@@ -15,6 +15,7 @@ namespace SeparatistCrisis.SetOverride
 {
     public class SetAssignments
     {
+        // Now that we have our own CampaignObjectsManager class setup, we'll need to move this stuff into there
         public static SetAssignments Instance { get; } = new SetAssignments();
 
         public bool HasDeserializedAssignments { get; set; }

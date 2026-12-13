@@ -18,6 +18,8 @@ namespace SeparatistCrisis.ObjectTypes
 {
     public class SettlementGroup: MBObjectBase
     {
+        public const uint TYPE_ID = 100U; 
+
         public Settlement? MapEntity { get; set; }
 
         public bool AreBoundEntitiesHidden { get; set; }

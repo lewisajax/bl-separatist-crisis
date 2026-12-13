@@ -15,6 +15,8 @@ namespace SeparatistCrisis.ObjectTypes
 {
     public class AssignedSet : MBObjectBase
     {
+        public const uint TYPE_ID = 107U;
+
         private BasicCharacterObject _character = null!;
 
         public BasicCharacterObject Character

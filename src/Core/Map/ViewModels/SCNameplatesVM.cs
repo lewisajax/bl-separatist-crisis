@@ -90,7 +90,7 @@ namespace SeparatistCrisis.ViewModels
             {
                 if (group.Item1.SettlementComponent is SettlementGroupComponent settlementComponent)
                 {
-                    if (settlementComponent.IsSpotted)
+                    if (settlementComponent.Settlement.IsVisible)
                         this.Nameplates.Add(new SCNameplateVM(group.Item1, group.Item2, this._mapCamera, this._fastMoveCameraToPosition, true));
                 }
                 else
@@ -100,7 +100,7 @@ namespace SeparatistCrisis.ViewModels
             // Hideouts
             foreach (Tuple<Settlement, GameEntity> hideout in this._allHideouts)
             {
-                if (SettlementVisibilityCompatibility.IsSpottedOrVisible(hideout.Item1))
+                if (hideout.Item1.IsVisible)
                     this.Nameplates.Add(new SCNameplateVM(hideout.Item1, hideout.Item2, this._mapCamera, this._fastMoveCameraToPosition));
             }
 
@@ -109,7 +109,7 @@ namespace SeparatistCrisis.ViewModels
             {
                 if (retreat.Item1.SettlementComponent is RetirementSettlementComponent settlementComponent)
                 {
-                    if (SettlementVisibilityCompatibility.IsSpottedOrVisible(retreat.Item1))
+                    if (settlementComponent.Settlement.IsVisible)
                         this.Nameplates.Add(new SCNameplateVM(retreat.Item1, retreat.Item2, this._mapCamera, this._fastMoveCameraToPosition));
                 }
                 else

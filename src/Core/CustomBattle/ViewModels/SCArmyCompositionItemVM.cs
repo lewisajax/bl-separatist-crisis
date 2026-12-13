@@ -336,10 +336,25 @@ namespace SeparatistCrisis.CustomBattle
 
         private MBReadOnlyList<BasicCharacterObject> GetDefaultCharacters()
         {
-            var defaults = new MBList<BasicCharacterObject>();
-            BasicCharacterObject character = _allCharacterObjects.FirstOrDefault(IsValidUnitItem);
-            if (character != null) defaults.Add(character);
-            return defaults;
+            MBList<BasicCharacterObject> mblist = new MBList<BasicCharacterObject>();
+            FormationClass formation = FormationClass.NumberOfAllFormations;
+            switch (_type)
+            {
+                case CompositionType.MeleeInfantry:
+                    formation = FormationClass.Infantry;
+                    break;
+                case CompositionType.RangedInfantry:
+                    formation = FormationClass.Ranged;
+                    break;
+                case CompositionType.MeleeCavalry:
+                    formation = FormationClass.Cavalry;
+                    break;
+                case CompositionType.RangedCavalry:
+                    formation = FormationClass.HorseArcher;
+                    break;
+            }
+            mblist.Add(CustomBattleHelper.GetDefaultTroopOfFormationForFaction(_culture, formation));
+            return mblist;
         }
 
         public static StringItemWithHintVM GetTroopTypeIconData(CompositionType type, bool isBig = false)

@@ -1,81 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <BodyProperties>
-    <BodyProperty id="clone_base">
-		<BodyPropertiesMin version="4" age="21.29" weight="0.162" build="0.3657"
-			key="00000007800000000160000000113151100171100000100021111101800101000050600305111101000000000000000000000000000000000000000000A00000" />
-		<BodyPropertiesMax version="4" age="40" weight="0.733" build="0.5651"
-			key="0010C80E40003A5CEF8EFCBC985EBED9E9EE8EE8EEB6FEEDEDFFEEEE8DCA8F6D0388803508EFEEEF000000000000000000000000000000000000000067009005" />
-		<hair_tags>
-			<hair_tag name="LongAndBushy" />
-			<hair_tag name="SlickedLong" />
-			<hair_tag name="SlickedLong" />
-			<hair_tag name="PartedAndCombedBack" />
-			<hair_tag name="PartedAndCombedBack" />
-			<hair_tag name="Tousled" />
-			<hair_tag name="Tousled" />
-			<hair_tag name="Short" />
-			<hair_tag name="Short" />
-			<hair_tag name="PageBoy" />
-			<hair_tag name="PageBoy" />
-			<hair_tag name="PageBoy" />
-			<hair_tag name="Bowl" />
-			<hair_tag name="Bowl" />
-			<hair_tag name="ShortAndThin" />
-			<hair_tag name="SlickedShort" />
-			<hair_tag name="ShortWavy" />
-			<hair_tag name="Bandit Hair 1" />
-			<hair_tag name="Afro Hair 5" />
-			<hair_tag name="Viking Hair" />
-			<hair_tag name="Monk Hair" />
-			<hair_tag name="Monk Hair" />
-		</hair_tags>
-		<beard_tags>
-			<beard_tag name="Cleanshaven" />
-			<beard_tag name="MustacheAndPatch" />
-			<beard_tag name="MediumMustache" />
-			<beard_tag name="WaxedMustache" />
-			<beard_tag name="WaxedMustache" />
-			<beard_tag name="DroopyMustache" />
-			<beard_tag name="LightGoatee" />
-			<beard_tag name="LightGoatee" />
-			<beard_tag name="BushyGoatee" />
-			<beard_tag name="BushyGoatee" />
-			<beard_tag name="WaxedBeardWithShavedCheeks" />
-			<beard_tag name="WaxedBeardWithShavedCheeks" />
-			<beard_tag name="BeardWithShavedCheeks" />
-			<beard_tag name="BeardWithShavedCheeks" />
-			<beard_tag name="TrimmedDutch" />
-			<beard_tag name="TrimmedDutch" />
-			<beard_tag name="TrimmedDutch" />
-			<beard_tag name="Sideburns" />
-			<beard_tag name="Sideburns" />
-			<beard_tag name="Sideburns" />
-			<beard_tag name="MediumDutch" />
-			<beard_tag name="MediumDutch" />
-			<beard_tag name="Stubble" />
-			<beard_tag name="CircleBeard" />
-			<beard_tag name="LampshedeMustache" />
-			<beard_tag name="VanDykeBeard" />
-		</beard_tags>
-		<tattoo_tags>
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Scar2" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Scar4" />
-			<tattoo_tag name="Scar5" />
-			<tattoo_tag name="Scar7" />
-			<tattoo_tag name="Scar10" />
-			<tattoo_tag name="Scar11" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Cleanface" />
-			<tattoo_tag name="Scar15" />
-			<tattoo_tag name="Scar15" />
-		</tattoo_tags>
-	</BodyProperty>
 	<BodyProperty id="human_male_base">
 		<BodyPropertiesMin version="4" age="21.29" weight="0.162" build="0.3657"
 			key="00000007800000000160000000113151100171100000100021111101800101000050600305111101000000000000000000000000000000000000000000A00000" />
@@ -152,6 +76,311 @@
 			<tattoo_tag name="Scar15" />
 		</tattoo_tags>
 	</BodyProperty>
+
+	<!-- Republic -->
+	<BodyProperty id="republic_villager">
+		<BodyPropertiesMin version="4" age="19.57" weight="0.3164" build="0.2485" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+		<BodyPropertiesMax version="4" age="69.94" weight="0.9923" build="0.7052" key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+		<hair_tags>
+			<hair_tag name="Tousled" />
+			<hair_tag name="Tousled" />
+			<hair_tag name="Short" />
+			<hair_tag name="Short" />
+			<hair_tag name="ShortAndThin" />
+			<hair_tag name="ShortAndThin" />
+			<hair_tag name="SlickedShort" />
+			<hair_tag name="SlickedShort" />
+			<hair_tag name="ShortWavy" />
+			<hair_tag name="ShortWavy" />
+			<hair_tag name="Afro Hair 5" />
+			<hair_tag name="Afro Hair 5" />
+			<hair_tag name="Afro Hair 5" />
+			<hair_tag name="Afro Hair 5" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag name="Cleanshaven" />
+			<beard_tag name="Cleanshaven" />
+			<beard_tag name="Cleanshaven" />
+			<beard_tag name="TrimmedDutch" />
+			<beard_tag name="Stubble" />
+			<beard_tag name="Stubble" />
+			<beard_tag name="Stubble 1" />
+			<beard_tag name="Stubble 1" />
+			<beard_tag name="Stubble 2" />
+			<beard_tag name="Stubble 2" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Scar1" />
+			<tattoo_tag name="Scar2" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Scar4" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Scar15" />
+			<tattoo_tag name="Scar15" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty id="republic_townswoman">
+		<BodyPropertiesMin version="4" age="19.05" weight="0.2918" build="0.2886" key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+		<BodyPropertiesMax version="4" age="65.36" weight="0.7701" build="0.838" key="001EF80FC0000015FFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061800000" />
+		<hair_tags>
+			<hair_tag
+				name="LongOvershoulder" />
+			<hair_tag
+				name="TiedLongOverShoulder" />
+			<hair_tag
+				name="TiedLongOverShoulder" />
+			<hair_tag
+				name="AboveShoulderLength" />
+			<hair_tag
+				name="TiedInBack" />
+			<hair_tag
+				name="TiedInBack" />
+			<hair_tag
+				name="BraidedInBack" />
+			<hair_tag
+				name="BraidedInBack" />
+			<hair_tag
+				name="ShoulderLengthTied" />
+			<hair_tag
+				name="ShoulderLengthTied" />
+			<hair_tag
+				name="ShoulderLengthTied" />
+			<hair_tag
+				name="BraidedAboveEars" />
+			<hair_tag
+				name="Ukrainian" />
+			<hair_tag
+				name="Ukrainian" />
+			<hair_tag
+				name="Bobbed" />
+			<hair_tag
+				name="Bobbed" />
+			<hair_tag
+				name="High Ponytail" />
+			<hair_tag
+				name="BraidedAboveEars" />
+			<hair_tag
+				name="Bobbed" />
+			<hair_tag
+				name="Ukrainian" />
+		</hair_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Eastern14" />
+			<tattoo_tag
+				name="Scar11" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Scar1" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Eastern15" />
+			<tattoo_tag
+				name="Eastern16" />
+			<tattoo_tag
+				name="Eastern17" />
+			<tattoo_tag
+				name="Eastern18" />
+			<tattoo_tag
+				name="Eastern19" />
+		</tattoo_tags>
+	</BodyProperty>
+	<BodyProperty id="republic_townsman">
+		<BodyPropertiesMin
+			version="4"
+			age="19.57"
+			weight="0.3164"
+			build="0.2485"
+			key="00082008000000000070010000001100001000110010200000000001010000000040600304010000000000000000000000000000000000000000000010880000" />
+		<BodyPropertiesMax
+			version="4"
+			age="65.94"
+			weight="0.9923"
+			build="0.7052"
+			key="001EF80FC0003A5CFFFFEFEFFEEFFF7EFCFFFFF8CFF3EFFEFFFFFFFFFFFFFFFF00B8B0030BFFFFEF000000000000000000000000000000000000000061809105" />
+		<hair_tags>
+			<hair_tag
+				name="Tousled" />
+			<hair_tag
+				name="Tousled" />
+			<hair_tag
+				name="Short" />
+			<hair_tag
+				name="Short" />
+			<hair_tag
+				name="ShortAndThin" />
+			<hair_tag
+				name="ShortAndThin" />
+			<hair_tag
+				name="SlickedShort" />
+			<hair_tag
+				name="SlickedShort" />
+			<hair_tag
+				name="ShortWavy" />
+			<hair_tag
+				name="ShortWavy" />
+			<hair_tag
+				name="Afro Hair 5" />
+			<hair_tag
+				name="Afro Hair 5" />
+			<hair_tag
+				name="Afro Hair 5" />
+			<hair_tag
+				name="Afro Hair 5" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag
+				name="Cleanshaven" />
+			<beard_tag
+				name="Cleanshaven" />
+			<beard_tag
+				name="Cleanshaven" />
+			<beard_tag
+				name="Cleanshaven" />
+			<beard_tag
+				name="TrimmedDutch" />
+			<beard_tag
+				name="LightShortBeard" />
+			<beard_tag
+				name="HeavyShortBeard" />
+			<beard_tag
+				name="BushyBandholz" />
+			<beard_tag
+				name="Stubble" />
+			<beard_tag
+				name="Stubble" />
+			<beard_tag
+				name="Stubble" />
+			<beard_tag
+				name="Stubble 1" />
+			<beard_tag
+				name="Stubble 1" />
+			<beard_tag
+				name="Stubble 2" />
+			<beard_tag
+				name="Stubble 2" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Scar1" />
+			<tattoo_tag
+				name="Scar2" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Scar4" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Cleanface" />
+			<tattoo_tag
+				name="Scar15" />
+			<tattoo_tag
+				name="Scar15" />
+		</tattoo_tags>
+	</BodyProperty>
+    <BodyProperty id="clone_base">
+		<BodyPropertiesMin version="4" age="21.29" weight="0.162" build="0.3657"
+			key="00000007800000000160000000113151100171100000100021111101800101000050600305111101000000000000000000000000000000000000000000A00000" />
+		<BodyPropertiesMax version="4" age="40" weight="0.733" build="0.5651"
+			key="0010C80E40003A5CEF8EFCBC985EBED9E9EE8EE8EEB6FEEDEDFFEEEE8DCA8F6D0388803508EFEEEF000000000000000000000000000000000000000067009005" />
+		<hair_tags>
+			<hair_tag name="LongAndBushy" />
+			<hair_tag name="SlickedLong" />
+			<hair_tag name="SlickedLong" />
+			<hair_tag name="PartedAndCombedBack" />
+			<hair_tag name="PartedAndCombedBack" />
+			<hair_tag name="Tousled" />
+			<hair_tag name="Tousled" />
+			<hair_tag name="Short" />
+			<hair_tag name="Short" />
+			<hair_tag name="PageBoy" />
+			<hair_tag name="PageBoy" />
+			<hair_tag name="PageBoy" />
+			<hair_tag name="Bowl" />
+			<hair_tag name="Bowl" />
+			<hair_tag name="ShortAndThin" />
+			<hair_tag name="SlickedShort" />
+			<hair_tag name="ShortWavy" />
+			<hair_tag name="Bandit Hair 1" />
+			<hair_tag name="Afro Hair 5" />
+			<hair_tag name="Viking Hair" />
+			<hair_tag name="Monk Hair" />
+			<hair_tag name="Monk Hair" />
+		</hair_tags>
+		<beard_tags>
+			<beard_tag name="Cleanshaven" />
+			<beard_tag name="MustacheAndPatch" />
+			<beard_tag name="MediumMustache" />
+			<beard_tag name="WaxedMustache" />
+			<beard_tag name="WaxedMustache" />
+			<beard_tag name="DroopyMustache" />
+			<beard_tag name="LightGoatee" />
+			<beard_tag name="LightGoatee" />
+			<beard_tag name="BushyGoatee" />
+			<beard_tag name="BushyGoatee" />
+			<beard_tag name="WaxedBeardWithShavedCheeks" />
+			<beard_tag name="WaxedBeardWithShavedCheeks" />
+			<beard_tag name="BeardWithShavedCheeks" />
+			<beard_tag name="BeardWithShavedCheeks" />
+			<beard_tag name="TrimmedDutch" />
+			<beard_tag name="TrimmedDutch" />
+			<beard_tag name="TrimmedDutch" />
+			<beard_tag name="Sideburns" />
+			<beard_tag name="Sideburns" />
+			<beard_tag name="Sideburns" />
+			<beard_tag name="MediumDutch" />
+			<beard_tag name="MediumDutch" />
+			<beard_tag name="Stubble" />
+			<beard_tag name="CircleBeard" />
+			<beard_tag name="LampshedeMustache" />
+			<beard_tag name="VanDykeBeard" />
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Scar2" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Scar4" />
+			<tattoo_tag name="Scar5" />
+			<tattoo_tag name="Scar7" />
+			<tattoo_tag name="Scar10" />
+			<tattoo_tag name="Scar11" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Cleanface" />
+			<tattoo_tag name="Scar15" />
+			<tattoo_tag name="Scar15" />
+		</tattoo_tags>
+	</BodyProperty>
+
+	<!-- Separatist -->
 	<BodyProperty id="b1_droid_base">
 		<BodyPropertiesMin version="4" age="21.29" weight="0.162" build="0.3657"
 			key="00000007800000000160000000113151100171100000100021111101800101000050600305111101000000000000000000000000000000000000000000A00000" />
@@ -228,6 +457,8 @@
 			<tattoo_tag name="Scar15" />
 		</tattoo_tags>
 	</BodyProperty>
+
+	<!-- Bandits -->
 	<BodyProperty id="fighter_weequay_pirates">
 		<BodyPropertiesMin version="4" age="21.29" weight="0.162" build="0.3657"
 			key="00000007800000000160000000113151100171100000100021111101800101000050600305111101000000000000000000000000000000000000000000A00000" />

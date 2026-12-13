@@ -145,4 +145,193 @@
 			<Equipment slot="Leg" id="Item.p1_clone_boots_trooper" /> <!-- clone_commando_boots -->
 		</EquipmentSet>
 	</EquipmentRoster>
+	<!-- Generic -->
+	<EquipmentRoster id="republic_npc_wanderer_equipment_template" culture="Culture.republic">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.cloth_tunic" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Leg" id="Item.strapped_shoes" />
+			<Equipment slot="Cape" id="Item.scarf" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.tied_cloth_tunic" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Head" id="Item.merchants_hat" />
+			<Equipment slot="Leg" id="Item.wrapped_shoes" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Body" id="Item.tundra_tunic" />
+			<Equipment slot="Leg" id="Item.strapped_leather_boots" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.hemp_tunic" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.strapped_shoes" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.footmans_tunic" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Head" id="Item.merchants_hat" />
+			<Equipment slot="Leg" id="Item.strapped_shoes" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.fine_town_tunic" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Leg" id="Item.strapped_leather_boots" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.fine_town_tunic" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Leg" id="Item.leather_boots" />
+			<Equipment slot="Head" id="Item.merchants_hat" />
+			<Equipment slot="Cape" id="Item.scarf" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.burlap_waistcoat" />
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Leg" id="Item.strapped_leather_boots" />
+			<Equipment slot="Gloves" id="Item.armwraps" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Body" id="Item.cloth_tunic" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.highland_leg_wrappings" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+			<Equipment slot="Body" id="Item.cloth_tunic" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.highland_leg_wrappings" />
+		</EquipmentSet>
+	</EquipmentRoster>
+	<EquipmentRoster id="republic_template_medium" culture="Culture.republic">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_1_t5" />
+			<Equipment slot="Item1" id="Item.reinforced_kite_shield" />
+			<Equipment slot="Head" id="Item.empire_battle_crown_north" />
+			<Equipment slot="Body" id="Item.empire_plate_vest_armor" />
+			<Equipment slot="Cape" id="Item.varangian_bra_royal" />
+			<Equipment slot="Leg" id="Item.decorated_imperial_boots" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_1_t5" />
+			<Equipment slot="Item1" id="Item.reinforced_kite_shield" />
+			<Equipment slot="Head" id="Item.ironlame_feathered_spangenhelm_over_mail" />
+			<Equipment slot="Body" id="Item.imperial_lamellar" />
+			<Equipment slot="Cape" id="Item.empire_warrior_padded_armor_shoulder" />
+			<Equipment slot="Leg" id="Item.lamellar_plate_boots" />
+			<Equipment slot="Gloves" id="Item.mail_mitten" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_2_t5" />
+			<Equipment slot="Item1" id="Item.reinforced_kite_shield" />
+			<Equipment slot="Head" id="Item.ironlame_feathered_spangenhelm_over_leather" />
+			<Equipment slot="Body" id="Item.imperial_scale_armor" />
+			<Equipment slot="Cape" id="Item.a_empire_plated_shoulder_a" />
+			<Equipment slot="Leg" id="Item.mail_cavalier_boots" />
+			<Equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_3_t5" />
+			<Equipment slot="Item1" id="Item.heavy_horsemans_kite_shield" />
+			<Equipment slot="Head" id="Item.leatherlame_feathered_spangenhelm_over_leather" />
+			<Equipment slot="Body" id="Item.lamellar_with_scale_skirt" />
+			<Equipment slot="Cape" id="Item.empire_warrior_padded_armor_shoulder" />
+			<Equipment slot="Leg" id="Item.plated_strip_boots" />
+			<Equipment slot="Gloves" id="Item.plated_strip_gauntlets" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_mace_4_t5" />
+			<Equipment slot="Item1" id="Item.heavy_horsemans_kite_shield" />
+			<Equipment slot="Head" id="Item.empire_jewelled_helmet" />
+			<Equipment slot="Body" id="Item.imperial_lamellar" />
+			<Equipment slot="Cape" id="Item.a_empire_plated_shoulder_a" />
+			<Equipment slot="Leg" id="Item.decorated_imperial_boots" />
+			<Equipment slot="Gloves" id="Item.mail_mitten" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_mace_4_t5" />
+			<Equipment slot="Item1" id="Item.heavy_horsemans_kite_shield" />
+			<Equipment slot="Head" id="Item.feathered_spangenhelm_over_imperial_coif" />
+			<Equipment slot="Body" id="Item.imperial_scale_armor" />
+			<Equipment slot="Leg" id="Item.decorated_imperial_boots" />
+			<Equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_mace_4_t5" />
+			<Equipment slot="Item1" id="Item.fortified_kite_shield" />
+			<Equipment slot="Head" id="Item.ironlame_feathered_spangenhelm" />
+			<Equipment slot="Body" id="Item.lamellar_with_scale_skirt" />
+			<Equipment slot="Leg" id="Item.decorated_imperial_boots" />
+			<Equipment slot="Gloves" id="Item.plated_strip_gauntlets" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsLordTemplate="true" />
+	</EquipmentRoster>
+	<EquipmentRoster id="republic_template_heavy" culture="Culture.republic">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_1_t5" />
+			<Equipment slot="Item1" id="Item.reinforced_kite_shield" />
+			<Equipment slot="Head" id="Item.ironlame_feathered_spangenhelm_over_mail" />
+			<Equipment slot="Body" id="Item.imperial_lamellar" />
+			<Equipment slot="Cape" id="Item.imperial_studded_strip_shoulders" />
+			<Equipment slot="Leg" id="Item.lamellar_plate_boots" />
+			<Equipment slot="Gloves" id="Item.mail_mitten" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_2_t5" />
+			<Equipment slot="Item1" id="Item.reinforced_kite_shield" />
+			<Equipment slot="Head" id="Item.ironlame_feathered_spangenhelm_over_leather" />
+			<Equipment slot="Body" id="Item.imperial_scale_armor" />
+			<Equipment slot="Leg" id="Item.mail_cavalier_boots" />
+			<Equipment slot="Cape" id="Item.studded_imperial_neckguard" />
+			<Equipment slot="Gloves" id="Item.reinforced_mail_mitten" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_noble_sword_3_t5" />
+			<Equipment slot="Item1" id="Item.heavy_horsemans_kite_shield" />
+			<Equipment slot="Head" id="Item.feathered_spangenhelm_over_imperial_coif" />
+			<Equipment slot="Body" id="Item.lamellar_with_scale_skirt" />
+			<Equipment slot="Cape" id="Item.imperial_studded_strip_shoulders" />
+			<Equipment slot="Leg" id="Item.plated_strip_boots" />
+			<Equipment slot="Gloves" id="Item.lamellar_plate_gauntlets" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.empire_mace_4_t5" />
+			<Equipment slot="Item1" id="Item.heavy_horsemans_kite_shield" />
+			<Equipment slot="Head" id="Item.empire_guarded_lord_helmet" />
+			<Equipment slot="Body" id="Item.imperial_lamellar" />
+			<Equipment slot="Cape" id="Item.imperial_studded_strip_shoulders" />
+			<Equipment slot="Leg" id="Item.decorated_imperial_boots" />
+			<Equipment slot="Gloves" id="Item.lamellar_plate_gauntlets" />
+			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
+			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
+		</EquipmentSet>
+		<Flags
+			IsLordTemplate="true" />
+	</EquipmentRoster>
 </EquipmentRosters>
