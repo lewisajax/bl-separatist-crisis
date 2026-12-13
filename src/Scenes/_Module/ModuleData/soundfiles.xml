@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="sound">
+  <asset_files>
+    <file name="sc_scenes.bank" decompress_samples="false" />
+    <file name="sc_audio_master.strings.bank" decompress_samples="false" />
+  </asset_files>
+</base>
