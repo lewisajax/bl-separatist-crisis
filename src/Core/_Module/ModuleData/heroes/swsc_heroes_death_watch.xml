@@ -1,35 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Heroes>
-	<!--House Vizsla-->
-	<Hero id="vizsla"
-		faction="Faction.house_vizsla"
-		text="Placeholder" />
-
-	<!--House Kryze-->
-	<Hero id="katan"
-		father="Hero.adonai"
-		faction="Faction.house_kryze"
-		text="Placeholder" />
-
-	<!--Clan Wren-->
-	<Hero id="ursa"
-		spouse="Hero.alrich"
-		faction="Faction.clan_wren"
-		text="Placeholder" />
-
-	<!--Clan Fett-->
-	<Hero id="boba"
-		father="Hero.jango"
-		faction="Faction.clan_fett"
-		text="Placeholder" />
-
-	<!--House Kast-->
-	<Hero id="rook"
-		faction="Faction.house_kast"
-		text="Placeholder" />
-
-	<!--Clan Saxon-->
-	<Hero id="gar"
-		faction="Faction.clan_saxon"
-		text="Placeholder" />
+  <Hero id="vizsla" faction="Faction.house_vizsla" text="Pre Vizsla serves with House Vizsla during the Clone Wars." />
+  <Hero id="katan" faction="Faction.house_kryze" text="Bo-Katan Kryze serves with House Kryze during the Clone Wars." />
+  <Hero id="ursa" faction="Faction.clan_wren" text="Ursa Wren serves with Clan Wren during the Clone Wars." />
+  <Hero id="boba" faction="Faction.clan_fett" text="Boba Fett serves with Clan Fett during the Clone Wars." />
+  <Hero id="rook" faction="Faction.house_kast" text="Rook Kast serves with House Kast during the Clone Wars." />
+  <Hero id="gar" faction="Faction.clan_saxon" text="Gar Saxon serves with Clan Saxon during the Clone Wars." />
 </Heroes>

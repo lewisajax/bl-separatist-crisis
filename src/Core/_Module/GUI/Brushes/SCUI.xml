@@ -1,0 +1,1373 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Brushes>
+  <Brush Name="SC.CC.NextButton" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_button_primary_9_slice" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_button_primary_hover_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="2" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.BackButton" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_button_back" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_button_back_hover" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.SelectionButton" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_button_secondary_9_slice" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_button_secondary_hover_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Switcher" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_switcher_frame" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.ArrowLeft" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_arrow_left_small" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.ArrowRight" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_arrow_right_small" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.SliderKnob" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_slider_minimal_knob" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.VoiceSample" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_voice_sample" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Body" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_body_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Face" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_face_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Eyes" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_eyes_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Nose" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_nose_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Mouth" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_mouth_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Hair" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_hair_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Tab.Taint" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_taint_tab" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.3" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.MaleCard" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_male_card" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="0.7" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.FemaleCard" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_female_card" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.8" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="0.7" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Text" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF">
+    <Layers>
+      <BrushLayer Name="Default" Color="#FFFFFF00" />
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontSize="25" FontColor="#FFFFFFFF">
+        <BrushLayer Name="Default" FontColor="#FFFFFFFF" />
+      </Style>
+      <Style Name="Disabled" FontSize="25" FontColor="#FFFFFFFF" TextAlphaFactor="0.6" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.VoiceNumberText" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF">
+    <Layers>
+      <BrushLayer Name="Default" Color="#FFFFFF00" />
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontSize="25" FontColor="#FFFFFFFF">
+        <BrushLayer Name="Default" FontColor="#FFFFFFFF" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Extension.Button" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_extension_button" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.15" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" ColorFactor="1.20" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.CC.Extension.ClothesButton" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_cc_clothes_on" />
+      <BrushLayer Name="Selected" Sprite="sc_cc_clothes_off" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.15" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.85" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" IsHidden="true" />
+        <BrushLayer Name="Selected" AlphaFactor="1" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="0.45" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Title" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="31" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="31" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="31" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="31" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="31" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Description" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="24" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Positive" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="27" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Negative" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="27" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Action" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="24" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Label" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="23" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="23" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="23" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="23" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="23" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Value" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="24" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="24" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Text.Choice" Font="FiraSansExtraCondensed-Regular" FontColor="#FFFFFFFF" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Hovered" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Pressed" FontSize="27" FontColor="#FFFFFFFF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Selected" FontSize="27" FontColor="#000000FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+      <Style Name="Disabled" FontSize="27" FontColor="#A0A0A0FF" TextGlowRadius="0" TextOutlineAmount="0" TextBlur="0" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Selection" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="BlankWhiteSquare_9" Color="#2A2A2AFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" Color="#2A2A2AFF" AlphaFactor="1" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" Color="#343434FF" AlphaFactor="1" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" Color="#1E1E1EFF" AlphaFactor="1" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" Color="#FFFFFFFF" AlphaFactor="1" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" Color="#2A2A2AFF" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.GenderCard" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="BlankWhiteSquare_9" Color="#000000FF" />
+      <BrushLayer Name="Selected" Sprite="BlankWhiteSquare_9" Color="#FFFFFF66" ExtendLeft="-4" ExtendRight="-4" ExtendTop="-4" ExtendBottom="-4" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" AlphaFactor="1" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" AlphaFactor="1" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" AlphaFactor="1" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" AlphaFactor="1" />
+        <BrushLayer Name="Selected" AlphaFactor="1" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.5" />
+        <BrushLayer Name="Selected" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Culture.Grid.Card" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Edge" Sprite="BlankWhiteSquare_9" ExtendLeft="-3" ExtendRight="-3" ExtendTop="-3" ExtendBottom="-3" Color="#FFFFFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Edge" AlphaFactor="0" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Edge" AlphaFactor="1" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Edge" AlphaFactor="0.7" IsHidden="false" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Edge" AlphaFactor="0.75" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Edge" AlphaFactor="0" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Culture.Grid.Portrait">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="republic">
+        <BrushLayer Name="Default" Sprite="sc_cc_culture_republic" />
+      </Style>
+      <Style Name="separatist">
+        <BrushLayer Name="Default" Sprite="sc_cc_culture_separatist" />
+      </Style>
+      <Style Name="new_mandalorians">
+        <BrushLayer Name="Default" Sprite="sc_cc_culture_mandalorian" />
+      </Style>
+      <Style Name="hutt">
+        <BrushLayer Name="Default" Sprite="sc_cc_culture_hutt_cartel" />
+      </Style>
+      <Style Name="Default" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Culture.Parallax.Layer.1">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="battania">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\battania_1" />
+      </Style>
+      <Style Name="empire">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\empire_1" />
+      </Style>
+      <Style Name="sturgia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\sturgia_1" />
+      </Style>
+      <Style Name="aserai">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\aserai_1" />
+      </Style>
+      <Style Name="khuzait">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\khuzait_1" />
+      </Style>
+      <Style Name="vlandia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\vlandia_1" />
+      </Style>
+      <Style Name="nord">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\nord_1" />
+      </Style>
+      <Style Name="republic">
+        <BrushLayer Name="Default" Sprite="sc_republic_parallax_01" />
+      </Style>
+      <Style Name="separatist" />
+      <Style Name="new_mandalorians" />
+      <Style Name="hutt" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Culture.Parallax.Layer.2">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="battania">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\battania_2" />
+      </Style>
+      <Style Name="empire">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\empire_2" />
+      </Style>
+      <Style Name="sturgia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\sturgia_2" />
+      </Style>
+      <Style Name="aserai">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\aserai_2" />
+      </Style>
+      <Style Name="khuzait">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\khuzait_2" />
+      </Style>
+      <Style Name="vlandia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\vlandia_2" />
+      </Style>
+      <Style Name="nord">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\nord_2" />
+      </Style>
+      <Style Name="republic">
+        <BrushLayer Name="Default" Sprite="sc_republic_parallax_02" />
+      </Style>
+      <Style Name="separatist" />
+      <Style Name="new_mandalorians" />
+      <Style Name="hutt" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Culture.Parallax.Layer.3">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="battania">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\battania_3" />
+      </Style>
+      <Style Name="empire">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\empire_3" />
+      </Style>
+      <Style Name="sturgia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\sturgia_3" />
+      </Style>
+      <Style Name="aserai">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\aserai_3" />
+      </Style>
+      <Style Name="khuzait">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\khuzait_3" />
+      </Style>
+      <Style Name="vlandia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\vlandia_3" />
+      </Style>
+      <Style Name="nord">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\nord_3" />
+      </Style>
+      <Style Name="republic">
+        <BrushLayer Name="Default" Sprite="sc_republic_parallax_03" />
+      </Style>
+      <Style Name="separatist" />
+      <Style Name="new_mandalorians" />
+      <Style Name="hutt" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Culture.Parallax.Layer.4">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="battania">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\battania_4" />
+      </Style>
+      <Style Name="empire">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\empire_4" />
+      </Style>
+      <Style Name="sturgia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\sturgia_4" />
+      </Style>
+      <Style Name="aserai">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\aserai_4" />
+      </Style>
+      <Style Name="khuzait">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\khuzait_4" />
+      </Style>
+      <Style Name="vlandia">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\vlandia_4" />
+      </Style>
+      <Style Name="nord">
+        <BrushLayer Name="Default" Sprite="CharacterCreation\Culture\nord_4" />
+      </Style>
+      <Style Name="republic">
+        <BrushLayer Name="Default" Sprite="sc_republic_parallax_04" />
+      </Style>
+      <Style Name="separatist" />
+      <Style Name="new_mandalorians" />
+      <Style Name="hutt" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Menu.HoverFrame" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_menu_hover_frame" Color="#FFFFFF00" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#FFFFFF00" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#FFFFFFFF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#FFFFFFDD" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#FFFFFF00" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Menu.InitialMenu.Logo">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_logo" />
+    </Layers>
+  </Brush>
+  <Brush Name="SC.Menu.InitialMenu.Panel">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_menu_panel" />
+    </Layers>
+  </Brush>
+  <Brush Name="SC.Menu.InitialMenu.Logo.Logo">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_logo" />
+    </Layers>
+  </Brush>
+  <Brush Name="SC.Menu.InitialMenuButtonBrush.SansRegular" FontColor="#FFFFFFFF" Font="FiraSansExtraCondensed-Regular" TransitionDuration="0.1">
+    <Layers>
+      <BrushLayer Name="Default" Color="#FFFFFF00" />
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#FFFFFFFF" TextGlowColor="#FFFFFF11" TextGlowRadius="0.1" FontSize="32">
+        <BrushLayer Name="Default" Color="#FFFFFF00" FontColor="#FFFFFFFF" />
+      </Style>
+      <Style Name="Hovered" FontColor="#FFFFFFFF" TextGlowColor="#FFFFFF22">
+        <BrushLayer Name="Default" Color="#FFFFFF00" FontColor="#FFFFFF22" />
+      </Style>
+      <Style Name="Pressed" FontColor="#FFFFFF55" TextGlowColor="#FFFFFF55">
+        <BrushLayer Name="Default" Color="#FFFFFF00" />
+      </Style>
+      <Style Name="Disabled" TextGlowColor="#00000000" TextAlphaFactor="0.35">
+        <BrushLayer Name="Default" Color="#FFFFFF00" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds />
+      <EventSounds>
+        <EventSound EventName="Click" Audio="default" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.UI.Button.Primary" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_button_primary_9_slice" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_button_primary_hover_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Button.Secondary" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_button_secondary_9_slice" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_button_secondary_hover_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Button.Back" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_button_back" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_button_back_hover" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Panel.Background" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_panel_background_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Panel.Inset" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_panel_dent_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Frame.Standard" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_frame_standard_9_slice" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Title.Frame" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_title_bar" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.TextInput.Frame" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_text_input" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Selection.Border" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_selection_border" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Selection.Card" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_selection_card_default" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_selection_card_selected" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Checkbox" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_checkbox_empty" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_checkbox_full" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Radio" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_radio_off" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_radio_on" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Slider.Minimal.Knob" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_slider_minimal_knob" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Slider.Standard.Knob" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_slider_knob" />
+      <BrushLayer Name="Hover" Sprite="sc_ui_slider_knob_hover" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" IsHidden="true" />
+        <BrushLayer Name="Hover" IsHidden="false" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" IsHidden="false" />
+        <BrushLayer Name="Hover" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Scrollbar.Simple.Track" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_scrollbar_track_simple" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Scrollbar.Simple.Thumb" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_scrollbar_thumb_simple" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Arrow.Left.Small" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_arrow_left_small" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Arrow.Right.Small" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_arrow_right_small" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Arrow.Left.Large" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_arrow_left_large" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Arrow.Right.Large" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_arrow_right_large" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Switcher" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_switcher_frame" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Progress.Canvas" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_progress_bar_canvas" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.UI.Progress.Fill" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="sc_ui_progress_bar_fill" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Base" ColorFactor="0.85" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Base" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Base" AlphaFactor="0.45" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Faction.Emblem">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="republic">
+        <BrushLayer Name="Default" Sprite="sc_faction_republic" />
+      </Style>
+      <Style Name="separatist">
+        <BrushLayer Name="Default" Sprite="sc_faction_separatist" />
+      </Style>
+      <Style Name="new_mandalorians">
+        <BrushLayer Name="Default" Sprite="sc_faction_new_mandalorians" />
+      </Style>
+      <Style Name="hutt">
+        <BrushLayer Name="Default" Sprite="sc_faction_hutt" />
+      </Style>
+      <Style Name="Default" />
+    </Styles>
+  </Brush>
+</Brushes>
