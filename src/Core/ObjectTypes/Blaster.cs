@@ -42,9 +42,6 @@ namespace SeparatistCrisis.ObjectTypes
         public List<FiringMode> FiringModeFlags { get; private set; } = new List<FiringMode>();
 
         public List<float> ShootIntervals { get; private set; } = new List<float>();
-        public bool HasValidFiringModes => FiringModeFlags != null && ShootIntervals != null &&
-            FiringModeFlags.Count > 0 && FiringModeFlags.Count == ShootIntervals.Count &&
-            ShootIntervals.All(value => value > 0 && !float.IsNaN(value) && !float.IsInfinity(value));
 
         public Blaster(): this(string.Empty, new List<FiringMode>(), new List<float> { }) {}
 
@@ -62,8 +59,6 @@ namespace SeparatistCrisis.ObjectTypes
 
             if (node == null)
                 return;
-            this.FiringModeFlags.Clear();
-            this.ShootIntervals.Clear();
 
             string? wepId = node.Attributes?["weapon_id"]?.Value;
 
@@ -76,7 +71,7 @@ namespace SeparatistCrisis.ObjectTypes
             string? modeFlags = node.Attributes?["firing_mode_flags"]?.Value;
 
             // Need to remove leading 0x for TryParse to work
-            if (modeFlags != null && modeFlags.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
+            if (modeFlags != null)
                 modeFlags = modeFlags.Substring(2);
 
             if (uint.TryParse(modeFlags, NumberStyles.HexNumber, null, out uint flagRes) && flagRes > 0)
@@ -102,19 +97,15 @@ namespace SeparatistCrisis.ObjectTypes
 
                 foreach (string val in intervalsSplit)
                 {
-                    if (float.TryParse(val, NumberStyles.Float, CultureInfo.InvariantCulture, out float interval))
+                    if (float.TryParse(val, out float interval))
                     {
                         this.ShootIntervals.Add(interval);
                     }
                 }
             }
 
-            if (!this.HasValidFiringModes)
-            {
-                Debug.Print("[SC Blaster] Invalid firing modes/intervals for " + WeaponId + "; using engine firing.");
-                this.FiringModeFlags.Clear();
-                this.ShootIntervals.Clear();
-            }
+            if (this.ShootIntervals.Count != this.FiringModeFlags.Count)
+                Debug.Print("ShootIntervals has a different size to FiringModeFlags");
 
         }
 

@@ -297,7 +297,7 @@ namespace SeparatistCrisis.CustomBattle
             CharacterSelectionGroup.SelectedIndex = _isPlayerSide ? 0 : 1;
 
             FactionSelectionGroup.ItemList.Clear();
-            foreach (BasicCultureObject faction in Game.Current.ObjectManager.GetObjectTypeList<BasicCultureObject>().Where(x => x.IsMainCulture && SCContentCatalog.IsCulture(x)).ToArray())
+            foreach (BasicCultureObject faction in Game.Current.ObjectManager.GetObjectTypeList<BasicCultureObject>().Where(x => x.IsMainCulture).ToArray())
             {
                 FactionSelectionGroup.AddItem(new SCFactionItemVM(faction));
             }
@@ -321,7 +321,7 @@ namespace SeparatistCrisis.CustomBattle
             // options.Add(new InquiryElement(null, GameTexts.FindText("str_empty", null).ToString(), null));
 
             foreach (BasicCharacterObject hero in Game.Current.ObjectManager.GetObjectTypeList<BasicCharacterObject>()
-                .Where(x => SCContentCatalog.IsCharacter(x) && x.IsHero && x.Culture == FactionSelectionGroup.SelectedItem.Faction))
+                .Where(x => x.IsHero && x.Culture == FactionSelectionGroup.SelectedItem.Faction))
             {
                 options.Add(new InquiryElement(new CharacterItemVM(hero), hero.Name.ToString(), null));
             }
@@ -440,11 +440,11 @@ namespace SeparatistCrisis.CustomBattle
             // this.CharacterSelectionGroup.ExecuteRandomize();
 
             BasicCharacterObject[] cultureHeroes = Game.Current.ObjectManager.GetObjectTypeList<BasicCharacterObject>()
-                .Where(x => SCContentCatalog.IsCharacter(x) && x.IsHero && x.Culture == FactionSelectionGroup.SelectedItem.Faction).ToArray();
+                .Where(x => x.IsHero && x.Culture == FactionSelectionGroup.SelectedItem.Faction).ToArray();
 
-            if (cultureHeroes.Length > 0)
+            if (cultureHeroes != null)
             {
-                int randNum = cultureHeroes.Length > 1 ? MBRandom.RandomInt(0, cultureHeroes.Length) : 0;
+                int randNum = cultureHeroes.Length > 1 ? MBRandom.RandomInt(0, cultureHeroes.Length - 1) : 0;
                 SelectedCharacter = cultureHeroes[randNum];
                 CharacterName = SelectedCharacter.Name.ToString();
                 UpdateCharacterVisual();
