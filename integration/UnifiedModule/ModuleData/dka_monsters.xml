@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Monsters>
+	<Monster id="dka_droideka" base_monster="human" weight="250" walking_speed_limit="1.1">
+		<Capsules>
+			<body_capsule radius="0.75" pos1="0.0, 0.0, 2.175" pos2="0.0, 0, 1.125" />
+			<crouched_body_capsule radius="0.75" pos1="0.0, 0.0, 2.175" pos2="0.0, 0, 1.125" />
+		</Capsules>
+		<Flags CanAttack="true" CanBeCharged="true" CanBeInGroup="true" CanSprint="true" IsHumanoid="true" CanWieldWeapon="true" CanRetreat="true" />
+	</Monster>
+	<Monster id="dka_droideka_child" base_monster="human_child" />
+	<Monster id="dka_droideka_settlement" base_monster="human_settlement" />
+	<Monster id="dka_droideka_settlement_slow" base_monster="human_settlement_slow" />
+	<Monster id="dka_droideka_settlement_fast" base_monster="human_settlement_fast" />
+</Monsters>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items>
+  <Item id="swsc_laat_gunship_mount" name="LAAT Gunship (Prototype)" mesh="swsc_laat_gunship_mount" subtype="horse" item_category="horse" culture="Culture.empire" weight="400" is_merchandise="false" difficulty="0" appearance="1" Type="Horse">
+    <ItemComponent>
+      <Horse monster="Monster.swsc_laat_monster" maneuver="50" speed="45" charge_damage="0" body_length="110" is_mountable="true" extra_health="4800" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+</Items>

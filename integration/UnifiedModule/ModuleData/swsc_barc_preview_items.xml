@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items>
+  <Item id="swsc_barc_speeder_mount" name="Republic BARC Speeder" mesh="swsc_barc_native_horse32_speeder" subtype="horse" item_category="horse" culture="Culture.empire" weight="70" is_merchandise="false" difficulty="0" appearance="1" Type="Horse">
+    <ItemComponent>
+      <Horse monster="Monster.swsc_barc_speeder_monster" maneuver="65" speed="60" charge_damage="0" body_length="112" is_mountable="true" extra_health="450" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+</Items>

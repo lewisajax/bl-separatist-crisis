@@ -72,6 +72,8 @@ namespace SeparatistCrisis
             SeparatistCrisis.Patches.SCMenuMusic.Install();
             SeparatistCrisis.Patches.SCBannerPreviewSafety.Install();
             SeparatistCrisis.Patches.SCPreviewDiagnostics.Install();
+            try { SeparatistCrisis.Patches.SCBarcPreview.Install(); }
+            catch (System.Exception ex) { TaleWorlds.Library.Debug.Print("[SC BARC preview] install failed " + ex); }
 
             //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs 
             Harmony swHarmony = new Harmony(SaberHarmonyDomain);
@@ -140,6 +142,14 @@ namespace SeparatistCrisis
         protected override void OnBeforeInitialModuleScreenSetAsRoot()
         {
             base.OnBeforeInitialModuleScreenSetAsRoot();
+            // Story mode is not supported in this test build; keep Sandbox available.
+            var stateOptions = TaleWorlds.MountAndBlade.Module.CurrentModule.GetInitialStateOptions().ToList();
+            if (stateOptions.Any(option => option.Id == "StoryModeNewGame"))
+            {
+                TaleWorlds.MountAndBlade.Module.CurrentModule.ClearStateOptions();
+                foreach (var option in stateOptions.Where(option => option.Id != "StoryModeNewGame"))
+                    TaleWorlds.MountAndBlade.Module.CurrentModule.AddInitialStateOption(option);
+            }
 
             if (!_hasLoaded)
             {
@@ -159,6 +169,7 @@ namespace SeparatistCrisis
             {
                 PatchManager.ApplyCampaignPatches(CampaignHarmonyDomain);
                 SeparatistCrisis.Character.SCNarrativeInjector.Install();
+                SeparatistCrisis.Patches.SCCampaignSpawnCompatibility.Install();
                 SeparatistCrisis.Map.SCGalaxyEnvironment.Install();
                 SCSettlementGuardBehavior.Install();
                 var gameStarter = (CampaignGameStarter) gameStarterObject;

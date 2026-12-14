@@ -1,4 +1,4 @@
-﻿using NetworkMessages.FromClient;
+using NetworkMessages.FromClient;
 using SeparatistCrisis.Missions;
 using SeparatistCrisis.ViewModels;
 using SeparatistCrisis.Views.Placeholders;
@@ -126,6 +126,7 @@ namespace SeparatistCrisis.Views
 
         private void OnMainAgentChanged(Agent oldAgent)
         {
+            if (_isSlowDownApplied) HandleClosingHold();
             if (base.Mission.MainAgent == null)
             {
                 if (this.HoldHandled)
@@ -156,7 +157,7 @@ namespace SeparatistCrisis.Views
 
             if (isKeyDown && !this.IsDisplayingADialog && this.IsMainAgentAvailable() && base.Mission.Mode != MissionMode.Deployment && base.Mission.Mode != MissionMode.CutScene && !base.MissionScreen.IsRadialMenuActive)
             {
-                if (this._toggleHoldTime > 0.3f && !this.HoldHandled)
+                if (this._toggleHoldTime > 0.3f && !this.HoldHandled && this._dataSource.AbilityHero != null)
                 {
                     this.HandleOpeningHold();
                     this.HoldHandled = true;
@@ -212,7 +213,7 @@ namespace SeparatistCrisis.Views
                     if (!this._weaponDropHandled)
                     {
                         int num2 = keyWeaponIndex2;
-                        if (!Agent.Main.Equipment[num2].IsEmpty)
+                        if (num2 >= 0 && num2 < (this._dataSource.AbilityHero?.Abilities?.Count ?? 0))
                         {
                             this.OnToggleItem(num2);
                             this._dataSource.OnAbilityEquippedAtIndex(keyWeaponIndex2);
@@ -230,7 +231,7 @@ namespace SeparatistCrisis.Views
         private void HandleOpeningHold()
         {
             MainAgentAbilityEquipVM dataSource = this._dataSource;
-            if (dataSource.AbilityHero == null)
+            if (dataSource?.AbilityHero?.Abilities == null || dataSource.AbilityHero.Abilities.Count == 0)
                 return;
 
             if (dataSource != null)
@@ -301,6 +302,7 @@ namespace SeparatistCrisis.Views
         private void OnToggleItem(int indexToToggle)
         {
             // We will handle the wieldedWeapon state somewhere else, this will do for now though.
+            if (this._dataSource == null || indexToToggle < -1 || indexToToggle >= (this._dataSource.AbilityHero?.Abilities?.Count ?? 0)) return;
             this._dataSource.WieldedIndex = indexToToggle;
             if (indexToToggle >= 0 && this._dataSource.AbilityHero != null)
             {
@@ -385,7 +387,7 @@ namespace SeparatistCrisis.Views
                 for (int i = 0; i < this._dataSource.EquippedAbilities.Count; i++)
                 {
                     InputKeyItemVM shortcutKey = this._dataSource.EquippedAbilities[i].ShortcutKey;
-                    if (((shortcutKey != null) ? shortcutKey.HotKey.Id : null) == text)
+                    if (((shortcutKey != null) ? shortcutKey.HotKey?.Id : null) == text)
                     {
                         return (int)this._dataSource.EquippedAbilities[i].Identifier;
                     }

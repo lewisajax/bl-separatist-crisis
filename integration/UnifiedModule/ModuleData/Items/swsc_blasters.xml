@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+
+	<!--Ammunition-->
+	
+	<Item id="blaster_bolt_long_red"
+		  name="High Power Red Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_red"
+		  holster_mesh_with_weapon="tibanna_magazine_red"
+		  flying_mesh="blaster_bolt_long_red"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="40"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="4"
+					speed_rating="0"
+					missile_speed="120"
+					weapon_length="285"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 MultiplePenetration="true"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_long_green"
+		  name="High Power Green Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_green"
+		  holster_mesh_with_weapon="tibanna_magazine_green"
+		  flying_mesh="blaster_bolt_long_green"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="40"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="4"					
+					speed_rating="0"
+					missile_speed="120"
+					weapon_length="285"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 MultiplePenetration="true"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_long_blue"
+		  name="High Power Blue Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_blue"
+		  holster_mesh_with_weapon="tibanna_magazine_blue"
+		  flying_mesh="blaster_bolt_long_blue"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="40"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="4"					
+					speed_rating="0"
+					missile_speed="120"
+					weapon_length="285"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 MultiplePenetration="true"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_medium_red"
+		  name="Red Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_red"
+		  holster_mesh_with_weapon="tibanna_magazine_red"
+		  flying_mesh="blaster_bolt_long_red"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="80"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="2"					
+					speed_rating="0"
+					missile_speed="100"
+					weapon_length="153"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_medium_green"
+		  name="Green Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_green"
+		  holster_mesh_with_weapon="tibanna_magazine_green"
+		  flying_mesh="blaster_bolt_long_green"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="80"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="2"						
+					speed_rating="0"
+					missile_speed="100"
+					weapon_length="153"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_medium_blue"
+		  name="Blue Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_blue"
+		  holster_mesh_with_weapon="tibanna_magazine_blue"
+		  flying_mesh="blaster_bolt_long_blue"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="80"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="2"						
+					speed_rating="0"
+					missile_speed="100"
+					weapon_length="153"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_short_red"
+		  name="Low Power Red Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_red"
+		  holster_mesh_with_weapon="tibanna_magazine_red"
+		  flying_mesh="blaster_bolt_short_red"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="120"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="2"						
+					speed_rating="0"
+					missile_speed="80"
+					weapon_length="64"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_short_green"
+		  name="Low Power Green Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_green"
+		  holster_mesh_with_weapon="tibanna_magazine_green"
+		  flying_mesh="blaster_bolt_short_green"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="'quiver_back_lower:quiver_back_lower_2'">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="120"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="0"						
+					speed_rating="0"
+					missile_speed="80"
+					weapon_length="64"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="blaster_bolt_short_blue"
+		  name="Low Power Blue Tibanna Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_blue"
+		  holster_mesh_with_weapon="tibanna_magazine_blue"
+		  flying_mesh="blaster_bolt_short_blue"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="120"
+					thrust_speed="0"
+					thrust_damage_type="Pierce"
+					thrust_damage="0"					
+					speed_rating="0"
+					missile_speed="80"
+					weapon_length="64"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+	
+		<Item id="blaster_bolt_stun"
+		  name="Stun Rounds Cannister"
+		  body_name="bo_capsule_arrow"
+		  holster_body_name="bo_axe_short"
+		  mesh="blaster_bolt_invisible"
+		  holster_mesh="tibanna_magazine_blue"
+		  holster_mesh_with_weapon="tibanna_magazine_blue"
+		  flying_mesh="blaster_bolt_stun"
+		  weight="0.05"
+		  appearance="1"
+		  Type="Bolts"
+		  item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
+		<ItemComponent>
+			<Weapon weapon_class="Bolt"
+					stack_amount="120"
+					thrust_speed="0"
+					thrust_damage_type="Blunt"
+					thrust_damage="4"					
+					speed_rating="0"
+					missile_speed="120"
+					weapon_length="285"
+					item_usage=""
+					passby_sound_code="event:/mission/combat/missile/passby"
+					rotation="180, 0, 0"
+					physics_material="missile"
+					trail_particle_name="blaster_flying_particle_2"
+					sticking_position="0,-0.37,0"
+					sticking_rotation="90,0,0"
+					center_of_mass="0,0,-0.1">
+				<WeaponFlags AttachAmmoToVisual="false"
+							 Consumable="true"
+							 AmmoSticksWhenShot="false"
+							 AmmoBreaksOnBounceBack="true"/>
+			</Weapon>
+		</ItemComponent>
+		<Flags ForceAttachOffHandPrimaryItemBone="true" />
+	</Item>
+
+	<Item id="missile"
+		  name="Missile Pack"
+		  body_name="bo_ballista_projectile_a"
+		  holster_body_name="bo_axe_short"
+		  mesh="ballista_projectile_a"
+		  holster_mesh="quiver"
+		  is_merchandise="false"
+		  subtype="arrows"
+		  flying_mesh="ballista_projectile_flying"
+		  weight="0.8"
+		  difficulty="0"
+		  appearance="1"
+		  Type="Arrows"
+		  item_holsters="">
+		<ItemComponent>
+			<Weapon weapon_class="Arrow"
+					stack_amount="20"
+					physics_material="ballista_missile"
+					thrust_speed="0"
+					speed_rating="0"
+					missile_speed="80"
+					weapon_length="95"
+					thrust_damage="400"
+					thrust_damage_type="Pierce"
+					item_usage=""
+					flying_sound_code="event:/mission/combat/missile/foley/passby"
+					sticking_rotation="90,0,0"
+					sticking_position="0,-1.2,0"
+					center_of_mass="0,0,-0.3">
+				<WeaponFlags Consumable="true"
+							 AmmoSticksWhenShot="true"
+							 CanPenetrateShield="true"
+							 MultiplePenetration="true" />
+			</Weapon>
+		</ItemComponent>
+		<Flags CannotBePickedUp="true" />
+	</Item>
+
+	<!--Blasters-->
+
+	<Item id="acp_repeater_gun" name="ACP Repeater Gun" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_acp_repeater_gun" culture="Culture.empire" weight="2.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.267329, -0.034494, 0.427949" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.14,-0.12,-0.48" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="45" thrust_speed="75" speed_rating="63" missile_speed="200" weapon_length="54" accuracy="100" thrust_damage="110" thrust_damage_type="Pierce" item_usage="swsc_g28_04_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="15,-64,35"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="a_280_rifle" name="A280 Blaster Rifle" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_a280_userfinal_mesh" culture="Culture.empire" weight="3.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.636736, -0.009443, 0.523029" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.3,0.05,-0.3" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="68" missile_speed="235" weapon_length="94" accuracy="94" thrust_damage="92" thrust_damage_type="Pierce" item_usage="swsc_a280f_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07, 0.02, -0.04" rotation="-5,-64,45"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="bowcaster" name="DH-447 Sniper Rifle" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_dh_447_sniper_rifle" weight="6.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.654979, 0.051949, 0.649867" item_holsters="swsc_hol_dh447:bow_back:bow_back_2" holster_position_shift="0.04,-0.11,-0.4" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="5" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="97" thrust_damage="185" thrust_damage_type="Pierce" item_usage="swsc_dh447_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.05,-0.05" rotation="20,-69,30"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+	
+	<Item id="dc_15a_rifle" name="DC-15A Commando Blaster Rifle" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15a_rifle_commando" culture="Culture.empire" weight="5.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.765441, -0.465682, 0.703818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.21,0.08,-0.22" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="151" accuracy="100" thrust_damage="125" thrust_damage_type="Pierce" item_usage="swsc_g28_05_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="-5,-64,45"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="dc_15a_rifle_commando" name="DC-15A Commando Blaster Rifle" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15a_rifle_commando" culture="Culture.empire" weight="5.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.765441, -0.465682, 0.703818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.21,0.08,-0.22" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="151" accuracy="100" thrust_damage="125" thrust_damage_type="Pierce" item_usage="swsc_g28_05_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="-5,-64,45"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>	
+	
+	<Item id="e_5_rifle" name="E 5C Blaster Rifle" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_e_5c_rifle" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.391348, -0.012201, 0.537836" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.10,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="45" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="104" accuracy="100" thrust_damage="110" thrust_damage_type="Pierce" item_usage="swsc_g28_08_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,30"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="dc_15s_carbine" name="DC-15S Blaster Carbine" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_dc15sf_mesh" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.448981, -0.030436, 0.341878" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.1,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="69" accuracy="100" thrust_damage="110" thrust_damage_type="Pierce" item_usage="swsc_dc15sf_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="-5,-64,45"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="dc_15x_sniper" name="DC-15X Sniper Rifle" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15x_sniper" culture="Culture.empire" weight="6.7" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.691390, -0.393388, 0.636818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,-0.02,-0.28" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="300" weapon_length="146" accuracy="100" thrust_damage="180" thrust_damage_type="Pierce" item_usage="swsc_g28_06_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.09,0.07,-0.08" rotation="15,-64,30"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+	
+	<Item id="dc_17m_rifle" name="DC-17M ICWS Rifle Config" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_17m_rifle" culture="Culture.empire" weight="4.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.260800, 0.003177, 0.465589" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0.01,-0.1,-0.57" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="64" accuracy="100" thrust_damage="140" thrust_damage_type="Pierce" item_usage="swsc_g28_02_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="15,-64,30"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="dc_17m_sniper" name="DC-17M ICWS Sniper Config" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_17m_sniper" culture="Culture.empire" value="0" weight="5.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.490120, -0.006468, 0.697773" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.10,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="97" accuracy="100" thrust_damage="195" thrust_damage_type="Pierce" item_usage="swsc_g28_03_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,30"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="ee_3_carbine" name="E-10 Blaster" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_rb4_sci_fi_blaster_rifle" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.489058, -0.008763, 0.133182" item_holsters="swsc_hol_e10:bow_back:bow_back_2" holster_position_shift="0.03,-0.1,-0.32" scale_factor="0.9706610" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="93" thrust_damage="135" thrust_damage_type="Pierce" item_usage="swsc_tripo_sci_fi_rifle_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.09,0.04,-0.01" rotation="15,-74,35"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+	
+	<Item id="plx_launcher" name="PLX-1 Rocket Launcher" value="0" body_name="bo_cross_bow_heavy" mesh="sw_rl_plx1" culture="Culture.empire" weight="9" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.034008, 0.148280, 0.445739" item_holsters="sw_back_launcher_carry:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.013, -0.227, 0.11" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="1" thrust_speed="60" speed_rating="55" missile_speed="55" weapon_length="132" accuracy="92" thrust_damage="1" thrust_damage_type="Blunt" item_usage="swsc_hemp_original_launcher" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, 0, 0.06" rotation="0, 0, 0"><WeaponFlags RangedWeapon="true" HasString="true" NotUsableWithOneHand="true" TwoHandIdleOnMount="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="mandalorian_heavy_pistol" name="Mandalorian Heavy Blaster Pistol" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_mandalorian_heavy_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.314184, -0.035104, 0.173187" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="46" accuracy="100" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="mandalorian_pistol" name="Mandalorian Blaster Pistol" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_mandalorian_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.315306, -0.035367, 0.157059" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="100" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="model_73_pistol" name="Model 73 Blaster Pistol" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_model_73_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.328673, -0.027563, 0.164631" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="100" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<Item id="rg_4d_pistol" name="RG-4D Blaster Pistol" value="0" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_rg_4d_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.409150, -0.059306, 0.183400" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" is_merchandise="false"><ItemComponent><Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="56" accuracy="100" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35"><WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" /></Weapon></ItemComponent><Flags /></Item>
+
+	<!--Grenades-->
+	<Item id="thermal_detonator"
+		  name="{=1CPdu9K0}Thermal Detonator"
+		  is_merchandise="true"
+		  body_name="bo_throwing_stone"
+		  holster_body_name="bo_axe_short"
+		  holster_mesh="thermal_detonator_pack"
+		  holster_mesh_with_weapon="thermal_detonator_pack"
+		  mesh="thermal_detonator"
+		  AmmoOffset="0.0, 0.0, 0.0"
+		  value="4600"
+		  weight="0.1"
+		  appearance="0.1"
+		  Type="Thrown"
+		  item_holsters="throwing_stone:throwing_stone_2">
+		<ItemComponent>
+			<Weapon weapon_class="Stone"
+					ammo_class="Stone"
+					stack_amount="4"
+					physics_material="missile"
+					accuracy="90"
+					thrust_speed="102"
+					speed_rating="102"
+					missile_speed="50"
+					weapon_length="10"
+					thrust_damage="400"
+					item_usage="stone"
+					rotation="100,30,20"
+					passby_sound_code="event:/mission/combat/boulder/passby"
+                    trail_particle_name="psys_game_burning_agent"
+					rotation_speed="0, -3.0, 0">
+				<WeaponFlags RangedWeapon="true"
+							 Consumable="true"
+						     CanPenetrateShield="true"
+							 AutoReload="true"
+                             Burning="true"
+						     AffectsAreaBig="true"
+							 UnloadWhenSheathed="true"
+							 UseHandAsThrowBase="true" />
+			</Weapon>
+		</ItemComponent>
+		<Flags />
+	</Item>
+</Items>

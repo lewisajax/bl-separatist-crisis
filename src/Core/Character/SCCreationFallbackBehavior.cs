@@ -152,7 +152,7 @@ namespace SeparatistCrisis.Character
                 var roster = MBObjectManager.Instance.GetObject<MBEquipmentRoster>(id);
                 if (roster == null) throw new InvalidOperationException("Missing SC character creation roster: " + id);
                 character.SetEquipment(roster);
-                if (stage != "parents") character.SetAnimationId("act_childhood_schooled");
+                if (stage != "parents") character.SetAnimationId(stage == "youth" || stage == "adulthood" ? "act_run_idle_crossbow" : "act_childhood_schooled");
             }
         }
         private static SkillObject Skill(string name)

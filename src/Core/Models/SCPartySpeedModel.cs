@@ -1,4 +1,4 @@
-﻿using SeparatistCrisis.ObjectTypes;
+using SeparatistCrisis.ObjectTypes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -31,7 +31,8 @@ namespace SeparatistCrisis.Models
         {
             ExplainedNumber baseSpeed = this._prevModel.CalculateBaseSpeed(party, includeDescriptions, additionalTroopOnFootCount, additionalTroopOnHorseCount);
 
-            SpaceShip? activeShip = AssignedSpaceShip.GetShip(party.Owner.CharacterObject);
+            SpaceShip? activeShip = party.Owner?.CharacterObject is CharacterObject owner
+                ? AssignedSpaceShip.GetShip(owner) : null;
             if (activeShip != null) 
                 baseSpeed.Add(activeShip.BaseSpeed);
 
@@ -42,7 +43,8 @@ namespace SeparatistCrisis.Models
         {
             ExplainedNumber explainedSpeed = this._prevModel.CalculateFinalSpeed(mobileParty, finalSpeed);
 
-            SpaceShip? activeShip = AssignedSpaceShip.GetShip(mobileParty.Owner.CharacterObject);
+            SpaceShip? activeShip = mobileParty.Owner?.CharacterObject is CharacterObject owner
+                ? AssignedSpaceShip.GetShip(owner) : null;
             if (activeShip != null)
                 explainedSpeed.Add(activeShip.BaseSpeed);
 

@@ -1,0 +1,265 @@
+<?xml version='1.0' encoding='utf-8'?>
+<full_movement_sets>
+    <full_movement_set id="blaster">
+		<movement_set id="walk_blaster" left_stance="False" movement_mode="walking" />
+		<movement_set id="run_blaster" left_stance="False" movement_mode="running" />
+		<movement_set id="crouch_walk_blaster" left_stance="False" movement_mode="crouch_walking" />
+		<movement_set id="crouch_run_blaster" left_stance="False" movement_mode="crouch_running" />
+	</full_movement_set>
+<full_movement_set id="swsc_test_movement">
+    <movement_set id="swsc_test_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_test_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_test_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_test_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_ee4_movement">
+    <movement_set id="swsc_ee4_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_ee4_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_ee4_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_ee4_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_stun_movement">
+    <movement_set id="swsc_stun_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_stun_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_stun_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_stun_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_paladin_movement">
+    <movement_set id="swsc_paladin_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_paladin_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_paladin_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_paladin_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_il25x_movement">
+    <movement_set id="swsc_il25x_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_il25x_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_il25x_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_il25x_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_shared_rifle_movement">
+    <movement_set id="swsc_shared_rifle_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_shared_rifle_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_shared_rifle_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_shared_rifle_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_dh447_movement">
+    <movement_set id="swsc_dh447_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_dh447_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_dh447_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_dh447_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_shadow_movement">
+    <movement_set id="swsc_shadow_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_shadow_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_shadow_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_shadow_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_ee3_movement">
+    <movement_set id="swsc_ee3_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_ee3_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_ee3_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_ee3_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_sci_fi_rifle_movement">
+    <movement_set id="swsc_tripo_sci_fi_rifle_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_sci_fi_rifle_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_sci_fi_rifle_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_sci_fi_rifle_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_geonosian_sonic_movement">
+    <movement_set id="swsc_tripo_geonosian_sonic_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_geonosian_sonic_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_geonosian_sonic_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_geonosian_sonic_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_lj50_concussion_rifle_movement">
+    <movement_set id="swsc_tripo_lj50_concussion_rifle_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_lj50_concussion_rifle_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_lj50_concussion_rifle_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_lj50_concussion_rifle_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_mon_calamari_spear_a_movement">
+    <movement_set id="swsc_tripo_mon_calamari_spear_a_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_mon_calamari_spear_a_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_mon_calamari_spear_a_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_mon_calamari_spear_a_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_quarren_spear_a_movement">
+    <movement_set id="swsc_tripo_quarren_spear_a_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_quarren_spear_a_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_quarren_spear_a_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_quarren_spear_a_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_relby_k23_pistol_movement">
+    <movement_set id="swsc_tripo_relby_k23_pistol_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_relby_k23_pistol_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_relby_k23_pistol_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_relby_k23_pistol_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_dl18_pistol_movement">
+    <movement_set id="swsc_tripo_dl18_pistol_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_dl18_pistol_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_dl18_pistol_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_dl18_pistol_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_worn_galactic_pistol_movement">
+    <movement_set id="swsc_tripo_worn_galactic_pistol_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_worn_galactic_pistol_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_worn_galactic_pistol_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_worn_galactic_pistol_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_tripo_q2_pistol_movement">
+    <movement_set id="swsc_tripo_q2_pistol_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_tripo_q2_pistol_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_tripo_q2_pistol_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_tripo_q2_pistol_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_gingy_launch_movement">
+    <movement_set id="swsc_gingy_launch_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_gingy_launch_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_paladin_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_paladin_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_gingy_recipe_dc15s_v769_movement">
+    <movement_set id="swsc_gingy_recipe_dc15s_v769_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_gingy_recipe_dc15s_v769_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_gingy_recipe_dc15s_v769_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_gingy_recipe_dc15s_v769_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_01_movement">
+    <movement_set id="swsc_g28_01_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_01_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_01_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_01_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_02_movement">
+    <movement_set id="swsc_g28_02_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_02_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_02_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_02_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_03_movement">
+    <movement_set id="swsc_g28_03_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_03_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_03_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_03_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_04_movement">
+    <movement_set id="swsc_g28_04_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_04_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_04_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_04_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_05_movement">
+    <movement_set id="swsc_g28_05_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_05_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_05_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_05_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_06_movement">
+    <movement_set id="swsc_g28_06_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_06_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_06_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_06_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_07_movement">
+    <movement_set id="swsc_g28_07_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_07_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_07_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_07_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_08_movement">
+    <movement_set id="swsc_g28_08_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_08_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_08_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_08_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_09_movement">
+    <movement_set id="swsc_g28_09_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_09_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_09_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_09_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_g28_10_movement">
+    <movement_set id="swsc_g28_10_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_g28_10_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_g28_10_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_g28_10_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_a280f_movement">
+    <movement_set id="swsc_a280f_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_a280f_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_a280f_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_a280f_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+  <full_movement_set id="swsc_dc15sf_movement">
+    <movement_set id="swsc_dc15sf_walk" left_stance="false" movement_mode="walking" />
+    <movement_set id="swsc_dc15sf_run" left_stance="false" movement_mode="running" />
+    <movement_set id="swsc_dc15sf_crouch_walk" left_stance="false" movement_mode="crouch_walking" />
+    <movement_set id="swsc_dc15sf_crouch_run" left_stance="false" movement_mode="crouch_running" />
+    <movement_set id="swim_unarmed" left_stance="false" movement_mode="swimming" />
+    <movement_set id="dive_unarmed" left_stance="false" movement_mode="diving" />
+  </full_movement_set>
+</full_movement_sets>

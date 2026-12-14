@@ -1,4 +1,4 @@
-﻿using SeparatistCrisis.ObjectTypes;
+using SeparatistCrisis.ObjectTypes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -109,14 +109,21 @@ namespace SeparatistCrisis.ViewModels
             this.PressToEquipText = new TextObject("{=HEEZhL90}Press to Equip", null).ToString();
         }
 
+        private Mission? boundMission;
         public void InitializeMainAgentProperties()
         {
-            Mission.Current.OnMainAgentChanged += this.OnMainAgentChanged;
+            if (boundMission != null) boundMission.OnMainAgentChanged -= this.OnMainAgentChanged;
+            boundMission = Mission.Current;
+            if (boundMission != null) boundMission.OnMainAgentChanged += this.OnMainAgentChanged;
             this.OnMainAgentChanged(null);
         }
 
         private void OnMainAgentChanged(Agent oldAgent)
         {
+            WieldedIndex = -1;
+            _lastSelectedItem = null;
+            IsActive = false;
+            AbilityHero = null;
             if (oldAgent != null)
             {
                 this.EquippedAbilities.Clear();
@@ -236,7 +243,7 @@ namespace SeparatistCrisis.ViewModels
         {
             for (int i = 0; i < this.EquippedAbilities.Count; i++)
             {
-                this.EquippedAbilities[i].IsWielded = this.IsWieldedWeaponAtIndex(i);
+                this.EquippedAbilities[i].IsWielded = this.EquippedAbilities[i].Identifier is int slot && slot >= 0 && this.IsWieldedWeaponAtIndex(slot);
             }
         }
 
@@ -277,6 +284,8 @@ namespace SeparatistCrisis.ViewModels
 
         public override void OnFinalize()
         {
+            if (boundMission != null) boundMission.OnMainAgentChanged -= this.OnMainAgentChanged;
+            boundMission = null;
             base.OnFinalize();
             this.EquippedAbilities.ApplyActionOnAllItems(delegate (ControllerEquippedItemVM o)
             {
@@ -292,11 +301,11 @@ namespace SeparatistCrisis.ViewModels
             {
                 if (totalNumOfWeapons == 1)
                 {
-                    return HotKeyManager.GetCategory("CombatHotKeyCategory").GetHotKey("ControllerEquipAbility4");
+                    return HotKeyManager.GetCategory("SCCombatHotKeyCategory").GetHotKey("ControllerEquipAbility4");
                 }
                 if (totalNumOfWeapons > 1)
                 {
-                    return HotKeyManager.GetCategory("CombatHotKeyCategory").GetHotKey("ControllerEquipAbility1");
+                    return HotKeyManager.GetCategory("SCCombatHotKeyCategory").GetHotKey("ControllerEquipAbility1");
                 }
                 Debug.FailedAssert("Wrong number of total weapons!", "C:\\Develop\\MB3\\Source\\Bannerlord\\TaleWorlds.MountAndBlade.ViewModelCollection\\HUD\\MissionMainAgentControllerEquipDropVM.cs", "GetWeaponHotKey", 182);
             }
@@ -304,22 +313,22 @@ namespace SeparatistCrisis.ViewModels
             {
                 if (totalNumOfWeapons == 2)
                 {
-                    return HotKeyManager.GetCategory("CombatHotKeyCategory").GetHotKey("ControllerEquipAbility3");
+                    return HotKeyManager.GetCategory("SCCombatHotKeyCategory").GetHotKey("ControllerEquipAbility3");
                 }
                 if (totalNumOfWeapons > 2)
                 {
-                    return HotKeyManager.GetCategory("CombatHotKeyCategory").GetHotKey("ControllerEquipAbility4");
+                    return HotKeyManager.GetCategory("SCCombatHotKeyCategory").GetHotKey("ControllerEquipAbility4");
                 }
             }
             else
             {
                 if (currentIndexOfWeapon == 2)
                 {
-                    return HotKeyManager.GetCategory("CombatHotKeyCategory").GetHotKey("ControllerEquipAbility3");
+                    return HotKeyManager.GetCategory("SCCombatHotKeyCategory").GetHotKey("ControllerEquipAbility3");
                 }
                 if (currentIndexOfWeapon == 3)
                 {
-                    return HotKeyManager.GetCategory("CombatHotKeyCategory").GetHotKey("ControllerEquipAbility2");
+                    return HotKeyManager.GetCategory("SCCombatHotKeyCategory").GetHotKey("ControllerEquipAbility2");
                 }
                 Debug.FailedAssert("Wrong index of current weapon. Cannot be higher than 3", "C:\\Develop\\MB3\\Source\\Bannerlord\\TaleWorlds.MountAndBlade.ViewModelCollection\\HUD\\MissionMainAgentControllerEquipDropVM.cs", "GetWeaponHotKey", 206);
             }

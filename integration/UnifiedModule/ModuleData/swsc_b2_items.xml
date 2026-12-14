@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items><Item id="swsc_b2_head_cover" name="B2 Head Plating" mesh="sw_empty" culture="Culture.separatist" weight="4" appearance="1" Type="HeadArmor">
+		<ItemComponent>
+			<Armor head_armor="30" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+		</ItemComponent>
+		<Flags />
+	</Item>
+	<Item id="swsc_b2_heavy_plating" name="Droid Plating (Heavy)" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor">
+		<ItemComponent>
+			<Armor body_armor="40" leg_armor="28" arm_armor="22" modifier_group="plate" material_type="Plate" />
+		</ItemComponent>
+		<Flags />
+	</Item>
+	
+	<Item id="swsc_b2_wrist_blaster" name="B2 Wrist Blaster" value="800" body_name="bo_cross_bow_heavy" mesh="sw_empty" culture="Culture.separatist" weight="2.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.3, 0.05, -0.3" is_merchandise="false">
+		<ItemComponent>
+			<Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="84" missile_speed="205" weapon_length="20" accuracy="86" thrust_damage="76" thrust_damage_type="Pierce" item_usage="swsc_b2_wrist_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, 0, 0" rotation="0, 0, 0">
+				<WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+			</Weapon>
+		</ItemComponent>
+		<Flags />
+	</Item>
+	
+	</Items>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="430" SuggestedHeight="108" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="20" MarginBottom="245" IsVisible="@IsVisible" IsEnabled="false">
+      <Children>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#101D2BFF" AlphaFactor="0.76" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#56BDEBFF" />
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="24" PositionXOffset="112" PositionYOffset="5" Text="REPUBLIC  /  TACTICAL RADIO" Brush.FontSize="15" Brush.FontColor="#82D3FFFF" />
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="36" PositionXOffset="112" PositionYOffset="28" Text="@Status" Brush.FontSize="23" Brush.FontColor="#FFFFFFFF" />
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="25" PositionXOffset="112" PositionYOffset="66" Text="@Detail" Brush.FontSize="15" Brush.FontColor="#C8D8E8FF" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="94" SuggestedHeight="94" PositionXOffset="9" PositionYOffset="7" Sprite="swsc_radio_tier_1" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="94" SuggestedHeight="94" PositionXOffset="9" PositionYOffset="7" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.28" IsVisible="@IsCooling" />
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="94" SuggestedHeight="94" PositionXOffset="9" PositionYOffset="7" Text="@CooldownText" IsVisible="@IsCooling" Brush.FontSize="29" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

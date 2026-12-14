@@ -1,146 +1,88 @@
-﻿using HarmonyLib;
+using System;
+using TaleWorlds.Core;
+using TaleWorlds.Library;
+using TaleWorlds.InputSystem;
+using TaleWorlds.MountAndBlade;
 using SeparatistCrisis.Abilities;
 using SeparatistCrisis.Entities;
 using SeparatistCrisis.ObjectTypes;
-using SeparatistCrisis.ViewModels;
 using SeparatistCrisis.Views;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Reflection;
-using System.Text;
-using System.Threading.Tasks;
-using TaleWorlds.Core;
-using TaleWorlds.Library;
-using TaleWorlds.MountAndBlade;
-using TaleWorlds.MountAndBlade.ViewModelCollection.GameOptions;
-
-/*
- * Mission.MissileAreaDamageCallback - Is internal
- * AgentProximityMap - Static methods to be used  
- * PhysicsShape - ctor is internal though
- * GameEntity.CreateEmpty or .CreateEmptyDynamic
- *  - Maybe we work with the primitive cube
- * MeshBuilder
- *  - Mesh.CreateMeshWithMaterial(Material.GetDefaultMaterial());
- * ManagedMeshEditOperations
- *  - Could use MoveVerticesAlongNormal and then scale up
- * 
- * Decal.CreateDecal - If we wanted to do something like burning on the floor
- * 
- * For AI:
- * RangedSiegeWeaponAi - This has some targetting methods that we can use
- * 
- * GameEntityPhysicsExtensions.DisableGravity
- * 
- * Could do a horse charge effect on each agent in the zone
- */
 
 namespace SeparatistCrisis.Behaviors
 {
-    public class AbilitiesLogic: MissionLogic
+    public class AbilitiesLogic : MissionLogic
     {
-        private MissionState? _state;
-        private Dictionary<Agent, BaseAbility> _abilities = null!;
-        private Dictionary<Agent, AbilityAgent> _abilityAgents = null!;
+        private Agent? owner;
+        private AbilityAgent? user;
+        private BaseAbility? active;
+        private int testSlot = -1;
+        private int lastSlot = -1;
+        private static readonly string[] TestIds = { "abi_force_push", "abi_force_choke", "abi_force_lightning" };
 
-        // This will change when we add it to the campaign. We shouldn't store this here.
-        private MissionGauntletMainAgentAbilityEquipView _abilityView { get; set; } = null!;
-        private int _prevWieldedIndex = -1;
-
-        public override void OnBehaviorInitialize()
+        private void ResetCast()
         {
-            this._abilityView = Mission.Current.GetMissionBehavior<MissionGauntletMainAgentAbilityEquipView>();
+            var old = active;
+            active = null;
+            old?.Dispose();
         }
 
-        public override void EarlyStart()
+        private void ResetOwner()
         {
-            this._state = Game.Current.GameStateManager.ActiveState as MissionState;
-            this._abilities = new Dictionary<Agent, BaseAbility>();
-            this._abilityAgents = new Dictionary<Agent, AbilityAgent>();
-
-            // We could go through all the abilities and do .EarlyStart in them as well
-            // So that we can add internal delegates to a static prop in each ability class if needed
-
-            // Do we want each ability to have MissionBehavior callbacks i.e. OnRegisterBlow etc?
+            ResetCast();
+            owner = null;
+            user = null;
+            lastSlot = testSlot = -1;
         }
 
-        private void AssignAbility(Agent agent)
+        public override void OnAgentRemoved(Agent agent, Agent killerAgent, AgentState agentState, KillingBlow killingBlow)
         {
-            // We'll just get a few abilities out of the way and then we'll look at cleaning up the code since I don't know what we'll need
-            AbilityAgent abiAgent = this._abilityAgents[agent];
-            if (abiAgent.Hero == null)
-                return;
-
-            Ability? abiOptions = null;
-            if (this._abilityView.WieldedIndex != null && this._abilityView.WieldedIndex != -1)
-            {
-                abiOptions = abiAgent.Hero.Abilities[(int)this._abilityView.WieldedIndex];
-                this._prevWieldedIndex = this._abilityView?.WieldedIndex ?? -1;
-            }
-
-            // Ability? options =  Ability.FindFirst(x => x.StringId == "abi_force_push");
-            if (abiOptions != null)
-            {
-                Type? actionType = abiOptions.Action;
-                if (actionType != null)
-                {
-                    // This is dangerous. There are some checks when we collect the types but if an ability class adds more params, we're fucked.
-                    BaseAbility? action = Activator.CreateInstance(actionType, new object[] { abiAgent, abiOptions }) as BaseAbility;
-                    if (action != null)
-                    {
-                        if (this._abilities.TryGetValue(agent, out _))
-                        {
-                            this._abilities[agent].Dispose();
-                            this._abilities[agent] = action;
-                        }
-                        else
-                        {
-                            this._abilities.Add(agent, action);
-                        }
-                    }
-                }
-            }
+            if (ReferenceEquals(owner, agent)) ResetOwner();
+            base.OnAgentRemoved(agent, killerAgent, agentState, killingBlow);
         }
+        public override void OnClearScene() { ResetOwner(); base.OnClearScene(); }
+        protected override void OnEndMission() { ResetOwner(); base.OnEndMission(); }
 
         public override void OnMissionTick(float dt)
         {
             base.OnMissionTick(dt);
-
-            for (int i = 0; i < base.Mission.Agents.Count; i++)
+            if (GameNetwork.IsMultiplayer || Mission != Mission.Current || Mission.Mode != MissionMode.Battle ||
+                !ForcePulse.Live(Mission, Mission.MainAgent))
             {
-                Agent agent = base.Mission.Agents[i];
-                if (agent != null && agent.IsActive() && agent.Health > 1f)
-                {
-                    if (!agent.IsHuman)
-                        continue;
-
-                    // We're not gonna do anything for AI just yet
-                    if (!agent.IsMainAgent)
-                        continue;
-
-                    // We'll control an entity that gets shared between any equipped abilities
-                    // This is so that any passive effects etc, will remain after the player changes abilities
-                    if (!this._abilityAgents.ContainsKey(agent))
-                        this._abilityAgents.Add(agent, new AbilityAgent(agent));
-
-                    if (!this._abilities.ContainsKey(agent))
-                    {
-                        this.AssignAbility(agent);
-                    }
-
-                    if (this._abilityView != null && this._abilityView.WieldedIndex != this._prevWieldedIndex)
-                    {
-                        this.AssignAbility(agent);
-                    }
-
-                    // Gonna let the ability itself decide on what key activates or how long the delay is etc
-                    // Probably gonna be repeating ourselves in most of the ability classes but we can always re-factor later
-                    if (this._abilities.TryGetValue(agent, out BaseAbility? ability))
-                        ability?.OnTick(dt);
-
-                }
+                if (owner != null) ResetOwner();
+                return;
             }
+            Agent player = Mission.MainAgent;
+            if (!ReferenceEquals(owner, player))
+            {
+                ResetOwner();
+                owner = player;
+                user = new AbilityAgent(player);
+            }
+            var view = Mission.GetMissionBehavior<MissionGauntletMainAgentAbilityEquipView>();
+            int slot = view?.WieldedIndex ?? -1;
+            bool change = slot != lastSlot;
+            if (change) { lastSlot = slot; testSlot = -1; }
+            var keys = Mission.InputManager;
+            if (keys == null) return;
+            if (keys.IsKeyDown(InputKey.LeftControl) && keys.IsKeyDown(InputKey.LeftShift) && keys.IsKeyPressed(InputKey.J))
+            {
+                testSlot = testSlot == TestIds.Length - 1 ? -1 : testSlot + 1;
+                change = true;
+                if (testSlot == -1) InformationManager.DisplayMessage(new InformationMessage("Force test off"));
+            }
+            if (change)
+            {
+                ResetCast();
+                var slots = user?.Hero?.Abilities;
+                Ability? choice = testSlot >= 0 ? Ability.Find(TestIds[testSlot]) :
+                    slots != null && slot >= 0 && slot < slots.Count ? slots[slot] : null;
+                if (choice?.Action != null && user != null)
+                    active = Activator.CreateInstance(choice.Action, user, choice) as BaseAbility;
+                if (testSlot >= 0)
+                    InformationManager.DisplayMessage(new InformationMessage(active == null ?
+                        "Force test unavailable " + TestIds[testSlot] : "Force test " + choice!.Name + " (B)"));
+            }
+            active?.OnTick(dt);
         }
     }
 }

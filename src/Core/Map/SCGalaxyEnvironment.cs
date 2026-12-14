@@ -46,7 +46,7 @@ namespace SeparatistCrisis.Map
 
         internal static string SceneAtmospherePath() => Path.GetFullPath(Path.Combine(
             Path.GetDirectoryName(typeof(SCGalaxyEnvironment).Assembly.Location),
-            "..", "..", "..", "SeparatistCrisis.Scenes", "SceneObj", "Main_map", "atmosphere.xml"));
+            "..", "..", "SceneObj", "Main_map", "atmosphere.xml"));
 
         internal static void ReadSelection(string path)
         {

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items><Item multiplayer_item="false" id="sc_barc_invisible_harness" name="BARC Mount Fittings" mesh="sw_empty" culture="Culture.empire" subtype="body_armor" weight="0" difficulty="0" appearance="1" Type="HorseHarness" is_merchandise="false">
+		<ItemComponent>
+			<Armor body_armor="0" mane_cover_type="none" family_type="1" material_type="Leather" />
+		</ItemComponent>
+		<Flags Civilian="true" />
+	</Item>
+	</Items>

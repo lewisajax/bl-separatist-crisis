@@ -1,0 +1,371 @@
+{
+    "rule":  "LOCKED means excluded from ALL bulk edits; no edits to equipped transforms, meshes, animation/action/usage dependencies, firing settings, sounds, muzzle offsets, or holsters unless user explicitly authorizes changes to locked weapons. Shared dependencies must be isolated before editing unlocked weapons. Never auto-lock an untested candidate.",
+    "locked_items":  {
+                         "swsc_dh_447_sniper_rifle":  {
+                                                          "name":  "DH-447 Sniper Rifle",
+                                                          "item_record_sha256":  "37c6b000fd57eeedfea130076ed2ddde58a3883cdbe5063d563a051b49d18435",
+                                                          "usage":  "swsc_dh447_usage",
+                                                          "position":  "0.07,0.05,-0.05",
+                                                          "rotation":  "20,-69,30",
+                                                          "reason":  "User-approved grip/pose protected; explicitly requested holster/firing changes separately allowed"
+                                                      },
+                         "swsc_dl_18_pistol":  {
+                                                   "name":  "DL-18 Blaster Pistol",
+                                                   "item_record_sha256":  "967ecde1aa216e7b0ae7a157332e0dbae48fad1561a1be93a9b8a5c282240b96",
+                                                   "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                   "position":  "0.1,0.04,-0.06",
+                                                   "rotation":  "5,-74,35",
+                                                   "reason":  "approved pistol family"
+                                               },
+                         "swsc_dlt_19x_sniper_rifle":  {
+                                                           "name":  "DLT-19X Sniper Rifle",
+                                                           "item_record_sha256":  "b2b9e24143ad8e65c8f64665bc7b95904f74cd3b25f8260a01555688a703b035",
+                                                           "usage":  "swsc_shared_rifle_usage",
+                                                           "position":  "0.07,0.05,-0.06",
+                                                           "rotation":  "15,-69,40",
+                                                           "reason":  "saved manual correction / protected prior tuning"
+                                                       },
+                         "swsc_gingy_a_180_pistol":  {
+                                                         "name":  "A 180 Blaster Pistol",
+                                                         "item_record_sha256":  "e22beb9bfa4a8cfa17c216ac7ffcabe6b7d0d51f7183fee77c07cb900f8763ef",
+                                                         "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                         "position":  "0.1,0.04,-0.06",
+                                                         "rotation":  "5,-74,35",
+                                                         "reason":  "approved pistol family"
+                                                     },
+                         "swsc_gingy_acp_repeater_gun":  {
+                                                             "name":  "ACP Repeater Gun",
+                                                             "item_record_sha256":  "5deb875c2b0207719d867223e473d175b6770c7bed105cb676cc647abdfd3384",
+                                                             "usage":  "swsc_g28_04_usage",
+                                                             "position":  "0.07,0.02,-0.04",
+                                                             "rotation":  "15,-64,35",
+                                                             "reason":  "saved manual correction / protected prior tuning"
+                                                         },
+                         "swsc_gingy_cdef_pistol":  {
+                                                        "name":  "CDEF Blaster Pistol",
+                                                        "item_record_sha256":  "eb14686b41bcb2daef8f3986d04b7b049c4210729dd7f87eb167d2b0fc363ae7",
+                                                        "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                        "position":  "0.1,0.04,-0.06",
+                                                        "rotation":  "5,-74,35",
+                                                        "reason":  "approved pistol family"
+                                                    },
+                         "swsc_gingy_dc_15a_rifle_commando":  {
+                                                                  "name":  "DC-15A Commando Blaster Rifle",
+                                                                  "item_record_sha256":  "84950fa3d679218c9e72761347e7b3d0fe191d9683ce48628557c4aa91c381b4",
+                                                                  "usage":  "swsc_g28_05_usage",
+                                                                  "position":  "0.07,0.02,-0.04",
+                                                                  "rotation":  "-5,-64,45",
+                                                                  "reason":  "saved manual correction / protected prior tuning"
+                                                              },
+                         "swsc_gingy_dc_15s_carbine":  {
+                                                           "name":  "DC-15S Blaster Carbine",
+                                                           "item_record_sha256":  "7fce98a98ec0b9b50323c08cf79c2ad68995b49aae342ef1ce9b81270f1fe89a",
+                                                           "usage":  "swsc_dc15sf_usage",
+                                                           "position":  "0.07, 0.02, -0.04",
+                                                           "rotation":  "-5,-64,45",
+                                                           "reason":  "Protected from bulk changes; explicit user-approved DC15S Blender revision installed; in-game test pending"
+                                                       },
+                         "swsc_gingy_dc_15sa_pistol":  {
+                                                           "name":  "DC 15SA Blaster Pistol",
+                                                           "item_record_sha256":  "e6b13733990765ca9aa4e72ec1914f102313b0fb593658aa32956ea78ad7c159",
+                                                           "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                           "position":  "0.1,0.04,-0.06",
+                                                           "rotation":  "5,-74,35",
+                                                           "reason":  "approved pistol family"
+                                                       },
+                         "swsc_gingy_dc_15x_sniper":  {
+                                                          "name":  "DC-15X Sniper Rifle",
+                                                          "item_record_sha256":  "f6fc3114be21f9fa49d3127b82c16ae4960478993ec16df037a845d7c8666b6d",
+                                                          "usage":  "swsc_g28_06_usage",
+                                                          "position":  "0.09,0.07,-0.08",
+                                                          "rotation":  "15,-64,30",
+                                                          "reason":  "saved manual correction / protected prior tuning"
+                                                      },
+                         "swsc_gingy_dc_17_pistol":  {
+                                                         "name":  "DC-17 Hand Blaster",
+                                                         "item_record_sha256":  "929c62273c0f4426f6935e49548967f1c717414ea4a0f4fd4d078061a8f7c92e",
+                                                         "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                         "position":  "0.1,0.04,-0.06",
+                                                         "rotation":  "5,-74,35",
+                                                         "reason":  "approved pistol family"
+                                                     },
+                         "swsc_gingy_dc_17m_rifle":  {
+                                                         "name":  "DC-17M ICWS Rifle Config",
+                                                         "item_record_sha256":  "fe5d3f7ed8bd49d536cd2c1b20a2c06fe9d578c6218acf6c6527fbcffd20e843",
+                                                         "usage":  "swsc_g28_02_usage",
+                                                         "position":  "0.07,0.02,-0.04",
+                                                         "rotation":  "15,-64,30",
+                                                         "reason":  "saved manual correction / protected prior tuning"
+                                                     },
+                         "swsc_gingy_de_10_pistol":  {
+                                                         "name":  "DE 10 Blaster Pistol",
+                                                         "item_record_sha256":  "9ee69175a36116b741479a19aecb3096127daee5c6029e55d76bb8ba96f46549",
+                                                         "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                         "position":  "0.1,0.04,-0.06",
+                                                         "rotation":  "5,-74,35",
+                                                         "reason":  "approved pistol family"
+                                                     },
+                         "swsc_gingy_dg_29_pistol":  {
+                                                         "name":  "DG 29 Blaster Pistol",
+                                                         "item_record_sha256":  "fdc0e42fd95e738ad66918d8210145fc4f406d14c41ddb53b2c16c40a0981a36",
+                                                         "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                         "position":  "0.1,0.04,-0.06",
+                                                         "rotation":  "5,-74,35",
+                                                         "reason":  "approved pistol family"
+                                                     },
+                         "swsc_gingy_dp_23_shotgun":  {
+                                                          "name":  "DP 23 SHOTGUN",
+                                                          "item_record_sha256":  "1cc00f8848d5abce9aa8285a2e99d528fc87c48318e3975ea710b8ef65a7a487",
+                                                          "usage":  "swsc_g28_07_usage",
+                                                          "position":  "0.05,0.04,-0.01",
+                                                          "rotation":  "5,-64,40",
+                                                          "reason":  "saved manual correction / protected prior tuning"
+                                                      },
+                         "swsc_gingy_mandalorian_heavy_pistol":  {
+                                                                     "name":  "Mandalorian Heavy Blaster Pistol",
+                                                                     "item_record_sha256":  "10526dd9a4960ab8ebb7f81e609826073f10bcf2f72572f794fea4ab27c49304",
+                                                                     "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                                     "position":  "0.1,0.04,-0.06",
+                                                                     "rotation":  "5,-74,35",
+                                                                     "reason":  "approved pistol family"
+                                                                 },
+                         "swsc_gingy_mandalorian_pistol":  {
+                                                               "name":  "Mandalorian Blaster Pistol",
+                                                               "item_record_sha256":  "3cb0be259c2e4c0af42a5f5bcb69a27748fdf7eb19baf36978f16ca0bfe8adab",
+                                                               "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                               "position":  "0.1,0.04,-0.06",
+                                                               "rotation":  "5,-74,35",
+                                                               "reason":  "approved pistol family"
+                                                           },
+                         "swsc_gingy_model_73_pistol":  {
+                                                            "name":  "Model 73 Blaster Pistol",
+                                                            "item_record_sha256":  "254bb8104f2056552a999c91e3441dfdb00556b68d2422ef0ee4ccdb47ddfd73",
+                                                            "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                            "position":  "0.1,0.04,-0.06",
+                                                            "rotation":  "5,-74,35",
+                                                            "reason":  "approved pistol family"
+                                                        },
+                         "swsc_gingy_rg_4d_pistol":  {
+                                                         "name":  "RG-4D Blaster Pistol",
+                                                         "item_record_sha256":  "2ee8d5d8e3f8f86e615fd1e91853f3bbc6c6f7e1b8ac276bec7719d46a7bd2fb",
+                                                         "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                         "position":  "0.1,0.04,-0.06",
+                                                         "rotation":  "5,-74,35",
+                                                         "reason":  "approved pistol family"
+                                                     },
+                         "swsc_gingy_westar_34_pistol":  {
+                                                             "name":  "WESTAR 34 Blaster Pistol",
+                                                             "item_record_sha256":  "f9a510ae52ca87f770c7b121878373dc51db01ae22e3eb0855f1cf066774e2a3",
+                                                             "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                             "position":  "0.1,0.04,-0.06",
+                                                             "rotation":  "5,-74,35",
+                                                             "reason":  "approved pistol family"
+                                                         },
+                         "swsc_gingy_westar_35_pistol":  {
+                                                             "name":  "WESTAR 35 Blaster Pistol",
+                                                             "item_record_sha256":  "9f2241fad37cf47de232739139ae2d8fc1820b21ce8a87c4faa2908e360038af",
+                                                             "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                             "position":  "0.1,0.04,-0.06",
+                                                             "rotation":  "5,-74,35",
+                                                             "reason":  "approved pistol family"
+                                                         },
+                         "swsc_gingy_z_6_cannon":  {
+                                                       "name":  "Z 6 CANNON",
+                                                       "item_record_sha256":  "11c1ea3159ef79e294d93c46d84f83b7e84116aef78dcd2acf1ef9fb91bdbd5b",
+                                                       "usage":  "swsc_g28_09_usage",
+                                                       "position":  "0.08,0.06,0",
+                                                       "rotation":  "-5,-59,50",
+                                                       "reason":  "User-approved grip/pose protected; explicitly requested holster/firing changes separately allowed"
+                                                   },
+                         "swsc_il_25x_blaster":  {
+                                                     "name":  "IL-25X Blaster",
+                                                     "item_record_sha256":  "0dc4b94ee3c1d3c17cb93551b765334d3cb3c0ccd9a9bb2fe6eee002edc39dce",
+                                                     "usage":  "swsc_il25x_usage",
+                                                     "position":  "0.07,0.06,-0.03",
+                                                     "rotation":  "13,-69,40",
+                                                     "reason":  "User-approved grip/pose protected; explicitly requested holster/firing changes separately allowed"
+                                                 },
+                         "swsc_lj_50_concussion_rifle":  {
+                                                             "name":  "LJ-50 Concussion Rifle",
+                                                             "item_record_sha256":  "e420741681cf794a8e9aa3d15d5b759a46a2e0138e3947fb23d30bdd78c7c8ba",
+                                                             "usage":  "swsc_tripo_lj50_concussion_rifle_usage",
+                                                             "position":  "0.07,0.02,-0.04",
+                                                             "rotation":  "10,-69,40",
+                                                             "reason":  "User-approved grip/pose protected; explicitly requested holster/firing changes separately allowed"
+                                                         },
+                         "swsc_mk_ii_paladin_blaster_rifle":  {
+                                                                  "name":  "Mk II Paladin Blaster Rifle",
+                                                                  "item_record_sha256":  "6b34ddf2a4e24b2042c2ab90d52e8dc905fcd879b4658cc414979282040c1cbc",
+                                                                  "usage":  "swsc_paladin_usage",
+                                                                  "position":  "0.07,0.02,-0.04",
+                                                                  "rotation":  "-15,-64,45",
+                                                                  "reason":  "saved manual correction / protected prior tuning"
+                                                              },
+                         "swsc_q2_blaster_pistol":  {
+                                                        "name":  "Q2 Blaster Pistol",
+                                                        "item_record_sha256":  "1b867a9c639af102ecc4528336924f7ca9d10b364af951f3d80d3e1f941fd3e2",
+                                                        "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                        "position":  "0.1,0.04,-0.06",
+                                                        "rotation":  "5,-74,35",
+                                                        "reason":  "approved pistol family"
+                                                    },
+                         "swsc_relby_k23_blaster_pistol":  {
+                                                               "name":  "Relby K-23 Blaster Pistol",
+                                                               "item_record_sha256":  "c6426567692f077e45c1415993cd3b63bc746452886531286ccfd28753526d16",
+                                                               "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                               "position":  "0.1,0.04,-0.06",
+                                                               "rotation":  "5,-74,35",
+                                                               "reason":  "approved pistol family"
+                                                           },
+                         "swsc_sci_fi_blaster_rifle":  {
+                                                           "name":  "E-10 Blaster",
+                                                           "item_record_sha256":  "547d0614cfb6d8867314dcaa69d06a255455e7eca3eff88876950fa48ac4f5d2",
+                                                           "usage":  "swsc_tripo_sci_fi_rifle_usage",
+                                                           "position":  "0.09,0.04,-0.01",
+                                                           "rotation":  "15,-74,35",
+                                                           "reason":  "User-approved grip/pose protected; explicitly requested holster/firing changes separately allowed"
+                                                       },
+                         "swsc_shadow_repeater":  {
+                                                      "name":  "Shadow Repeater",
+                                                      "item_record_sha256":  "98f3901a6ce10201ae2647fbd88a22ce4878d1eecfdb616ab0297576d0c26498",
+                                                      "usage":  "swsc_shadow_usage",
+                                                      "position":  "0.07,0.02,-0.04",
+                                                      "rotation":  "15,-69,35",
+                                                      "reason":  "Saved manual correction; protected"
+                                                  },
+                         "swsc_test_blaster":  {
+                                                   "name":  "Star Wars Test Blaster",
+                                                   "item_record_sha256":  "4355dbe07b3507ecbd620a3781f91bf86df8affb9e760eb2868d01c0c2771001",
+                                                   "usage":  "swsc_blaster_test_usage",
+                                                   "position":  "0.07, 0.02, -0.04",
+                                                   "rotation":  "-5,-64,45",
+                                                   "reason":  "saved manual correction / protected prior tuning"
+                                               },
+                         "swsc_worn_galactic_blaster":  {
+                                                            "name":  "Worn Galactic Blaster",
+                                                            "item_record_sha256":  "f4987ca57b0f31eef78a534a1e447ae3e2b3f51bb0961881c24b7f4017280091",
+                                                            "usage":  "swsc_tripo_worn_galactic_pistol_usage",
+                                                            "position":  "0.1,0.04,-0.06",
+                                                            "rotation":  "5,-74,35",
+                                                            "reason":  "approved pistol family"
+                                                        }
+                     },
+    "additional_locked_items":  {
+                                    "swsc_barc_dl18_pistol":  {
+                                                                  "item_record_sha256":  "03303614b47d355a78eca752a1389c51cf60027162d5edafb900bbc5b9c6c51e",
+                                                                  "reason":  "approved mounted pistol variant"
+                                                              }
+                                },
+    "explicitly_unlocked":  [
+                                "swsc_gingy_a_280_rifle",
+                                "swsc_quarren_spear_blaster"
+                            ],
+    "retired_excluded":  [
+                             "swsc_geonosian_sonic_blaster",
+                             "swsc_mon_calamari_spear_blaster",
+                             "swsc_slavemaster_stun_carbine",
+                             "swsc_gingy_dc_15a_rifle",
+                             "swsc_gingy_e_5_rifle",
+                             "swsc_gingy_ee3_carbine",
+                             "swsc_gingy_bowcaster"
+                         ],
+    "pending_candidates":  [
+                               {
+                                   "id":  "swsc_gingy_dc_17m_sniper",
+                                   "reference":  "swsc_gingy_dc_17m_rifle",
+                                   "old_rotation":  "-5,-64,45",
+                                   "new_rotation":  "15,-64,30",
+                                   "status":  "candidate; in-game test required"
+                               },
+                               {
+                                   "id":  "swsc_gingy_e_5c_rifle",
+                                   "reference":  "swsc_gingy_dc_17m_rifle",
+                                   "old_rotation":  "-5,-64,45",
+                                   "new_rotation":  "15,-64,30",
+                                   "status":  "candidate; in-game test required"
+                               },
+                               {
+                                   "id":  "swsc_gingy_ca_87_blaster",
+                                   "reference":  "swsc_gingy_acp_repeater_gun",
+                                   "old_rotation":  "-5,-64,45",
+                                   "new_rotation":  "15,-64,35",
+                                   "status":  "candidate; in-game test required"
+                               }
+                           ],
+    "authorized_revisions":  [
+                                 {
+                                     "id":  "swsc_gingy_dc_15s_carbine",
+                                     "previous":  {
+                                                      "name":  "DC-15S Blaster Carbine",
+                                                      "item_record_sha256":  "63df1d5c6cff7642f8bf47799453d458922489457a95ae44631456aaaa6af371",
+                                                      "usage":  "swsc_g28_01_usage",
+                                                      "position":  "0.07,0.02,-0.04",
+                                                      "rotation":  "15,-64,30",
+                                                      "reason":  "saved manual correction / protected prior tuning"
+                                                  },
+                                     "status":  "user-approved Blender revision; runtime visual test pending"
+                                 },
+                                 {
+                                     "scope":  "muzzle offsets only",
+                                     "items":  [
+                                                   "swsc_test_blaster",
+                                                   "swsc_mk_ii_paladin_blaster_rifle",
+                                                   "swsc_il_25x_blaster",
+                                                   "swsc_dlt_19x_sniper_rifle",
+                                                   "swsc_dh_447_sniper_rifle",
+                                                   "swsc_shadow_repeater",
+                                                   "swsc_sci_fi_blaster_rifle",
+                                                   "swsc_lj_50_concussion_rifle",
+                                                   "swsc_quarren_spear_blaster",
+                                                   "swsc_relby_k23_blaster_pistol",
+                                                   "swsc_dl_18_pistol",
+                                                   "swsc_worn_galactic_blaster",
+                                                   "swsc_q2_blaster_pistol",
+                                                   "swsc_gingy_a_180_pistol",
+                                                   "swsc_gingy_acp_repeater_gun",
+                                                   "swsc_gingy_ca_87_blaster",
+                                                   "swsc_gingy_dc_15a_rifle_commando",
+                                                   "swsc_gingy_dc_15s_carbine",
+                                                   "swsc_gingy_dc_15sa_pistol",
+                                                   "swsc_gingy_dc_15x_sniper",
+                                                   "swsc_gingy_dc_17m_rifle",
+                                                   "swsc_gingy_dc_17m_sniper",
+                                                   "swsc_gingy_de_10_pistol",
+                                                   "swsc_gingy_dg_29_pistol",
+                                                   "swsc_gingy_dp_23_shotgun",
+                                                   "swsc_gingy_e_5c_rifle",
+                                                   "swsc_gingy_mandalorian_heavy_pistol",
+                                                   "swsc_gingy_mandalorian_pistol",
+                                                   "swsc_gingy_model_73_pistol",
+                                                   "swsc_gingy_rg_4d_pistol",
+                                                   "swsc_gingy_westar_34_pistol",
+                                                   "swsc_gingy_westar_35_pistol",
+                                                   "swsc_gingy_z_6_cannon",
+                                                   "swsc_gingy_cdef_pistol",
+                                                   "swsc_gingy_dc_15a_rifle",
+                                                   "swsc_gingy_dc_17_pistol",
+                                                   "swsc_gingy_e_5_rifle",
+                                                   "swsc_gingy_a_280_rifle",
+                                                   "swsc_gingy_ee3_carbine",
+                                                   "swsc_gingy_bowcaster",
+                                                   "swsc_gingy_plx_launcher",
+                                                   "swsc_barc_dl18_pistol"
+                                               ],
+                                     "status":  "attachment-space conversion installed; actual in-game beam origin needs verification"
+                                 }
+                             ],
+    "pending_holster_review":  [
+                                   "swsc_dh_447_sniper_rifle",
+                                   "swsc_gingy_z_6_cannon",
+                                   "swsc_il_25x_blaster",
+                                   "swsc_lj_50_concussion_rifle",
+                                   "swsc_sci_fi_blaster_rifle"
+                               ],
+    "pending_firing_review":  [
+                                  "swsc_lj_50_concussion_rifle",
+                                  "swsc_quarren_spear_blaster"
+                              ],
+    "pending_root_review":  [
+                                "swsc_gingy_a_280_rifle"
+                            ]
+}

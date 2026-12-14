@@ -1,4 +1,4 @@
-﻿using SeparatistCrisis.ObjectTypes;
+using SeparatistCrisis.ObjectTypes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -31,7 +31,8 @@ namespace SeparatistCrisis.Models
         {
             ExplainedNumber explainedNumber =  this._prevModel.CalculateInventoryCapacity(mobileParty, isCurrentlyAtSea, includeDescriptions, additionalManOnFoot, additionalSpareMounts, additionalPackAnimals, includeFollowers);
 
-            SpaceShip? activeShip = AssignedSpaceShip.GetShip(mobileParty.Owner.CharacterObject);
+            SpaceShip? activeShip = mobileParty.Owner?.CharacterObject is CharacterObject owner
+                ? AssignedSpaceShip.GetShip(owner) : null;
             if (activeShip != null)
                 explainedNumber.Add(activeShip.BaseCargoLoad);
 

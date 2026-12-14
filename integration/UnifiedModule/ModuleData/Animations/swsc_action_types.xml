@@ -1,0 +1,1222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<action_types>
+    <action name="act_rider_stand_blaster_pace_0" />
+	<action name="act_rider_stand_blaster_pace_1" />
+	<action name="act_rider_stand_blaster_pace_2" />
+	<action name="act_rider_stand_blaster_pace_3" />
+	<action name="act_rider_stand_blaster_pace_4" />
+	<action name="act_rider_stand_blaster_pace_5" />
+    <action name="act_run_idle_blaster" />
+	<action name="act_run_forward_blaster" />
+	<action name="act_run_right_blaster" />
+	<action name="act_run_left_blaster" />
+	<action name="act_run_backward_blaster" />
+	<action name="act_run_right_back_blaster" />
+	<action name="act_run_left_back_blaster" />
+	<action name="act_run_right_to_left_blaster" />
+	<action name="act_run_left_to_right_blaster" />
+	<action name="act_turn_blaster" />
+	<action name="act_run_idle_blaster_left_stance" />
+	<action name="act_run_forward_blaster_left_stance" />
+	<action name="act_run_right_blaster_left_stance" />
+	<action name="act_run_left_blaster_left_stance" />
+	<action name="act_run_backward_blaster_left_stance" />
+	<action name="act_run_right_back_blaster_left_stance" />
+	<action name="act_run_left_back_blaster_left_stance" />
+	<action name="act_run_right_to_left_blaster_left_stance" />
+	<action name="act_run_left_to_right_blaster_left_stance" />
+	<action name="act_turn_blaster_left_stance" />
+    <action name="act_walk_idle_blaster" />
+	<action name="act_walk_forward_blaster" />
+	<action name="act_walk_right_blaster" />
+	<action name="act_walk_left_blaster" />
+	<action name="act_walk_backward_blaster" />
+	<action name="act_walk_right_back_blaster" />
+	<action name="act_walk_left_back_blaster" />
+	<action name="act_walk_right_to_left_blaster" />
+	<action name="act_walk_left_to_right_blaster" />
+	<action name="act_walk_idle_blaster_left_stance" />
+	<action name="act_walk_forward_blaster_left_stance" />
+	<action name="act_walk_right_blaster_left_stance" />
+	<action name="act_walk_left_blaster_left_stance" />
+	<action name="act_walk_backward_blaster_left_stance" />
+	<action name="act_walk_right_back_blaster_left_stance" />
+	<action name="act_walk_left_back_blaster_left_stance" />
+	<action name="act_walk_right_to_left_blaster_left_stance" />
+	<action name="act_walk_left_to_right_blaster_left_stance" />
+    <action name="act_crouch_walk_idle_blaster" />
+	<action name="act_crouch_walk_forward_blaster" />
+	<action name="act_crouch_walk_right_blaster" />
+	<action name="act_crouch_walk_left_blaster" />
+	<action name="act_crouch_walk_backward_blaster" />
+	<action name="act_crouch_walk_right_back_blaster" />
+	<action name="act_crouch_walk_left_back_blaster" />
+	<action name="act_crouch_walk_right_to_left_blaster" />
+	<action name="act_crouch_walk_left_to_right_blaster" />
+	<action name="act_crouch_walk_idle_blaster_left_stance" />
+	<action name="act_crouch_walk_forward_blaster_left_stance" />
+	<action name="act_crouch_walk_right_blaster_left_stance" />
+	<action name="act_crouch_walk_left_blaster_left_stance" />
+	<action name="act_crouch_walk_backward_blaster_left_stance" />
+	<action name="act_crouch_walk_right_back_blaster_left_stance" />
+	<action name="act_crouch_walk_left_back_blaster_left_stance" />
+	<action name="act_crouch_walk_right_to_left_blaster_left_stance" />
+	<action name="act_crouch_walk_left_to_right_blaster_left_stance" />
+    <action name="act_crouch_run_idle_blaster" />
+	<action name="act_crouch_run_forward_blaster" />
+	<action name="act_crouch_run_right_blaster" />
+	<action name="act_crouch_run_left_blaster" />
+	<action name="act_crouch_run_backward_blaster" />
+	<action name="act_crouch_run_right_back_blaster" />
+	<action name="act_crouch_run_left_back_blaster" />
+	<action name="act_crouch_run_right_to_left_blaster" />
+	<action name="act_crouch_run_left_to_right_blaster" />
+	<action name="act_crouch_turn_blaster" />
+	<action name="act_crouch_run_idle_blaster_left_stance" />
+	<action name="act_crouch_run_forward_blaster_left_stance" />
+	<action name="act_crouch_run_right_blaster_left_stance" />
+	<action name="act_crouch_run_left_blaster_left_stance" />
+	<action name="act_crouch_run_backward_blaster_left_stance" />
+	<action name="act_crouch_run_right_back_blaster_left_stance" />
+	<action name="act_crouch_run_left_back_blaster_left_stance" />
+	<action name="act_crouch_run_right_to_left_blaster_left_stance" />
+	<action name="act_crouch_run_left_to_right_blaster_left_stance" />
+	<action name="act_crouch_turn_blaster_left_stance" />
+    <action name="act_idle_blaster_1" type="actt_idle" />
+	<action name="act_idle_blaster_2" type="actt_idle" />
+	<action name="act_idle_blaster_3" type="actt_idle" />
+    <action name="act_equip_blaster" type="actt_equip_unequip" />
+	<action name="act_equip_blaster_left_stance" type="actt_equip_unequip" />
+	<action name="act_unequip_blaster" type="actt_equip_unequip" />
+	<action name="act_unequip_blaster_left_stance" type="actt_equip_unequip" />
+    <action name="act_ready_blaster" type="actt_ready_ranged" action_stage="as_attack_ready" />
+	<action name="act_ready_continue_blaster" type="actt_ready_ranged" action_stage="as_attack_ready" />
+	<action name="act_release_blaster" type="actt_release_ranged" action_stage="as_attack_release" />
+	<action name="act_reload_blaster" type="actt_reload" action_stage="as_reload_mid_phase" />
+	<action name="act_reload_blaster_fast" type="actt_reload" action_stage="as_reload_mid_phase" />
+	<action name="act_reload_blaster_light" type="actt_reload" action_stage="as_reload_mid_phase" />
+	<action name="act_reload_blaster_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+	<action name="act_reload_blaster_horseback" type="actt_reload" action_stage="as_reload_mid_phase" />
+	<action name="act_reload_blaster_continue_horseback" type="actt_reload" action_stage="as_reload_last_phase" />
+    <action name="act_rider_idle_blaster_1" type="actt_idle" />
+	<action name="act_rider_idle_blaster_2" type="actt_idle" />
+	<action name="act_rider_idle_blaster_3" type="actt_idle" />
+	<action name="act_rider_idle_blaster_4" type="actt_idle" />
+    <action name="act_rider_stand_blaster_1" />
+	<action name="act_rider_stand_blaster_2" />
+	<action name="act_rider_stand_blaster_3" />
+	<action name="act_rider_stand_blaster_4" />
+    <action name="act_pose_archer_blaster" />
+    <action name="act_pose_troop_blaster" />
+<action name="act_swsc_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_test_walk_idle" />
+  <action name="act_swsc_test_run_idle" />
+  <action name="act_swsc_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_move_walk_forward_crossbow" />
+  <action name="act_swsc_move_walk_backward_crossbow" />
+  <action name="act_swsc_move_walk_right_crossbow" />
+  <action name="act_swsc_move_walk_right_back_crossbow" />
+  <action name="act_swsc_move_walk_left_crossbow" />
+  <action name="act_swsc_move_walk_left_back_crossbow" />
+  <action name="act_swsc_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_move_turn_crossbow" />
+  <action name="act_swsc_move_run_forward_crossbow" />
+  <action name="act_swsc_move_run_backward_crossbow" />
+  <action name="act_swsc_move_run_right_crossbow" />
+  <action name="act_swsc_move_run_right_back_crossbow" />
+  <action name="act_swsc_move_run_left_crossbow" />
+  <action name="act_swsc_move_run_left_back_crossbow" />
+  <action name="act_swsc_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_move_crouch_turn_crossbow" />
+  <action name="act_swsc_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_ee4_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_ee4_test_walk_idle" />
+  <action name="act_swsc_ee4_test_run_idle" />
+  <action name="act_swsc_ee4_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_ee4_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_ee4_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_ee4_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_ee4_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_ee4_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_ee4_move_walk_forward_crossbow" />
+  <action name="act_swsc_ee4_move_walk_backward_crossbow" />
+  <action name="act_swsc_ee4_move_walk_right_crossbow" />
+  <action name="act_swsc_ee4_move_walk_right_back_crossbow" />
+  <action name="act_swsc_ee4_move_walk_left_crossbow" />
+  <action name="act_swsc_ee4_move_walk_left_back_crossbow" />
+  <action name="act_swsc_ee4_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_ee4_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_ee4_move_turn_crossbow" />
+  <action name="act_swsc_ee4_move_run_forward_crossbow" />
+  <action name="act_swsc_ee4_move_run_backward_crossbow" />
+  <action name="act_swsc_ee4_move_run_right_crossbow" />
+  <action name="act_swsc_ee4_move_run_right_back_crossbow" />
+  <action name="act_swsc_ee4_move_run_left_crossbow" />
+  <action name="act_swsc_ee4_move_run_left_back_crossbow" />
+  <action name="act_swsc_ee4_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_ee4_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_turn_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_ee4_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_stun_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_stun_test_walk_idle" />
+  <action name="act_swsc_stun_test_run_idle" />
+  <action name="act_swsc_stun_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_stun_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_stun_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_stun_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_stun_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_stun_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_stun_move_walk_forward_crossbow" />
+  <action name="act_swsc_stun_move_walk_backward_crossbow" />
+  <action name="act_swsc_stun_move_walk_right_crossbow" />
+  <action name="act_swsc_stun_move_walk_right_back_crossbow" />
+  <action name="act_swsc_stun_move_walk_left_crossbow" />
+  <action name="act_swsc_stun_move_walk_left_back_crossbow" />
+  <action name="act_swsc_stun_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_stun_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_stun_move_turn_crossbow" />
+  <action name="act_swsc_stun_move_run_forward_crossbow" />
+  <action name="act_swsc_stun_move_run_backward_crossbow" />
+  <action name="act_swsc_stun_move_run_right_crossbow" />
+  <action name="act_swsc_stun_move_run_right_back_crossbow" />
+  <action name="act_swsc_stun_move_run_left_crossbow" />
+  <action name="act_swsc_stun_move_run_left_back_crossbow" />
+  <action name="act_swsc_stun_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_stun_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_stun_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_stun_move_crouch_turn_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_stun_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_paladin_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_paladin_test_walk_idle" />
+  <action name="act_swsc_paladin_test_run_idle" />
+  <action name="act_swsc_paladin_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_paladin_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_paladin_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_paladin_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_paladin_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_paladin_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_paladin_move_walk_forward_crossbow" />
+  <action name="act_swsc_paladin_move_walk_backward_crossbow" />
+  <action name="act_swsc_paladin_move_walk_right_crossbow" />
+  <action name="act_swsc_paladin_move_walk_right_back_crossbow" />
+  <action name="act_swsc_paladin_move_walk_left_crossbow" />
+  <action name="act_swsc_paladin_move_walk_left_back_crossbow" />
+  <action name="act_swsc_paladin_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_paladin_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_paladin_move_turn_crossbow" />
+  <action name="act_swsc_paladin_move_run_forward_crossbow" />
+  <action name="act_swsc_paladin_move_run_backward_crossbow" />
+  <action name="act_swsc_paladin_move_run_right_crossbow" />
+  <action name="act_swsc_paladin_move_run_right_back_crossbow" />
+  <action name="act_swsc_paladin_move_run_left_crossbow" />
+  <action name="act_swsc_paladin_move_run_left_back_crossbow" />
+  <action name="act_swsc_paladin_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_paladin_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_turn_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_paladin_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_il25x_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_il25x_test_walk_idle" />
+  <action name="act_swsc_il25x_test_run_idle" />
+  <action name="act_swsc_il25x_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_il25x_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_il25x_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_il25x_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_il25x_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_il25x_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_il25x_move_walk_forward_crossbow" />
+  <action name="act_swsc_il25x_move_walk_backward_crossbow" />
+  <action name="act_swsc_il25x_move_walk_right_crossbow" />
+  <action name="act_swsc_il25x_move_walk_right_back_crossbow" />
+  <action name="act_swsc_il25x_move_walk_left_crossbow" />
+  <action name="act_swsc_il25x_move_walk_left_back_crossbow" />
+  <action name="act_swsc_il25x_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_il25x_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_il25x_move_turn_crossbow" />
+  <action name="act_swsc_il25x_move_run_forward_crossbow" />
+  <action name="act_swsc_il25x_move_run_backward_crossbow" />
+  <action name="act_swsc_il25x_move_run_right_crossbow" />
+  <action name="act_swsc_il25x_move_run_right_back_crossbow" />
+  <action name="act_swsc_il25x_move_run_left_crossbow" />
+  <action name="act_swsc_il25x_move_run_left_back_crossbow" />
+  <action name="act_swsc_il25x_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_il25x_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_turn_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_il25x_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_shared_rifle_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_shared_rifle_test_walk_idle" />
+  <action name="act_swsc_shared_rifle_test_run_idle" />
+  <action name="act_swsc_shared_rifle_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_shared_rifle_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_shared_rifle_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_shared_rifle_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_shared_rifle_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_shared_rifle_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_shared_rifle_move_walk_forward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_backward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_right_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_left_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_turn_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_forward_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_forward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_backward_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_backward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_right_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_right_back_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_right_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_left_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_left_back_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_left_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_lj50_dedicated_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_turn_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_shared_rifle_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_dh447_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_dh447_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_dh447_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_dh447_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_shadow_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_shadow_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_shadow_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_shadow_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_ee3_test_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_ee3_test_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_ee3_test_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_ee3_test_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_droideka_turn_left" />
+  <action name="act_droideka_turn_right" />
+  <action name="act_droideka_jump_stub" type="actt_dash" />
+  <action name="act_swsc_dh447_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_dh447_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_shadow_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_shadow_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_ee3_test_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_ee3_test_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_dh447_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_dh447_test_walk_idle" />
+  <action name="act_swsc_dh447_test_run_idle" />
+  <action name="act_swsc_dh447_move_walk_forward_crossbow" />
+  <action name="act_swsc_dh447_move_walk_backward_crossbow" />
+  <action name="act_swsc_dh447_move_walk_right_crossbow" />
+  <action name="act_swsc_dh447_move_walk_right_back_crossbow" />
+  <action name="act_swsc_dh447_move_walk_left_crossbow" />
+  <action name="act_swsc_dh447_move_walk_left_back_crossbow" />
+  <action name="act_swsc_dh447_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_dh447_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_dh447_move_turn_crossbow" />
+  <action name="act_swsc_dh447_move_run_forward_crossbow" />
+  <action name="act_swsc_dh447_move_run_backward_crossbow" />
+  <action name="act_swsc_dh447_move_run_right_crossbow" />
+  <action name="act_swsc_dh447_move_run_right_back_crossbow" />
+  <action name="act_swsc_dh447_move_run_left_crossbow" />
+  <action name="act_swsc_dh447_move_run_left_back_crossbow" />
+  <action name="act_swsc_dh447_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_dh447_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_turn_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_dh447_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_shadow_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_shadow_test_walk_idle" />
+  <action name="act_swsc_shadow_test_run_idle" />
+  <action name="act_swsc_shadow_move_walk_forward_crossbow" />
+  <action name="act_swsc_shadow_move_walk_backward_crossbow" />
+  <action name="act_swsc_shadow_move_walk_right_crossbow" />
+  <action name="act_swsc_shadow_move_walk_right_back_crossbow" />
+  <action name="act_swsc_shadow_move_walk_left_crossbow" />
+  <action name="act_swsc_shadow_move_walk_left_back_crossbow" />
+  <action name="act_swsc_shadow_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_shadow_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_shadow_move_turn_crossbow" />
+  <action name="act_swsc_shadow_move_run_forward_crossbow" />
+  <action name="act_swsc_shadow_move_run_backward_crossbow" />
+  <action name="act_swsc_shadow_move_run_right_crossbow" />
+  <action name="act_swsc_shadow_move_run_right_back_crossbow" />
+  <action name="act_swsc_shadow_move_run_left_crossbow" />
+  <action name="act_swsc_shadow_move_run_left_back_crossbow" />
+  <action name="act_swsc_shadow_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_shadow_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_turn_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_shadow_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_ee3_blaster_test_idle" type="actt_idle" />
+  <action name="act_swsc_ee3_test_walk_idle" />
+  <action name="act_swsc_ee3_test_run_idle" />
+  <action name="act_swsc_ee3_move_walk_forward_crossbow" />
+  <action name="act_swsc_ee3_move_walk_backward_crossbow" />
+  <action name="act_swsc_ee3_move_walk_right_crossbow" />
+  <action name="act_swsc_ee3_move_walk_right_back_crossbow" />
+  <action name="act_swsc_ee3_move_walk_left_crossbow" />
+  <action name="act_swsc_ee3_move_walk_left_back_crossbow" />
+  <action name="act_swsc_ee3_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_ee3_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_ee3_move_turn_crossbow" />
+  <action name="act_swsc_ee3_move_run_forward_crossbow" />
+  <action name="act_swsc_ee3_move_run_backward_crossbow" />
+  <action name="act_swsc_ee3_move_run_right_crossbow" />
+  <action name="act_swsc_ee3_move_run_right_back_crossbow" />
+  <action name="act_swsc_ee3_move_run_left_crossbow" />
+  <action name="act_swsc_ee3_move_run_left_back_crossbow" />
+  <action name="act_swsc_ee3_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_ee3_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_turn_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_ee3_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_tripo_sci_fi_rifle_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_sci_fi_rifle_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_sci_fi_rifle_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_sci_fi_rifle_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_geonosian_sonic_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_geonosian_sonic_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_geonosian_sonic_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_geonosian_sonic_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_lj50_concussion_rifle_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_lj50_concussion_rifle_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_lj50_concussion_rifle_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_lj50_concussion_rifle_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_mon_calamari_spear_a_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_mon_calamari_spear_a_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_mon_calamari_spear_a_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_mon_calamari_spear_a_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_quarren_spear_a_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_quarren_spear_a_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_quarren_spear_a_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_quarren_spear_a_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_relby_k23_pistol_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_relby_k23_pistol_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_relby_k23_pistol_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_relby_k23_pistol_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_dl18_pistol_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_dl18_pistol_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_dl18_pistol_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_dl18_pistol_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_worn_galactic_pistol_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_worn_galactic_pistol_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_worn_galactic_pistol_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_worn_galactic_pistol_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_q2_pistol_idle" type="actt_idle" />
+  <action name="act_swsc_tripo_q2_pistol_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_q2_pistol_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_tripo_q2_pistol_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_tripo_sci_fi_rifle_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_lj50_concussion_rifle_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_mon_calamari_spear_a_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_quarren_spear_a_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_relby_k23_pistol_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_dl18_pistol_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_worn_galactic_pistol_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_q2_pistol_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_tripo_sci_fi_rifle_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_lj50_concussion_rifle_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_mon_calamari_spear_a_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_quarren_spear_a_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_relby_k23_pistol_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_dl18_pistol_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_worn_galactic_pistol_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_tripo_q2_pistol_release_native_650" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_droideka_v8_fold" />
+  <action name="act_swsc_droideka_v8_roll" />
+  <action name="act_swsc_droideka_v8_brake" />
+  <action name="act_swsc_droideka_v8_deploy" />
+  <action name="act_swsc_barc_rider_drive" />
+  <action name="act_swsc_barc_rider_carry" />
+  <action name="act_swsc_barc_rider_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_barc_rider_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_barc_rider_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_barc_rider_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_barc_rider_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_barc_rider_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_sw_pistol_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_pistol_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_pistol_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_sw_pistol_idle" />
+  <action name="act_sw_pistol_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_sw_pistol_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_sw_rifle_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_sw_rifle_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_sw_rifle2_idle" />
+  <action name="act_sw_rifle2_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_rifle2_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_rifle2_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_sw_rifle2_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_sw_rifle2_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_sw_launch_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_launch_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_sw_launch_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_sw_launch_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_sw_launch_idle" />
+  <action name="act_sw_launch_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_launch_walk_idle" />
+  <action name="act_sw_launch_run_idle" />
+  <action name="act_sw_launch_walk_forward" />
+  <action name="act_sw_launch_walk_backward" />
+  <action name="act_sw_launch_walk_right" />
+  <action name="act_sw_launch_walk_right_back" />
+  <action name="act_sw_launch_walk_left" />
+  <action name="act_sw_launch_walk_left_back" />
+  <action name="act_sw_launch_walk_left_to_right" />
+  <action name="act_sw_launch_walk_right_to_left" />
+  <action name="act_sw_launch_turn" />
+  <action name="act_sw_launch_run_forward" />
+  <action name="act_sw_launch_run_backward" />
+  <action name="act_sw_launch_run_right" />
+  <action name="act_sw_launch_run_right_back" />
+  <action name="act_sw_launch_run_left" />
+  <action name="act_sw_launch_run_left_back" />
+  <action name="act_sw_launch_run_left_to_right" />
+  <action name="act_sw_launch_run_right_to_left" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_idle" type="actt_idle" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_walk_idle" />
+  <action name="act_swsc_d15s769_move_walk_forward_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_backward_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_right_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_right_back_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_left_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_left_back_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_d15s769_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_d15s769_move_turn_crossbow" />
+  <action name="act_swsc_gingy_recipe_dc15s_v769_run_idle" />
+  <action name="act_swsc_d15s769_move_run_forward_crossbow" />
+  <action name="act_swsc_d15s769_move_run_backward_crossbow" />
+  <action name="act_swsc_d15s769_move_run_right_crossbow" />
+  <action name="act_swsc_d15s769_move_run_right_back_crossbow" />
+  <action name="act_swsc_d15s769_move_run_left_crossbow" />
+  <action name="act_swsc_d15s769_move_run_left_back_crossbow" />
+  <action name="act_swsc_d15s769_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_d15s769_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_turn_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_d15s769_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_01_idle" type="actt_idle" />
+  <action name="act_swsc_g28_01_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_01_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_01_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_01_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_01_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_01_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_01_walk_idle" />
+  <action name="act_swsc_g28_01_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_01_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_01_move_turn_crossbow" />
+  <action name="act_swsc_g28_01_run_idle" />
+  <action name="act_swsc_g28_01_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_01_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_01_move_run_right_crossbow" />
+  <action name="act_swsc_g28_01_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_01_move_run_left_crossbow" />
+  <action name="act_swsc_g28_01_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_01_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_01_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_01_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_02_idle" type="actt_idle" />
+  <action name="act_swsc_g28_02_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_02_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_02_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_02_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_02_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_02_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_02_walk_idle" />
+  <action name="act_swsc_g28_02_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_02_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_02_move_turn_crossbow" />
+  <action name="act_swsc_g28_02_run_idle" />
+  <action name="act_swsc_g28_02_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_02_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_02_move_run_right_crossbow" />
+  <action name="act_swsc_g28_02_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_02_move_run_left_crossbow" />
+  <action name="act_swsc_g28_02_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_02_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_02_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_02_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_03_idle" type="actt_idle" />
+  <action name="act_swsc_g28_03_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_03_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_03_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_03_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_03_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_03_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_03_walk_idle" />
+  <action name="act_swsc_g28_03_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_03_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_03_move_turn_crossbow" />
+  <action name="act_swsc_g28_03_run_idle" />
+  <action name="act_swsc_g28_03_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_03_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_03_move_run_right_crossbow" />
+  <action name="act_swsc_g28_03_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_03_move_run_left_crossbow" />
+  <action name="act_swsc_g28_03_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_03_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_03_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_03_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_04_idle" type="actt_idle" />
+  <action name="act_swsc_g28_04_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_04_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_04_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_04_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_04_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_04_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_04_walk_idle" />
+  <action name="act_swsc_g28_04_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_04_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_04_move_turn_crossbow" />
+  <action name="act_swsc_g28_04_run_idle" />
+  <action name="act_swsc_g28_04_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_04_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_04_move_run_right_crossbow" />
+  <action name="act_swsc_g28_04_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_04_move_run_left_crossbow" />
+  <action name="act_swsc_g28_04_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_04_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_04_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_04_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_05_idle" type="actt_idle" />
+  <action name="act_swsc_g28_05_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_05_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_05_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_05_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_05_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_05_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_05_walk_idle" />
+  <action name="act_swsc_g28_05_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_05_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_05_move_turn_crossbow" />
+  <action name="act_swsc_g28_05_run_idle" />
+  <action name="act_swsc_g28_05_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_05_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_05_move_run_right_crossbow" />
+  <action name="act_swsc_g28_05_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_05_move_run_left_crossbow" />
+  <action name="act_swsc_g28_05_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_05_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_05_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_05_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_06_idle" type="actt_idle" />
+  <action name="act_swsc_g28_06_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_06_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_06_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_06_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_06_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_06_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_06_walk_idle" />
+  <action name="act_swsc_g28_06_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_06_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_06_move_turn_crossbow" />
+  <action name="act_swsc_g28_06_run_idle" />
+  <action name="act_swsc_g28_06_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_06_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_06_move_run_right_crossbow" />
+  <action name="act_swsc_g28_06_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_06_move_run_left_crossbow" />
+  <action name="act_swsc_g28_06_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_06_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_06_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_06_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_07_idle" type="actt_idle" />
+  <action name="act_swsc_g28_07_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_07_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_07_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_07_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_07_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_07_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_07_walk_idle" />
+  <action name="act_swsc_g28_07_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_07_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_07_move_turn_crossbow" />
+  <action name="act_swsc_g28_07_run_idle" />
+  <action name="act_swsc_g28_07_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_07_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_07_move_run_right_crossbow" />
+  <action name="act_swsc_g28_07_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_07_move_run_left_crossbow" />
+  <action name="act_swsc_g28_07_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_07_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_07_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_07_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_08_idle" type="actt_idle" />
+  <action name="act_swsc_g28_08_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_08_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_08_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_08_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_08_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_08_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_08_walk_idle" />
+  <action name="act_swsc_g28_08_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_08_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_08_move_turn_crossbow" />
+  <action name="act_swsc_g28_08_run_idle" />
+  <action name="act_swsc_g28_08_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_08_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_08_move_run_right_crossbow" />
+  <action name="act_swsc_g28_08_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_08_move_run_left_crossbow" />
+  <action name="act_swsc_g28_08_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_08_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_08_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_08_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_09_idle" type="actt_idle" />
+  <action name="act_swsc_g28_09_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_09_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_09_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_09_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_09_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_09_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_09_walk_idle" />
+  <action name="act_swsc_g28_09_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_09_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_09_move_turn_crossbow" />
+  <action name="act_swsc_g28_09_run_idle" />
+  <action name="act_swsc_g28_09_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_09_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_09_move_run_right_crossbow" />
+  <action name="act_swsc_g28_09_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_09_move_run_left_crossbow" />
+  <action name="act_swsc_g28_09_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_09_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_09_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_09_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_10_idle" type="actt_idle" />
+  <action name="act_swsc_g28_10_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_10_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_10_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_g28_10_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_g28_10_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_g28_10_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_g28_10_walk_idle" />
+  <action name="act_swsc_g28_10_move_walk_forward_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_backward_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_right_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_left_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_10_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_10_move_turn_crossbow" />
+  <action name="act_swsc_g28_10_run_idle" />
+  <action name="act_swsc_g28_10_move_run_forward_crossbow" />
+  <action name="act_swsc_g28_10_move_run_backward_crossbow" />
+  <action name="act_swsc_g28_10_move_run_right_crossbow" />
+  <action name="act_swsc_g28_10_move_run_right_back_crossbow" />
+  <action name="act_swsc_g28_10_move_run_left_crossbow" />
+  <action name="act_swsc_g28_10_move_run_left_back_crossbow" />
+  <action name="act_swsc_g28_10_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_10_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_turn_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_g28_10_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_cdef_pilot_idle" />
+  <action name="act_swsc_cdef_pilot_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_cdef_pilot_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_cdef_pilot_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_a280f_idle" type="actt_idle" />
+  <action name="act_swsc_a280f_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_a280f_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_a280f_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_a280f_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_a280f_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_a280f_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_a280f_walk_idle" />
+  <action name="act_swsc_a280f_move_walk_forward_crossbow" />
+  <action name="act_swsc_a280f_move_walk_backward_crossbow" />
+  <action name="act_swsc_a280f_move_walk_right_crossbow" />
+  <action name="act_swsc_a280f_move_walk_right_back_crossbow" />
+  <action name="act_swsc_a280f_move_walk_left_crossbow" />
+  <action name="act_swsc_a280f_move_walk_left_back_crossbow" />
+  <action name="act_swsc_a280f_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_a280f_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_a280f_move_turn_crossbow" />
+  <action name="act_swsc_a280f_run_idle" />
+  <action name="act_swsc_a280f_move_run_forward_crossbow" />
+  <action name="act_swsc_a280f_move_run_backward_crossbow" />
+  <action name="act_swsc_a280f_move_run_right_crossbow" />
+  <action name="act_swsc_a280f_move_run_right_back_crossbow" />
+  <action name="act_swsc_a280f_move_run_left_crossbow" />
+  <action name="act_swsc_a280f_move_run_left_back_crossbow" />
+  <action name="act_swsc_a280f_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_a280f_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_turn_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_a280f_move_crouch_run_right_to_left_crossbow" />
+  <action name="act_swsc_dc15sf_idle" type="actt_idle" />
+  <action name="act_swsc_dc15sf_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_dc15sf_aim" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_dc15sf_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_dc15sf_lower" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_swsc_dc15sf_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_swsc_dc15sf_reload_final" type="actt_reload" action_stage="as_reload_last_phase" />
+  <action name="act_swsc_dc15sf_walk_idle" />
+  <action name="act_swsc_dc15sf_move_walk_forward_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_backward_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_right_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_left_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_left_to_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_walk_right_to_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_turn_crossbow" />
+  <action name="act_swsc_dc15sf_run_idle" />
+  <action name="act_swsc_dc15sf_move_run_forward_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_backward_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_right_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_left_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_left_to_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_run_right_to_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_idle_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_forward_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_backward_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_right_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_left_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_left_to_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_walk_right_to_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_turn_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_idle_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_forward_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_backward_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_right_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_left_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_left_back_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_left_to_right_crossbow" />
+  <action name="act_swsc_dc15sf_move_crouch_run_right_to_left_crossbow" />
+<action name="act_swsc_lj50_nativefire" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_quarren_nativefire" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_swsc_native_blaster_sound" type="actt_release_ranged" action_stage="as_attack_release" />
+	</action_types>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters><NPCCharacter id="swsc_b2_super_battle_droid" race="b2_droid" default_group="Ranged" level="21" name="B2 Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
+		<face>
+			<face_key_template value="BodyProperty.fighter_empire" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="100" />
+			<skill id="Riding" value="0" />
+			<skill id="OneHanded" value="100" />
+			<skill id="TwoHanded" value="45" />
+			<skill id="Polearm" value="60" />
+			<skill id="Bow" value="100" />
+			<skill id="Crossbow" value="60" />
+			<skill id="Throwing" value="45" />
+		</skills>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+				<equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+				<equipment slot="Item2" id="Item.swsc_test_red_bolts" />
+				<equipment slot="Head" id="Item.swsc_b2_head_cover" />
+				<equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+				<equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+				<equipment slot="Item2" id="Item.swsc_test_red_bolts" />
+				<equipment slot="Head" id="Item.swsc_b2_head_cover" />
+				<equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Head" id="Item.swsc_b2_head_cover" />
+				<equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	
+	</NPCCharacters>

@@ -1,4 +1,4 @@
-﻿using SeparatistCrisis.CampaignSystem;
+using SeparatistCrisis.CampaignSystem;
 using SeparatistCrisis.ObjectTypes;
 using System;
 using System.Collections.Generic;
@@ -79,7 +79,8 @@ namespace SeparatistCrisis.Models
         {
             ExplainedNumber limit = this._prevModel.GetPartyMemberSizeLimit(party, isCurrentlyAtSea, includeDescriptions);
 
-            SpaceShip? activeShip = AssignedSpaceShip.GetShip(party.Owner.CharacterObject);
+            SpaceShip? activeShip = party.Owner?.CharacterObject is CharacterObject owner
+                ? AssignedSpaceShip.GetShip(owner) : null;
             if (activeShip != null)
                 limit.Add(activeShip.BaseTroopCapacity);
 
@@ -90,7 +91,8 @@ namespace SeparatistCrisis.Models
         {
             ExplainedNumber limit = this._prevModel.GetPartyPrisonerSizeLimit(party, includeDescriptions);
 
-            SpaceShip? activeShip = AssignedSpaceShip.GetShip(party.Owner.CharacterObject);
+            SpaceShip? activeShip = party.Owner?.CharacterObject is CharacterObject owner
+                ? AssignedSpaceShip.GetShip(owner) : null;
             if (activeShip != null)
                 limit.Add(activeShip.BasePrisonerCapacity);
 

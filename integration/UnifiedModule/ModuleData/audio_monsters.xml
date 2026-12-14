@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Monsters>
+  <Monster id="sc_audio_clone" base_monster="human" sound_and_collision_info_class="sc_clone" />
+  <Monster id="sc_audio_b1" base_monster="human" sound_and_collision_info_class="sc_b1" />
+</Monsters>

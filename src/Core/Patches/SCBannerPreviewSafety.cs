@@ -14,10 +14,26 @@ namespace SeparatistCrisis.Patches
         private const string Domain = "separatistcrisis.banner.preview";
         private static Harmony? _harmony;
 
+        private static void RepairMissingBackground(TaleWorlds.CampaignSystem.Clan __instance, TaleWorlds.Core.Banner ____banner)
+        {
+            Restore(__instance.Banner, __instance.StringId);
+            if (!ReferenceEquals(____banner, __instance.Banner)) Restore(____banner, __instance.StringId);
+        }
+
+        private static void Restore(TaleWorlds.Core.Banner? banner, string id)
+        {
+            if (banner == null || banner.BannerDataList.Count != 0) return;
+            var plain = TaleWorlds.Core.Banner.CreateOneColoredEmptyBanner(0);
+            banner.AddIconData(plain.BannerDataList[0]);
+            TaleWorlds.Library.Debug.Print("[SC banner] Restored missing background for " + id);
+        }
+
         internal static void Install()
         {
             if (_harmony != null) return;
             _harmony = new Harmony(Domain);
+            _harmony.Patch(AccessTools.DeclaredMethod(typeof(TaleWorlds.CampaignSystem.Clan), "UpdateBannerColorsAccordingToKingdom"),
+                prefix: new HarmonyMethod(typeof(SCBannerPreviewSafety), nameof(RepairMissingBackground)));
             _harmony.Patch(AccessTools.Method(typeof(BannerEditorView), "OnNewBannerReadyForShield"),
                 prefix: new HarmonyMethod(typeof(SCBannerPreviewSafety), nameof(ApplyShieldTexture)));
             _harmony.Patch(ClanShieldCallback(),

@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="swsc_clone_gunship_gunner" default_group="Ranged" level="21" name="Clone Gunship Gunner" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_clone_gunship_pilot" default_group="HorseArcher" level="21" name="LAAT Gunship" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Horse" id="Item.swsc_laat_gunship_mount" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_clone_laat_cockpit" default_group="Infantry" level="21" name="Clone Gunship Pilot" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_sith_gunship_pilot" default_group="HorseArcher" level="21" name="Sith Gunship" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Horse" id="Item.swsc_laat_gunship_mount" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_sith_gunship_gunner" default_group="Ranged" level="21" name="Sith Gunship Gunner" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_sith_gunship_cockpit" default_group="Infantry" level="21" name="Sith Gunship Pilot" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

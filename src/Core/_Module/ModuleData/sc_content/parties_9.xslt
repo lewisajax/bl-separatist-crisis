@@ -135,9 +135,6 @@
   <xsl:template match="@*[.='NPCCharacter.lord_looters_1' or .='NPCCharacter.lord_sea_raiders_1' or .='NPCCharacter.lord_mountain_bandits_1' or .='NPCCharacter.lord_forest_bandits_1' or .='NPCCharacter.lord_desert_bandits_1' or .='NPCCharacter.lord_steppe_bandits_1' or .='NPCCharacter.storymode_quest_raider']">
     <xsl:attribute name="{name()}">NPCCharacter.looter</xsl:attribute>
   </xsl:template>
-  <xsl:template match="@*[.='NPCCharacter.main_hero']">
-    <xsl:attribute name="{name()}">NPCCharacter.sc_local_main_hero</xsl:attribute>
-  </xsl:template>
   <xsl:template match="@*[.='NPCCharacter.sea_raiders_bandit' or .='NPCCharacter.mountain_bandits_bandit' or .='NPCCharacter.forest_bandits_bandit' or .='NPCCharacter.desert_bandits_bandit' or .='NPCCharacter.mounted_pillager' or .='NPCCharacter.poacher']">
     <xsl:attribute name="{name()}">NPCCharacter.deserter</xsl:attribute>
   </xsl:template>

@@ -41,7 +41,7 @@ namespace SeparatistCrisis.Behaviors
         private void OnSessionLaunched(CampaignGameStarter starter)
         {
             string module = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(typeof(SubModule).Assembly.Location), "..", ".."));
-            string scene = Path.Combine(module, "..", "SeparatistCrisis.Scenes", "SceneObj", _sceneName, "scene.xscene");
+            string scene = Path.Combine(module, "SceneObj", _sceneName, "scene.xscene");
             if (!File.Exists(scene))
             {
                 Debug.Print("SC villages: prepared scene missing: " + _sceneName + "; leaving existing scenes in place.");

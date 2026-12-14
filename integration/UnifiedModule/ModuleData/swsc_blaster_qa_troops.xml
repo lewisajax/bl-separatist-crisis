@@ -1,0 +1,1876 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="swsc_blaster_qa_01" default_group="Ranged" level="21" name="Blaster QA 01 - Sci-Fi Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_sci_fi_blaster_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_02" default_group="Ranged" level="21" name="Blaster QA 02 - Spare LJ-50 (retired sonic slot)" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_lj_50_concussion_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_corporal" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_03" default_group="Ranged" level="21" name="Blaster QA 03 - LJ-50 Concussion Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_lj_50_concussion_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_05" default_group="Ranged" level="21" name="Blaster QA 05 - IL-25X Blaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_il_25x_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_06" default_group="Ranged" level="21" name="Blaster QA 06 - Quarren Spear Blaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_quarren_spear_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_07" default_group="Ranged" level="21" name="Blaster QA 07 - Relby K-23 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_relby_k23_blaster_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_08" default_group="Ranged" level="21" name="Blaster QA 08 - DL-18 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_dl_18_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_09" default_group="Ranged" level="21" name="Blaster QA 09 - Worn Galactic Blaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_10" default_group="Ranged" level="21" name="Blaster QA 10 - Q2 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_11" default_group="Ranged" level="21" name="Blaster Control 11 - ORIGINAL DC-15S Blaster Carbine" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_13" default_group="Ranged" level="21" name="Blaster Control 13 - ORIGINAL Mk II Paladin Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_14" default_group="Ranged" level="21" name="Blaster Control 14 - ORIGINAL IL-25X Blaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_il_25x_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_15" default_group="Ranged" level="21" name="Blaster Control 15 - ORIGINAL DLT-19X Sniper Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_dlt_19x_sniper_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_16" default_group="Ranged" level="21" name="Blaster Control 16 - ORIGINAL Shadow Repeater" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_shadow_repeater" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_blaster_qa_17" default_group="Ranged" level="21" name="Blaster Control 17 - ORIGINAL DH-447 Sniper Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_dh_447_sniper_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_a_180_pistol" default_group="Ranged" level="21" name="Clone - A 180 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_a_180_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_a_180_pistol" default_group="Ranged" level="21" name="B1 Droid - A 180 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_a_180_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_a_280_rifle" default_group="Ranged" level="21" name="Clone - A-280 Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_a_280_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_a_280_rifle" default_group="Ranged" level="21" name="B1 Droid - A-280 Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_a_280_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_acp_repeater_gun" default_group="Ranged" level="21" name="Clone - ACP Repeater Gun" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_acp_repeater_gun" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_acp_repeater_gun" default_group="Ranged" level="21" name="B1 Droid - ACP Repeater Gun" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_acp_repeater_gun" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_bowcaster" default_group="Ranged" level="21" name="Clone - Bowcaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_dh_447_sniper_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_bowcaster" default_group="Ranged" level="21" name="B1 Droid - Bowcaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_dh_447_sniper_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_ca_87_blaster" default_group="Ranged" level="21" name="Clone - CA 87 BLASTER" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_ca_87_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_ca_87_blaster" default_group="Ranged" level="21" name="B1 Droid - CA 87 BLASTER" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_ca_87_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_15a_rifle" default_group="Ranged" level="21" name="Clone - DC-15A Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_15a_rifle" default_group="Ranged" level="21" name="B1 Droid - DC-15A Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_15a_rifle_commando" default_group="Ranged" level="21" name="Clone - DC-15A Commando Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_15a_rifle_commando" default_group="Ranged" level="21" name="B1 Droid - DC-15A Commando Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_15s_carbine" default_group="Ranged" level="21" name="Clone - DC-15S Blaster Carbine" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_15s_carbine" default_group="Ranged" level="21" name="B1 Droid - DC-15S Blaster Carbine" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_15sa_pistol" default_group="Ranged" level="21" name="Clone - DC 15SA Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15sa_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_15sa_pistol" default_group="Ranged" level="21" name="B1 Droid - DC 15SA Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15sa_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_15x_sniper" default_group="Ranged" level="21" name="Clone - DC-15X Sniper Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15x_sniper" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_15x_sniper" default_group="Ranged" level="21" name="B1 Droid - DC-15X Sniper Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15x_sniper" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_17_pistol" default_group="Ranged" level="21" name="Clone - DC 17 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_17_pistol" default_group="Ranged" level="21" name="B1 Droid - DC 17 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_17m_rifle" default_group="Ranged" level="21" name="Clone - DC-17M ICWS Rifle Config" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17m_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_17m_rifle" default_group="Ranged" level="21" name="B1 Droid - DC-17M ICWS Rifle Config" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17m_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dc_17m_sniper" default_group="Ranged" level="21" name="Clone - DC-17M ICWS Sniper Config" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17m_sniper" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dc_17m_sniper" default_group="Ranged" level="21" name="B1 Droid - DC-17M ICWS Sniper Config" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17m_sniper" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_de_10_pistol" default_group="Ranged" level="21" name="Clone - DE 10 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_de_10_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_de_10_pistol" default_group="Ranged" level="21" name="B1 Droid - DE 10 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_de_10_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dg_29_pistol" default_group="Ranged" level="21" name="Clone - DG 29 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dg_29_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dg_29_pistol" default_group="Ranged" level="21" name="B1 Droid - DG 29 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dg_29_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_dp_23_shotgun" default_group="Ranged" level="21" name="Clone - DP 23 SHOTGUN" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dp_23_shotgun" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_dp_23_shotgun" default_group="Ranged" level="21" name="B1 Droid - DP 23 SHOTGUN" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dp_23_shotgun" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_e_5_rifle" default_group="Ranged" level="21" name="Clone - E-5 Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_e_5_rifle" default_group="Ranged" level="21" name="B1 Droid - E-5 Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_e_5c_rifle" default_group="Ranged" level="21" name="Clone - E 5C Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_e_5c_rifle" default_group="Ranged" level="21" name="B1 Droid - E 5C Blaster Rifle" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_ee3_carbine" default_group="Ranged" level="21" name="Clone - EE-3 Blaster Carbine" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_sci_fi_blaster_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_ee3_carbine" default_group="Ranged" level="21" name="B1 Droid - EE-3 Blaster Carbine" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_sci_fi_blaster_rifle" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_mandalorian_heavy_pistol" default_group="Ranged" level="21" name="Clone - Mandalorian Heavy Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_heavy_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_mandalorian_heavy_pistol" default_group="Ranged" level="21" name="B1 Droid - Mandalorian Heavy Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_heavy_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_mandalorian_pistol" default_group="Ranged" level="21" name="Clone - Mandalorian Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_mandalorian_pistol" default_group="Ranged" level="21" name="B1 Droid - Mandalorian Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_model_73_pistol" default_group="Ranged" level="21" name="Clone - Model 73 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_model_73_pistol" default_group="Ranged" level="21" name="B1 Droid - Model 73 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_plx_launcher" default_group="Ranged" level="21" name="Clone - PLX-1 Missile Launcher" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_plx_launcher" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_plx_launcher" default_group="Ranged" level="21" name="B1 Droid - PLX-1 Missile Launcher" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_plx_launcher" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_rg_4d_pistol" default_group="Ranged" level="21" name="Clone - RG-4D Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_rg_4d_pistol" default_group="Ranged" level="21" name="B1 Droid - RG-4D Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_westar_34_pistol" default_group="Ranged" level="21" name="Clone - WESTAR 34 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_westar_34_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_westar_34_pistol" default_group="Ranged" level="21" name="B1 Droid - WESTAR 34 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_westar_34_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_westar_35_pistol" default_group="Ranged" level="21" name="Clone - WESTAR 35 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_westar_35_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_westar_35_pistol" default_group="Ranged" level="21" name="B1 Droid - WESTAR 35 Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_westar_35_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_z_6_cannon" default_group="Ranged" level="21" name="Clone - Z 6 CANNON" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_z_6_cannon" default_group="Ranged" level="21" name="B1 Droid - Z 6 CANNON" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_qa_cdef_pistol" default_group="Ranged" level="21" name="Clone - CDEF Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_cdef_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_gingy_b1_cdef_pistol" default_group="Ranged" level="21" name="B1 Droid - CDEF Blaster Pistol" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_cdef_pistol" />
+        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Body" id="Item.b1_droid_body_factory_new" />
+        <equipment slot="Leg" id="Item.b1_droid_feet_factory_new" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
+        <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new" />
+        <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="swsc_qa_all_test_blaster" default_group="Ranged" level="21" name="Clone - Star Wars Test Blaster" occupation="Soldier" culture="Culture.empire">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="60" />
+      <skill id="Bow" value="60" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="45" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_test_blaster" />
+        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  
+</NPCCharacters>

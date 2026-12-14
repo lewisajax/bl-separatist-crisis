@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<EquipmentRosters>
+  <EquipmentRoster id="spc_ohnaka_gang_leader_0" culture="Culture.looters">
+    <EquipmentSet>
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      <Equipment slot="Item2" id="Item.rally_master_lance" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Head" id="Item.sc_civilian_cap" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+    </EquipmentSet>
+    <EquipmentSet equipmentType="Civilian">
+      <Equipment slot="Item0" id="Item.ancient_vibrosword" />
+      <Equipment slot="Body" id="Item.sc_civilian_suit" />
+      <Equipment slot="Leg" id="Item.sc_civilian_boots" />
+      <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+    </EquipmentSet>
+  </EquipmentRoster>
+</EquipmentRosters>

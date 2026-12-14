@@ -1,0 +1,360 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="module_sound">
+  <module_sounds>
+    <module_sound name="sabersounds/ltsaberon01" sound_category="mission_combat_trivial" path="ltsaberon01.wav" />
+    <module_sound name="sabersounds/ltsaberoff01" sound_category="mission_combat_trivial" path="ltsaberoff01.wav" />
+    <module_sound name="sabersounds/ltsaberswing04" sound_category="mission_foley" path="ltsaberswing04.wav" />
+    <module_sound name="sabersounds/ltsaberswing01" sound_category="mission_foley" path="ltsaberswing01.wav" />
+    <module_sound name="sabersounds/ltsaberswing02" sound_category="mission_foley" path="ltsaberswing02.wav" />
+    <module_sound name="sabersounds/ltsaberswing03" sound_category="mission_foley" path="ltsaberswing03.wav" />
+    <module_sound name="sabersounds/ltsaberswing05" sound_category="mission_foley" path="ltsaberswing05.wav" />
+    <module_sound name="sabersounds/ltsaberswing06" sound_category="mission_foley" path="ltsaberswing06.wav" />
+    <module_sound name="sabersounds/ltsaberswing07" sound_category="mission_foley" path="ltsaberswing07.wav" />
+    <module_sound name="sabersounds/ltsaberswing08" sound_category="mission_foley" path="ltsaberswing08.wav" />
+    <module_sound name="sabersounds/ltsaberswingdbl01" sound_category="mission_foley" path="ltsaberswingdbl01.wav" />
+    <module_sound name="sabersounds/ltsaberhit02" sound_category="mission_combat" path="ltsaberhit02.wav" />
+    <module_sound name="sabersounds/ltsaberhit03" sound_category="mission_combat" path="ltsaberhit03.wav" />
+    <module_sound name="sabersounds/ltsaberhit07" sound_category="mission_combat" path="ltsaberhit07.wav" />
+    <module_sound name="sabersounds/ltsaberhit15" sound_category="mission_combat" path="ltsaberhit15.wav" />
+    <module_sound name="sabersounds/ltsaberbodyhit01" sound_category="mission_combat" path="ltsaberbodyhit01.wav" />
+    <module_sound name="sabersounds/lightsaberpulse" sound_category="mission_ambient_3d_small" path="lightsaberpulse.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect01" sound_category="mission_combat_trivial" path="ltsaberdeflect01.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect02" sound_category="mission_combat_trivial" path="ltsaberdeflect02.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect03" sound_category="mission_combat_trivial" path="ltsaberdeflect03.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect04" sound_category="mission_combat_trivial" path="ltsaberdeflect04.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect05" sound_category="mission_combat_trivial" path="ltsaberdeflect05.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect06" sound_category="mission_combat_trivial" path="ltsaberdeflect06.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect07" sound_category="mission_combat_trivial" path="ltsaberdeflect07.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect08" sound_category="mission_combat_trivial" path="ltsaberdeflect08.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect09" sound_category="mission_combat_trivial" path="ltsaberdeflect09.wav" />
+    <module_sound name="sabersounds/ltsaberdeflect10" sound_category="mission_combat_trivial" path="ltsaberdeflect10.wav" />
+    <module_sound name="sabersounds/ltsaberhum01" sound_category="mission_ambient_3d_small" path="ltsaberhum01.wav" />
+    <module_sound name="sc/voice/silence" sound_category="mission_voice" path="sc_voice/silence.wav" />
+    <module_sound name="sc/voice/clone_hurt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_hurt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_hurt_b.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_hurt_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_negative_response" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_negative_response_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_negative_response_b.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_retreat" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_retreat_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_retreat_b.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_statement" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_statement_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_statement_b.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_statement_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/clone_taunt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/clone_taunt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_taunt_b.ogg" weight="1.0" />
+      <variation path="sc_voice/clone_taunt_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/b1_droid_acknowledge" sound_category="mission_voice_shout">
+      <variation path="sc_voice/b1_droid_acknowledge_a.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_acknowledge_b.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_acknowledge_c.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/b1_droid_hurt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/b1_droid_hurt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_hurt_b.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_hurt_c.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_hurt_d.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="sc/voice/b1_droid_taunt" sound_category="mission_voice_shout">
+      <variation path="sc_voice/b1_droid_taunt_a.ogg" weight="1.0" />
+      <variation path="sc_voice/b1_droid_taunt_b.ogg" weight="1.0" />
+    </module_sound>
+    <module_sound name="jedi_temple" is_2d="true" sound_category="ui" path="jedi_temple.ogg" />
+  <module_sound name="swsc/blaster_test/fire" is_2d="false" sound_category="mission_combat">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc15_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/laat/idle" is_2d="false" sound_category="mission_ambient_3d_small" path="laat/laat_idle.wav" />
+    <module_sound name="swsc/laat/accel" is_2d="false" sound_category="mission_ambient_3d_medium" path="laat/laat_accel.wav" />
+    <module_sound name="swsc/laat/cruise" is_2d="false" sound_category="mission_ambient_3d_medium" path="laat/laat_cruise.wav" />
+    <module_sound name="swsc/laat/decel" is_2d="false" sound_category="mission_ambient_3d_medium" path="laat/laat_decel.wav" />
+    <module_sound name="droideka/blaster/repeater" is_2d="false" sound_category="mission_combat">
+      
+      
+      
+      
+      
+    <variation path="hemp_private/droideka/sw_dk_fire_1.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_2.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_3.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_4.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_5.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/blaster/cooldown" is_2d="false" sound_category="mission_combat" path="blastersounds/swsc_blaster_cooldown_steam_hiss.wav" />
+    <module_sound name="dka/droideka/fire" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+      
+      
+    <variation path="hemp_private/droideka/sw_dk_fire_1.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_2.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_3.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_4.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_5.wav" weight="1.0" /></module_sound>
+    <module_sound name="dka/droideka/fire_echo" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="droideka/sw_dk_fire_echo_1.wav" weight="1.0" /><variation path="droideka/sw_dk_fire_echo_2.wav" weight="1.0" /><variation path="droideka/sw_dk_fire_echo_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="dka/droideka/shield_on" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_shield_on_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_shield_on_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/shield_off" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_shield_off_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_shield_off_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/shield_hit" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_shield_hit_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_shield_hit_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_shield_hit_3.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_shield_hit_4.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/fold" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_fold_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_fold_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_fold_3.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/fold_legs" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_fold_legs_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_fold_legs_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_fold_legs_3.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/unfold" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_unfold_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_unfold_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_unfold_3.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/unfold_legs" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_unfold_legs_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_unfold_legs_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_unfold_legs_3.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/roll_loop" sound_category="mission_ambient_3d_medium">
+      <variation path="droideka/sw_dk_roll_loop_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_roll_loop_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/step" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_step_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_step_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_step_3.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_step_4.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_step_5.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_step_6.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/hit" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_hit_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_hit_2.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_hit_3.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/land" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_land_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_land_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/aim" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_aim_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_aim_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/death" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_death_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_death_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/fire_bf2" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+      
+      
+    <variation path="hemp_private/droideka/sw_dk_fire_1.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_2.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_3.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_4.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_5.wav" weight="1.0" /></module_sound>
+    <module_sound name="dka/droideka/fire_eaw" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+      
+      
+    <variation path="hemp_private/droideka/sw_dk_fire_1.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_2.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_3.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_4.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_5.wav" weight="1.0" /></module_sound>
+    <module_sound name="dka/droideka/shield_on_bf2" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_shield_on_bf2_1.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/shield_hit_eaw" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_shield_hit_eaw_1.wav" weight="1.0" />
+      <variation path="droideka/sw_dk_shield_hit_eaw_2.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/fold_bf2" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_fold_bf2_1.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="dka/droideka/unfold_bf2" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      <variation path="droideka/sw_dk_unfold_bf2_1.wav" weight="1.0" />
+    </module_sound>
+    <module_sound name="swsc/barc/hover_idle" is_2d="false" sound_category="mission_ambient_3d_small" path="barc/barc_01_hover_idle_loop.wav" />
+    <module_sound name="swsc/barc/hover_cruise" is_2d="false" sound_category="mission_ambient_3d_medium" path="barc/barc_02_hover_cruise_loop.wav" />
+    <module_sound name="swsc/barc/accelerate" is_2d="false" sound_category="mission_ambient_3d_medium" path="barc/barc_03_thruster_acceleration.wav" />
+    <module_sound name="swsc/barc/decelerate" is_2d="false" sound_category="mission_ambient_3d_medium" path="barc/barc_04_thruster_deceleration.wav" />
+    <module_sound name="swsc/barc/ignition" is_2d="false" sound_category="mission_ambient_3d_small" path="barc/barc_05_hover_ignition.wav" />
+    <module_sound name="swsc/hemp/dc15" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc15_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/ee3" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_ee3_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_ee3_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_ee3_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/e5" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_e5_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_e5_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_e5_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/dc15le" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc15le_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15le_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15le_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/t21" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_t21_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_t21_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_t21_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/relby" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_relby_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_relby_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_relby_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/bf2_dl44" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_bf2_dl44_shot_1.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/dc17" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc17_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc17_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc17_shot_3.wav" weight="1.0" /></module_sound>
+    <module_sound name="swsc/hemp/droideka" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+      
+      
+      
+      
+      
+    <variation path="hemp_private/droideka/sw_dk_fire_1.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_2.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_3.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_4.wav" weight="1.0" /><variation path="hemp_private/droideka/sw_dk_fire_5.wav" weight="1.0" /></module_sound>
+  <module_sound name="swsc/original/player/dc15" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc15_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/ee3" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_ee3_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_ee3_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_ee3_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/e5" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_e5_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_e5_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_e5_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/dc15le" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc15le_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15le_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc15le_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/t21" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_t21_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_t21_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_t21_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/relby" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_relby_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_relby_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_relby_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/bf2_dl44" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_bf2_dl44_shot_1.wav" weight="1.0" /></module_sound><module_sound name="swsc/original/player/dc17" sound_category="ui" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" is_2d="true">
+      
+      
+      
+    <variation path="hemp_private/blaster/sw_dc17_shot_1.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc17_shot_2.wav" weight="1.0" /><variation path="hemp_private/blaster/sw_dc17_shot_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/barc/recorded_hum_0" sound_category="mission_ambient_3d_medium"><variation path="hemp_private/speeder/sw_spd_hum_0.wav" weight="1.0" /></module_sound><module_sound name="swsc/barc/recorded_hum_1" sound_category="mission_ambient_3d_medium"><variation path="hemp_private/speeder/sw_spd_hum_1.wav" weight="1.0" /></module_sound><module_sound name="swsc/barc/recorded_hum_2" sound_category="mission_ambient_3d_medium"><variation path="hemp_private/speeder/sw_spd_hum_2.wav" weight="1.0" /></module_sound><module_sound name="swsc/barc/recorded_hum_3" sound_category="mission_ambient_3d_medium"><variation path="hemp_private/speeder/sw_spd_hum_3.wav" weight="1.0" /></module_sound><module_sound name="swsc/hemp/blaster_reload" sound_category="mission_combat" path="hemp_private/blaster/sw_dc15a_kit_reload_1.wav" /><module_sound name="swsc/laat/bubble_fire" is_2d="false" sound_category="mission_combat" path="laat/laat_bubble_fire.wav" /><module_sound name="event:/swtc/voice/sep_b2/ack" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_ack_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_ack_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_ack_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_ack_04.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/advance" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_advance_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_advance_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_advance_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_advance_04.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/charge" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_charge_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_charge_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_charge_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_charge_04.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_charge_05.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_charge_06.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/climb" sound_category="mission_voice" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_climb_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_climb_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_climb_03.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/death" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_death_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_death_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_death_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_death_04.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_death_05.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_death_06.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/debacle" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_debacle_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_debacle_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_debacle_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_debacle_04.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/fear" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_fear_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_fear_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_fear_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_fear_04.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/grunt" sound_category="mission_voice" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_grunt_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_grunt_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_grunt_03.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/jump" sound_category="mission_voice" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_jump_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_jump_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_jump_03.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/pain" sound_category="mission_voice" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_pain_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_pain_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_pain_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_pain_04.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_pain_05.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_pain_06.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/stun" sound_category="mission_voice" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_stun_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_stun_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_stun_03.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/victory" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_victory_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_victory_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_victory_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_victory_04.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_victory_05.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_victory_06.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="event:/swtc/voice/sep_b2/yell" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
+			<variation path="swtc_voice/sep_b2/sep_b2_yell_01.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_yell_02.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_yell_03.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_yell_04.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_yell_05.wav" weight="1.0" />
+			<variation path="swtc_voice/sep_b2/sep_b2_yell_06.wav" weight="1.0" />
+		</module_sound>
+		</module_sounds>
+</base>

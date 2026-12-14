@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CustomBattleScenes>
+	<Scene
+		id="scn_battle_jedi_archives"
+		name="{=tBZ507q1}[SWSC] Jedi Archives"
+		terrain="Plain"></Scene>
+	<Scene
+		id="geonosis_battlemap_18"
+		name="{=tBZ507q1}[SWSC] Geonosis Canyon"
+		terrain="Plain"></Scene>
+	<Scene
+		id="sc_battle_desert_village_01"
+		name="{=tBZ507q1}[SWSC] Desert Village"
+		terrain="Plain"></Scene>
+</CustomBattleScenes>

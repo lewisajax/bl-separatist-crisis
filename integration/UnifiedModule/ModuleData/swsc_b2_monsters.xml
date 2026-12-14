@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Monsters><Monster id="b2_droid" base_monster="human" />
+	<Monster id="b2_droid_child" base_monster="human_child" />
+	<Monster id="b2_droid_settlement" base_monster="human_settlement" />
+	<Monster id="b2_droid_settlement_slow" base_monster="human_settlement_slow" />
+	<Monster id="b2_droid_settlement_fast" base_monster="human_settlement_fast" />
+	</Monsters>
