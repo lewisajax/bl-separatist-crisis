@@ -1,5 +1,6 @@
 using Bannerlord.UIExtenderEx;
 using HarmonyLib;
+using Newtonsoft.Json;
 using Newtonsoft.Json.Serialization;
 using SandBox;
 using SeparatistCrisis.Behaviors;
@@ -16,19 +17,25 @@ using SeparatistCrisis.PartyVisuals;
 using SeparatistCrisis.PatchTools;
 using SeparatistCrisis.SetOverride;
 using SeparatistCrisis.ShipMenu;
+using SeparatistCrisis.Utils;
 using System;
 using System.Collections.Generic;
+using System.Configuration;
+using System.IO;
 using System.Linq;
 using System.Reflection;
 using TaleWorlds.CampaignSystem;
 using TaleWorlds.CampaignSystem.ComponentInterfaces;
 using TaleWorlds.CampaignSystem.GameComponents;
 using TaleWorlds.Core;
+using TaleWorlds.Diamond;
+using TaleWorlds.Engine;
 using TaleWorlds.Engine.InputSystem;
 using TaleWorlds.Engine.Options;
 using TaleWorlds.InputSystem;
 using TaleWorlds.Library;
 using TaleWorlds.Localization;
+using TaleWorlds.ModuleManager;
 using TaleWorlds.MountAndBlade;
 using TaleWorlds.MountAndBlade.ComponentInterfaces;
 using TaleWorlds.MountAndBlade.CustomBattle;
@@ -56,6 +63,10 @@ namespace SeparatistCrisis
         private bool _hasLoaded;
 
         internal static SubModule Instance { get; set; } = default!;
+
+        readonly static PlatformDirectoryPath ConfigPath = EngineFilePaths.ConfigsPath + "/ModSettings/SeparatistCrisis";
+
+        readonly static PlatformFilePath OptionsPath = new PlatformFilePath(SubModule.ConfigPath, "Options.json");
 
         public const int SAVE_ID = 0x5c0f75;
 
@@ -125,6 +136,12 @@ namespace SeparatistCrisis
         protected override void OnBeforeGameStart(MBGameManager mbGameManager, List<string> disabledModules)
         {
             base.OnBeforeGameStart(mbGameManager, disabledModules);
+        }
+
+        public override void OnInitialState()
+        {
+            this.CreateSettingsDir();
+            this.CopyShaders();
         }
 
         public override void OnGameLoaded(Game game, object initializerObject)
@@ -320,7 +337,76 @@ namespace SeparatistCrisis
             Console.WriteLine("MyHandler caught : " + e.Message);
             Console.WriteLine("Runtime terminating: {0}", args.IsTerminating);
         }
-    
+
+        public void CopyShaders()
+        {
+            // Need to set up a manager for the options instead of us reading it in everytime
+            SCOptions settings = JsonConvert.DeserializeObject<SCOptions>(FileHelper.GetFileContentString(SubModule.OptionsPath)) ?? new SCOptions();
+            if (settings.ShadersVersion != ModuleHelper.GetModuleInfo("SeparatistCrisis.Scenes").Version.ToString())
+            {
+                string modulePath = ModuleHelper.GetModuleFullPath("SeparatistCrisis.Scenes");
+                string baseShadersPath = System.IO.Path.GetFullPath(System.IO.Path.GetDirectoryName(typeof(BasePath).Assembly.Location) + "/../../Shaders/Sources");
+                string moduleShadersPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(modulePath, "ModuleData/Shaders/Sources"));
+                FileHelper.CopyDirectory(moduleShadersPath, baseShadersPath, true);
+                this.UpdateShaderVersion();
+            }
+        }
+
+        private static readonly object LockObj = new object();
+
+        private void CreateSettingsDir()
+        {
+            try
+            {
+                lock (LockObj)
+                {
+                    //string settingsPath = SubModule.ConfigPath.Path;
+                    string settingsPath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                        "Mount and Blade II Bannerlord",
+                        "Configs",
+                        "ModSettings",
+                        "SeparatistCrisis");
+
+                    if (!Directory.Exists(settingsPath))
+                        Directory.CreateDirectory(settingsPath);
+
+                    File.AppendAllText(System.IO.Path.Combine(settingsPath, "Options.json"), "");
+                }
+            }
+            catch
+            {
+                Debug.PrintError("Couldn't create the ModSettings dir or the Options.json file");
+            }
+        }
+
+        public void UpdateShaderVersion()
+        {
+            try
+            {
+                lock (LockObj)
+                {
+                    string settingsPath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                        "Mount and Blade II Bannerlord",
+                        "Configs",
+                        "ModSettings",
+                        "SeparatistCrisis");
+                    if (!Directory.Exists(settingsPath))
+                        this.CreateSettingsDir();
+
+                    if (File.Exists(SubModule.OptionsPath.FileFullPath))
+                    {
+                        SCOptions settings = JsonConvert.DeserializeObject<SCOptions>(FileHelper.GetFileContentString(SubModule.OptionsPath)) ?? new SCOptions();
+                        settings.ShadersVersion = ModuleHelper.GetModuleInfo("SeparatistCrisis.Scenes").Version.ToString();
+                        FileHelper.SaveFileString(SubModule.OptionsPath, JsonConvert.SerializeObject(settings));
+                    }
+                }
+            }
+            catch
+            {
+                Debug.PrintError("Couldn't update the options.json file with the shader information");
+            }
+        }
+
         protected override void OnApplicationTick(float dt)
         {
             base.OnApplicationTick(dt);
