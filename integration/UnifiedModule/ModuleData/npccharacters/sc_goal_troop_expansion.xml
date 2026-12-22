@@ -1,0 +1,3839 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <NPCCharacter id="sc_goal_clone_spec_recruit" name="Clone Spec Ops Recruit" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_spec_trooper" />
+      <upgrade_target id="NPCCharacter.sc_goal_clone_marksman_trooper" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_spec_trooper" name="Clone Spec Ops Trooper" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_spec_corporal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper_sc_worn" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_spec_corporal" name="Clone Spec Ops Corporal" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_spec_sergeant" />
+      <upgrade_target id="NPCCharacter.sc_goal_clone_covert_0" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper_sc_worn" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_spec_sergeant" name="Clone Spec Ops Sergeant" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_spec_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_spec_veteran" name="Clone Spec Ops Veteran" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_covert_0" name="Clone Covert Ops Trooper" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_covert_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_covert_1" name="Clone Covert Ops Veteran" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_marksman_trooper" name="Clone Marksman Trooper" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_marksman_corporal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_marksman_corporal" name="Clone Marksman Corporal" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_marksman_sergeant" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_marksman_sergeant" name="Clone Marksman Sergeant" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_clone_marksman_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Item0" id="Item.dc_15x_sniper" />
+        <equipment slot="Item1" id="Item.blaster_bolt_long_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_clone_marksman_veteran" name="Clone Marksman Veteran" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Item0" id="Item.dc_15x_sniper" />
+        <equipment slot="Item1" id="Item.blaster_bolt_long_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_saboteur" name="BX Saboteur Droid" race="bx_droid" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="141" />
+      <skill id="Riding" value="49" />
+      <skill id="OneHanded" value="141" />
+      <skill id="TwoHanded" value="85" />
+      <skill id="Polearm" value="85" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="141" />
+      <skill id="Throwing" value="63" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_bx_assassin" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_assassin" name="BX Assassin Droid" race="bx_droid" level="30" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="159" />
+      <skill id="Riding" value="56" />
+      <skill id="OneHanded" value="159" />
+      <skill id="TwoHanded" value="95" />
+      <skill id="Polearm" value="95" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="159" />
+      <skill id="Throwing" value="72" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_bx_captain" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_captain" name="BX Commando Droid Captain" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_security" name="BX Security Droid" race="bx_droid" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="141" />
+      <skill id="Riding" value="49" />
+      <skill id="OneHanded" value="141" />
+      <skill id="TwoHanded" value="85" />
+      <skill id="Polearm" value="85" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="141" />
+      <skill id="Throwing" value="63" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_bx_diplomat" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_diplomat" name="BX Diplomat Droid" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_scout" name="BX Scout Droid" race="bx_droid" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="141" />
+      <skill id="Riding" value="49" />
+      <skill id="OneHanded" value="141" />
+      <skill id="TwoHanded" value="85" />
+      <skill id="Polearm" value="85" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="141" />
+      <skill id="Throwing" value="63" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_bx_scout_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_bx_scout_veteran" name="BX Scout Droid Veteran" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_hutt_guard_veteran" name="Hutt Guard Veteran" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_skiff_guard" />
+      <upgrade_target id="NPCCharacter.sc_guard_hutt" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_skiff_guard" name="Skiff Guard" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_skiff_guard_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_skiff_guard_veteran" name="Skiff Guard Veteran" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_0" name="Criminal Ruffian" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_1" />
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_scout_0" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_gang_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gang_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gang_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gang_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_gang_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gang_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gang_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gang_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_1" name="Criminal Thug" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_2" />
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_enforcer_0" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_thug_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_thug_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_thug_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_thug_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_thug_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_thug_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_thug_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_thug_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_2" name="Criminal Bandit" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_rdr_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_rdr_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_3" name="Criminal Hired Gun" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_gunh_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gunh_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gunh_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gunh_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_gunh_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gunh_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gunh_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gunh_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_4" name="Criminal Hitman" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_enforcer_0" name="Criminal Enforcer" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_enforcer_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_enforcer_1" name="Criminal Bruiser" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_enforcer_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_enforcer_2" name="Criminal Brute" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_scout_0" name="Criminal Lookout" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_scout_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_rdr_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_rdr_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_scout_1" name="Criminal Hunter" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_criminal_scout_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_criminal_scout_2" name="Criminal Charger" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_gunh_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gunh_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gunh_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gunh_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_gunh_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gunh_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gunh_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gunh_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_merc_0" name="Mercenary" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_merc_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_merc_1" name="Veteran Mercenary" level="15" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="69" />
+      <skill id="Riding" value="24" />
+      <skill id="OneHanded" value="69" />
+      <skill id="TwoHanded" value="41" />
+      <skill id="Polearm" value="41" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="69" />
+      <skill id="Throwing" value="31" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_merc_2" />
+      <upgrade_target id="NPCCharacter.sc_goal_assassin_0" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_merc_2" name="Elite Mercenary" level="19" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="93" />
+      <skill id="Riding" value="33" />
+      <skill id="OneHanded" value="93" />
+      <skill id="TwoHanded" value="56" />
+      <skill id="Polearm" value="56" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="93" />
+      <skill id="Throwing" value="42" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_merc_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_merc_3" name="Bounty Hunter" level="23" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="117" />
+      <skill id="Riding" value="41" />
+      <skill id="OneHanded" value="117" />
+      <skill id="TwoHanded" value="70" />
+      <skill id="Polearm" value="70" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="117" />
+      <skill id="Throwing" value="53" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_merc_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_merc_4" name="Veteran Bounty Hunter" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="141" />
+      <skill id="Riding" value="49" />
+      <skill id="OneHanded" value="141" />
+      <skill id="TwoHanded" value="85" />
+      <skill id="Polearm" value="85" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="141" />
+      <skill id="Throwing" value="63" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_merc_5" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_merc_5" name="Class One Bounty Hunter" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_assassin_0" name="Assassin Initiate" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_assassin_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_assassin_1" name="Veteran Assassin" level="24" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="123" />
+      <skill id="Riding" value="43" />
+      <skill id="OneHanded" value="123" />
+      <skill id="TwoHanded" value="74" />
+      <skill id="Polearm" value="74" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="123" />
+      <skill id="Throwing" value="55" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_assassin_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_assassin_2" name="Elite Assassin" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="141" />
+      <skill id="Riding" value="49" />
+      <skill id="OneHanded" value="141" />
+      <skill id="TwoHanded" value="85" />
+      <skill id="Polearm" value="85" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="141" />
+      <skill id="Throwing" value="63" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_assassin_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_assassin_3" name="Master Assassin" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_black_sun_0" name="Black Sun Recruit" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_black_sun_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_gang_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gang_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gang_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gang_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_gang_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_gang_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gang_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gang_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_black_sun_1" name="Black Sun Guard" level="15" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="69" />
+      <skill id="Riding" value="24" />
+      <skill id="OneHanded" value="69" />
+      <skill id="TwoHanded" value="41" />
+      <skill id="Polearm" value="41" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="69" />
+      <skill id="Throwing" value="31" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_black_sun_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_black_sun_2" name="Black Sun Guard Veteran" level="19" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="93" />
+      <skill id="Riding" value="33" />
+      <skill id="OneHanded" value="93" />
+      <skill id="TwoHanded" value="56" />
+      <skill id="Polearm" value="56" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="93" />
+      <skill id="Throwing" value="42" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_black_sun_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_black_sun_3" name="Black Sun Enforcer" level="23" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="117" />
+      <skill id="Riding" value="41" />
+      <skill id="OneHanded" value="117" />
+      <skill id="TwoHanded" value="70" />
+      <skill id="Polearm" value="70" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="117" />
+      <skill id="Throwing" value="53" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_black_sun_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_black_sun_4" name="Black Sun Enforcer Veteran" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="141" />
+      <skill id="Riding" value="49" />
+      <skill id="OneHanded" value="141" />
+      <skill id="TwoHanded" value="85" />
+      <skill id="Polearm" value="85" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="141" />
+      <skill id="Throwing" value="63" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_black_sun_5" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_black_sun_5" name="Black Sun Champion" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_ohnaka_0" name="Ohnaka Pirate" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_ohnaka_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_ohnaka_1" name="Ohnaka Pirate Veteran" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_ohnaka_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_ohnaka_2" name="Ohnaka Marauder" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_ohnaka_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_ohnaka_3" name="Ohnaka Cutthroat" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_ohnaka_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_gunh_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gunh_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gunh_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_gunh_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_gunh_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_gunh_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_ohnaka_4" name="Ohnaka Dread Pirate" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_weequay_head" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_0" name="Militia Guardsman Veteran" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_militia_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_1" name="Militia Sergeant" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_militia_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_2" name="Militia Officer" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_scout_0" name="Militia Scout" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_militia_scout_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_scout_1" name="Militia Scout Veteran" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_riot" name="Riot Police" level="11" default_group="Infantry" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_militia_riot_v" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item1" id="Item.clone_riot_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_militia_riot_v" name="Riot Police Veteran" level="16" default_group="Infantry" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="75" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item1" id="Item.clone_riot_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_0" name="Spec Ops Recruit" level="6" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="15" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="15" />
+      <skill id="TwoHanded" value="9" />
+      <skill id="Polearm" value="9" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="15" />
+      <skill id="Throwing" value="7" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_1" name="Spec Ops Corporal" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_2" name="Spec Ops Sergeant" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_3" />
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_heavy" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_3" name="Spec Ops Veteran" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_merc_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_4" name="Spec Ops Officer" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_5" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_5" name="Spec Ops Veteran Officer" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_elite_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_elite_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_elite_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_elite_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_heavy" name="Spec Ops Heavy" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_saboteur" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+        <equipment slot="Item0" id="Item.swsc_gingy_acp_repeater_gun" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_neutral_spec_saboteur" name="Spec Ops Saboteur" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.neutral_systems">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_enf_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_guard_0" name="Mandalorian Guard Veteran" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_guard_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t3" />
+        <equipment slot="Leg" id="Item.dw_boots_t3" />
+        <equipment slot="Head" id="Item.dw_helmet_t3" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t3" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t3" />
+        <equipment slot="Leg" id="Item.dw_boots_t3" />
+        <equipment slot="Head" id="Item.dw_helmet_t3" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t3" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_guard_1" name="Mandalorian Guard Sentinel" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_guard_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_guard_2" name="Mandalorian Secret Service Agent" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t5" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+        <equipment slot="Head" id="Item.dw_helmet_t5" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t5" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t5" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t5" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+        <equipment slot="Head" id="Item.dw_helmet_t5" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t5" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t5" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_riot" name="Mandalorian Guard Riot Police" level="11" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_riot_v" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t2" />
+        <equipment slot="Leg" id="Item.dw_boots_t2" />
+        <equipment slot="Head" id="Item.dw_helmet_t2" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t2" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t2" />
+        <equipment slot="Leg" id="Item.dw_boots_t2" />
+        <equipment slot="Head" id="Item.dw_helmet_t2" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t2" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_riot_v" name="Mandalorian Guard Riot Police Veteran" level="16" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="75" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t3" />
+        <equipment slot="Leg" id="Item.dw_boots_t3" />
+        <equipment slot="Head" id="Item.dw_helmet_t3" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t3" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t3" />
+        <equipment slot="Leg" id="Item.dw_boots_t3" />
+        <equipment slot="Head" id="Item.dw_helmet_t3" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t3" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_royal_0" name="Mandalorian Royal Guard Initiate" level="6" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="15" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="15" />
+      <skill id="TwoHanded" value="9" />
+      <skill id="Polearm" value="15" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="7" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_royal_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_init_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_init_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_init_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_init_boots" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_init_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_init_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_init_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_init_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_royal_1" name="Mandalorian Royal Guard Regular" level="11" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_royal_2" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_kervis_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kervis_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kervis_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kervis_boots" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_kervis_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kervis_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kervis_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kervis_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_royal_2" name="Mandalorian Royal Guard Sergeant" level="16" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="75" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_royal_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_kervis_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kervis_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kervis_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kervis_boots" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_kervis_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kervis_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kervis_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kervis_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_royal_3" name="Mandalorian Royal Guard Veteran" level="21" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="105" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_royal_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_kryze_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kryze_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kryze_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kryze_boots" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_kryze_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kryze_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kryze_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kryze_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_royal_4" name="Mandalorian Palace Guard" level="26" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="135" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_mando_royal_5" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_fettelite_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fettelite_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fettelite_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fettelite_boots" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_fettelite_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fettelite_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fettelite_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fettelite_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_mando_royal_5" name="Mandalorian Palace Guard Veteran" level="31" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="165" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_fettelite_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fettelite_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fettelite_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fettelite_boots" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_fettelite_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fettelite_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fettelite_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fettelite_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_death_watch_0" name="Death Watch Airborne" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.death_watch">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_death_watch_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t3" />
+        <equipment slot="Leg" id="Item.dw_boots_t3" />
+        <equipment slot="Head" id="Item.dw_helmet_t3" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t3" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t3" />
+        <equipment slot="Leg" id="Item.dw_boots_t3" />
+        <equipment slot="Head" id="Item.dw_helmet_t3" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t3" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_death_watch_1" name="Death Watch Airborne Veteran" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.death_watch">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_death_watch_2" />
+      <upgrade_target id="NPCCharacter.sc_goal_death_watch_nite_0" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t4" />
+        <equipment slot="Leg" id="Item.dw_boots_t4" />
+        <equipment slot="Head" id="Item.dw_helmet_t4" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_death_watch_2" name="Death Watch Commando" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.death_watch">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_death_watch_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t5" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+        <equipment slot="Head" id="Item.dw_helmet_t5" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t5" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t5" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t5" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+        <equipment slot="Head" id="Item.dw_helmet_t5" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t5" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t5" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_death_watch_3" name="Death Watch Veteran Commando" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.death_watch">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.dw_armor_t6" />
+        <equipment slot="Leg" id="Item.dw_boots_t6" />
+        <equipment slot="Head" id="Item.dw_helmet_t6" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t6" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t6" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.dw_armor_t6" />
+        <equipment slot="Leg" id="Item.dw_boots_t6" />
+        <equipment slot="Head" id="Item.dw_helmet_t6" />
+        <equipment slot="Gloves" id="Item.dw_gauntlets_t6" />
+        <equipment slot="Cape" id="Item.dw_pauldrons_t6" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_death_watch_nite_0" name="Death Watch Nite Owl" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.death_watch">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_death_watch_nite_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hemp_mando_nite_helmet" />
+        <equipment slot="Body" id="Item.sc_hemp_mando_nite_body" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_nite_gloves" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_hemp_mando_nite_helmet" />
+        <equipment slot="Body" id="Item.sc_hemp_mando_nite_body" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_nite_gloves" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_death_watch_nite_1" name="Death Watch Veteran Nite Owl" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.death_watch">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hemp_mando_nite_helmet" />
+        <equipment slot="Body" id="Item.sc_hemp_mando_nite_body" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_nite_gloves" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_hemp_mando_nite_helmet" />
+        <equipment slot="Body" id="Item.sc_hemp_mando_nite_body" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_nite_gloves" />
+        <equipment slot="Leg" id="Item.dw_boots_t5" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_0" name="Naboo Guard Private" level="6" default_group="Ranged" occupation="Soldier" culture="Culture.naboo" is_basic_troop="true">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="15" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="15" />
+      <skill id="TwoHanded" value="9" />
+      <skill id="Polearm" value="9" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="15" />
+      <skill id="Throwing" value="7" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_naboo_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_1" name="Naboo Guard Corporal" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.naboo">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="45" />
+      <skill id="Riding" value="16" />
+      <skill id="OneHanded" value="45" />
+      <skill id="TwoHanded" value="27" />
+      <skill id="Polearm" value="27" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="45" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_naboo_2" />
+      <upgrade_target id="NPCCharacter.sc_goal_naboo_swords_0" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_2" name="Naboo Guard Sergeant" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.naboo">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_naboo_3" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_3" name="Naboo Guard Veteran" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.naboo">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_naboo_4" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_4" name="Naboo Royal Guard" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.naboo">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_hut_guard_helmet" />
+        <equipment slot="Body" id="Item.sw_hut_guard_armor" />
+        <equipment slot="Leg" id="Item.sw_hut_guard_boots" />
+        <equipment slot="Gloves" id="Item.sw_hut_guard_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_swords_0" name="Naboo Swordsman" level="16" default_group="Infantry" occupation="Soldier" culture="Culture.naboo">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="75" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_goal_naboo_swords_1" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.clone_riot_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_goal_naboo_swords_1" name="Naboo Swordsman Veteran" level="21" default_group="Infantry" occupation="Soldier" culture="Culture.naboo">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="105" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="10" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Item0" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item1" id="Item.clone_riot_shield" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_501_recruit" default_group="Ranged" level="6" name="501st Assault Clone Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.501_legion">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="15" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="15" />
+      <skill id="TwoHanded" value="10" />
+      <skill id="Polearm" value="15" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="15" />
+      <skill id="Throwing" value="5" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_501_trooper" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_501_trooper" default_group="Ranged" level="11" name="501st Assault Clone Trooper" occupation="Soldier" culture="Culture.501_legion">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="20" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="20" />
+      <skill id="TwoHanded" value="10" />
+      <skill id="Polearm" value="20" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="5" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_501_corporal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_501_corporal" default_group="Ranged" level="16" name="501st Assault Clone Corporal" occupation="Soldier" culture="Culture.501_legion">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="40" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="40" />
+      <skill id="TwoHanded" value="20" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="40" />
+      <skill id="Throwing" value="15" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_501_sergeant" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_501_sergeant" default_group="Ranged" level="21" name="501st Assault Clone Sergeant" occupation="Soldier" culture="Culture.501_legion">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="70" />
+      <skill id="Riding" value="40" />
+      <skill id="OneHanded" value="70" />
+      <skill id="TwoHanded" value="30" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="70" />
+      <skill id="Throwing" value="30" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_501_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_501_veteran" default_group="Ranged" level="26" name="501st Assault Clone Veteran" occupation="Soldier" culture="Culture.501_legion">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="60" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_501_elite" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_501_elite" default_group="Ranged" level="31" name="501st Assault Clone Elite" occupation="Soldier" culture="Culture.501_legion">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets>
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_arc_civilian_template_t2" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_91_recruit" default_group="Ranged" level="6" name="91st Recon Clone Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.91_recon">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="15" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="15" />
+      <skill id="TwoHanded" value="10" />
+      <skill id="Polearm" value="15" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="15" />
+      <skill id="Throwing" value="5" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet" />
+        <equipment slot="Body" id="Item.clone_cadet_armor" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons" />
+        <equipment slot="Body" id="Item.clone_cadet_armor" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_91_trooper" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_91_trooper" default_group="Ranged" level="11" name="91st Recon Clone Trooper" occupation="Soldier" culture="Culture.91_recon" is_hidden_encyclopedia="true">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="20" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="20" />
+      <skill id="TwoHanded" value="10" />
+      <skill id="Polearm" value="20" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="5" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_91_corporal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_91_corporal" name="91st Recon Clone Corporal" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.91_recon">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Riding" value="26" />
+      <skill id="OneHanded" value="75" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="75" />
+      <skill id="Throwing" value="34" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_91_sergeant" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_91_sergeant" name="91st Recon Clone Sergeant" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.91_recon">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="105" />
+      <skill id="Riding" value="37" />
+      <skill id="OneHanded" value="105" />
+      <skill id="TwoHanded" value="63" />
+      <skill id="Polearm" value="63" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="105" />
+      <skill id="Throwing" value="47" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_91_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_91_veteran" name="91st Recon Clone Veteran" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.91_recon">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="135" />
+      <skill id="Riding" value="47" />
+      <skill id="OneHanded" value="135" />
+      <skill id="TwoHanded" value="81" />
+      <skill id="Polearm" value="81" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="61" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_91_elite" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Item0" id="Item.dc_15x_sniper" />
+        <equipment slot="Item1" id="Item.blaster_bolt_long_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_91_elite" name="91st Recon Clone Elite" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.91_recon">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="165" />
+      <skill id="Riding" value="58" />
+      <skill id="OneHanded" value="165" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="165" />
+      <skill id="Throwing" value="74" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Item0" id="Item.dc_15x_sniper" />
+        <equipment slot="Item1" id="Item.blaster_bolt_long_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_kamino_recruit" default_group="Ranged" level="6" name="Kamino Clone Guard Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.kamino">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="15" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="15" />
+      <skill id="TwoHanded" value="10" />
+      <skill id="Polearm" value="15" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="15" />
+      <skill id="Throwing" value="5" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet" />
+        <equipment slot="Body" id="Item.clone_cadet_armor" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons" />
+        <equipment slot="Body" id="Item.clone_cadet_armor" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_kamino_trooper" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_kamino_trooper" default_group="Ranged" level="11" name="Kamino Clone Guard Trooper" occupation="Soldier" culture="Culture.kamino">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="20" />
+      <skill id="Riding" value="5" />
+      <skill id="OneHanded" value="20" />
+      <skill id="TwoHanded" value="10" />
+      <skill id="Polearm" value="20" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="5" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_kamino_corporal" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_kamino_corporal" default_group="Infantry" level="16" name="Kamino Clone Guard Corporal" occupation="Soldier" culture="Culture.kamino">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="70" />
+      <skill id="Riding" value="40" />
+      <skill id="OneHanded" value="70" />
+      <skill id="TwoHanded" value="40" />
+      <skill id="Polearm" value="70" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="30" />
+      <skill id="Throwing" value="30" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_kamino_sergeant" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item1" id="Item.clone_riot_shield" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_trooper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_trooper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_trooper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_trooper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_trooper_sc_worn" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_corporal_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_corporal_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_corporal_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_corporal_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_corporal_sc_worn" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_kamino_sergeant" default_group="Ranged" level="21" name="Kamino Clone Guard Sergeant" occupation="Soldier" culture="Culture.kamino">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="70" />
+      <skill id="Riding" value="40" />
+      <skill id="OneHanded" value="70" />
+      <skill id="TwoHanded" value="30" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="70" />
+      <skill id="Throwing" value="30" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_kamino_veteran" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_corporal_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_worn" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_kamino_veteran" default_group="Ranged" level="26" name="Kamino Clone Guard Veteran" occupation="Soldier" culture="Culture.kamino">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="60" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_kamino_elite" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_kamino_elite" default_group="Ranged" level="31" name="Kamino Clone Guard Elite" occupation="Soldier" culture="Culture.kamino">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_major" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

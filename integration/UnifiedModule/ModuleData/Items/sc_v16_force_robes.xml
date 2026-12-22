@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item id="sw_hero_sith_armor" name="Sith Warrior Tunic and Tabard" mesh="sw_hero_sith_body" culture="Culture.separatist" weight="5" appearance="3" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="26" leg_armor="10" arm_armor="12" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hero_sith_boots" name="Sith Warrior Boots" mesh="sw_hero_sith_boots" culture="Culture.separatist" weight="1.8" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hero_mwindu_armor" name="Jedi Master Robes" mesh="sw_hero_mwindu_body" culture="Culture.republic" weight="4" appearance="3" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="23" leg_armor="8" arm_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_anakin_armor" name="Dark Jedi Knight Tunic" mesh="sw_hero_anakin_body" culture="Culture.republic" weight="6" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="23" leg_armor="8" arm_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_anakin_boots" name="Jedi Knight Boots" mesh="sw_hero_anakin_boots" culture="Culture.republic" weight="1.1" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hero_anakin_gloves" name="Jedi Knight Gauntlets" mesh="sw_hero_anakin_gloves" culture="Culture.republic" weight="0.7" appearance="2" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_palpatine_robe" name="Sith Lord Hooded Robe" mesh="sw_hero_palpatine_body" culture="Culture.separatist" weight="4" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="10" leg_armor="8" arm_armor="6" covers_body="true" covers_legs="true" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_obiwan_armor" name="Jedi Field Robes" mesh="sw_hero_obiwan_body" culture="Culture.republic" weight="4" appearance="3" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="23" leg_armor="8" arm_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_obiwan_boots" name="Jedi Field Boots" mesh="sw_hero_obiwan_boots" culture="Culture.republic" weight="1.1" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hero_luke_armor" name="Black Jedi Wanderer Tunic" mesh="sw_hero_luke_body" culture="Culture.republic" weight="4" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="26" arm_armor="7" leg_armor="8" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_luke_gloves" name="Black Jedi Wanderer Gloves" mesh="sw_hero_luke_gloves" culture="Culture.republic" weight="0.4" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="9" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hero_luke_boots" name="Black Jedi Wanderer Boots" mesh="sw_hero_luke_boots" culture="Culture.republic" weight="1.0" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+<Item id="sc_robe_fitted_utility_gloves" name="Fitted Force-user Gloves" mesh="sw_hero_luke_gloves" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="35">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_robe_fitted_utility_jedi_boots" name="Fitted Force-user Boots" mesh="sw_hero_obiwan_boots" weight="1.8" appearance="1" Type="LegArmor" value="45" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="6" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_robe_fitted_utility_sith_boots" name="Fitted Force-user Boots" mesh="sw_hero_sith_boots" weight="1.8" appearance="1" Type="LegArmor" value="45" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="6" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_robe_fitted_trooper_gloves" name="Fitted Force-user Gloves" mesh="sw_hero_luke_gloves" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="260">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_robe_fitted_trooper_jedi_boots" name="Fitted Force-user Boots" mesh="sw_hero_obiwan_boots" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="570" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item></Items>

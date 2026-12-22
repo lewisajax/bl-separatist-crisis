@@ -714,7 +714,7 @@
 			<Node id="castle_village_NS_BG1_2" />
 		</Children>
 	</SettlementGroup>
-	<SettlementGroup id="group_NS_DQ1" name="GroupNS_DQ1" primaryNode="castle_NS_DQ1" radius="75" posX="1222.36" posY="355.47" text="Bogano">
+	<SettlementGroup id="group_NS_DQ1" name="GroupNS_DQ1" primaryNode="castle_NS_DQ1" radius="75" posX="1222.36" posY="355.47" text="D'Qar">
 		<Children>
 			<Node id="castle_NS_DQ1" />
 			<Node id="castle_village_NS_DQ1_1" />
@@ -798,7 +798,7 @@
 			<Node id="castle_village_NS_OR1_3" />
 		</Children>
 	</SettlementGroup>
-	<SettlementGroup id="group_NS_AT1" name="GroupNS_AT1" primaryNode="castle_NS_AT1" radius="130" posX="389.92" posY="881.20" text="Ahtch-To">
+	<SettlementGroup id="group_NS_AT1" name="GroupNS_AT1" primaryNode="castle_NS_AT1" radius="130" posX="389.92" posY="881.20" text="Ahch-To">
 		<Children>
 			<Node id="castle_NS_AT1" />
 			<Node id="castle_village_NS_AT1_1" />
@@ -1067,7 +1067,7 @@
 			<Node id="castle_village_SA5_3" />
 		</Children>
 	</SettlementGroup>
-	<SettlementGroup id="group_SA_TF1" name="GroupSA_TF1" primaryNode="town_SA_TF1" radius="90" posX="1082.00" posY="1061.52" text="Cato Neimodia">
+	<SettlementGroup id="group_SA_TF1" name="GroupSA_TF1" primaryNode="town_SA_TF1" radius="90" posX="1082.00" posY="1061.52" text="Cato Neimoidia">
 		<Children>
 			<Node id="town_SA_TF1" />
 			<Node id="village_SA_TF1_1" />

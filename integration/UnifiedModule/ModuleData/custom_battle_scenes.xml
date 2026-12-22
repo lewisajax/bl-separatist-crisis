@@ -1,15 +1,51 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <CustomBattleScenes>
-	<Scene
-		id="scn_battle_jedi_archives"
-		name="{=tBZ507q1}[SWSC] Jedi Archives"
-		terrain="Plain"></Scene>
-	<Scene
-		id="geonosis_battlemap_18"
-		name="{=tBZ507q1}[SWSC] Geonosis Canyon"
-		terrain="Plain"></Scene>
-	<Scene
-		id="sc_battle_desert_village_01"
-		name="{=tBZ507q1}[SWSC] Desert Village"
-		terrain="Plain"></Scene>
+  <Scene id="scn_battle_jedi_archives" name="{=tBZ507q1}[SWSC] Jedi Archives" terrain="Plain">
+  </Scene>
+  <Scene id="geonosis_battlemap_18" name="{=tBZ507q1}[SWSC] Geonosis Canyon" terrain="Plain">
+  </Scene>
+  <Scene id="sc_battle_desert_village_01" name="{=tBZ507q1}[SWSC] Desert Village" terrain="Plain">
+  </Scene>
+  <Scene id="Alderaan_battlemap_04" name="[SWSC] Alderaan 04" terrain="Plain" />
+  <Scene id="Alderaan_battlemap_05" name="[SWSC] Alderaan 05" terrain="Plain" />
+  <Scene id="Alderaan_battlemap_06" name="[SWSC] Alderaan 06" terrain="Plain" />
+  <Scene id="Alderaan_battlemap_08" name="[SWSC] Alderaan 08" terrain="Plain" />
+  <Scene id="geonosis_battlemap_01a" name="[SWSC] geonosis 01a" terrain="Plain" />
+  
+  
+  
+  
+  <Scene id="geonosis_battlemap_08a" name="[SWSC] geonosis 08a" terrain="Plain" />
+  <Scene id="geonosis_battlemap_10a" name="[SWSC] geonosis 10a" terrain="Plain" />
+  <Scene id="geonosis_battlemap_14" name="[SWSC] geonosis 14" terrain="Plain" />
+  <Scene id="geonosis_battlemap_15" name="[SWSC] geonosis 15" terrain="Plain" />
+  <Scene id="geonosis_battlemap_19" name="[SWSC] geonosis 19" terrain="Plain" />
+  <Scene id="geonosis_battlemap_20" name="[SWSC] geonosis 20" terrain="Plain" />
+  <Scene id="Scarif_battlemap_01" name="[SWSC] Scarif 01" terrain="Plain" />
+  <Scene id="Scarif_battlemap_02" name="[SWSC] Scarif 02" terrain="Plain" />
+  <Scene id="Scarif_battlemap_03" name="[SWSC] Scarif 03" terrain="Plain" />
+  <Scene id="scn_battle_geonosis_night" name="[SWSC] scn battle geonosis night" terrain="Plain" />
+  <Scene id="scn_cover_terrain_1" name="[SWSC] scn cover terrain 1" terrain="Plain" />
+  <Scene id="sc_battle_swamp_village_01" name="[SWSC] sc battle swamp village 01" terrain="Plain" />
+  <Scene id="geonosis_battlemap_11a" name="[SWSC] Geonosis 11a" terrain="Plain" />
+  <Scene id="Alderaan_battlemap_02" name="[SWSC] Alderaan 02" terrain="Plain" />
+  <Scene id="Alderaan_battlemap_03" name="[SWSC] Alderaan 03" terrain="Plain" />
+  <Scene id="Alderaan_battlemap_09" name="[SWSC] Alderaan 09" terrain="Plain" />
+  
+  <Scene id="geonosis_battlemap_04a" name="[SWSC] geonosis 04a" terrain="Plain" />
+  <Scene id="geonosis_battlemap_09a" name="[SWSC] geonosis 09a" terrain="Plain" />
+  <Scene id="geonosis_battlemap_13" name="[SWSC] geonosis 13" terrain="Plain" />
+  <Scene id="geonosis_battlemap_16" name="[SWSC] geonosis 16" terrain="Plain" />
+  <Scene id="geonosis_battlemap_17a" name="[SWSC] geonosis 17a" terrain="Plain" />
+  <Scene id="geonosis_battlemap_17b" name="[SWSC] geonosis 17b" terrain="Plain" />
+  <Scene id="geonosis_battlemap_1a" name="[SWSC] geonosis 1a" terrain="Plain" />
+  <Scene id="geonosis_battlemap_21" name="[SWSC] geonosis 21" terrain="Plain" />
+  <Scene id="geonosis_battlemap_26a" name="[SWSC] geonosis 26a" terrain="Plain" />
+  <Scene id="Hoth_battlemap_01" name="[SWSC] Hoth 01" terrain="Plain" />
+  <Scene id="Hoth_battlemap_02" name="[SWSC] Hoth 02" terrain="Plain" />
+  <Scene id="Malastare_battlemap_01" name="[SWSC] Malastare 01" terrain="Plain" />
+  <Scene id="Tatooine_battlemap_01" name="[SWSC] Tatooine 01" terrain="Plain" />
+  <Scene id="sc_battle_desert_stronghold_01" name="[SC Siege Test] Desert Stronghold" terrain="Plain" is_siege_map="true" />
+  <Scene id="sc_battle_forest_stronghold_01" name="[SC Siege Test] Forest Stronghold" terrain="Plain" is_siege_map="true" />
+  <Scene id="sc_battle_frozen_stronghold_01" name="[SC Siege Test] Frozen Stronghold" terrain="Plain" is_siege_map="true" />
 </CustomBattleScenes>

@@ -28,4 +28,8 @@
 
 	<xsl:template match="lord_templates/template" />
 	<xsl:template match="rebellion_hero_templates/template" />
+  <!-- The six native bandit cultures are redefined by swsc_spcultures.xml. -->
+  <xsl:template match="Culture[@id='desert_bandits' or @id='forest_bandits' or @id='looters' or @id='mountain_bandits' or @id='sea_raiders' or @id='steppe_bandits']" />
+  <!-- The six native bandit cultures are redefined by swsc_spcultures.xml. -->
+  <xsl:template match="Culture[@id='desert_bandits' or @id='forest_bandits' or @id='looters' or @id='mountain_bandits' or @id='sea_raiders' or @id='steppe_bandits']" />
 </xsl:stylesheet>

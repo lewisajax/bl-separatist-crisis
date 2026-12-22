@@ -1,0 +1,740 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <NPCCharacter id="sc_hemp_hutt_bruiser" name="Cartel Bruiser" level="16" occupation="Soldier" default_group="Ranged" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="55" />
+      <skill id="OneHanded" value="55" />
+      <skill id="Athletics" value="55" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_hut_merc_armor" />
+        <equipment slot="Gloves" id="Item.sw_hut_merc_gloves" />
+        <equipment slot="Leg" id="Item.sw_hut_merc_boots" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_guard_hutt" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_hutt_enforcer" name="Cartel Heavy Enforcer" level="26" occupation="Soldier" default_group="Ranged" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="95" />
+      <skill id="OneHanded" value="95" />
+      <skill id="Athletics" value="95" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_acp_repeater_gun" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red_sc_v16_heavy" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" /></EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" /></EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_hutt_elite" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_hutt_elite" name="Cartel Elite" level="31" occupation="Soldier" default_group="Ranged" culture="Culture.hutt">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="115" />
+      <skill id="OneHanded" value="115" />
+      <skill id="Athletics" value="115" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Gloves" id="Item.sw_hut_hvy_gloves" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
+        <equipment slot="Gloves" id="Item.sw_hut_hvy_gloves" />
+        <equipment slot="Leg" id="Item.sw_hut_hvy_boots" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_mando_initiate" name="Mandalorian Clan Initiate" level="16" occupation="Soldier" default_group="Ranged" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="55" />
+      <skill id="OneHanded" value="55" />
+      <skill id="Athletics" value="55" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Body" id="Item.sc_hemp_mando_init_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_init_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_init_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_init_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Body" id="Item.sc_hemp_mando_init_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_init_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_init_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_init_boots" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_mando_kervis" />
+      <upgrade_target id="NPCCharacter.sc_hemp_mando_fett" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_mando_kervis" name="Kervis Clan Warrior" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="75" />
+      <skill id="OneHanded" value="75" />
+      <skill id="Athletics" value="75" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_kervis_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kervis_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kervis_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kervis_boots" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_kervis_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kervis_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kervis_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kervis_boots" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_mando_kryze" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_mando_kryze" name="Kervis Clan Veteran" level="26" occupation="Soldier" default_group="Ranged" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="95" />
+      <skill id="OneHanded" value="95" />
+      <skill id="Athletics" value="95" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_kryze_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kryze_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kryze_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kryze_boots" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_kryze_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_kryze_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_kryze_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_kryze_boots" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_mando_fett" name="Fett Clan Warrior" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="75" />
+      <skill id="OneHanded" value="75" />
+      <skill id="Athletics" value="75" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_hemp_mando_fett_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fett_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fett_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fett_boots" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_fett_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fett_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fett_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fett_boots" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_mando_fettelite" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_mando_fettelite" name="Fett Clan Veteran" level="26" occupation="Soldier" default_group="Ranged" culture="Culture.new_mandalorians">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="95" />
+      <skill id="OneHanded" value="95" />
+      <skill id="Athletics" value="95" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <!-- Mandalorian jetpack assigned in SCFlight Accessories.cs -->
+        <equipment slot="Body" id="Item.sc_hemp_mando_fettelite_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fettelite_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fettelite_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fettelite_boots" />
+        <equipment slot="Item0" id="Item.ee_3_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_hemp_mando_fettelite_body" />
+        <equipment slot="Head" id="Item.sc_hemp_mando_fettelite_helmet" />
+        <equipment slot="Gloves" id="Item.sc_hemp_mando_fettelite_gloves" />
+        <equipment slot="Leg" id="Item.sc_hemp_mando_fettelite_boots" />
+        <equipment slot="Item0" id="Item.mandalorian_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_tusken_scout" default_group="Ranged" name="Tusken Scout" level="11" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
+    <face>
+      <face_key_template value="BodyProperty.fighter_zygerrian_slavers" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="35" />
+      <skill id="Bow" value="35" />
+      <skill id="OneHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Riding" value="35" />
+      <skill id="Throwing" value="35" />
+      <skill id="TwoHanded" value="35" />
+    <skill id="Crossbow" value="35" /></skills>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_tusken_raider" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_tusken_raider" default_group="Ranged" name="Tusken Raider" level="16" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
+    <face>
+      <face_key_template value="BodyProperty.fighter_zygerrian_slavers" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="55" />
+      <skill id="Bow" value="55" />
+      <skill id="OneHanded" value="55" />
+      <skill id="Polearm" value="55" />
+      <skill id="Riding" value="55" />
+      <skill id="Throwing" value="55" />
+      <skill id="TwoHanded" value="55" />
+    <skill id="Crossbow" value="55" /></skills>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_tusken_warrior" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_tusken_warrior" default_group="Ranged" name="Tusken Warrior" level="21" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
+    <face>
+      <face_key_template value="BodyProperty.fighter_zygerrian_slavers" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="75" />
+      <skill id="Bow" value="75" />
+      <skill id="OneHanded" value="75" />
+      <skill id="Polearm" value="75" />
+      <skill id="Riding" value="75" />
+      <skill id="Throwing" value="75" />
+      <skill id="TwoHanded" value="75" />
+    <skill id="Crossbow" value="75" /></skills>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_tusken_chief" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_tusken_chief" default_group="Ranged" name="Tusken Chief" level="26" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
+    <face>
+      <face_key_template value="BodyProperty.fighter_zygerrian_slavers" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="95" />
+      <skill id="Bow" value="95" />
+      <skill id="OneHanded" value="95" />
+      <skill id="Polearm" value="95" />
+      <skill id="Riding" value="95" />
+      <skill id="Throwing" value="95" />
+      <skill id="TwoHanded" value="95" />
+    <skill id="Crossbow" value="95" /></skills>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_wookiee_recruit" name="Wookiee Recruit" level="11" occupation="Soldier" default_group="Ranged" culture="Culture.republic" race="wookiee">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="35" />
+      <skill id="OneHanded" value="35" />
+      <skill id="Athletics" value="35" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_wk_brown_body" />
+        <equipment slot="Head" id="Item.sw_wk_brown_head" />
+        <equipment slot="Gloves" id="Item.sw_wk_brown_hands" />
+        <equipment slot="Leg" id="Item.sw_wk_brown_feet" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_wk_brown_body" />
+        <equipment slot="Head" id="Item.sw_wk_brown_head" />
+        <equipment slot="Gloves" id="Item.sw_wk_brown_hands" />
+        <equipment slot="Leg" id="Item.sw_wk_brown_feet" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_wookiee_warrior" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_wookiee_warrior" name="Wookiee Warrior" level="16" occupation="Soldier" default_group="Ranged" culture="Culture.republic" race="wookiee">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="55" />
+      <skill id="OneHanded" value="55" />
+      <skill id="Athletics" value="55" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_wk_dark_body" />
+        <equipment slot="Head" id="Item.sw_wk_dark_head" />
+        <equipment slot="Gloves" id="Item.sw_wk_dark_hands" />
+        <equipment slot="Leg" id="Item.sw_wk_dark_feet" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_wk_dark_body" />
+        <equipment slot="Head" id="Item.sw_wk_dark_head" />
+        <equipment slot="Gloves" id="Item.sw_wk_dark_hands" />
+        <equipment slot="Leg" id="Item.sw_wk_dark_feet" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_wookiee_veteran" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_wookiee_veteran" name="Wookiee Veteran" level="21" occupation="Soldier" default_group="Ranged" culture="Culture.republic" race="wookiee">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="75" />
+      <skill id="OneHanded" value="75" />
+      <skill id="Athletics" value="75" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_wk_russet_body_vet" />
+        <equipment slot="Head" id="Item.sw_wk_russet_head_vet" />
+        <equipment slot="Gloves" id="Item.sw_wk_russet_hands_vet" />
+        <equipment slot="Leg" id="Item.sw_wk_russet_feet_vet" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_wk_russet_body_vet" />
+        <equipment slot="Head" id="Item.sw_wk_russet_head_vet" />
+        <equipment slot="Gloves" id="Item.sw_wk_russet_hands_vet" />
+        <equipment slot="Leg" id="Item.sw_wk_russet_feet_vet" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_wookiee_elite" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_wookiee_elite" name="Wookiee Elite" level="26" occupation="Soldier" default_group="Ranged" culture="Culture.republic" race="wookiee">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="95" />
+      <skill id="OneHanded" value="95" />
+      <skill id="Athletics" value="95" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_wk_grey_body_elite" />
+        <equipment slot="Head" id="Item.sw_wk_grey_head_elite" />
+        <equipment slot="Gloves" id="Item.sw_wk_grey_hands_elite" />
+        <equipment slot="Leg" id="Item.sw_wk_grey_feet_elite" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_wk_grey_body_elite" />
+        <equipment slot="Head" id="Item.sw_wk_grey_head_elite" />
+        <equipment slot="Gloves" id="Item.sw_wk_grey_hands_elite" />
+        <equipment slot="Leg" id="Item.sw_wk_grey_feet_elite" />
+        <equipment slot="Item0" id="Item.a_280_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Cape" id="Item.sw_wk_bandolier" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_jawa_6" name="Jawa Scavenger" level="6" occupation="Bandit" default_group="Ranged" culture="Culture.sc_jawa_nomads" race="jawa">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="15" />
+      <skill id="OneHanded" value="15" />
+      <skill id="Athletics" value="15" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_jawa_robe_brown" />
+        <equipment slot="Head" id="Item.sw_jawa_hood_brown" />
+        <equipment slot="Leg" id="Item.sw_jawa_boots" />
+        <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
+        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_jawa_robe_brown" />
+        <equipment slot="Head" id="Item.sw_jawa_hood_brown" />
+        <equipment slot="Leg" id="Item.sw_jawa_boots" />
+        <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
+        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_jawa_11" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_jawa_11" name="Jawa Salvager" level="11" occupation="Bandit" default_group="Ranged" culture="Culture.sc_jawa_nomads" race="jawa">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="35" />
+      <skill id="OneHanded" value="35" />
+      <skill id="Athletics" value="35" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_jawa_robe_tan" />
+        <equipment slot="Head" id="Item.sw_jawa_hood_tan" />
+        <equipment slot="Leg" id="Item.sw_jawa_boots" />
+        <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
+        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_jawa_robe_tan" />
+        <equipment slot="Head" id="Item.sw_jawa_hood_tan" />
+        <equipment slot="Leg" id="Item.sw_jawa_boots" />
+        <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
+        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_jawa_16" />
+    </upgrade_targets>
+  </NPCCharacter>
+  <NPCCharacter id="sc_hemp_jawa_16" name="Jawa Caravan Scout" level="16" occupation="Bandit" default_group="Ranged" culture="Culture.sc_jawa_nomads" race="jawa">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Crossbow" value="55" />
+      <skill id="OneHanded" value="55" />
+      <skill id="Athletics" value="55" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_jawa_robe_dark" />
+        <equipment slot="Head" id="Item.sw_jawa_hood_dark" />
+        <equipment slot="Leg" id="Item.sw_jawa_boots" />
+        <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
+        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_jawa_robe_dark" />
+        <equipment slot="Head" id="Item.sw_jawa_hood_dark" />
+        <equipment slot="Leg" id="Item.sw_jawa_boots" />
+        <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
+        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

@@ -2,7 +2,6 @@
 <EquipmentRosters>
   <EquipmentRoster id="mother_char_creation_retainer_republic" culture="Culture.republic">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -18,7 +17,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -26,7 +24,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_farmer_republic" culture="Culture.republic">
@@ -39,7 +36,6 @@
   <EquipmentRoster id="father_char_creation_farmer_republic" culture="Culture.republic">
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
   </EquipmentRoster>
@@ -47,7 +43,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -70,7 +65,6 @@
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_vagabond_republic" culture="Culture.republic">
@@ -291,7 +285,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -307,7 +301,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -324,7 +318,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -340,7 +334,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -357,7 +351,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -373,7 +367,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -390,7 +384,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -405,7 +399,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -421,7 +415,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -436,7 +430,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -452,7 +446,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -467,7 +461,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -483,7 +477,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -498,7 +492,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -514,7 +508,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -529,7 +523,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -546,7 +540,7 @@
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -558,7 +552,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_none_republic" culture="Culture.republic">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -572,7 +565,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_retainer_separatist" culture="Culture.separatist">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -588,7 +580,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -596,7 +587,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_farmer_separatist" culture="Culture.separatist">
@@ -609,7 +599,6 @@
   <EquipmentRoster id="father_char_creation_farmer_separatist" culture="Culture.separatist">
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
   </EquipmentRoster>
@@ -617,7 +606,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -640,7 +628,6 @@
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_vagabond_separatist" culture="Culture.separatist">
@@ -861,7 +848,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -877,7 +864,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -894,7 +881,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -910,7 +897,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -927,7 +914,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -943,7 +930,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -960,7 +947,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -975,7 +962,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -991,7 +978,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1006,7 +993,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1022,7 +1009,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1037,7 +1024,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1053,7 +1040,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1068,7 +1055,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1084,7 +1071,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1099,7 +1086,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1116,7 +1103,7 @@
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1128,7 +1115,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_none_separatist" culture="Culture.separatist">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -1142,7 +1128,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_retainer_new_mandalorians" culture="Culture.new_mandalorians">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -1158,7 +1143,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -1166,7 +1150,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_farmer_new_mandalorians" culture="Culture.new_mandalorians">
@@ -1179,7 +1162,6 @@
   <EquipmentRoster id="father_char_creation_farmer_new_mandalorians" culture="Culture.new_mandalorians">
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
   </EquipmentRoster>
@@ -1187,7 +1169,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -1210,7 +1191,6 @@
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_vagabond_new_mandalorians" culture="Culture.new_mandalorians">
@@ -1431,7 +1411,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1447,7 +1427,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1464,7 +1444,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1480,7 +1460,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1497,7 +1477,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1513,7 +1493,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1530,7 +1510,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1545,7 +1525,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1561,7 +1541,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1576,7 +1556,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1592,7 +1572,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1607,7 +1587,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1623,7 +1603,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1638,7 +1618,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1654,7 +1634,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1669,7 +1649,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1686,7 +1666,7 @@
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -1698,7 +1678,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_none_new_mandalorians" culture="Culture.new_mandalorians">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -1712,7 +1691,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_retainer_hutt" culture="Culture.hutt">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
@@ -1728,7 +1706,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -1736,7 +1713,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_farmer_hutt" culture="Culture.hutt">
@@ -1749,7 +1725,6 @@
   <EquipmentRoster id="father_char_creation_farmer_hutt" culture="Culture.hutt">
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>
   </EquipmentRoster>
@@ -1757,7 +1732,6 @@
     <EquipmentSet>
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
     <Flags IsFemaleTemplate="true" />
   </EquipmentRoster>
@@ -1780,7 +1754,6 @@
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
     </EquipmentSet>
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_vagabond_hutt" culture="Culture.hutt">
@@ -2001,7 +1974,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2017,7 +1990,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2034,7 +2007,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2050,7 +2023,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2067,7 +2040,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2083,7 +2056,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2100,7 +2073,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2115,7 +2088,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2131,7 +2104,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2146,7 +2119,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2162,7 +2135,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2177,7 +2150,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2193,7 +2166,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2208,7 +2181,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2224,7 +2197,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2239,7 +2212,7 @@
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2256,7 +2229,7 @@
       <Equipment slot="Gloves" id="Item.sc_civilian_gloves" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
       <Equipment slot="Item0" id="Item.swsc_worn_galactic_blaster" />
-      <Equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+      <Equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       <Equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
     <Equipment slot="HorseHarness" id="Item.sc_barc_invisible_harness" />
     </EquipmentSet>
@@ -2268,7 +2241,6 @@
   </EquipmentRoster>
   <EquipmentRoster id="mother_char_creation_none_hutt" culture="Culture.hutt">
     <EquipmentSet>
-      <Equipment slot="Head" id="Item.sc_civilian_cap" />
       <Equipment slot="Body" id="Item.sc_civilian_suit" />
       <Equipment slot="Leg" id="Item.sc_civilian_boots" />
     </EquipmentSet>

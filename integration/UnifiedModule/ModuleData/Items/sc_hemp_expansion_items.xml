@@ -1,0 +1,1121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item id="sw_hut_thug_armor" name="Cartel Thug Tabard" mesh="sw_hut_thug_body" culture="Culture.hutt" weight="3.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="10" arm_armor="2" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hut_thug_helmet" name="Cartel Headwrap" mesh="sw_hut_thug_helmet" culture="Culture.hutt" weight="0.3" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="7" covers_head="false" hair_cover_type="type2" beard_cover_type="none" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hut_thug_gloves" name="Cartel Wrapped Gloves" mesh="sw_hut_thug_gloves" culture="Culture.hutt" weight="0.3" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="3" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_thug_boots" name="Cartel Wrapped Boots" mesh="sw_hut_thug_boots" culture="Culture.hutt" weight="0.7" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="4" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rdr_armor" name="Swoop Raider Vest and Coveralls" mesh="sw_hut_rdr_body" culture="Culture.hutt" weight="4.5" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="4" leg_armor="5" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rdr_helmet" name="Swoop Raider Cap" mesh="sw_hut_rdr_helmet" culture="Culture.hutt" weight="1.2" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="16" covers_head="false" hair_cover_type="type2" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rdr_gloves" name="Swoop Raider Gloves" mesh="sw_hut_rdr_gloves" culture="Culture.hutt" weight="0.5" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rdr_boots" name="Swoop Raider Boots" mesh="sw_hut_rdr_boots" culture="Culture.hutt" weight="0.9" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="6" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_weequay_head" name="Weequay" mesh="sw_hut_weequay_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_merc_armor" name="Cartel Mercenary Field Jacket" mesh="sw_hut_merc_body" culture="Culture.hutt" weight="7.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="22" arm_armor="6" leg_armor="8" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_merc_helmet" name="Cartel Mercenary Flight Cap" mesh="sw_hut_merc_helmet" culture="Culture.hutt" weight="2.0" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="26" covers_head="false" hair_cover_type="all" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_merc_gloves" name="Cartel Mercenary Gloves" mesh="sw_hut_merc_gloves" culture="Culture.hutt" weight="0.6" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="9" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_merc_boots" name="Cartel Mercenary Boots" mesh="sw_hut_merc_boots" culture="Culture.hutt" weight="1.2" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_enf_armor" name="Cartel Enforcer Coat" mesh="sw_hut_enf_body" culture="Culture.hutt" weight="11.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="30" arm_armor="9" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_enf_helmet" name="Cartel Enforcer Hood" mesh="sw_hut_enf_helmet" culture="Culture.hutt" weight="1.6" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="24" covers_head="false" hair_cover_type="all" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_enf_gloves" name="Cartel Enforcer Gloves" mesh="sw_hut_enf_gloves" culture="Culture.hutt" weight="1.0" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="14" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_enf_boots" name="Cartel Enforcer Boots" mesh="sw_hut_enf_boots" culture="Culture.hutt" weight="1.6" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="13" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hvy_armor" name="Cartel Heavy Armoured Coat" mesh="sw_hut_hvy_body" culture="Culture.hutt" weight="16.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="40" arm_armor="12" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hvy_helmet" name="Cartel Heavy Visor Helmet" mesh="sw_hut_hvy_helmet" culture="Culture.hutt" weight="3.0" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="40" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hvy_gloves" name="Cartel Heavy Gauntlets" mesh="sw_hut_hvy_gloves" culture="Culture.hutt" weight="1.4" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="20" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hvy_boots" name="Cartel Heavy Boots" mesh="sw_hut_hvy_boots" culture="Culture.hutt" weight="2.2" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="18" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hvy_pack" name="Cartel Field Pack" mesh="sw_hut_hvy_pack" culture="Culture.hutt" weight="2.5" appearance="2" Type="Cape" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="4" arm_armor="0" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_gang_armor" name="Cartel Ganger Tabard" mesh="sw_hut_gang_body" culture="Culture.hutt" weight="3.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="11" arm_armor="2" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hut_gang_helmet" name="Cartel Bandana" mesh="sw_hut_gang_helmet" culture="Culture.hutt" weight="0.2" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="false" hair_cover_type="type2" beard_cover_type="none" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hut_gang_gloves" name="Cartel Ganger Wraps" mesh="sw_hut_gang_gloves" culture="Culture.hutt" weight="0.3" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="3" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_gang_boots" name="Cartel Ganger Boots" mesh="sw_hut_gang_boots" culture="Culture.hutt" weight="0.7" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="4" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_vest_armor" name="Cartel Vest and Rope Rig" mesh="sw_hut_vest_body" culture="Culture.hutt" weight="4.5" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="4" leg_armor="5" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_vest_helmet" name="Dust Goggles" mesh="sw_hut_vest_helmet" culture="Culture.hutt" weight="0.2" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="4" covers_head="false" hair_cover_type="none" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_hut_vest_gloves" name="Cartel Work Gloves" mesh="sw_hut_vest_gloves" culture="Culture.hutt" weight="0.5" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_vest_boots" name="Cartel Strap Boots" mesh="sw_hut_vest_boots" culture="Culture.hutt" weight="0.9" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="6" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_gunh_armor" name="Cartel Gunhand Long Tunic" mesh="sw_hut_gunh_body" culture="Culture.hutt" weight="7.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="22" arm_armor="6" leg_armor="8" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_gunh_helmet" name="Cartel Gunhand Cap" mesh="sw_hut_gunh_helmet" culture="Culture.hutt" weight="1.2" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="20" covers_head="false" hair_cover_type="all" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_gunh_gloves" name="Cartel Gunhand Gloves" mesh="sw_hut_gunh_gloves" culture="Culture.hutt" weight="0.6" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="9" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_gunh_boots" name="Cartel Gunhand Boots" mesh="sw_hut_gunh_boots" culture="Culture.hutt" weight="1.2" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_pilot_armor" name="Cartel Pilot Jacket" mesh="sw_hut_pilot_body" culture="Culture.hutt" weight="8.5" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="27" arm_armor="8" leg_armor="9" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_pilot_helmet" name="Cartel Flight Cap" mesh="sw_hut_pilot_helmet" culture="Culture.hutt" weight="1.6" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="24" covers_head="false" hair_cover_type="all" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_pilot_gloves" name="Cartel Pilot Gloves" mesh="sw_hut_pilot_gloves" culture="Culture.hutt" weight="0.7" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_pilot_boots" name="Cartel Pilot Boots" mesh="sw_hut_pilot_boots" culture="Culture.hutt" weight="1.4" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hard_armor" name="Hard-case Scarf and Strap Rig" mesh="sw_hut_hard_body" culture="Culture.hutt" weight="10.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="30" arm_armor="9" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hard_gloves" name="Hard-case Gloves" mesh="sw_hut_hard_gloves" culture="Culture.hutt" weight="0.9" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="13" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_hard_boots" name="Hard-case Boots" mesh="sw_hut_hard_boots" culture="Culture.hutt" weight="1.6" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="13" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_elite_armor" name="Cartel Elite Cuirass" mesh="sw_hut_elite_body" culture="Culture.hutt" weight="18.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="46" arm_armor="15" leg_armor="16" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_elite_helmet" name="Cartel Elite Helmet" mesh="sw_hut_elite_helmet" culture="Culture.hutt" weight="3.2" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="44" covers_head="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_elite_gloves" name="Cartel Elite Gauntlets" mesh="sw_hut_elite_gloves" culture="Culture.hutt" weight="1.4" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="21" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_elite_boots" name="Cartel Elite Boots" mesh="sw_hut_elite_boots" culture="Culture.hutt" weight="2.2" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="18" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_guard_armor" name="Palace Guard Cuirass" mesh="sw_hut_guard_body" culture="Culture.hutt" weight="19.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="48" arm_armor="16" leg_armor="16" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_guard_helmet" name="Palace Guard Visor Helmet" mesh="sw_hut_guard_helmet" culture="Culture.hutt" weight="3.2" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="44" covers_head="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_guard_gloves" name="Palace Guard Gauntlets" mesh="sw_hut_guard_gloves" culture="Culture.hutt" weight="1.4" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="21" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_guard_boots" name="Palace Guard Boots" mesh="sw_hut_guard_boots" culture="Culture.hutt" weight="2.2" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="18" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rodian1_head" name="Rodian (red-brown)" mesh="sw_hut_rodian1_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rodian2_head" name="Rodian (blue)" mesh="sw_hut_rodian2_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_rodian3_head" name="Rodian (green)" mesh="sw_hut_rodian3_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_wqbraid_head" name="Weequay (braided)" mesh="sw_hut_wqbraid_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_wq2_head" name="Weequay (scarred, braid)" mesh="sw_hut_wq2_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_skiff_armor" name="Skiff Guard Armour" mesh="sw_hut_skiff_body" culture="Culture.hutt" weight="13.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="36" arm_armor="10" leg_armor="12" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_skiff_helmet" name="Skiff Guard Helmet" mesh="sw_hut_skiff_helmet" culture="Culture.hutt" weight="2.6" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="36" covers_head="false" hair_cover_type="all" beard_cover_type="none" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_skiff_boots" name="Skiff Guard Boots" mesh="sw_hut_skiff_boots" culture="Culture.hutt" weight="2.0" appearance="2" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_yellow_armor" name="Trandoshan Hunter Flight Suit (ochre)" mesh="sw_hut_bossk_yellow_body" culture="Culture.hutt" weight="14.0" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="42" arm_armor="12" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_yellow_boots" name="Trandoshan Feet and Leg Bands (ochre)" mesh="sw_hut_bossk_yellow_boots" culture="Culture.hutt" weight="0.8" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_olive_armor" name="Trandoshan Hunter Flight Suit (olive)" mesh="sw_hut_bossk_olive_body" culture="Culture.hutt" weight="14.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="42" arm_armor="12" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_olive_boots" name="Trandoshan Feet and Leg Bands (olive)" mesh="sw_hut_bossk_olive_boots" culture="Culture.hutt" weight="0.8" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_grey_armor" name="Trandoshan Hunter Flight Suit (grey)" mesh="sw_hut_bossk_grey_body" culture="Culture.hutt" weight="14.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="42" arm_armor="12" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_grey_boots" name="Trandoshan Feet and Leg Bands (grey)" mesh="sw_hut_bossk_grey_boots" culture="Culture.hutt" weight="0.8" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_rust_armor" name="Trandoshan Hunter Flight Suit (rust)" mesh="sw_hut_bossk_rust_body" culture="Culture.hutt" weight="14.0" appearance="2" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="42" arm_armor="12" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_rust_boots" name="Trandoshan Feet and Leg Bands (rust)" mesh="sw_hut_bossk_rust_boots" culture="Culture.hutt" weight="0.8" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_head" name="Trandoshan" mesh="sw_hut_bossk_head" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="12" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_bossk_gloves" name="Trandoshan Claws" mesh="sw_hut_bossk_gloves" culture="Culture.hutt" weight="0.1" appearance="2" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_dengar_armor" name="Dengar's Padded Suit" mesh="sw_hut_dengar_body" culture="Culture.hutt" weight="14.0" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="42" arm_armor="13" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_dengar_helmet" name="Dengar's Head Wrap and Visor" mesh="sw_hut_dengar_helmet" culture="Culture.hutt" weight="1.8" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_dengar_gloves" name="Dengar's Gloves" mesh="sw_hut_dengar_gloves" culture="Culture.hutt" weight="0.6" appearance="2" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="16" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_dengar_boots" name="Dengar's Boots" mesh="sw_hut_dengar_boots" culture="Culture.hutt" weight="1.6" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="14" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_dengar_pack" name="Dengar's Backpack" mesh="sw_hut_dengar_pack" culture="Culture.hutt" weight="3.0" appearance="2" is_merchandise="false" Type="Cape">
+    <ItemComponent>
+      <Armor body_armor="5" arm_armor="0" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_embo_armor" name="Embo's Kyuzo Armour" mesh="sw_hut_embo_body" culture="Culture.hutt" weight="15.0" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="44" arm_armor="13" leg_armor="15" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_embo_head" name="Kyuzo (Embo) with Shield Hat" mesh="sw_hut_embo_head" culture="Culture.hutt" weight="2.5" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_embo_gloves" name="Kyuzo Hands and Wraps" mesh="sw_hut_embo_gloves" culture="Culture.hutt" weight="0.4" appearance="2" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_embo_boots" name="Kyuzo Wrapped Sandals" mesh="sw_hut_embo_boots" culture="Culture.hutt" weight="1.6" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="14" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_greedo_armor" name="Greedo's Flight Suit and Vest" mesh="sw_hut_greedo_body" culture="Culture.hutt" weight="6.0" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="22" arm_armor="7" leg_armor="8" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_greedo_boots" name="Greedo's Boots" mesh="sw_hut_greedo_boots" culture="Culture.hutt" weight="1.0" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="8" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_cadbane_armor" name="Cad Bane's Long Coat" mesh="sw_hut_cadbane_body" culture="Culture.hutt" weight="15.0" appearance="2" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="44" arm_armor="15" leg_armor="15" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_cadbane_head" name="Duros (Cad Bane) with Hat and Breather" mesh="sw_hut_cadbane_head" culture="Culture.hutt" weight="1.6" appearance="2" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="30" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_cadbane_gloves" name="Cad Bane's Gloves" mesh="sw_hut_cadbane_gloves" culture="Culture.hutt" weight="0.6" appearance="2" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="16" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_hut_cadbane_boots" name="Cad Bane's Boots" mesh="sw_hut_cadbane_boots" culture="Culture.hutt" weight="2.0" appearance="2" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="15" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_robe_brown" name="Jawa Robe" mesh="sw_jawa_brown_body" culture="Culture.hutt" weight="2.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="8" arm_armor="3" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_hood_brown" name="Jawa Hood" mesh="sw_jawa_brown_head" culture="Culture.hutt" weight="0.5" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_robe_tan" name="Sun-bleached Jawa Robe" mesh="sw_jawa_tan_body" culture="Culture.hutt" weight="2.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="8" arm_armor="3" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_hood_tan" name="Sun-bleached Jawa Hood" mesh="sw_jawa_tan_head" culture="Culture.hutt" weight="0.5" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_robe_rust" name="Rust Jawa Robe" mesh="sw_jawa_rust_body" culture="Culture.hutt" weight="2.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="10" arm_armor="3" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_hood_rust" name="Rust Jawa Hood" mesh="sw_jawa_rust_head" culture="Culture.hutt" weight="0.5" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="8" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_robe_dark" name="Jawa Elder's Robe" mesh="sw_jawa_dark_body" culture="Culture.hutt" weight="2.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="12" arm_armor="3" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_hood_dark" name="Jawa Elder's Hood" mesh="sw_jawa_dark_head" culture="Culture.hutt" weight="0.5" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_boots" name="Jawa Boots" mesh="sw_jawa_boots" culture="Culture.hutt" weight="0.6" appearance="1" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="4" covers_legs="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_gloves" name="Jawa Hand Wraps" mesh="sw_jawa_gloves" culture="Culture.hutt" weight="0.2" appearance="1" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="2" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_scout_armor" name="Tusken Robe" mesh="sw_tsk_scout_body" culture="Culture.desert_bandits" weight="3.0" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="10" arm_armor="3" leg_armor="4" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_scout_mask" name="Tusken Mask" mesh="sw_tsk_scout_head" culture="Culture.desert_bandits" weight="0.8" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="12" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_scout_boots" name="Tusken Foot Wraps" mesh="sw_tsk_scout_boots" culture="Culture.desert_bandits" weight="0.6" appearance="1" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="5" covers_legs="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_herder_armor" name="Tusken Herder's Robe" mesh="sw_tsk_herder_body" culture="Culture.desert_bandits" weight="2.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="8" arm_armor="2" leg_armor="3" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_herder_mask" name="Tusken Herder's Mask" mesh="sw_tsk_herder_head" culture="Culture.desert_bandits" weight="0.8" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_herder_boots" name="Tusken Herder's Foot Wraps" mesh="sw_tsk_herder_boots" culture="Culture.desert_bandits" weight="0.6" appearance="1" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="4" covers_legs="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_raider_armor" name="Tusken Raider Robe" mesh="sw_tsk_raider_body" culture="Culture.desert_bandits" weight="4.0" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="18" arm_armor="5" leg_armor="7" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_raider_mask" name="Tusken Raider Mask" mesh="sw_tsk_raider_head" culture="Culture.desert_bandits" weight="0.8" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="18" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_raider_boots" name="Tusken Raider Foot Wraps" mesh="sw_tsk_raider_boots" culture="Culture.desert_bandits" weight="0.6" appearance="1" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="8" covers_legs="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_warrior_armor" name="Tusken Warrior Robe" mesh="sw_tsk_warrior_body" culture="Culture.desert_bandits" weight="5.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="28" arm_armor="8" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_warrior_mask" name="Tusken Warrior Mask" mesh="sw_tsk_warrior_head" culture="Culture.desert_bandits" weight="0.8" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="26" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_warrior_boots" name="Tusken Warrior Foot Wraps" mesh="sw_tsk_warrior_boots" culture="Culture.desert_bandits" weight="0.6" appearance="1" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_chief_armor" name="Tusken Chieftain Robe" mesh="sw_tsk_chief_body" culture="Culture.desert_bandits" weight="6.5" appearance="1" Type="BodyArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="38" arm_armor="11" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_chief_mask" name="Tusken Chieftain Mask" mesh="sw_tsk_chief_head" culture="Culture.desert_bandits" weight="0.8" appearance="1" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_chief_boots" name="Tusken Chieftain Foot Wraps" mesh="sw_tsk_chief_boots" culture="Culture.desert_bandits" weight="0.6" appearance="1" Type="LegArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_gloves" name="Tusken Hand Wraps" mesh="sw_tsk_scout_gloves" culture="Culture.desert_bandits" weight="0.2" appearance="1" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="5" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_tsk_gloves_heavy" name="Tusken Warrior Hand Wraps" mesh="sw_tsk_scout_gloves" culture="Culture.desert_bandits" weight="0.3" appearance="1" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_body" name="Wookiee Fur (brown)" mesh="sw_wk_brown_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="6" leg_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_head" name="Wookiee (brown)" mesh="sw_wk_brown_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_hands" name="Wookiee Hands (brown)" mesh="sw_wk_brown_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_feet" name="Wookiee Feet (brown)" mesh="sw_wk_brown_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="8" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_body_vet" name="Wookiee Warrior Fur (brown)" mesh="sw_wk_brown_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="28" arm_armor="10" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_head_vet" name="Wookiee Warrior (brown)" mesh="sw_wk_brown_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="22" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_hands_vet" name="Wookiee Warrior Hands (brown)" mesh="sw_wk_brown_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_feet_vet" name="Wookiee Warrior Feet (brown)" mesh="sw_wk_brown_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="14" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_body_elite" name="Wookiee Chieftain Fur (brown)" mesh="sw_wk_brown_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="40" arm_armor="14" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_head_elite" name="Wookiee Chieftain (brown)" mesh="sw_wk_brown_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_hands_elite" name="Wookiee Chieftain Hands (brown)" mesh="sw_wk_brown_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="18" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_brown_feet_elite" name="Wookiee Chieftain Feet (brown)" mesh="sw_wk_brown_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="20" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_body" name="Wookiee Fur (dark)" mesh="sw_wk_dark_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="6" leg_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_head" name="Wookiee (dark)" mesh="sw_wk_dark_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_hands" name="Wookiee Hands (dark)" mesh="sw_wk_dark_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_feet" name="Wookiee Feet (dark)" mesh="sw_wk_dark_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="8" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_body_vet" name="Wookiee Warrior Fur (dark)" mesh="sw_wk_dark_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="28" arm_armor="10" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_head_vet" name="Wookiee Warrior (dark)" mesh="sw_wk_dark_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="22" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_hands_vet" name="Wookiee Warrior Hands (dark)" mesh="sw_wk_dark_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_feet_vet" name="Wookiee Warrior Feet (dark)" mesh="sw_wk_dark_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="14" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_body_elite" name="Wookiee Chieftain Fur (dark)" mesh="sw_wk_dark_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="40" arm_armor="14" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_head_elite" name="Wookiee Chieftain (dark)" mesh="sw_wk_dark_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_hands_elite" name="Wookiee Chieftain Hands (dark)" mesh="sw_wk_dark_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="18" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_dark_feet_elite" name="Wookiee Chieftain Feet (dark)" mesh="sw_wk_dark_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="20" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_body" name="Wookiee Fur (grey)" mesh="sw_wk_grey_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="6" leg_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_head" name="Wookiee (grey)" mesh="sw_wk_grey_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_hands" name="Wookiee Hands (grey)" mesh="sw_wk_grey_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_feet" name="Wookiee Feet (grey)" mesh="sw_wk_grey_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="8" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_body_vet" name="Wookiee Warrior Fur (grey)" mesh="sw_wk_grey_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="28" arm_armor="10" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_head_vet" name="Wookiee Warrior (grey)" mesh="sw_wk_grey_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="22" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_hands_vet" name="Wookiee Warrior Hands (grey)" mesh="sw_wk_grey_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_feet_vet" name="Wookiee Warrior Feet (grey)" mesh="sw_wk_grey_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="14" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_body_elite" name="Wookiee Chieftain Fur (grey)" mesh="sw_wk_grey_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="40" arm_armor="14" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_head_elite" name="Wookiee Chieftain (grey)" mesh="sw_wk_grey_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_hands_elite" name="Wookiee Chieftain Hands (grey)" mesh="sw_wk_grey_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="18" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_grey_feet_elite" name="Wookiee Chieftain Feet (grey)" mesh="sw_wk_grey_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="20" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_body" name="Wookiee Fur (russet)" mesh="sw_wk_russet_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="6" leg_armor="6" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_head" name="Wookiee (russet)" mesh="sw_wk_russet_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_hands" name="Wookiee Hands (russet)" mesh="sw_wk_russet_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_feet" name="Wookiee Feet (russet)" mesh="sw_wk_russet_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="8" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_body_vet" name="Wookiee Warrior Fur (russet)" mesh="sw_wk_russet_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="28" arm_armor="10" leg_armor="10" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_head_vet" name="Wookiee Warrior (russet)" mesh="sw_wk_russet_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="22" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_hands_vet" name="Wookiee Warrior Hands (russet)" mesh="sw_wk_russet_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_feet_vet" name="Wookiee Warrior Feet (russet)" mesh="sw_wk_russet_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="14" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_body_elite" name="Wookiee Chieftain Fur (russet)" mesh="sw_wk_russet_body" culture="Culture.republic" weight="0.5" appearance="1" is_merchandise="false" Type="BodyArmor">
+    <ItemComponent>
+      <Armor body_armor="40" arm_armor="14" leg_armor="14" covers_body="true" covers_legs="false" covers_hands="false" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_head_elite" name="Wookiee Chieftain (russet)" mesh="sw_wk_russet_head" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HeadArmor">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_hands_elite" name="Wookiee Chieftain Hands (russet)" mesh="sw_wk_russet_gloves" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="HandArmor">
+    <ItemComponent>
+      <Armor arm_armor="18" covers_hands="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_russet_feet_elite" name="Wookiee Chieftain Feet (russet)" mesh="sw_wk_russet_boots" culture="Culture.republic" weight="0.1" appearance="1" is_merchandise="false" Type="LegArmor">
+    <ItemComponent>
+      <Armor leg_armor="20" covers_legs="true" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_bandolier" name="Wookiee Bandolier and Satchel" mesh="sw_wk_bandolier_pack" culture="Culture.republic" weight="2.0" appearance="1" is_merchandise="false" Type="Cape">
+    <ItemComponent>
+      <Armor body_armor="6" arm_armor="0" modifier_group="leather" material_type="Leather" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_wk_harness" name="Wookiee War Harness" mesh="sw_wk_harness_pack" culture="Culture.republic" weight="6.0" appearance="1" is_merchandise="false" Type="Cape">
+    <ItemComponent>
+      <Armor body_armor="14" arm_armor="8" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sc_hemp_mando_init_body" name="Clan Initiate Armor" mesh="sw_mcl_init_body" culture="Culture.new_mandalorians" weight="6" appearance="1" Type="BodyArmor" value="1670" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="20" leg_armor="5" arm_armor="2" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="cloth" material_type="Cloth" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="true" />
+  </Item>
+  <Item id="sc_hemp_mando_init_boots" name="Clan Initiate Boots" mesh="sw_mcl_init_boots" culture="Culture.new_mandalorians" weight="2.2" appearance="1" Type="LegArmor" value="710" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="18" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kervis_body" name="Kervis Covert Armor" mesh="sw_mcl_kervis_covert_body" culture="Culture.new_mandalorians" weight="12" appearance="1" Type="BodyArmor" value="2900" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="24" leg_armor="9" arm_armor="6" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kervis_helmet" name="Kervis Covert Helmet" mesh="sw_mcl_kervis_covert_helmet" culture="Culture.new_mandalorians" weight="3.4" appearance="1" Type="HeadArmor" value="1680" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="30" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kervis_gloves" name="Kervis Covert Gauntlets" mesh="sw_mcl_kervis_gloves" culture="Culture.new_mandalorians" weight="3.4" appearance="1" Type="HandArmor" is_merchandise="false" value="450">
+    <ItemComponent>
+      <Armor arm_armor="14" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kervis_boots" name="Kervis Covert Boots" mesh="sw_mcl_kervis_boots" culture="Culture.new_mandalorians" weight="2.6" appearance="1" Type="LegArmor" value="1030" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="22" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kryze_body" name="Kervis Kryze Armor" mesh="sw_mcl_kervis_kryze_body" culture="Culture.new_mandalorians" weight="13" appearance="1" Type="BodyArmor" value="3640" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="26" leg_armor="11" arm_armor="8" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kryze_helmet" name="Kervis Kryze Helmet" mesh="sw_mcl_kervis_kryze_helmet" culture="Culture.new_mandalorians" weight="3.6" appearance="1" Type="HeadArmor" value="1900" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="32" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kryze_gloves" name="Kervis Kryze Gauntlets" mesh="sw_mcl_kervis_gloves" culture="Culture.new_mandalorians" weight="3.6" appearance="1" Type="HandArmor" is_merchandise="false" value="570">
+    <ItemComponent>
+      <Armor arm_armor="16" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_kryze_boots" name="Kervis Kryze Boots" mesh="sw_mcl_kervis_boots" culture="Culture.new_mandalorians" weight="2.8" appearance="1" Type="LegArmor" value="1210" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="24" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fett_body" name="Fett Covert Armor" mesh="sw_mcl_fett_covert_body" culture="Culture.new_mandalorians" weight="13" appearance="1" Type="BodyArmor" value="3640" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="26" leg_armor="11" arm_armor="8" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fett_helmet" name="Fett Covert Helmet" mesh="sw_mcl_fett_covert_helmet" culture="Culture.new_mandalorians" weight="3.6" appearance="1" Type="HeadArmor" value="1900" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="32" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fett_gloves" name="Fett Covert Gauntlets" mesh="sw_mcl_fett_gloves" culture="Culture.new_mandalorians" weight="3.6" appearance="1" Type="HandArmor" is_merchandise="false" value="570">
+    <ItemComponent>
+      <Armor arm_armor="16" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fett_boots" name="Fett Covert Boots" mesh="sw_mcl_fett_boots" culture="Culture.new_mandalorians" weight="2.8" appearance="1" Type="LegArmor" value="1210" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="24" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fettelite_body" name="Fett Kryze Armor" mesh="sw_mcl_fett_kryze_body" culture="Culture.new_mandalorians" weight="14" appearance="1" Type="BodyArmor" value="4470" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="28" leg_armor="13" arm_armor="10" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fettelite_helmet" name="Fett Kryze Helmet" mesh="sw_mcl_fett_kryze_helmet" culture="Culture.new_mandalorians" weight="3.8" appearance="1" Type="HeadArmor" value="2140" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fettelite_gloves" name="Fett Kryze Gauntlets" mesh="sw_mcl_fett_gloves" culture="Culture.new_mandalorians" weight="3.8" appearance="1" Type="HandArmor" is_merchandise="false" value="710">
+    <ItemComponent>
+      <Armor arm_armor="18" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_fettelite_boots" name="Fett Kryze Boots" mesh="sw_mcl_fett_boots" culture="Culture.new_mandalorians" weight="3" appearance="1" Type="LegArmor" value="1410" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="26" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_nite_body" name="Nite Clan Armor" mesh="sw_mcl_nite_body" culture="Culture.new_mandalorians" weight="13" appearance="1" Type="BodyArmor" value="3640" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="26" leg_armor="11" arm_armor="8" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_nite_helmet" name="Nite Clan Helmet" mesh="sw_mcl_nite_helmet" culture="Culture.new_mandalorians" weight="3.6" appearance="1" Type="HeadArmor" value="1900" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="32" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_nite_gloves" name="Nite Clan Gauntlets" mesh="sw_mcl_nite_gloves" culture="Culture.new_mandalorians" weight="3.6" appearance="1" Type="HandArmor" is_merchandise="false" value="570">
+    <ItemComponent>
+      <Armor arm_armor="16" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_init_helmet" name="Clan Initiate Helmet" mesh="sw_mcl_init_helmet" culture="Culture.new_mandalorians" weight="3.2" appearance="1" Type="HeadArmor" value="1470" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="28" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sc_hemp_mando_init_gloves" name="Clan Initiate Gauntlets" mesh="sw_mcl_init_gloves" culture="Culture.new_mandalorians" weight="3.2" appearance="1" Type="HandArmor" is_merchandise="false" value="350">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sw_gaffi_1h" name="Gaffi Club" value="500" body_name="bo_mace_a" recalculate_body="true" mesh="sw_gaffi" culture="Culture.desert_bandits" weight="2.0" difficulty="0" appearance="1" Type="OneHandedWeapon" item_holsters="sword_left_hip:sword_left_hip_2" is_merchandise="false">
+    <ItemComponent>
+      <Weapon weapon_class="Mace" weapon_balance="50" thrust_speed="80" speed_rating="84" physics_material="wood_weapon" weapon_length="82" position="0, 0, 0" swing_damage="30" swing_damage_type="Blunt" thrust_damage="0" thrust_damage_type="Blunt" item_usage="onehanded_block_shield_swing">
+        <WeaponFlags MeleeWeapon="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_ionblaster" name="Jawa Ion Blaster" value="600" body_name="bo_cross_bow_heavy" mesh="sw_jawa_ionblaster" culture="Culture.hutt" weight="2.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.294, 0.008, -0.045" is_merchandise="false">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="70" speed_rating="80" missile_speed="180" weapon_length="61" accuracy="86" thrust_damage="66" thrust_damage_type="Pierce" item_usage="swsc_hemp_original_rifle" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, -0.075, 0.06" rotation="0, 0, 0">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+<Item id="sc_hut_hvy_gloves_fitted" name="Cartel Heavy Fitted Gauntlets" mesh="sw_hut_hard_gloves" culture="Culture.hutt" weight="1.4" appearance="2" Type="HandArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor arm_armor="20" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item><Item id="sc_hut_hvy_helmet_visual" name="Cartel Enforcer Helmet" mesh="sw_hut_hvy_helmet" culture="Culture.hutt" weight="0" appearance="2" Type="HeadArmor" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="0" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags />
+  </Item></Items>

@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <NPCCharacters>
-  <NPCCharacter id="separatist_droideka_test" race="dka_droideka" default_group="HorseArcher" level="26" name="Droideka" occupation="Soldier" culture="Culture.vlandia">
+  <NPCCharacter id="separatist_droideka_test" race="dka_droideka" default_group="HorseArcher" level="31" name="Droideka" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>

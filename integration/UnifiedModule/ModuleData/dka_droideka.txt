@@ -1,0 +1,117 @@
+# dka_droideka.txt - SWDroideka settings (code: src/DroidekaBehavior.cs). "key = value", '#' starts a comment, numbers use a dot.
+# The feature runs only while this file exists and enabled is not 0. Re-read at the start of every battle: edit, start a new battle,
+# no rebuild. Log: dka_droideka.log in the module folder (start-up, settings and "[Droideka]" self-check lines, errors).
+enabled = 1
+debug = 1                      # 1 = per-droideka fold/unfold/shield/first-bolt lines in the log (max 400 per battle) + a summary every 30 s
+troops = separatist_droideka_test          # troop ids drawn as droidekas (comma list). Add your own droideka troop ids here.
+
+# ---- looks
+body_scale = 1.5               # visual geometry, muzzle positions, shield and gait stride multiplier
+anim_file = dka_droideka_anim.txt  # ModuleData file with the part clips (format: ASSET_SPEC.md)
+mesh_prefix = sw_dk2_              # part meshes <mesh_prefix><part name from the anim file>, e.g. sw_dk2_chest
+shield_mesh = sw_dk_shield         # the bubble (a 2.4 m sphere)
+hierarchy = 1                  # 1 = parts are children of one root entity (cheaper far away); 0 = one global frame call per part per frame
+lod_near = 35                  # m from the camera: parts posed every frame inside, every 2nd frame to lod_mid, every 4th to lod_cull, every 30th beyond
+lod_mid = 90
+lod_cull = 250
+blend = 0.25                   # s crossfade between clips
+fold_speed = 1.0               # clip speed of the fold (1.0 s) and unfold (1.9 s)
+unfold_speed = 1.0
+unfold_root_motion = 0         # 1 = the ball rolls in from 2.4 m behind and stops at the soldier while it unfolds
+aim_pitch_max = 0.6            # rad the gun arms tilt up/down with the aim
+recoil = 0.05                  # m the gun kicks back per shot
+
+# ---- shield (blocks blaster bolts; every stopped bolt drains it; recharges when left alone)
+shield_on = 1
+shield = 150                   # shield points
+shield_drain = 0.11            # x the bolt's hit (launcher + bolt damage). A 100-damage hit drains 11 -> the 14th such hit breaks it
+shield_radius = 1.60           # m, bolts are stopped at this sphere (centre shield_height above the ground)
+shield_height = 0.95
+shield_scale = 1.333333            # drawn bubble size x the 2.4 m mesh
+regen_delay = 4                # s without a SHIELD hit before the recharge starts (hull hits do not reset it)
+regen_per_sec = 3 # 45 s from 10% to full
+regen_delay_broken = 15 # seconds offline after shield breaks
+shield_restart_fraction = 0.10 # shield returns with 10% capacity
+regen_while_rolled = 1         # 1 = also recharges while folded / rolling (the bubble itself is down then)
+shield_flicker_below = 0.25    # the bubble flickers when below this share
+shield_while_walking = 1       # 1 = shield stays up while it walks unfolded; 0 = drops whenever it walks
+friendly_bolts = 0             # 1 = also stop bolts of its own side
+shield_alpha = 0.20              # -1 = off. The bubble material is additive: alpha does nothing, use shield_tint for brightness
+shield_tint = FF010304         # hex AARRGGBB the bubble is multiplied with = its brightness and colour. Stronger: FF0C1010, FF283434
+shield_hit_boost = 1           # a stopped bolt makes the bubble this much brighter on top, fading over shield_hit_time. 0 = off
+shield_hit_time = 0.3
+lookahead_frames = 2
+shield_bolts = blaster_bolt_*, sw_bolt_*, *_blaster_bolt*, dka_bolt, swsc_test_red_bolts # missile item ids the shield stops ('*' = wildcard at start/end).
+                               #   Put YOUR blaster ammo ids here. Stock arrows/bolts are not stopped unless you list them (e.g. bolt_*).
+shield_never = dka_charge      # never stopped
+shield_native_projectiles = 1 # test native arrows, crossbow bolts, sling stones and thrown weapons
+# Explosions and melee are NOT stopped: they hurt the hull with the shield up.
+
+# ---- body
+hull = 51                     # health of the droid (set on the proxy by the code). Armour comes from dka_frame / dka_head_cover
+
+# ---- movement and AI (base rules)
+walk_speed =  1.65               # m/s cap while unfolded
+rolling = 1                    # 0 = never roll
+roll_speed_multiplier = 2.25    # x the soldier's run speed while rolled (about 8 m/s)
+roll_min_distance =  15         # base rule: folds only when its formation place is further than this (true only after a long move order)
+unfold_distance =  132           # m: an enemy this close -> no rolling; a rolling droideka unfolds here
+arrive_distance = 2            # base rule: a rolling droideka unfolds this close to its place
+fire_unfold_distance =  132      # m: the AI asking for a shot unfolds a rolling droideka only if an enemy is within this distance
+roll_stall_time =  1.6          # s a ball may stand still before it unfolds on the spot. 0 = off
+roll_stall_wait =  1.2           # s it then stays unfolded before it may roll again
+refold_after_shot =  2.0          # s without a shot before an unfolded droideka may fold again
+mode_min_time =  1.5            # s at least between fold and unfold decisions
+turn_rate = 2.6                # rad/s deployed
+roll_turn_rate = 6
+
+# ---- fix layer: firing and rolling rules that make it fire and roll in ordinary AI battles
+fix_enabled = 1                # 0 = only the base rules above
+firing_fix = 1                 # 0 = no ammo watch, no wield nudge, no fallback fire
+ammo_watch = 1                 # every 1 s: a droideka whose guns have 0 charges gets 200
+wield_watch = 1                # an AI droideka not holding its guns while deployed with an enemy in fallback_range is told to wield them (max 5x)
+fire_fallback = auto           # auto = when the stock AI has not fired for fallback_after s with an enemy in fallback_range that long, the code
+                               #   fires the normal 4-bolt burst at the nearest enemy itself (held while a friend or the scene is in the line). off = never
+fallback_after = 3             # s
+fallback_interval = 1.7        # s between two fallback bursts of one droideka
+fallback_range = 130            # m
+rolling_fix = 1                # 0 = only the base roll rule (long move orders)
+roll_rule =  both               # enemy = roll when no enemy within roll_distance and moving; target = base rule only; both = either
+roll_distance =  150             # m: folds and rolls only when the nearest enemy is further than this (and it is moving)
+deploy_distance =  132           # m: a rolling droideka unfolds when an enemy comes this close (kept at least 5 m below roll_distance)
+roll_move_speed =  0.05          # m/s: "moving" = faster than this ...
+roll_move_time =  0.3           # ... for this many seconds
+shield_while_rolling = 0       # 0 = shield down while folding / rolling (film-like). 1 = bubble stays up while it rolls
+
+# ---- guns
+gun_item = dka_guns
+charge_item = dka_charge
+bolt_item = dka_bolt
+burst_bolts = 4                # bolts per shot, alternating left/right barrels
+bolt_gap = 0.07                # s between bolts of a burst
+bolt_speed = 190
+spread = 1.0                   # degrees, on top of the AI's own aim error
+aim_range = 130
+muzzle_particle = psys_game_sparkle_a          # stock particle systems; '-' = off
+shield_particle = psys_game_missile_metal_coll
+death_particle = psys_game_sparkle_a
+fx_distance = 150
+
+# ---- sounds (ModuleData/module_sounds.xml; '-' = off). Alternatives also defined: dka/droideka/fire_bf2, fire_eaw, shield_on_bf2,
+#      shield_hit_eaw, fold_bf2, unfold_bf2
+sound_fire = swsc/hemp/droideka
+sound_echo = -
+sound_shield_on = dka/droideka/shield_on
+sound_shield_off = dka/droideka/shield_off
+sound_shield_hit = dka/droideka/shield_hit
+sound_fold = dka/droideka/fold
+sound_fold_legs = dka/droideka/fold_legs
+sound_unfold = dka/droideka/unfold
+sound_unfold_legs = dka/droideka/unfold_legs
+sound_roll_loop = dka/droideka/roll_loop
+sound_step = dka/droideka/step
+sound_hit = dka/droideka/hit
+sound_death = dka/droideka/death
+sound_aim = dka/droideka/aim
+sound_land = dka/droideka/land
+max_roll_loops = 6             # at most this many roll loops play at once

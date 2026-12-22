@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Monsters>
+  <Monster id="chiss" base_monster="human" />
+  <Monster id="chiss_child" base_monster="human_child" />
+  <Monster id="chiss_settlement" base_monster="human_settlement" />
+  <Monster id="chiss_settlement_slow" base_monster="human_settlement_slow" />
+  <Monster id="chiss_settlement_fast" base_monster="human_settlement_fast" />
+  <Monster id="wookiee" base_monster="human" />
+  <Monster id="wookiee_child" base_monster="human_child" />
+  <Monster id="wookiee_settlement" base_monster="human_settlement" />
+  <Monster id="wookiee_settlement_slow" base_monster="human_settlement_slow" />
+  <Monster id="wookiee_settlement_fast" base_monster="human_settlement_fast" />
+  <Monster id="jawa" base_monster="human" hit_points="50" />
+  <Monster id="jawa_child" base_monster="human_child" />
+  <Monster id="jawa_settlement" base_monster="human_settlement" hit_points="20" />
+  <Monster id="jawa_settlement_slow" base_monster="human_settlement_slow" hit_points="20" />
+  <Monster id="jawa_settlement_fast" base_monster="human_settlement_fast" hit_points="20" />
+  <Monster id="mg_droid" base_monster="human" />
+  <Monster id="mg_droid_child" base_monster="human_child" />
+  <Monster id="mg_droid_settlement" base_monster="human_settlement" />
+  <Monster id="mg_droid_settlement_slow" base_monster="human_settlement_slow" />
+  <Monster id="mg_droid_settlement_fast" base_monster="human_settlement_fast" />
+  <Monster id="bx_droid" base_monster="human" />
+  <Monster id="bx_droid_child" base_monster="human_child" />
+  <Monster id="bx_droid_settlement" base_monster="human_settlement" />
+  <Monster id="bx_droid_settlement_slow" base_monster="human_settlement_slow" />
+  <Monster id="bx_droid_settlement_fast" base_monster="human_settlement_fast" />
+<Monster id="sw_atst" base_monster="horse" action_set="as_sw_atrt" monster_usage="camel" rider_camera_height_adder="1.3" weight="800" hit_points="565">
+		<Capsules>
+			<body_capsule radius="0.85" pos1="0, 0.55, 1.3" pos2="0, -0.3, 1.3" />
+		</Capsules>
+		<Flags Mountable="true" CanRear="false" RunsAwayWhenHit="false" CanCharge="true" CanWander="false" />
+	</Monster>
+	
+</Monsters>

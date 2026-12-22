@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
-  <NPCCharacter id="republic_clone_recruit" default_group="Ranged" level="6" name="Clone Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_recruit" default_group="Ranged" level="11" name="Phase I Clone Trooper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -16,32 +16,23 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_trooper" />
+      <upgrade_target id="NPCCharacter.republic_clone_commando_recruit" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-      </EquipmentRoster>
-      <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
-        <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_trooper" default_group="Ranged" level="11" name="Clone Trooper" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_trooper" default_group="Ranged" level="16" name="Clone Trooper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -64,26 +55,26 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_corporal" default_group="Ranged" level="16" name="Clone Corporal" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_corporal" default_group="Ranged" level="21" name="Clone Corporal" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -106,26 +97,26 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_corporal_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_worn" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_sergeant" default_group="Ranged" level="21" name="Clone Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_sergeant" default_group="Ranged" level="26" name="Clone Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -147,26 +138,26 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_veteran" default_group="Ranged" level="26" name="Clone Veteran" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_veteran" default_group="Ranged" level="31" name="Clone Veteran" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -181,32 +172,32 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_major" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_riot_police" default_group="Infantry" level="16" name="Clone Riot Police" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_riot_police" default_group="Infantry" level="21" name="Clone Riot Police" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -227,26 +218,28 @@
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.clone_riot_baton" />
         <equipment slot="Item1" id="Item.clone_riot_shield" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_trooper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_trooper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_trooper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_trooper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_trooper_sc_worn" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_corporal_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_corporal_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_corporal_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_corporal_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_corporal_sc_worn" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_riot_police_sergeant" default_group="Infantry" level="21" name="Clone Riot Police Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_riot_police_sergeant" default_group="Infantry" level="26" name="Clone Riot Police Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -267,26 +260,28 @@
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.clone_riot_baton" />
         <equipment slot="Item1" id="Item.clone_riot_shield" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_riot_police_veteran" default_group="Infantry" level="26" name="Clone Riot Police Veteran" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_riot_police_veteran" default_group="Infantry" level="31" name="Clone Riot Police Veteran" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -301,31 +296,33 @@
       <skill id="Throwing" value="80" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.clone_riot_baton" />
         <equipment slot="Item1" id="Item.clone_riot_shield" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant_major" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant_major" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_speeder" default_group="Ranged" level="21" name="Clone Recon Trooper" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_speeder" default_group="Ranged" level="26" name="Clone Recon Trooper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -347,26 +344,26 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_trooper" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.barc_trooper_helmet" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_trooper" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_speeder_sergeant" default_group="Ranged" level="26" name="Clone Speeder Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_speeder_sergeant" default_group="Ranged" level="31" name="Clone Speeder Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -381,27 +378,27 @@
       <skill id="Throwing" value="80" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+        <equipment slot="Head" id="Item.barc_trooper_advanced_helmet" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -425,11 +422,12 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
         <equipment slot="Item1" id="Item.blaster_bolt_short_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Head" id="Item.republic_officer_hat" />
         <equipment slot="Body" id="Item.republic_officer_second_lt" />
+        <equipment slot="Leg" id="Item.republic_officer_boots" />
       </EquipmentRoster>
       <EquipmentSet id="republic_officer_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -453,11 +451,12 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_short_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Head" id="Item.republic_officer_hat" />
         <equipment slot="Body" id="Item.republic_officer_second_lt" />
+        <equipment slot="Leg" id="Item.republic_officer_boots" />
       </EquipmentRoster>
       <EquipmentSet id="republic_officer_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -487,6 +486,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Head" id="Item.republic_officer_hat" />
         <equipment slot="Body" id="Item.republic_officer_first_lt" />
+        <equipment slot="Leg" id="Item.republic_officer_boots" />
       </EquipmentRoster>
       <EquipmentSet id="republic_officer_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -515,6 +515,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Head" id="Item.republic_officer_hat" />
         <equipment slot="Body" id="Item.republic_officer_cpt" />
+        <equipment slot="Leg" id="Item.republic_officer_boots" />
       </EquipmentRoster>
       <EquipmentSet id="republic_officer_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -534,7 +535,7 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
@@ -542,6 +543,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Head" id="Item.republic_officer_hat" />
         <equipment slot="Body" id="Item.republic_officer_maj" />
+        <equipment slot="Leg" id="Item.republic_officer_boots" />
       </EquipmentRoster>
       <EquipmentSet id="republic_officer_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -667,7 +669,7 @@
       <EquipmentSet id="republic_senate_commando_civilian_template_t2" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_recruit" default_group="Ranged" level="6" name="Clone ARC Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_recruit" default_group="Ranged" level="11" name="Clone ARC Cadet" occupation="Soldier" is_basic_troop="true" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -686,19 +688,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_trooper" default_group="Ranged" level="11" name="Clone ARC Trooper" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_trooper" default_group="Ranged" level="16" name="Clone ARC Trooper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -714,22 +716,23 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_arc_corporal" />
+      <upgrade_target id="NPCCharacter.republic_clone_arc_infiltrator" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_corporal" default_group="Ranged" level="16" name="Clone ARC Corporal" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_corporal" default_group="Ranged" level="21" name="Clone ARC Corporal" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -752,16 +755,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_sergeant" default_group="Ranged" level="21" name="Clone ARC Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_sergeant" default_group="Ranged" level="26" name="Clone ARC Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -783,16 +786,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_lieutenant" default_group="Ranged" level="26" name="Clone ARC Lieutenant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_lieutenant" default_group="Ranged" level="31" name="Clone ARC Lieutenant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -852,7 +855,7 @@
       <EquipmentSet id="republic_clone_arc_civilian_template_t3" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_heavy_sergeant" default_group="Ranged" level="21" name="Clone ARC Heavy Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_heavy_sergeant" default_group="Ranged" level="26" name="Clone ARC Heavy Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -871,20 +874,20 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_heavy_lieutenant" default_group="Ranged" level="26" name="Clone ARC Heavy Lieutenant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_heavy_lieutenant" default_group="Ranged" level="31" name="Clone ARC Heavy Lieutenant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -899,23 +902,23 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_lieutenant" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_lieutenant" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_lieutenant" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_lieutenant" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_lieutenant" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_major" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t2" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_infiltrator" default_group="Ranged" level="16" name="Clone ARC Infiltrator" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_infiltrator" default_group="Ranged" level="21" name="Clone ARC Infiltrator" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -938,16 +941,16 @@
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_infiltrator_sergeant" default_group="Ranged" level="21" name="Clone ARC Infiltrator Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_infiltrator_sergeant" default_group="Ranged" level="26" name="Clone ARC Infiltrator Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -970,16 +973,16 @@
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_marksman" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_infiltrator_lieutenant" default_group="Ranged" level="26" name="Clone ARC Infiltrator Lieutenant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_infiltrator_lieutenant" default_group="Ranged" level="31" name="Clone ARC Infiltrator Lieutenant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1002,16 +1005,16 @@
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_arc_lieutenant" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_lieutenant" />
-        <equipment slot="Body" id="Item.p1_clone_armor_arc_lieutenant" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_lieutenant" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_arc_lieutenant" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t2" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_recruit" default_group="Ranged" level="11" name="Clone Commando Recruit" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_recruit" default_group="Ranged" level="16" name="Clone Commando Recruit" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1034,16 +1037,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando" default_group="Ranged" level="16" name="Clone Commando" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando" default_group="Ranged" level="21" name="Clone Commando" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1066,16 +1069,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_corporal" default_group="Ranged" level="21" name="Clone Commando Corporal" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_corporal" default_group="Ranged" level="26" name="Clone Commando Corporal" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1097,16 +1100,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_sergeant" default_group="Ranged" level="26" name="Clone Commando Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_sergeant" default_group="Ranged" level="31" name="Clone Commando Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1128,11 +1131,11 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_first_lt" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_first_lt" />
+        <equipment slot="Body" id="Item.p1_clone_armor_first_lt" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_first_lt" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_first_lt" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -1157,16 +1160,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_major" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_sniper" default_group="Ranged" level="21" name="Clone Commando Sniper" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_sniper" default_group="Ranged" level="26" name="Clone Commando Sniper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1185,19 +1188,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17m_sniper" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_sniper" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_sniper_veteran" default_group="Ranged" level="26" name="Clone Commando Veteran Sniper" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_sniper_veteran" default_group="Ranged" level="31" name="Clone Commando Veteran Sniper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1212,22 +1215,22 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17m_sniper" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_sniper" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_anti_armor" default_group="Ranged" level="16" name="Clone Commando Anti-armor" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_anti_armor" default_group="Ranged" level="21" name="Clone Commando Anti-armor" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1249,16 +1252,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_corporal_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_corporal_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_corporal_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_corporal_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_corporal_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_anti_armor_sergeant" default_group="Ranged" level="21" name="Clone Commando Anti-armor Sergeant" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_anti_armor_sergeant" default_group="Ranged" level="26" name="Clone Commando Anti-armor Sergeant" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1280,16 +1283,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_anti_armor_veteran" default_group="Ranged" level="26" name="Clone Commando Anti-armor Veteran" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_anti_armor_veteran" default_group="Ranged" level="31" name="Clone Commando Anti-armor Veteran" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1304,22 +1307,22 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_recruit" default_group="Ranged" level="6" name="212th Clone Airborne Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_recruit" default_group="Ranged" level="11" name="212th Clone Airborne Recruit" occupation="Soldier" culture="Culture.212_battalion" is_hidden_encyclopedia="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1338,19 +1341,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_trooper" default_group="Ranged" level="11" name="212th Clone Airborne Trooper" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_trooper" default_group="Ranged" level="16" name="212th Clone Airborne Trooper" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1373,16 +1376,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_corporal" default_group="Ranged" level="16" name="212th Clone Airborne Corporal" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_corporal" default_group="Ranged" level="21" name="212th Clone Airborne Corporal" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1404,16 +1407,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_sergeant" default_group="Ranged" level="21" name="212th Clone Airborne Sergeant" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_sergeant" default_group="Ranged" level="26" name="212th Clone Airborne Sergeant" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1436,16 +1439,16 @@
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_veteran" default_group="Ranged" level="26" name="212th Clone Airborne Veteran" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_veteran" default_group="Ranged" level="31" name="212th Clone Airborne Veteran" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1460,23 +1463,23 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_at_corporal" default_group="Ranged" level="16" name="212th Clone Airborne AT Corporal" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_at_corporal" default_group="Ranged" level="21" name="212th Clone Airborne AT Corporal" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1498,16 +1501,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_at_sergeant" default_group="Ranged" level="21" name="212th Clone Airborne AT Sergeant" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_at_sergeant" default_group="Ranged" level="26" name="212th Clone Airborne AT Sergeant" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1529,16 +1532,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_at_veteran" default_group="Ranged" level="26" name="212th Clone Airborne AT Veteran" occupation="Soldier" culture="Culture.212_battalion">
+  <NPCCharacter id="212_clone_airborne_at_veteran" default_group="Ranged" level="31" name="212th Clone Airborne AT Veteran" occupation="Soldier" culture="Culture.212_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1553,22 +1556,22 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet" />
+        <equipment slot="Body" id="Item.p1_clone_armor_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_major" />
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_flame_trooper_recruit" default_group="Ranged" level="6" name="104th Clone Flame Trooper Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_flame_trooper_recruit" default_group="Ranged" level="11" name="104th Clone Flame Trooper Recruit" occupation="Soldier" culture="Culture.104_battalion" is_hidden_encyclopedia="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1587,19 +1590,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_flame_trooper" default_group="Ranged" level="11" name="104th Clone Flame Trooper" occupation="Soldier" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_flame_trooper" default_group="Ranged" level="16" name="104th Clone Flame Trooper" occupation="Soldier" culture="Culture.104_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1621,16 +1624,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_flame_trooper_corporal" default_group="Ranged" level="16" name="104th Clone Flame Trooper Corporal" occupation="Soldier" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_flame_trooper_corporal" default_group="Ranged" level="21" name="104th Clone Flame Trooper Corporal" occupation="Soldier" culture="Culture.104_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1647,22 +1650,23 @@
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_flame_trooper_sergeant" />
       <upgrade_target id="NPCCharacter.104_clone_heavy_trooper" />
+      <upgrade_target id="NPCCharacter.104_clone_blaze_trooper" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_corporal_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_corporal_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_corporal_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_corporal_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_corporal_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_flame_trooper_sergeant" default_group="Ranged" level="21" name="104th Clone Flame Trooper Sergeant" occupation="Soldier" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_flame_trooper_sergeant" default_group="Ranged" level="26" name="104th Clone Flame Trooper Sergeant" occupation="Soldier" culture="Culture.104_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1678,23 +1682,22 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_flame_trooper_veteran" />
-      <upgrade_target id="NPCCharacter.104_clone_blaze_trooper" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_flame_trooper_veteran" default_group="Ranged" level="26" name="104th Clone Flame Trooper Veteran" occupation="Soldier" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_flame_trooper_veteran" default_group="Ranged" level="31" name="104th Clone Flame Trooper Veteran" occupation="Soldier" culture="Culture.104_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1709,22 +1712,22 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_heavy_trooper" default_group="Ranged" level="21" name="104th Clone Heavy Trooper" occupation="Soldier" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_heavy_trooper" default_group="Ranged" level="26" name="104th Clone Heavy Trooper" occupation="Soldier" culture="Culture.104_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1743,20 +1746,20 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_heavy_trooper_veteran" default_group="Ranged" level="26" name="104th Clone Heavy Trooper Veteran" occupation="Soldier" culture="Culture.104_battalion">
+  <NPCCharacter id="104_clone_heavy_trooper_veteran" default_group="Ranged" level="31" name="104th Clone Heavy Trooper Veteran" occupation="Soldier" culture="Culture.104_battalion">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1771,18 +1774,18 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Item3" id="Item.thermal_detonator" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -1809,11 +1812,11 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -1833,22 +1836,22 @@
       <skill id="Throwing" value="40" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_major" />
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_barc_recruit" default_group="Ranged" level="6" name="327th Clone BARC Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_barc_recruit" default_group="Ranged" level="11" name="327th Clone BARC Recruit" occupation="Soldier" culture="Culture.327_star" is_hidden_encyclopedia="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1864,22 +1867,23 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.327_clone_barc_trooper" />
+      <upgrade_target id="NPCCharacter.327_clone_walker_trooper" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_barc_trooper" default_group="Ranged" level="11" name="327th Clone BARC Trooper" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_barc_trooper" default_group="HorseArcher" level="16" name="327th Clone BARC Trooper" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1898,19 +1902,20 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item0" id="Item.swsc_barc_dl18_pistol" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.barc_trooper_helmet_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_damaged" />
+        <equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_barc_corporal" default_group="Ranged" level="16" name="327th Clone BARC Corporal" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_barc_corporal" default_group="HorseArcher" level="21" name="327th Clone BARC Corporal" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1929,20 +1934,21 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.verpine_power_lance" />
-        <equipment slot="Item1" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item0" id="Item.swsc_barc_dl18_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item3" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.barc_trooper_helmet_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_sc_worn" />
+        <equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_barc_sergeant" default_group="Ranged" level="21" name="327th Clone BARC Sergeant" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_barc_sergeant" default_group="HorseArcher" level="26" name="327th Clone BARC Sergeant" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1961,20 +1967,21 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.verpine_power_lance" />
-        <equipment slot="Item1" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item0" id="Item.swsc_barc_dl18_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item3" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.barc_trooper_advanced_helmet" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_major" />
+        <equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_barc_veteran" default_group="Ranged" level="26" name="327th Clone BARC Veteran" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_barc_veteran" default_group="HorseArcher" level="31" name="327th Clone BARC Veteran" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1989,23 +1996,24 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.verpine_power_lance" />
-        <equipment slot="Item1" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item0" id="Item.swsc_barc_dl18_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item3" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.barc_trooper_advanced_helmet" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_first_lt" />
+        <equipment slot="Body" id="Item.p1_clone_armor_first_lt" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_first_lt" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_first_lt" />
+        <equipment slot="Horse" id="Item.swsc_barc_speeder_mount" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_walker_trooper" default_group="Ranged" level="11" name="327th Clone Walker Trooper" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_walker_trooper" default_group="Ranged" level="16" name="327th Clone Walker Trooper" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2027,16 +2035,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_corporal_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_walker_corporal" default_group="Ranged" level="16" name="327th Clone Walker Corporal" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_walker_corporal" default_group="Ranged" level="21" name="327th Clone Walker Corporal" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2058,16 +2066,16 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_walker_sergeant" default_group="Ranged" level="21" name="327th Clone Walker Sergeant" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_walker_sergeant" default_group="Ranged" level="26" name="327th Clone Walker Sergeant" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2083,22 +2091,23 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.327_clone_walker_veteran" />
+      <upgrade_target id="NPCCharacter.sc_atst_pilot" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_first_lt" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_first_lt" />
+        <equipment slot="Body" id="Item.p1_clone_armor_first_lt" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_first_lt" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_first_lt" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_walker_veteran" default_group="Ranged" level="26" name="327th Clone Walker Veteran" occupation="Soldier" culture="Culture.327_star">
+  <NPCCharacter id="327_clone_walker_veteran" default_group="Ranged" level="31" name="327th Clone Walker Veteran" occupation="Soldier" culture="Culture.327_star">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2113,22 +2122,22 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
       </EquipmentRoster>
       <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="21_galactic_marine_recruit" default_group="Ranged" level="6" name="21st Galactic Marine Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.21_nova">
+  <NPCCharacter id="21_galactic_marine_recruit" default_group="Ranged" level="6" name="21st Galactic Marine Recruit" occupation="Soldier" culture="Culture.21_nova" is_hidden_encyclopedia="true" is_basic_troop="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2147,19 +2156,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="21_galactic_marine_trooper" default_group="Ranged" level="11" name="21st Galactic Marine Trooper" occupation="Soldier" culture="Culture.21_nova">
+  <NPCCharacter id="21_galactic_marine_trooper" default_group="Ranged" level="11" name="21st Galactic Marine Trooper" occupation="Soldier" culture="Culture.21_nova" is_hidden_encyclopedia="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2179,14 +2188,14 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_shock_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_shock_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_shock_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_shock_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_shock_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2213,11 +2222,11 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_shock_corporal_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_shock_corporal_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_shock_corporal_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_shock_corporal_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_shock_corporal_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2244,11 +2253,11 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_shock_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_shock_sergeant_sc_worn" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_shock_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_shock_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_shock_sergeant_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2268,17 +2277,17 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_shock_sergeant_major" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2305,11 +2314,11 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bd1_cutter_vibroax" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_vanguard_sergeant_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_vanguard_sergeant_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_vanguard_sergeant_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_vanguard_sergeant_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_vanguard_sergeant_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2336,11 +2345,11 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bd1_cutter_vibroax" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_vanguard_sergeant_major_sc_worn" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_vanguard_sergeant_major_sc_worn" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_vanguard_sergeant_major_sc_worn" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_vanguard_sergeant_major_sc_worn" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_vanguard_sergeant_major_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2360,21 +2369,21 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
         <equipment slot="Item1" id="Item.clone_riot_shield" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.sc_baseblue_p1_clone_helmet_major" />
+        <equipment slot="Cape" id="Item.sc_baseblue_p1_clone_pauldrons_major" />
+        <equipment slot="Body" id="Item.sc_baseblue_p1_clone_armor_major" />
+        <equipment slot="Gloves" id="Item.sc_baseblue_p1_clone_gauntlets_major" />
+        <equipment slot="Leg" id="Item.sc_baseblue_p1_clone_boots_major" />
       </EquipmentRoster>
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_arf_recruit" default_group="Ranged" level="6" name="9th Clone ARF Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_arf_recruit" default_group="Ranged" level="11" name="9th Clone ARF Recruit" occupation="Soldier" culture="Culture.9_assault" is_hidden_encyclopedia="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2393,19 +2402,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.clone_cadet_helmet_sc_damaged" />
+        <equipment slot="Body" id="Item.clone_cadet_armor_sc_damaged" />
+        <equipment slot="Cape" id="Item.clone_cadet_pauldrons_sc_damaged" />
+        <equipment slot="Gloves" id="Item.clone_cadet_gauntlets_sc_damaged" />
+        <equipment slot="Leg" id="Item.clone_cadet_boots_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_arf_trooper" default_group="Ranged" level="11" name="9th Clone ARF Trooper" occupation="Soldier" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_arf_trooper" default_group="Ranged" level="16" name="9th Clone ARF Trooper" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2421,22 +2430,23 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.9_clone_arf_corporal" />
+      <upgrade_target id="NPCCharacter.9_clone_assassin" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_trooper_sc_damaged" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_trooper_sc_damaged" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_arf_corporal" default_group="Ranged" level="16" name="9th Clone ARF Corporal" occupation="Soldier" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_arf_corporal" default_group="Ranged" level="21" name="9th Clone ARF Corporal" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2452,23 +2462,22 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.9_clone_arf_walker_sergeant" />
-      <upgrade_target id="NPCCharacter.9_clone_assassin" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_trooper_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_trooper_sc_worn" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_trooper_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_trooper_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_trooper_sc_worn" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_arf_walker_sergeant" default_group="Ranged" level="21" name="9th Clone ARF Walker Sergeant" occupation="Soldier" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_arf_walker_sergeant" default_group="Ranged" level="26" name="9th Clone ARF Walker Sergeant" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2490,16 +2499,16 @@
         <equipment slot="Item1" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item2" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item3" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_arf_veteran" default_group="Ranged" level="26" name="9th Clone ARF Walker Veteran" occupation="Soldier" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_arf_veteran" default_group="Ranged" level="31" name="9th Clone ARF Walker Veteran" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2514,17 +2523,17 @@
       <skill id="Throwing" value="60" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item1" id="Item.swsc_gingy_dc_15s_carbine" />
         <equipment slot="Item2" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item3" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2550,11 +2559,11 @@
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.clone_riot_baton" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sniper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sniper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sniper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sniper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sniper" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2574,15 +2583,15 @@
       <skill id="Throwing" value="80" />
     </skills>
     <upgrade_targets>
-		</upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.clone_riot_baton" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
       </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -2618,7 +2627,7 @@
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_shadow_trooper_veteran" default_group="Ranged" level="31" name="9th Clone Shadow Trooper" occupation="Soldier" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_shadow_trooper_veteran" default_group="Ranged" level="31" name="9th Clone Shadow Trooper Veteran" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>

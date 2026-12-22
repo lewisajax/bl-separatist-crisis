@@ -1,0 +1,290 @@
+# sw_jetpack.txt - jetpack flight (jetpack_v3, AGENT-WRITTEN PROPOSAL, Claude helper, 2026-12-02). Code: src/SWTC.Sound/Jetpack.cs.
+# v3: ignite + ground pre-raise, AIRPROBE, jump-pack arc retune, kit animations / sounds / nozzles / flames (layers; see the v3 block at the end).
+# v2_fix2: SPEEDPROBE (which speed raise the engine accepts, read back), teleport_n out of auto, lift grace, pinned lift_route kept on.
+# v2_fix1: new x/y routes (air_move target / speed / teleport_n), lift probe with lag + settle, air moves never fail the lift route.
+# v2: the fix1 lines are unchanged except air_action (now act_jump_loop) and the comments of player_autopilot / exhaust_particles;
+# everything new is in the "jetpack_v2" blocks at the end. flight_style = classic gives back the fix1 flight numbers.
+# Re-read at the start of every battle: edit, start a new battle, no rebuild. "key = value", everything after # is ignored,
+# numbers use a dot. Log: <module>\sw_jetpack.log.  enabled = 0 (or no file) = the feature is not added: the game behaves exactly as before.
+enabled = 1
+
+# ---- who can fly ------------------------------------------------------------------------------------------------------------
+# who = test        only troops matching `troops` (the preview test troops)
+#       named       `troops` + `named_troops` (+ the player's own hero when named_includes_player = 1)
+#       all_wearers EVERY agent wearing one of `items` in a field battle: player and AI, both sides, heroes and lords too
+# THE ONE-LINE ROLL-OUT SWITCH: change the next line to "who = all_wearers" once the main session has confirmed real lift in game.
+# (install.py --apply writes the value given with --who here; default test.)
+who = all_wearers
+items  = sw_jet_mando, sw_jet_clone, sw_mcl_*_jetpack   # worn item ids (Head..Cape slots); * = wildcard
+troops = sw_test_jet_*                                  # who = test (and part of named)
+named_troops = *_jet_trooper, *_jet_warrior, sw_test_jet_*, sw_test_mcl_jettrooper   # who = named
+named_includes_player = 1
+ai_heroes = 1                # 1 = AI-controlled heroes / lords wearing a pack fly too (campaign field battles)
+field_only = 1                                          # 1 = field battles only (custom battle field, campaign field battles)
+scene_block = *town*, *castle*, *interior*, *arena*, *hideout*, *tavern*, *village_center*, *naval*, *ship*   # never in these scenes (sieges are always off)
+
+# ---- player -----------------------------------------------------------------------------------------------------------------
+activate = double_jump   # double_jump = double-tap the game's Jump key (your own binding, stock Space): 1st tap = normal jump,
+                         #   2nd tap within double_tap_window (on the ground or in the jump) ignites; HOLD Jump = thrust,
+                         #   let go = glide; landing ends it; double-tap in the air (stock jump / falling) with fuel re-lights.
+                         # key = only the key below (hold to thrust), exactly as jetpack_v1
+double_tap_window = 0.3  # seconds between the two taps
+suppress_jump_in_flight = 1   # 1 = the 2nd tap and Jump presses while flying do not start a stock jump (EventControlFlag.Jump cleared)
+key  = R          # hold to thrust; works in both modes (activate = double_jump keeps it as an alternative). - = off
+key2 = -
+player_steer = code   # code = fly with W/A/S/D at fly_speed in the look direction | native = the game's own walking moves you
+strafe_sign = 1       # set -1 if A/D steer the wrong way in the air
+hud = 1               # message-feed lines (EMPTY always; quarter / recharged lines only when the fuel bar is off)
+fuel_bar = 0
+player_autopilot = 0  # TEST ONLY: 4 = v3 self-check (leap, hover ~5 m: AIRPROBE). 1 = key programme (hold R), 2 = double-tap programme (synthetic Jump taps, 1st = real stock jump),
+                      #   3 = battlefront programme (leap forward, glide, air dash; 2nd leap strafing right + dash) - see TEST.txt
+self_test = 0  # TEST ONLY: 1 = 3 s into the battle every lift route in lift_order gets a measured 2.5 s test climb to 3 m
+
+# ---- flight: the CLASSIC profile (fix1 numbers; used when flight_style = classic - battlefront uses the bf_ lines further down) --
+climb_speed = 5.0       # m/s up while the key is held
+vertical_accel = 14     # m/s2: how fast up/down speed changes
+takeoff_kick = 3.0      # m/s up at the moment of take-off
+glide_descent = 2.5     # m/s down after letting go of the key (fuel left)
+empty_descent = 5.0     # m/s down with an empty tank (still no free fall)
+land_speed = 1.5        # m/s at most during the last metre: soft touchdown
+max_height = 12         # metres above the ground under you; holding the key there = hover
+fly_speed = 10.8        # m/s horizontal top speed in the air (running is about 5-6)
+air_accel = 10          # m/s2 horizontal speed-up while steering
+air_brake = 6           # m/s2 slow-down when no direction key is held
+fuel_seconds = 6        # seconds of thrust in a full tank
+glide_fuel_rate = 0.2   # fuel per second while gliding down
+hover_fuel_rate = 0.6   # fuel per second while hovering (AI hover; player at max height)
+min_takeoff_fuel = 1.0  # seconds of fuel needed to take off (the mark on the fuel bar)
+recharge_delay = 1.5    # seconds on the ground before refilling starts
+recharge_rate = 0.75    # fuel seconds per second (empty -> full: 8 s)
+max_air_time = 30       # failsafe: forced down after this many seconds in the air; set down by force 20 s later
+
+# ---- engine route (how the body is held up) and the honest lift check -------------------------------------------------------
+lift_route = targetz       # auto = try lift_order, first route that really holds the body up is kept | or one of the names below
+lift_order = accel, accel_nograv, targetz, teleport_fixed, teleport
+visual_fallback = 0     # 1 = add "visual" last (only the drawn body goes up; capsule, hits and aim stay on the ground)
+probe_min_up_frames = 40      # frames with intended height >= 1 m needed for a verdict
+probe_held_ratio = 0.75      # share of the judged frames in which the body must really be up (v2_fix1; fix1 0.85, v2 test 0.5)
+probe_ratio_of_intended = 0.5 # "really up" = measured AND drawn height >= max(probe_floor, this x the LAGGED intended height)
+probe_floor = 0.5
+probe_min_height = 1.0        # the measured maximum must reach this
+probe_max_seconds = 4
+probe_settle_seconds = 0.4    # v2_fix1: frames are judged only from this many seconds after take-off ...
+probe_lag_seconds = 0.35      # ... against the height the flight model asked for this long before (the engine follows SetTargetZ late)
+probe_visual = 1              # 1 = the drawn body (AgentVisuals frame) must be up too, not only Agent.Position
+gravity = 9.81                # accel routes: m/s2 the pack carries
+accel_gain = 6                # accel routes: 1/s, vertical speed error -> acceleration
+accel_gain_h = 3              # accel routes: 1/s, horizontal speed error -> acceleration
+accel_max = 30                # m/s2 vertical limit (on top of gravity)
+accel_max_h = 12              # m/s2 horizontal limit
+air_native_speed_limit = 0.3  # teleport routes: the game's own walking speed while flying (keeps the legs quiet). -1 = leave it
+obstacle_check = 1            # stop at walls / ceilings (ray tests). 0 if the test shows you are stopped in open air
+air_action = act_jump_loop    # v2: pose forced on air_action_channel while flying (stock as_human_warrior: act_jump_loop | act_jump_forward_loop |
+                              #   act_jump_loop_long); - = whatever the engine plays (fix1: the walk/run cycle)
+air_action_channel = 0        # 0 = legs / whole body (channel 1, aim and fire, is left alone)
+fall_guard = block            # block = Harmony prefix skips fall damage for a flyer in the air / just landed | observe | off
+fall_guard_seconds = 2.0
+
+# ---- AI (as built: answer 3) ------------------------------------------------------------------------------------------------
+ai_mode = mixed         # off | hop (everyone hops) | hover (ranged troops hover and shoot, melee walk) | mixed (ranged hover, melee hop)
+ai_think = 0.5          # seconds between decisions per trooper
+ai_think_per_frame = 6  # at most this many AI decisions per frame (dozens of pack-wearers are spread over frames)
+ai_min_fuel = 3.0       # only take off with at least this much fuel
+ai_max_airborne = 6     # AI flyers at once PER SIDE, at least this many ...
+ai_airborne_share = 0.25  # ... or this share of that side's pack-wearers ...
+ai_max_airborne_cap = 16  # ... but never more than this per side
+ai_hop_min = 12         # hop only when the goal is at least this far ...
+ai_hop_max = 40         # ... and at most this far (longer goals: hop this far toward it)
+ai_hop_height = 6       # peak of a hop, metres
+ai_hop_speed = 10.8       # m/s along the hop
+ai_hop_cooldown = 8     # seconds on the ground after a hop
+ai_hop_chance = 0.5     # chance per decision when a hop is possible
+ai_hover_min = 10       # hover only when the enemy is at least this far ...
+ai_hover_range = 70     # ... and at most this far
+ai_hover_height = 5     # metres
+ai_hover_time = 3.5     # seconds at height
+ai_hover_cooldown = 10  # seconds on the ground after a hover
+ai_hover_chance = 0.35  # chance per decision
+
+# ---- effects ----------------------------------------------------------------------------------------------------------------
+exhaust_particles = psys_game_burning_jar_trail, psys_smoke   # exhaust_mode = burst only (fix1): one-shot bursts under the pack. NOTE: jar_trail only emits while
+                                                              #   its emitter MOVES and a burst never moves - why fix1 showed smoke for the first burst only
+exhaust_interval = 0.07      # seconds between bursts while thrusting (x2.5 while gliding)
+exhaust_when_gliding = 1
+exhaust_max_per_frame = 10
+exhaust_range = 120          # metres from the camera
+sound_loop = scflight/loop   # module_sounds.xml entries added by jetpack_v1 (ModuleSounds/jetpack, PROVENANCE.txt)
+sound_glide = scflight/glide
+sound_start = scflight/launch
+sound_stop = scflight/land
+max_loops = 6                # engine loops at once (nearest to the camera)
+
+log_every = 10               # summary line every N seconds (only when something happened)
+perf_every = 30              # perf line every N seconds while jetpack agents exist (+ FINAL perf at battle end)
+debug = 0
+
+# =============================================================================================================================
+# jetpack_v2 (AGENT-WRITTEN PROPOSAL, Claude helper, 2026-12-02) - all lines below are new
+# =============================================================================================================================
+# ---- flight style -----------------------------------------------------------------------------------------------------------
+flight_style = battlefront    # battlefront = Battlefront II feel (bf_ lines below) | classic = fix1 numbers (the flight block above)
+
+# ---- how x/y moves in the air (lift stays lift_route = targetz) ---------------------------------------------------------------
+air_move = auto               # auto = try air_move_order on the first fast flights, keep the first whose MEASURED horizontal speed is
+                              #   >= air_move_probe_ratio of the model's (AIRMOVE ... HELD / FAILED). A failed air move never fails the lift.
+                              # target = the ladder's mechanism: Agent.SetTargetPosition(body + velocity x air_move_target_lead) every frame
+                              #   with SetTargetZ, agent top speed raised (air_speed_multiplier)
+                              # speed = the engine's own walking at a raised top speed (air_speed_multiplier), limited to the model's speed,
+                              #   input written in the model's direction (player) / scripted position far ahead (AI)
+                              # teleport_n = TeleportToPosition at the body's own height every air_move_teleport_every frames (+ SetTargetZ)
+                              # accel = AddAcceleration x/y (did nothing in the v2 test) | native = the engine's walking at its own speed
+                              # teleport = TeleportToPosition(x, y, z) every frame at the flight model's speed (+ SetTargetZ)
+                              # accel = Agent.AddAcceleration in x/y only (+ SetTargetZ) | native = the engine's own walking (fix1)
+air_move_order = target, speed, native   # teleport_n is never used by auto (it lost the lift in the v2_fix1 test); it stays selectable alone
+air_move_probe_speed = 4      # the check runs while the flight model asks for at least this many m/s ...
+air_move_probe_seconds = 0.6  # ... for this long in total ...
+air_move_probe_ratio = 0.5    # ... and the body must really move at >= this share of that speed (else: next in air_move_order)
+air_move_target_lead = 0.25   # target: seconds of flight-model velocity the target point is put ahead of the body
+air_speed_multiplier = 3.5    # target / speed: x the agent's MaxSpeedMultiplier and CombatMaxSpeedMultiplier while flying (restored on landing)
+air_speed_method = auto       # how the agent's top speed is raised for target / speed: auto = the first that the ground SPEEDPROBE proved |
+                              #   console (SetAgentDrivenPropertyValueFromConsole MaxSpeedMultiplier + CombatMaxSpeedMultiplier, UpdateCustomDrivenProperties)
+                              #   | limit_multiplier (SetMaximumSpeedLimit(air_speed_multiplier, true)) | both | none
+speed_probe = 0  # 1 = at battle start the player's pack-wearer (on the ground) gets each method at speed_probe_steps for 6 frames,
+speed_probe_steps = 1.3, 2, 3.5   #   read back (managed value + engine top speed) and undone: SPEEDPROBE lines in the log
+speed_log_flights = 0  # SPEED lines (written value + read back, 3 frames and 0.5 s after take-off) for this many flights
+air_move_switch_grace = 2.5   # seconds after an air-move switch in which the lift checks do not judge (the body recovers its height)
+air_speed_reach = 0.3         # target / speed: x TopSpeedReachDuration while flying (smaller = reaches top speed sooner)
+air_move_teleport_every = 3   # teleport_n: frames between teleports (never every frame - that put the body on the ground in the v2 test)
+air_move_lift_check = 1       # 1 = an unproven air move under which the measured height falls below 35 % of the intended is dropped
+air_move_ai_scripted = 1      # speed: AI get a scripted position 30 m ahead in the flight direction (refreshed every 0.25 s)
+air_move_resync = 1.5         # teleport: when the body is this many metres from where the code put it, continue from the body
+air_quiet_input = 1           # 1 = while flying the player's W/A/S/D are read, then cleared before the agent tick (speed route writes its own)
+                              #   AI walking speed is capped by air_native_speed_limit (above) while flying
+
+# ---- pose ---------------------------------------------------------------------------------------------------------------------
+air_action_fast = act_jump_forward_loop   # pose at or above air_action_fast_speed (- = air_action at every speed)
+air_action_fast_speed = 7
+land_action = -               # - = act_none on landing: the engine's own animation at once | act_jump_end (a landing step)
+air_lean = 0                  # degrees of forward lean at air_lean_speed (drawn body only, MBAgentVisuals frame); 0 = off. Try 12.
+                              #   If he leans BACKWARD, use a negative number.
+air_lean_speed = 12           # m/s at which the full lean is reached
+
+# ---- battlefront profile (flight_style = battlefront) --------------------------------------------------------------------------
+bf_boost_up = 10.0            # m/s up at take-off (the kick). v3 jump-pack launch (kit: v_up 10 m/s); v2 8.0
+bf_boost_forward = 8.0        # m/s forward added at take-off (movement keys, else the way you face)
+bf_kick_without_keys = 1      # 1 = take-off with no movement key still kicks forward (facing); 0 = straight up
+bf_climb_speed = 7.0          # m/s up while Space is held. v3 (v2 6.0)
+bf_vertical_accel = 30        # m/s2: how fast the up/down speed follows Space. v3 quicker response (v2 20)
+bf_glide_descent = 3.0        # m/s down after letting go: v3 longer arcs = more distance per tank (v2 4.5; still no fall damage)
+bf_empty_descent = 7.0        # m/s down with an empty tank
+bf_land_speed = 2.5           # m/s at most in the last metre
+bf_max_height = 14            # metres above the ground under you
+bf_air_speed = 16.8          # m/s horizontal top speed while thrusting (running is about 5-6)
+bf_glide_speed = 10.8         # m/s horizontal top speed while gliding (faster momentum bleeds off at bf_air_drag)
+bf_air_accel = 26.4            # m/s2 horizontal speed-up while steering / strafing in the air. v3 (v2 16)
+bf_air_drag = 2.5             # m/s2 slow-down with no key / above the top speed: momentum carries. v3 (v2 3.0)
+bf_dash_speed = 20            # m/s air dash (double-tap Space in the air, or dash_key); direction = movement keys, else facing
+bf_dash_time = 0.35           # seconds the dash lasts (altitude held)
+bf_dash_fuel = 1.0            # fuel seconds per dash
+bf_dash_cooldown = 1.2        # seconds between dashes
+bf_fuel_seconds = 6           # PROPOSED RETUNE: 4 s of thrust (classic 6) - drains fast ...
+bf_glide_fuel_rate = 0        # ... gliding is free (classic 0.2/s) ...
+bf_hover_fuel_rate = 0.8      # fuel per second hovering (holding Space at max height; AI hover)
+bf_min_takeoff_fuel = 1.0
+bf_recharge_delay = 1.0       # ... and recharges sooner on the ground (classic 1.5 s) ...
+bf_recharge_rate = 1.0        # ... and faster (empty -> full 4 s; classic 8 s)
+bf_ai_hop_speed = 15.6         # m/s along an AI leap (classic ai_hop_speed 9)
+bf_ai_hop_max = 45            # longest AI leap, metres
+bf_ai_hop_cooldown = 4        # seconds on the ground between AI leaps
+bf_ai_hop_chance = 0.6        # chance per decision when a leap is possible (always when the ground path is blocked)
+bf_ai_min_fuel = 2.5          # AI takes off only with this much fuel (capped at 90 % of the tank)
+
+# ---- air dash -----------------------------------------------------------------------------------------------------------------
+air_dash = double_tap         # double_tap = double-tap Jump (Space) while flying | key = only dash_key | off
+dash_key = -                  # optional extra dash key (e.g. LeftAlt); - = none
+
+# ---- battlefront AI (who flies is still `who`; caps above: ai_max_airborne, ai_think_per_frame) ------------------------------------
+ai_fire_min = 12              # ranged trooper closer than this to its target: leaps back / sideways
+ai_fire_max = 55              # ranged trooper farther than this: leaps toward a firing position ...
+ai_fire_range = 30            # ... this far from the target
+ai_reposition = 12            # metres of a sideways / backward hop between firing positions
+ai_hop_hover = 0.4            # seconds a ranged trooper hangs at the top of a leap (a moment to aim)
+
+# ---- exhaust v2 -----------------------------------------------------------------------------------------------------------------
+exhaust_mode = attached       # attached = continuous stock systems on an entity that follows the pack (v2) | burst = fix1
+exhaust_attached = psys_game_missile_flame, psys_missile_flame  
+                              # stock ids (Native ModuleData/particle_systems2.xml). Others worth trying: psys_torch_fire_moving,
+                              # psys_game_blacksmith_flame, psys_fire_vertical (big), psys_cooking_smoke, psys_campfire, psys_dummy_smoke
+exhaust_burst = psys_smoke    # one-shot puff at take-off and at each dash (- = none)
+exhaust_thrust_rate = 1.35  # emission multiplier while climbing / thrusting
+exhaust_glide_rate = 0.24  # ... while gliding (exhaust_when_gliding = 1)
+exhaust_dash_rate = 2.1  # ... during a dash
+exhaust_offset_back = 0.28    # metres behind the agent's centre (the pack)
+exhaust_offset_up = 1.05      # metres above the feet
+exhaust_scale = 1.0           # entity scale (may or may not change particle size - try 1.5 / 2)
+exhaust_max_emitters = 12     # flyers with an exhaust entity at once (pooled; beyond: no exhaust, counted as "denied")
+
+# ---- fuel bar v2 (fuel_bar = 1 above) -------------------------------------------------------------------------------------------
+fuel_bar_style = 1            # 1 = stock health-bar frame, continuous fill, segment ticks | 2 = 10 lit cells in the same frame
+                              # 3 = slim power-bar frame with the fuel in % (all three: bottom left, mirrored health-bar layout)
+fuel_bar_icon = 1             # 1 = up arrow | 2 = speed icon | 3 = none   (stock sprites: SPGeneral\SPScoreboard\arrow_up, General\Icons\Speed@2x)
+fuel_bar_ticks = 1            # style 1: segment ticks over the fill
+fuel_bar_low = 0.3            # share of the tank below which the bar turns red (pulses while airborne)
+fuel_bar_fade = 0             # 1 = fade out when full and on the ground for fuel_bar_fade_after seconds (back at once on use)
+fuel_bar_fade_after = 3
+
+# ---- measurement (log) ----------------------------------------------------------------------------------------------------------
+telemetry = 0  # AIR line once a second per tracked flyer: MEASURED horizontal speed, ch0/ch1 action names, exhaust alive
+telemetry_ai = 2              # AI flyers tracked at once (besides the player)
+telemetry_max_lines = 400     # AIR lines per battle at most (the feature log stops at 3000 lines per game session)
+
+# ===== jetpack_v3 (AGENT-WRITTEN PROPOSAL, Claude helper, 2026-12-02) =====
+# --- ignite: the leap starts with a short burn ON THE GROUND; the raised top speed is written then (the engine took it on the ground in the
+#     fix2 SPEEDPROBE, but not once the agent was lifted). TAKEOFF / AIR RAISE lines say whether it held.
+ignite_seconds = 0.15         # seconds of ignition on the ground before the lift (kit "ignite 0-0.3 s"); 0 = lift at once (fix2)
+ignite_min_frames = 8         # ... and at least this many frames (the probe read the raise 6 frames after writing it)
+ignite_preraise = 1           # 1 = write the raised top speed at ignition (target / speed air moves) instead of at the lift
+preraise_on_tap = 1           # 1 = already at the 1st tap of the double tap (more grounded frames; undone 0.8 s later without a 2nd tap)
+ignite_ai = 1                 # 1 = AI leaps ignite the same way
+# --- air SPEEDPROBE: which write raises the top speed of an agent that is already in the air
+speed_probe_air = 0  # 1 = once per battle on the player's first flight >= 2.5 m up for >= 1 s: 5 variants x2, read 6 frames later (AIRPROBE lines)
+air_speed_fix = none  # auto = what the air probe found | none | update (UpdateCustomDrivenProperties every N frames) | limit
+                              #   (SetMaximumSpeedLimit(top x multiplier, false)) | gravity (gravity on for 1 frame) | rewrite (write again every N frames)
+air_speed_fix_every = 1       # frames between update / rewrite
+# --- animations (anim layer: KIT_JETPACK.txt). stock = air_action above | kit = the kit clips act_sw_jet_* (stock pose if any is missing)
+air_anim = kit
+kit_pistol_items = *pistol*, *dl44*, *se14*, *dh17*   # wielded item ids that get the pistol hover; everything else ranged = rifle hover
+kit_saber_items = *saber*, *vibro*                    # ... the saber hover
+kit_fall_speed = 3.5          # coming down faster than this (no thrust): fall pose
+land_hard_speed = 4.0         # touchdown faster than this, or with an empty tank: hard landing clip (else soft)
+# --- sounds by phase (sounds layer sets these to scflight/*; "-" = silent). sound_start = launch, sound_stop = landing, sound_loop = sustain
+sound_ignite = scflight/ignite
+sound_cutoff = scflight/cutoff   # when the thrust ends after >= 0.3 s of thrust (fuel left)
+sound_lowfuel = scflight/lowfuel   # player only, once per flight, when the tank falls below low_fuel_beep_at
+sound_fail = scflight/fail   # ignition refused: not enough fuel
+sound_emergency = scflight/emergency   # the tank runs dry in the air
+sound_dash = scflight/dash   # air dash (- = sound_start, as v2)
+low_fuel_beep_at = 0.25       # share of the tank
+# --- nozzles: exhaust (and flames) at the pack's nozzle exits, on the drawn body's frame. item glob, then x (half spacing), y (+ = forward), z
+#     in metres, model space of the mod's pack meshes (measured: data/nozzles_mod.json in the jetpack_v3 package; sw_jet_mando = JETPACK.md)
+exhaust_at_nozzles = 1        # 0 = v2 placement (behind the movement direction: exhaust_offset_back / _up)
+nozzles = sw_jet_mando 0.142 -0.249 0.996; sw_jet_clone 0.142 -0.249 1.102; sw_mcl_kervis_* 0.145 -0.249 1.134; sw_mcl_fett_* 0.145 -0.223 1.134
+# --- flames (flame layer: two emissive flame cards per flyer at the nozzles). item glob + mesh name; - = off
+flame_meshes = -
+flame_length = 0.45           # metres while thrusting (x1.3 dashing)
+flame_idle_length = 0.15      # metres while gliding with fuel left
+flame_width = 1.0             # width scale (the card is half as wide as long)
+
+# ---- gameplay_fixes_v1 / jetpack_towns (AGENT-WRITTEN PROPOSAL, Claude helper, 2026-12-07) ---------------------------------------
+# Owner, 7 Dec: "Jetpacks don't work in towns." Needs the rebuilt SWTC.Sound.dll (Jetpack.cs of this part). Field battles are unchanged.
+# town_flight  = off | player | all   town / village / castle walk-around, alley and tavern fights, arena, hideout (not sieges, not naval).
+#                                     player = only you fly there (AI pack wearers walk); all = AI flies too; off = the old rule (never).
+# siege_flight = off | player | all   sieges and sally-outs (off = the old rule "sieges are always off").
+# town_scene_block                    scenes where town_flight never applies (replaces scene_block outside field battles).
+# town_pack_from_battle_set = 1       in a mission built from your CIVILIAN set (town / village walk-around) the pack in your BATTLE set
+#                                     counts (it is not drawn); arena / tournament / stealth gear never gets one. 0 = only a worn pack.
+town_flight = off
+siege_flight = all
+town_scene_block = *naval*, *ship*, *_sv, *conversation*, *interior*, *tavern*, *dungeon*, *prison*, *stealth*
+town_pack_from_battle_set = 1
+# ---- end gameplay_fixes_v1 / jetpack_towns

@@ -1,24 +1,51 @@
-<?xml version='1.0' encoding='utf-8'?>
-<Items><Item id="swsc_b2_head_cover" name="B2 Head Plating" mesh="sw_empty" culture="Culture.separatist" weight="4" appearance="1" Type="HeadArmor">
+<?xml version="1.0" encoding="utf-8"?>
+<Items><Item id="swsc_b2_head_cover" name="B2 Head Plating" mesh="sw_empty" culture="Culture.separatist" weight="4" appearance="1" Type="HeadArmor" value="1680" is_merchandise="true">
 		<ItemComponent>
-			<Armor head_armor="30" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+			<Armor head_armor="32" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
 		</ItemComponent>
 		<Flags />
 	</Item>
-	<Item id="swsc_b2_heavy_plating" name="Droid Plating (Heavy)" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor">
+	<Item id="swsc_b2_heavy_plating" name="Droid Plating (Heavy)" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="11780" is_merchandise="true">
 		<ItemComponent>
-			<Armor body_armor="40" leg_armor="28" arm_armor="22" modifier_group="plate" material_type="Plate" />
+			<Armor body_armor="55" leg_armor="36" arm_armor="40" modifier_group="plate" material_type="Plate" />
 		</ItemComponent>
 		<Flags />
 	</Item>
 	
 	<Item id="swsc_b2_wrist_blaster" name="B2 Wrist Blaster" value="800" body_name="bo_cross_bow_heavy" mesh="sw_empty" culture="Culture.separatist" weight="2.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.3, 0.05, -0.3" is_merchandise="false">
 		<ItemComponent>
-			<Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="84" missile_speed="205" weapon_length="20" accuracy="86" thrust_damage="76" thrust_damage_type="Pierce" item_usage="swsc_b2_wrist_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, 0, 0" rotation="0, 0, 0">
+			<Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="84" missile_speed="260" weapon_length="20" accuracy="100" thrust_damage="130" thrust_damage_type="Pierce" item_usage="swsc_b2_wrist_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, 0, 0" rotation="0, 0, 0">
 				<WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
 			</Weapon>
 		</ItemComponent>
 		<Flags />
 	</Item>
 	
-	</Items>
+	<Item id="swsc_b2_head_cover_sc_damaged" name="Damaged B2 Head Plating" mesh="sw_empty" culture="Culture.separatist" weight="4" appearance="1" Type="HeadArmor" value="1008" is_merchandise="true">
+		<ItemComponent>
+			<Armor head_armor="19" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+		</ItemComponent>
+		<Flags />
+	</Item><Item id="swsc_b2_heavy_plating_sc_damaged" name="Damaged Droid Plating (Heavy)" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="7068" is_merchandise="true">
+		<ItemComponent>
+			<Armor body_armor="33" leg_armor="21" arm_armor="24" modifier_group="plate" material_type="Plate" />
+		</ItemComponent>
+		<Flags />
+	</Item><Item id="swsc_b2_head_cover_sc_worn" name="Worn B2 Head Plating" mesh="sw_empty" culture="Culture.separatist" weight="4" appearance="1" Type="HeadArmor" value="1344" is_merchandise="true">
+		<ItemComponent>
+			<Armor head_armor="25" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+		</ItemComponent>
+		<Flags />
+	</Item><Item id="swsc_b2_heavy_plating_sc_worn" name="Worn Droid Plating (Heavy)" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="9424" is_merchandise="true">
+		<ItemComponent>
+			<Armor body_armor="44" leg_armor="28" arm_armor="32" modifier_group="plate" material_type="Plate" />
+		</ItemComponent>
+		<Flags />
+	</Item><Item id="blaster_bolt_b2_red" is_merchandise="false" name="Red Tibanna Cannister" body_name="bo_capsule_arrow" holster_body_name="bo_axe_short" mesh="blaster_bolt_invisible" holster_mesh="tibanna_magazine_red" holster_mesh_with_weapon="tibanna_magazine_red" flying_mesh="blaster_bolt_long_red" weight="0.05" appearance="1" Type="Bolts" item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top" value="180">
+    <ItemComponent>
+      <Weapon weapon_class="Bolt" stack_amount="80" thrust_speed="0" thrust_damage_type="Pierce" thrust_damage="2" speed_rating="0" missile_speed="100" weapon_length="153" item_usage="" passby_sound_code="swsc/blaster/bolt_flyby" rotation="180, 0, 0" physics_material="missile" trail_particle_name="blaster_flying_particle_2" sticking_position="0,-0.37,0" sticking_rotation="90,0,0" center_of_mass="0,0,-0.1">
+        <WeaponFlags AttachAmmoToVisual="false" Consumable="true" AmmoSticksWhenShot="false" AmmoBreaksOnBounceBack="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags ForceAttachOffHandPrimaryItemBone="true" />
+  </Item></Items>

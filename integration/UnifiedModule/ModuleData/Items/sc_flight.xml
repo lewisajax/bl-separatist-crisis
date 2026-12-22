@@ -1,0 +1,8 @@
+﻿<Items>
+  <Item id="sw_jet_mando" name="Mandalorian Jetpack" mesh="sw_jet_mando" culture="Culture.new_mandalorians" weight="9" appearance="2" Type="Cape" value="8500" is_merchandise="true">
+    <ItemComponent><Armor body_armor="4" modifier_group="plate" material_type="Plate"/></ItemComponent>
+  </Item>
+  <Item id="sw_jet_clone" name="Clone Jet Trooper Pack" mesh="sw_jet_clone" culture="Culture.republic" weight="10" appearance="2" Type="Cape" value="8500" is_merchandise="true">
+    <ItemComponent><Armor body_armor="4" modifier_group="plate" material_type="Plate"/></ItemComponent>
+  </Item>
+</Items>

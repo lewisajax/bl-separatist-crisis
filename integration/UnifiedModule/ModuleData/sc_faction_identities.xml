@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FactionIdentities>
+  <Faction id="galactic_republic" color="FF244E94" secondary="FFF4F4F4" palette="9030" icon="9101" sigil="9005" banner="11.9030.9030.4345.4345.764.764.1.0.0.9101.9005.9005.512.512.764.764.1.0.0" />
+  <Faction id="corellia" color="FF28573E" secondary="FFF4F4F4" palette="9031" icon="9201" sigil="9005" banner="11.9031.9031.4345.4345.764.764.1.0.0.9201.9005.9005.512.512.764.764.1.0.0" />
+  <Faction id="mon_cala" color="FF145776" secondary="FFA7E8F2" palette="9032" icon="9105" sigil="9046" banner="11.9032.9032.4345.4345.764.764.1.0.0.9105.9046.9046.512.512.764.764.1.0.0" />
+  <Faction id="separatist" color="FF782D42" secondary="FFF4F4F4" palette="9033" icon="9102" sigil="9005" banner="11.9033.9033.4345.4345.764.764.1.0.0.9102.9005.9005.512.512.764.764.1.0.0" />
+  <Faction id="trade_federation" color="FF604A34" secondary="FFF3B64B" palette="9034" icon="9106" sigil="9014" banner="11.9034.9034.4345.4345.764.764.1.0.0.9106.9014.9014.512.512.764.764.1.0.0" />
+  <Faction id="techno_union" color="FF414B57" secondary="FF70D6F0" palette="9035" icon="9107" sigil="9047" banner="11.9035.9035.4345.4345.764.764.1.0.0.9107.9047.9047.512.512.764.764.1.0.0" />
+  <Faction id="jabiim" color="FF776046" secondary="FFF4F4F4" palette="9036" icon="9108" sigil="9005" banner="11.9036.9036.4345.4345.764.764.1.0.0.9108.9005.9005.512.512.764.764.1.0.0" />
+  <Faction id="neutral_systems" color="FF576F75" secondary="FFF4F4F4" palette="9037" icon="9103" sigil="9005" banner="11.9037.9037.4345.4345.764.764.1.0.0.9103.9005.9005.512.512.764.764.1.0.0" />
+  <Faction id="death_watch" color="FF253348" secondary="FF70D6F0" palette="9038" icon="9206" sigil="9047" banner="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
+  <Faction id="corporate_sector" color="FF186B66" secondary="FFC1FFE2" palette="9039" icon="9109" sigil="9048" banner="11.9039.9039.4345.4345.764.764.1.0.0.9109.9048.9048.512.512.764.764.1.0.0" />
+  <Faction id="chiss_ascendancy" color="FF1A284F" secondary="FFA7E8F2" palette="9040" icon="9110" sigil="9046" banner="11.9040.9040.4345.4345.764.764.1.0.0.9110.9046.9046.512.512.764.764.1.0.0" />
+  <Faction id="hapes" color="FF69418D" secondary="FFF3B64B" palette="9041" icon="9111" sigil="9014" banner="11.9041.9041.4345.4345.764.764.1.0.0.9111.9014.9014.512.512.764.764.1.0.0" />
+  <Faction id="nightsisters" color="FF522745" secondary="FFDD785A" palette="9042" icon="9112" sigil="9025" banner="11.9042.9042.4345.4345.764.764.1.0.0.9112.9025.9025.512.512.764.764.1.0.0" />
+  <Faction id="hutt_cartel" color="FF927120" secondary="FFFCF1CB" palette="9043" icon="9104" sigil="9049" banner="11.9043.9043.4345.4345.764.764.1.0.0.9104.9049.9049.512.512.764.764.1.0.0" />
+  <Faction id="pyke_syndicate" color="FF44632E" secondary="FFC7E681" palette="9044" icon="9113" sigil="9050" banner="11.9044.9044.4345.4345.764.764.1.0.0.9113.9050.9050.512.512.764.764.1.0.0" />
+  <Faction id="black_sun" color="FF1D1D25" secondary="FFF3B64B" palette="9045" icon="9114" sigil="9014" banner="11.9045.9045.4345.4345.764.764.1.0.0.9114.9014.9014.512.512.764.764.1.0.0" />
+  <Faction id="clan:chiss" color="FF1A284F" secondary="FFA7E8F2" palette="9040" icon="9110" sigil="9046" banner="11.9040.9040.4345.4345.764.764.1.0.0.9110.9046.9046.512.512.764.764.1.0.0" />
+</FactionIdentities>

@@ -1,11 +1,159 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <base type="string">
   <BannerIconData>
-    <BannerIconGroup id="91" name="Separatist Crisis" is_pattern="false">
+    <BannerIconGroup id="91" name="Republic, Empire and Jedi" is_pattern="false">
+      <!--Galactic Republic-->
       <Icon id="9101" material_name="sc_faction_banner_icons" texture_index="0" is_reserved="false" />
+      <!--New Republic-->
+      <Icon id="9201" material_name="swtc_symbols_01" texture_index="0" is_reserved="false" />
+      <!--Empire-->
+      <Icon id="9202" material_name="swtc_symbols_01" texture_index="1" is_reserved="false" />
+      <!--Imperial Remnant - legacy duplicate; retained for saved banners-->
+      <Icon id="9203" material_name="swtc_symbols_01" texture_index="2" is_reserved="true" />
+      <!--Player - lightsaber-->
+      <Icon id="9115" material_name="sc_faction_banner_icons" texture_index="14" is_reserved="false" />
+      <!--Player - crossed lightsabers-->
+      <Icon id="9116" material_name="sc_faction_banner_icons" texture_index="15" is_reserved="false" />
+      <!--Republic sectors-->
+      <Icon id="9305" material_name="sc_legions_00_art_icons" texture_index="4" is_reserved="false" />
+      <!--Republic sectors-->
+      <Icon id="9405" material_name="sc_legions_01_art_icons" texture_index="4" is_reserved="false" />
+      <!--Republic sectors-->
+      <Icon id="9505" material_name="sc_legions_02_art_icons" texture_index="4" is_reserved="false" />
+      <!--Republic sectors-->
+      <Icon id="9313" material_name="sc_legions_00_art_icons" texture_index="12" is_reserved="false" />
+      <!--Republic sectors-->
+      <Icon id="9413" material_name="sc_legions_01_art_icons" texture_index="12" is_reserved="false" />
+      <!--Republic sectors-->
+      <Icon id="9513" material_name="sc_legions_02_art_icons" texture_index="12" is_reserved="false" />
+      <!--Clone battalions-->
+      <Icon id="9306" material_name="sc_legions_00_art_icons" texture_index="5" is_reserved="false" />
+      <!--Clone battalions-->
+      <Icon id="9406" material_name="sc_legions_01_art_icons" texture_index="5" is_reserved="false" />
+      <!--Clone battalions-->
+      <Icon id="9506" material_name="sc_legions_02_art_icons" texture_index="5" is_reserved="false" />
+      <!--Clone battalions-->
+      <Icon id="9314" material_name="sc_legions_00_art_icons" texture_index="13" is_reserved="false" />
+      <!--Clone battalions-->
+      <Icon id="9414" material_name="sc_legions_01_art_icons" texture_index="13" is_reserved="false" />
+      <!--Clone battalions-->
+      <Icon id="9514" material_name="sc_legions_02_art_icons" texture_index="13" is_reserved="false" />
+    </BannerIconGroup>
+    <BannerIconGroup id="90" name="Separatists and Droid Industry" is_pattern="false">
+      <!--Separatist Alliance-->
       <Icon id="9102" material_name="sc_faction_banner_icons" texture_index="1" is_reserved="false" />
-      <Icon id="9103" material_name="sc_faction_banner_icons" texture_index="2" is_reserved="false" />
+      <!--CIS-->
+      <Icon id="9205" material_name="swtc_symbols_01" texture_index="4" is_reserved="false" />
+      <!--Trade Federation - freight seal-->
+      <Icon id="9106" material_name="sc_faction_banner_icons" texture_index="5" is_reserved="false" />
+      <!--Techno Union - circuit hub-->
+      <Icon id="9107" material_name="sc_faction_banner_icons" texture_index="6" is_reserved="false" />
+      <!--Corporate Sector - orbital gate-->
+      <Icon id="9109" material_name="sc_faction_banner_icons" texture_index="8" is_reserved="false" />
+      <!--Separatist cells-->
+      <Icon id="9304" material_name="sc_legions_00_art_icons" texture_index="3" is_reserved="false" />
+      <!--Separatist cells-->
+      <Icon id="9404" material_name="sc_legions_01_art_icons" texture_index="3" is_reserved="false" />
+      <!--Separatist cells-->
+      <Icon id="9504" material_name="sc_legions_02_art_icons" texture_index="3" is_reserved="false" />
+      <!--Separatist cells-->
+      <Icon id="9312" material_name="sc_legions_00_art_icons" texture_index="11" is_reserved="false" />
+      <!--Separatist cells-->
+      <Icon id="9412" material_name="sc_legions_01_art_icons" texture_index="11" is_reserved="false" />
+      <!--Separatist cells-->
+      <Icon id="9512" material_name="sc_legions_02_art_icons" texture_index="11" is_reserved="false" />
+      <!--Droid manufacturers-->
+      <Icon id="9308" material_name="sc_legions_00_art_icons" texture_index="7" is_reserved="false" />
+      <!--Droid manufacturers-->
+      <Icon id="9408" material_name="sc_legions_01_art_icons" texture_index="7" is_reserved="false" />
+      <!--Droid manufacturers-->
+      <Icon id="9508" material_name="sc_legions_02_art_icons" texture_index="7" is_reserved="false" />
+      <!--Droid manufacturers-->
+      <Icon id="9316" material_name="sc_legions_00_art_icons" texture_index="15" is_reserved="false" />
+      <!--Droid manufacturers-->
+      <Icon id="9416" material_name="sc_legions_01_art_icons" texture_index="15" is_reserved="false" />
+      <!--Droid manufacturers-->
+      <Icon id="9516" material_name="sc_legions_02_art_icons" texture_index="15" is_reserved="false" />
+    </BannerIconGroup>
+    <BannerIconGroup id="93" name="Mandalorians and Frontier Clans" is_pattern="false">
+      <!--Mandalorian Clans-->
+      <Icon id="9206" material_name="swtc_symbols_01" texture_index="5" is_reserved="false" />
+      <!--Mandalorian houses-->
+      <Icon id="9303" material_name="sc_legions_00_art_icons" texture_index="2" is_reserved="false" />
+      <!--Mandalorian houses-->
+      <Icon id="9403" material_name="sc_legions_01_art_icons" texture_index="2" is_reserved="false" />
+      <!--Mandalorian houses-->
+      <Icon id="9503" material_name="sc_legions_02_art_icons" texture_index="2" is_reserved="false" />
+      <!--Mandalorian houses-->
+      <Icon id="9311" material_name="sc_legions_00_art_icons" texture_index="10" is_reserved="false" />
+      <!--Mandalorian houses-->
+      <Icon id="9411" material_name="sc_legions_01_art_icons" texture_index="10" is_reserved="false" />
+      <!--Mandalorian houses-->
+      <Icon id="9511" material_name="sc_legions_02_art_icons" texture_index="10" is_reserved="false" />
+      <!--Tusken Raiders-->
+      <Icon id="9209" material_name="swtc_symbols_01" texture_index="8" is_reserved="false" />
+      <!--Jawa clans-->
+      <Icon id="9301" material_name="sc_legions_00_art_icons" texture_index="0" is_reserved="false" />
+      <!--Jawa clans-->
+      <Icon id="9401" material_name="sc_legions_01_art_icons" texture_index="0" is_reserved="false" />
+      <!--Jawa clans-->
+      <Icon id="9501" material_name="sc_legions_02_art_icons" texture_index="0" is_reserved="false" />
+      <!--Jawa clans-->
+      <Icon id="9309" material_name="sc_legions_00_art_icons" texture_index="8" is_reserved="false" />
+      <!--Jawa clans-->
+      <Icon id="9409" material_name="sc_legions_01_art_icons" texture_index="8" is_reserved="false" />
+      <!--Jawa clans-->
+      <Icon id="9509" material_name="sc_legions_02_art_icons" texture_index="8" is_reserved="false" />
+    </BannerIconGroup>
+    <BannerIconGroup id="94" name="Cartels and Syndicates" is_pattern="false">
+      <!--Hutt Cartel-->
       <Icon id="9104" material_name="sc_faction_banner_icons" texture_index="3" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9207" material_name="swtc_symbols_01" texture_index="6" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9302" material_name="sc_legions_00_art_icons" texture_index="1" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9402" material_name="sc_legions_01_art_icons" texture_index="1" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9502" material_name="sc_legions_02_art_icons" texture_index="1" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9310" material_name="sc_legions_00_art_icons" texture_index="9" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9410" material_name="sc_legions_01_art_icons" texture_index="9" is_reserved="false" />
+      <!--Hutt Cartel-->
+      <Icon id="9510" material_name="sc_legions_02_art_icons" texture_index="9" is_reserved="false" />
+      <!--Pyke Syndicate - veil-->
+      <Icon id="9113" material_name="sc_faction_banner_icons" texture_index="12" is_reserved="false" />
+      <!--Black Sun - fractured eclipse-->
+      <Icon id="9114" material_name="sc_faction_banner_icons" texture_index="13" is_reserved="false" />
+      <!--Criminal syndicates-->
+      <Icon id="9307" material_name="sc_legions_00_art_icons" texture_index="6" is_reserved="false" />
+      <!--Criminal syndicates-->
+      <Icon id="9407" material_name="sc_legions_01_art_icons" texture_index="6" is_reserved="false" />
+      <!--Criminal syndicates-->
+      <Icon id="9507" material_name="sc_legions_02_art_icons" texture_index="6" is_reserved="false" />
+      <!--Criminal syndicates-->
+      <Icon id="9315" material_name="sc_legions_00_art_icons" texture_index="14" is_reserved="false" />
+      <!--Criminal syndicates-->
+      <Icon id="9415" material_name="sc_legions_01_art_icons" texture_index="14" is_reserved="false" />
+      <!--Criminal syndicates-->
+      <Icon id="9515" material_name="sc_legions_02_art_icons" texture_index="14" is_reserved="false" />
+    </BannerIconGroup>
+    <BannerIconGroup id="95" name="Independent Worlds" is_pattern="false">
+      <!--Neutral Systems-->
+      <Icon id="9103" material_name="sc_faction_banner_icons" texture_index="2" is_reserved="false" />
+      <!--Mon Cala - tidal crest-->
+      <Icon id="9105" material_name="sc_faction_banner_icons" texture_index="4" is_reserved="false" />
+      <!--Jabiim - storm lance-->
+      <Icon id="9108" material_name="sc_faction_banner_icons" texture_index="7" is_reserved="false" />
+      <!--Chiss Ascendancy - polar star-->
+      <Icon id="9110" material_name="sc_faction_banner_icons" texture_index="9" is_reserved="false" />
+      <!--Hapes - astral crown-->
+      <Icon id="9111" material_name="sc_faction_banner_icons" texture_index="10" is_reserved="false" />
+      <!--Nightsisters - lunar talon-->
+      <Icon id="9112" material_name="sc_faction_banner_icons" texture_index="11" is_reserved="false" />
+      <!--Kashyyyk-->
+      <Icon id="9208" material_name="swtc_symbols_01" texture_index="7" is_reserved="false" />
     </BannerIconGroup>
     <BannerColors>
       <Color id="9001" hex="FF2878C7" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
@@ -13,6 +161,43 @@
       <Color id="9003" hex="FF854DB8" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
       <Color id="9004" hex="FFE6A52A" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
       <Color id="9005" hex="FFF4F4F4" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9010" hex="FF183B70" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9011" hex="FF236C60" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9012" hex="FF7750A9" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9013" hex="FF20232A" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9014" hex="FFF3B64B" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9015" hex="FF965A1D" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9016" hex="FF276B91" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9017" hex="FF1D5963" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9018" hex="FF205C39" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9019" hex="FF642A28" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9020" hex="FFAA9A60" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9021" hex="FF512F56" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9022" hex="FF213C4E" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9023" hex="FF782E45" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9024" hex="FFB6D8E8" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9025" hex="FFDD785A" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9030" hex="FF244E94" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9031" hex="FF28573E" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9032" hex="FF145776" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9033" hex="FF782D42" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9034" hex="FF604A34" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9035" hex="FF414B57" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9036" hex="FF776046" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9037" hex="FF576F75" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9038" hex="FF253348" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9039" hex="FF186B66" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9040" hex="FF1A284F" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9041" hex="FF69418D" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9042" hex="FF522745" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9043" hex="FF927120" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9044" hex="FF44632E" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9045" hex="FF1D1D25" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9046" hex="FFA7E8F2" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9047" hex="FF70D6F0" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9048" hex="FFC1FFE2" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9049" hex="FFFCF1CB" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
+      <Color id="9050" hex="FFC7E681" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />
     </BannerColors>
   </BannerIconData>
 </base>

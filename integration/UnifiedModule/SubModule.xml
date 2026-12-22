@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Module>
-  <Name value="Separatist Crisis - Total Conversion" />
+  <Name value="Separatist Crisis - Conversion Module 2" />
   <Id value="SeparatistCrisis" />
   <Version value="v1.0.0" />
   <ModuleType value="Community" />
@@ -9,24 +9,17 @@
   <SingleplayerModule value="true" />
   <MultiplayerModule value="false" />
   <DependedModules>
-    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2" />
-    <DependedModule Id="Bannerlord.UIExtenderEx" DependentVersion="v3.0.1" />
-    <DependedModule Id="Native" DependentVersion="v1.5.7" />
-    <DependedModule Id="SandBoxCore" DependentVersion="v1.5.7" />
-    <DependedModule Id="Sandbox" DependentVersion="v1.5.7" />
-    <DependedModule Id="StoryMode" DependentVersion="v1.5.7" />
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Bannerlord.ButterLib" />
+    <DependedModule Id="Bannerlord.UIExtenderEx" />
   </DependedModules>
-  <DependedModuleMetadatas>
-    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" version="v2.4.2" />
-    <DependedModuleMetadata id="Bannerlord.UIExtenderEx" order="LoadBeforeThis" version="v3.0.1" />
-    <DependedModuleMetadata id="Native" order="LoadBeforeThis" version="v1.5.7.*" />
-    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" version="v1.5.7.*" />
-    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" version="v1.5.7.*" />
-    <DependedModuleMetadata id="StoryMode" order="LoadBeforeThis" version="v1.5.7.*" />
-    <DependedModuleMetadata id="CustomBattle" order="LoadBeforeThis" version="v1.5.7.*" optional="true" />
-    <DependedModuleMetadata id="BirthAndDeath" order="LoadBeforeThis" version="v1.5.7.*" optional="true" />
-  </DependedModuleMetadatas>
   <SubModules>
+    <SubModule>
+      <Name value="SeparatistCrisis Shader Auto-Install" />
+      <DLLName value="SeparatistCrisis.ShaderSync.dll" />
+      <SubModuleClassType value="SeparatistCrisis.ShaderSync.Entry" />
+      <Tags />
+    </SubModule>
     <SubModule>
       <Name value="SeparatistCrisis.Items" />
       <DLLName value="SeparatistCrisis.Items.dll" />
@@ -45,7 +38,7 @@
       <SubModuleClassType value="SeparatistCrisis.SubModule" />
       <Tags />
     </SubModule>
-  <SubModule>
+    <SubModule>
       <Name value="LAAT Gunship Prototype" />
       <DLLName value="SeparatistCrisis.GunshipTest.dll" />
       <SubModuleClassType value="SeparatistCrisis.GunshipTest.SubModule" />
@@ -84,14 +77,207 @@
       <SubModuleClassType value="SWScopedReticle.Entry" />
       <Tags />
     </SubModule>
-    
-      <SubModule>
+    <SubModule>
       <Name value="BARC Formation Spacing and Support Hand" />
       <DLLName value="SWBarc.dll" />
       <SubModuleClassType value="SWBarc.Entry" />
       <Tags />
     </SubModule>
-  
+    <SubModule>
+      <Name value="SeparatistCrisis Force Powers" />
+      <DLLName value="SeparatistCrisis.Force.dll" />
+      <SubModuleClassType value="SeparatistCrisis.Force.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Force Troop Trees and AI" />
+      <DLLName value="SeparatistCrisis.ForceTroops.dll" />
+      <SubModuleClassType value="SeparatistCrisis.ForceTroops.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Galaxy Map Lighting Restore" />
+      <DLLName value="SeparatistCrisis.MapLighting.dll" />
+      <SubModuleClassType value="SeparatistCrisis.MapLighting.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Field Maps" />
+      <DLLName value="SeparatistCrisis.FieldMaps.dll" />
+      <SubModuleClassType value="SeparatistCrisis.FieldMaps.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Combat Audio" />
+      <DLLName value="SeparatistCrisis.CommandAudio.dll" />
+      <SubModuleClassType value="SeparatistCrisis.BlasterTest.AudioEntry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Republic Loading Art and NPC Loadouts" />
+      <DLLName value="SeparatistCrisis.LoadoutArt.dll" />
+      <SubModuleClassType value="SeparatistCrisis.LoadoutArt.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Field Battle Takeover" />
+      <DLLName value="SeparatistCrisis.Takeover.dll" />
+      <SubModuleClassType value="SeparatistCrisis.Takeover.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Jedi Saber Equipment" />
+      <DLLName value="SeparatistCrisis.JediSabers.dll" />
+      <SubModuleClassType value="SeparatistCrisis.JediSabers.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC BARC Engine Audio" />
+      <DLLName value="SeparatistCrisis.BarcAudio.dll" />
+      <SubModuleClassType value="SeparatistCrisis.BarcAudio.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Native Saber Guard and Longevity" />
+      <DLLName value="SCNativeGuard.dll" />
+      <SubModuleClassType value="SCNativeGuard.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC City Services" />
+      <DLLName value="SCCityServices.dll" />
+      <SubModuleClassType value="SCCity.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Settlement Notable Names" />
+      <DLLName value="SCNotableNames.dll" />
+      <SubModuleClassType value="SCNotableNames.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Loading Screen Rotation" />
+      <DLLName value="SeparatistCrisis.LoadingRotation.dll" />
+      <SubModuleClassType value="SeparatistCrisis.LoadingRotation.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Separatist Crisis Bounty Score" />
+      <DLLName value="SeparatistCrisis.BountyScore.dll" />
+      <SubModuleClassType value="SCBountyScore.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Rapid Fire and Pistol Audio" />
+      <DLLName value="SCRapidFire.dll" />
+      <SubModuleClassType value="SCRapidFire.Entry" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+    <SubModule>
+      <Name value="SC Tester Bug Fixes" />
+      <DLLName value="SCRemainingFixes.dll" />
+      <SubModuleClassType value="SCRemainingFixes.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Party Wage Culture Guard" />
+      <DLLName value="SCWageGuard.dll" />
+      <SubModuleClassType value="SCWageGuard.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Bounty Board Guard" />
+      <DLLName value="SCBountyBoardGuard.dll" />
+      <SubModuleClassType value="SCBountyBoardGuard.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Droideka Party Preview" />
+      <DLLName value="SCDroidekaPreview.dll" />
+      <SubModuleClassType value="SCDroidekaPreview.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Combat Corrections" />
+      <DLLName value="SCCombatFix.dll" />
+      <SubModuleClassType value="SCCombatFix.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Bounty Patrol" />
+      <DLLName value="SCBountyPatrol.dll" />
+      <SubModuleClassType value="SCBountyPatrol.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Unified Clone Recruitment" />
+      <DLLName value="SCCloneTree.dll" />
+      <SubModuleClassType value="SCCloneTree.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Desert Stronghold Trial Deployment" />
+      <DLLName value="SCTrial.Rear.dll" />
+      <SubModuleClassType value="SCTrial.RearDeployment" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Core Jetpacks" />
+      <DLLName value="SCFlight.dll" />
+      <SubModuleClassType value="SWTC.Sound.FlightEntry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Core Walker" />
+      <DLLName value="SCWalker.dll" />
+      <SubModuleClassType value="SWTC.Sound.WalkerEntry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="Core Siege Defence UI" />
+      <DLLName value="SCSiegeDefence.dll" />
+      <SubModuleClassType value="SCSiegeDefence.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Droid Economy" />
+      <DLLName value="SCDroidEconomy.dll" />
+      <SubModuleClassType value="SCDroidEconomy.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC AI Wanted Bounty Board" />
+      <DLLName value="SCAIBountyBoard.dll" />
+      <SubModuleClassType value="SCAIBountyBoard.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Droideka Independent Tableau" />
+      <DLLName value="SCDroidekaTableauFix.dll" />
+      <SubModuleClassType value="SCDroidekaTableauFix.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Character Creation Stance" />
+      <DLLName value="SCStance.dll" />
+      <SubModuleClassType value="SCStance.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Hideout Culture Correction" />
+      <DLLName value="SCHideoutCulture.dll" />
+      <SubModuleClassType value="SCHideoutCulture.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Regional Clone Recruitment" />
+      <DLLName value="SCRegionalClones.dll" />
+      <SubModuleClassType value="SCRegionalClones.SubModule" />
+      <Tags />
+    </SubModule>
   </SubModules>
   <Xmls>
     <XmlNode>
@@ -182,6 +368,14 @@
         <GameType value="CampaignStoryMode" />
         <GameType value="CustomGame" />
         <GameType value="EditorGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="swsc_b2_troops" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
@@ -308,6 +502,13 @@
     </XmlNode>
     <XmlNode>
       <XmlName id="GameText" path="sc_culture_strings" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="sc_wanderer_strings" />
       <IncludedGameTypes>
         <GameType value="Campaign" />
         <GameType value="CampaignStoryMode" />
@@ -1153,15 +1354,6 @@
       <XmlName id="Monsters" path="swsc_laat_monsters" />
     </XmlNode>
     <XmlNode>
-      <XmlName id="NPCCharacters" path="swsc_blaster_qa_troops" />
-      <IncludedGameTypes>
-        <GameType value="Campaign" />
-        <GameType value="CampaignStoryMode" />
-        <GameType value="CustomGame" />
-        <GameType value="EditorGame" />
-      </IncludedGameTypes>
-    </XmlNode>
-    <XmlNode>
       <XmlName id="Monsters" path="dka_monsters" />
       <IncludedGameTypes>
         <GameType value="Campaign" />
@@ -1206,5 +1398,52 @@
         <GameType value="EditorGame" />
       </IncludedGameTypes>
     </XmlNode>
-  <XmlNode><XmlName id="Items" path="swsc_b2_items" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Monsters" path="swsc_b2_monsters" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /></IncludedGameTypes></XmlNode><XmlNode><XmlName id="NPCCharacters" path="swsc_b2_troops" /><IncludedGameTypes><GameType value="Campaign" /><GameType value="CampaignStoryMode" /><GameType value="CustomGame" /></IncludedGameTypes></XmlNode></Xmls>
+    <XmlNode>
+      <XmlName id="Items" path="swsc_b2_items" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Monsters" path="swsc_b2_monsters" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Monsters" path="swsc_b1_monsters" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="sc_force_troops" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Monsters" path="sc_hemp_race_monsters" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="sc_droid_companions" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
 </Module>

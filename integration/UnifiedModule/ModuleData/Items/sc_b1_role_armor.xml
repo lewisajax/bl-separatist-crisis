@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item id="sc_b1_security_head" name="B1 Security Droid Head" mesh="b1_droid_head_security001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="14" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_security_body" name="B1 Security Droid Body" mesh="b1_droid_body_security001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="20" leg_armor="9" arm_armor="6" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_security_backpack" name="B1 Security Droid Backpack" mesh="b1_droid_backpack_security001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="14" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_security_hands" name="B1 Security Droid Hands" mesh="b1_droid_hands_security001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_security_feet" name="B1 Security Droid Feet" mesh="b1_droid_feet_security001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_commander_head" name="B1 Commander Droid Head" mesh="b1_droid_head_commander01" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="19" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_commander_body" name="B1 Commander Droid Body" mesh="b1_droid_body_commander01" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="26" leg_armor="12" arm_armor="8" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_commander_backpack" name="B1 Commander Droid Backpack" mesh="b1_droid_backpack_commander01" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="17" arm_armor="9" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_commander_hands" name="B1 Commander Droid Hands" mesh="b1_droid_hands_commander01" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="15" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_commander_feet" name="B1 Commander Droid Feet" mesh="b1_droid_feet_commander01" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="20" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_marksman_head" name="B1 Marksman Droid Head" mesh="b1_droid_head_marksman001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="13" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_marksman_body" name="B1 Marksman Droid Body" mesh="b1_droid_body_marksman001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="18" leg_armor="8" arm_armor="5" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_marksman_backpack" name="B1 Marksman Droid Backpack" mesh="b1_droid_backpack_marksman001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="12" arm_armor="6" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_marksman_hands" name="B1 Marksman Droid Hands" mesh="b1_droid_hands_marksman001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_marksman_feet" name="B1 Marksman Droid Feet" mesh="b1_droid_feet_marksman001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="15" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_heavy_head" name="B1 Heavy Droid Head" mesh="b1_droid_head_heavyunit01" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="19" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_heavy_body" name="B1 Heavy Droid Body" mesh="b1_droid_body_heavyunit01" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="26" leg_armor="12" arm_armor="8" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_heavy_backpack" name="B1 Heavy Droid Backpack" mesh="b1_droid_backpack_heavyunit01" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="17" arm_armor="10" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_heavy_hands" name="B1 Heavy Droid Hands" mesh="b1_droid_hands_heavyunit01" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="15" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_heavy_feet" name="B1 Heavy Droid Feet" mesh="b1_droid_feet_heavyunit01" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="20" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_enforcer_head" name="B1 Enforcer Droid Head" mesh="b1_droid_head_enforcer001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="13" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_enforcer_body" name="B1 Enforcer Droid Body" mesh="b1_droid_body_enforcer001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="19" leg_armor="9" arm_armor="5" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_enforcer_backpack" name="B1 Enforcer Droid Backpack" mesh="b1_droid_backpack_enforcer001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="13" arm_armor="6" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_enforcer_hands" name="B1 Enforcer Droid Hands" mesh="b1_droid_hands_enforcer001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="11" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_enforcer_feet" name="B1 Enforcer Droid Feet" mesh="b1_droid_feet_enforcer001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_grapple_head" name="B1 Grapple Droid Head" mesh="b1_droid_head_grapple0001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="14" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_grapple_body" name="B1 Grapple Droid Body" mesh="b1_droid_body_grapple0001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="20" leg_armor="9" arm_armor="6" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_grapple_backpack" name="B1 Grapple Droid Backpack" mesh="b1_droid_backpack_grapple0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="13" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_grapple_hands" name="B1 Grapple Droid Hands" mesh="b1_droid_hands_grapple0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_grapple_feet" name="B1 Grapple Droid Feet" mesh="b1_droid_feet_grapple0001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="17" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_air_head" name="B1 Air Droid Head" mesh="b1_droid_head_airunit0001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="15" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_air_body" name="B1 Air Droid Body" mesh="b1_droid_body_airunit0001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="21" leg_armor="10" arm_armor="6" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_air_backpack" name="B1 Air Droid Backpack" mesh="b1_droid_backpack_airunit0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="14" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_air_hands" name="B1 Air Droid Hands" mesh="b1_droid_hands_airunit0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_air_feet" name="B1 Air Droid Feet" mesh="b1_droid_feet_airunit0001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="17" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_veteran_head" name="B1 Veteran Droid Head" mesh="b1_droid_head_veteran0001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="6120">
+    <ItemComponent>
+      <Armor head_armor="12" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_veteran_body" name="B1 Veteran Droid Body" mesh="b1_droid_body_veteran0001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="18000">
+    <ItemComponent>
+      <Armor body_armor="18" leg_armor="8" arm_armor="5" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_veteran_backpack" name="B1 Veteran Droid Backpack" mesh="b1_droid_backpack_veteran0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="3120">
+    <ItemComponent>
+      <Armor body_armor="12" arm_armor="6" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_veteran_hands" name="B1 Veteran Droid Hands" mesh="b1_droid_hands_veteran0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_b1_veteran_feet" name="B1 Veteran Droid Feet" mesh="b1_droid_feet_veteran0001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2950">
+    <ItemComponent>
+      <Armor leg_armor="15" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+<Item id="sc_b1_veteran_head_sc_damaged" name="Damaged B1 Veteran Droid Head" mesh="b1_droid_head_veteran0001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="3672">
+    <ItemComponent>
+      <Armor head_armor="7" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_veteran_backpack_sc_damaged" name="Damaged B1 Veteran Droid Backpack" mesh="b1_droid_backpack_veteran0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="1872">
+    <ItemComponent>
+      <Armor body_armor="7" arm_armor="3" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_veteran_body_sc_damaged" name="Damaged B1 Veteran Droid Body" mesh="b1_droid_body_veteran0001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="10800">
+    <ItemComponent>
+      <Armor body_armor="10" leg_armor="4" arm_armor="3" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_veteran_hands_sc_damaged" name="Damaged B1 Veteran Droid Hands" mesh="b1_droid_hands_veteran0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="1770">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_veteran_feet_sc_damaged" name="Damaged B1 Veteran Droid Feet" mesh="b1_droid_feet_veteran0001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="1770">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_security_head_sc_worn" name="Worn B1 Security Droid Head" mesh="b1_droid_head_security001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="4896">
+    <ItemComponent>
+      <Armor head_armor="11" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_security_backpack_sc_worn" name="Worn B1 Security Droid Backpack" mesh="b1_droid_backpack_security001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="2496">
+    <ItemComponent>
+      <Armor body_armor="11" arm_armor="5" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_security_body_sc_worn" name="Worn B1 Security Droid Body" mesh="b1_droid_body_security001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="14400">
+    <ItemComponent>
+      <Armor body_armor="16" leg_armor="7" arm_armor="4" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_security_hands_sc_worn" name="Worn B1 Security Droid Hands" mesh="b1_droid_hands_security001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2360">
+    <ItemComponent>
+      <Armor arm_armor="9" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_security_feet_sc_worn" name="Worn B1 Security Droid Feet" mesh="b1_droid_feet_security001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2360">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_heavy_head_sc_worn" name="Worn B1 Heavy Droid Head" mesh="b1_droid_head_heavyunit01" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="4896">
+    <ItemComponent>
+      <Armor head_armor="15" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_heavy_backpack_sc_worn" name="Worn B1 Heavy Droid Backpack" mesh="b1_droid_backpack_heavyunit01" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="2496">
+    <ItemComponent>
+      <Armor body_armor="13" arm_armor="8" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_heavy_body_sc_worn" name="Worn B1 Heavy Droid Body" mesh="b1_droid_body_heavyunit01" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="14400">
+    <ItemComponent>
+      <Armor body_armor="20" leg_armor="9" arm_armor="6" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_heavy_hands_sc_worn" name="Worn B1 Heavy Droid Hands" mesh="b1_droid_hands_heavyunit01" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2360">
+    <ItemComponent>
+      <Armor arm_armor="12" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_heavy_feet_sc_worn" name="Worn B1 Heavy Droid Feet" mesh="b1_droid_feet_heavyunit01" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2360">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_enforcer_head_sc_damaged" name="Damaged B1 Enforcer Droid Head" mesh="b1_droid_head_enforcer001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="3672">
+    <ItemComponent>
+      <Armor head_armor="7" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_enforcer_backpack_sc_damaged" name="Damaged B1 Enforcer Droid Backpack" mesh="b1_droid_backpack_enforcer001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="1872">
+    <ItemComponent>
+      <Armor body_armor="7" arm_armor="3" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_enforcer_body_sc_damaged" name="Damaged B1 Enforcer Droid Body" mesh="b1_droid_body_enforcer001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="10800">
+    <ItemComponent>
+      <Armor body_armor="11" leg_armor="5" arm_armor="3" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_enforcer_hands_sc_damaged" name="Damaged B1 Enforcer Droid Hands" mesh="b1_droid_hands_enforcer001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="1770">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_enforcer_feet_sc_damaged" name="Damaged B1 Enforcer Droid Feet" mesh="b1_droid_feet_enforcer001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="1770">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_grapple_head_sc_worn" name="Worn B1 Grapple Droid Head" mesh="b1_droid_head_grapple0001" culture="Culture.separatist" weight="2.1" appearance="1" Type="HeadArmor" is_merchandise="false" value="4896">
+    <ItemComponent>
+      <Armor head_armor="11" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_grapple_backpack_sc_worn" name="Worn B1 Grapple Droid Backpack" mesh="b1_droid_backpack_grapple0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="Cape" is_merchandise="false" value="2496">
+    <ItemComponent>
+      <Armor body_armor="10" arm_armor="5" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_grapple_body_sc_worn" name="Worn B1 Grapple Droid Body" mesh="b1_droid_body_grapple0001" culture="Culture.separatist" weight="10" appearance="1" Type="BodyArmor" is_merchandise="false" value="14400">
+    <ItemComponent>
+      <Armor body_armor="16" leg_armor="7" arm_armor="4" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_grapple_hands_sc_worn" name="Worn B1 Grapple Droid Hands" mesh="b1_droid_hands_grapple0001" culture="Culture.separatist" weight="2.2" appearance="1" Type="HandArmor" is_merchandise="false" value="2360">
+    <ItemComponent>
+      <Armor arm_armor="9" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item><Item id="sc_b1_grapple_feet_sc_worn" name="Worn B1 Grapple Droid Feet" mesh="b1_droid_feet_grapple0001" culture="Culture.separatist" weight="1.8" appearance="1" Type="LegArmor" is_merchandise="false" value="2360">
+    <ItemComponent>
+      <Armor leg_armor="13" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item></Items>

@@ -2815,15 +2815,15 @@
     <xsl:attribute name="{name()}">Culture.neutral_systems</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.sea_raiders']">
-    <xsl:attribute name="{name()}">Culture.quarren_raiders</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.forest_bandits</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.mountain_bandits' or .='Culture.forest_bandits']">
-    <xsl:attribute name="{name()}">Culture.weequay_pirates</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.sea_raiders</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.desert_bandits']">
-    <xsl:attribute name="{name()}">Culture.zygerrian_slavers</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.desert_bandits</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.steppe_bandits']">
-    <xsl:attribute name="{name()}">Culture.trandoshan_slavers</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.mountain_bandits</xsl:attribute>
   </xsl:template>
 </xsl:stylesheet>

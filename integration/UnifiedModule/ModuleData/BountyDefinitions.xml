@@ -1,115 +1,240 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <BountyDefinitions>
 
-	<BountyDefinition id="wandering_lord_bounty" spawnType="Wandering">
-		<Name>Wanted Criminal</Name>
-		<Description>A notorious wandering Republic officer has a price on their head.</Description>
-		<ValueRange min="500" max="5000" />
-		<ExpiryDaysRange min="10" max="30" />
+	<!-- ================= GALACTIC REPUBLIC CONTRACTS ================= -->
+
+	<BountyDefinition id="rep_wandering_cis_officer" spawnType="Wandering">
+		<Name>Wanted Separatist Commander</Name>
+		<Description>A Separatist field officer wanted by Republic Intelligence for war crimes in the Outer Rim.</Description>
+		<ValueRange min="1500" max="5500" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>separatist</FactionId>
+		<BountyFactionId>galactic_republic</BountyFactionId>
+		<ExistingLordId></ExistingLordId>
+	</BountyDefinition>
+
+	<BountyDefinition id="rep_settlement_cis_cell" spawnType="SettlementGang">
+		<Name>Separatist Sabotage Cell</Name>
+		<Description>A covert Separatist strike cell has entrenched itself outside a Republic village, ambushing supply convoys.</Description>
+		<ValueRange min="1200" max="4200" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>galactic_republic</FactionId>
+		<TargetFactionId>separatist</TargetFactionId>
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Commander Vexor</NameText>
+			<AgeRange min="28" max="46" />
+			<BodyProperties version="4" age="32.0" weight="0.42" build="0.35"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+			<Equipment>
+				<Slot name="Weapon0" item="ancient_vibrosword" />
+			</Equipment>
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<BountyDefinition id="rep_separatist_patrol" spawnType="PatrolParty">
+		<Name>Separatist Recon Patrol</Name>
+		<Description>A Separatist battle droid patrol has been raiding shipping lanes near Republic space. Eliminate the patrol and capture its commander.</Description>
+		<ValueRange min="1400" max="4800" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>separatist</FactionId>
+		<BountyFactionId>galactic_republic</BountyFactionId>
+		<PatrolRadius>16</PatrolRadius>
+		<Troop id="separatist_b1_battle_droid" count="12" />
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Tactical Captain Krellis</NameText>
+			<AgeRange min="26" max="44" />
+			<BodyProperties version="4" age="30.5" weight="0.38" build="0.30"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<BountyDefinition id="rep_alley_racketeer" spawnType="Alley">
+		<Name>Black Market Enforcer</Name>
+		<Description>A syndicate enforcer working with Separatist smugglers has seized a back alley in a Republic city.</Description>
+		<ValueRange min="1000" max="3800" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>galactic_republic</FactionId>
+		<TargetFactionId>separatist</TargetFactionId>
+		<Troop id="weequay_pirates_raider" count="5" />
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Drazk the Broker</NameText>
+			<AgeRange min="25" max="45" />
+			<BodyProperties version="4" age="35.0" weight="0.45" build="0.40"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<BountyDefinition id="rep_in_settlement_spy" spawnType="InSettlement">
+		<Name>Separatist Sleeper Agent</Name>
+		<Description>A Separatist intelligence operative is hiding among civilians in a Republic village. Walk the settlement, confront them, and bring them in alive.</Description>
+		<ValueRange min="1200" max="4000" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>galactic_republic</FactionId>
+		<TargetFactionId>separatist</TargetFactionId>
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Agent Marn Solis</NameText>
+			<AgeRange min="24" max="42" />
+			<BodyProperties version="4" age="28.0" weight="0.34" build="0.25"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+			<Equipment>
+				<Slot name="Weapon0" item="ancient_vibrosword" />
+			</Equipment>
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<BountyDefinition id="rep_tavern_syndicate_boss" spawnType="Tavern">
+		<Name>Cantina Syndicate Boss</Name>
+		<Description>A ruthless underworld boss funding Separatist gunrunners is holding court in a Republic cantina with hired muscle.</Description>
+		<ValueRange min="1500" max="5500" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>galactic_republic</FactionId>
+		<TargetFactionId>separatist</TargetFactionId>
+		<ThugCount>3</ThugCount>
+		<Troop id="weequay_pirates_raider" count="3" />
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Varek Tor</NameText>
+			<AgeRange min="30" max="48" />
+			<BodyProperties version="4" age="38.0" weight="0.48" build="0.44"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<BountyDefinition id="rep_hideout_pirate_boss" spawnType="HideoutBoss">
+		<Name>Outer Rim Pirate Captain</Name>
+		<Description>A pirate warlord preying on Republic hyperlanes has fortified a nearby hideout. Clear the hideout and capture the captain.</Description>
+		<ValueRange min="1800" max="5200" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>galactic_republic</FactionId>
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Captain Rask Vor</NameText>
+			<AgeRange min="28" max="48" />
+			<BodyProperties version="4" age="36.0" weight="0.44" build="0.38"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<!-- ================= SEPARATIST (CIS) CONTRACTS ================= -->
+
+	<BountyDefinition id="cis_wandering_rep_officer" spawnType="Wandering">
+		<Name>Wanted Republic Officer</Name>
+		<Description>A Republic field commander with a high price on their head from the Separatist Council.</Description>
+		<ValueRange min="1500" max="5500" />
+		<ExpiryDaysRange min="21" max="45" />
 		<FactionId>galactic_republic</FactionId>
 		<BountyFactionId>separatist</BountyFactionId>
 		<ExistingLordId></ExistingLordId>
 	</BountyDefinition>
 
-	<BountyDefinition id="settlement_gang_bounty" spawnType="SettlementGang">
-		<Name>Gang Leader</Name>
-		<Description>A cell of Separatist operatives has entrenched itself near a Republic village.</Description>
-		<ValueRange min="500" max="5000" />
-		<ExpiryDaysRange min="10" max="30" />
+	<BountyDefinition id="cis_republic_patrol" spawnType="PatrolParty">
+		<Name>Republic Strike Patrol</Name>
+		<Description>A Republic clone patrol has crossed into Separatist space. Intercept the squad and capture its officer.</Description>
+		<ValueRange min="1500" max="5000" />
+		<ExpiryDaysRange min="21" max="45" />
 		<FactionId>galactic_republic</FactionId>
-		<TargetFactionId>separatist</TargetFactionId>
+		<BountyFactionId>separatist</BountyFactionId>
+		<PatrolRadius>16</PatrolRadius>
+		<Troop id="republic_clone_trooper" count="10" />
 		<HeroTemplate>
 			<CharacterTemplateId>jabba</CharacterTemplateId>
-			<NameText>Gang Leader</NameText>
-			<AgeRange min="25" max="45" />
-			<BodyProperties version="4" age="22.12" weight="0.388" build="0.2513"
-							key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+			<NameText>Lieutenant Corvus</NameText>
+			<AgeRange min="25" max="40" />
+			<BodyProperties version="4" age="29.0" weight="0.40" build="0.35"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+		</HeroTemplate>
+	</BountyDefinition>
+
+	<BountyDefinition id="cis_settlement_rep_cell" spawnType="SettlementGang">
+		<Name>Republic Guerrilla Cell</Name>
+		<Description>Republic insurgents have established a staging camp near a Separatist settlement. Crush the cell and capture their leader.</Description>
+		<ValueRange min="1300" max="4400" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>separatist</FactionId>
+		<TargetFactionId>galactic_republic</TargetFactionId>
+		<HeroTemplate>
+			<CharacterTemplateId>jabba</CharacterTemplateId>
+			<NameText>Sergeant Halen</NameText>
+			<AgeRange min="26" max="42" />
+			<BodyProperties version="4" age="31.0" weight="0.40" build="0.36"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
 			<Equipment>
+				<Slot name="Weapon0" item="ancient_vibrosword" />
 			</Equipment>
 		</HeroTemplate>
 	</BountyDefinition>
 
-	<BountyDefinition id="separatist_patrol" spawnType="PatrolParty">
-		<Name>Separatist Patrol</Name>
-		<Description>A Separatist patrol has been spotted in the area.</Description>
-		<FactionId>separatist</FactionId>
-		<BountyFactionId>galactic_republic</BountyFactionId>
-		<PatrolRadius>15</PatrolRadius>
-		<Troop id="aserai_recruit" count="10" />
-		<HeroTemplate>
-			<CharacterTemplateId>jabba</CharacterTemplateId>
-			<NameText>Separatist Patrol Leader</NameText>
-			<AgeRange min="25" max="45" />
-			<BodyProperties version="4" age="22.12" weight="0.388" build="0.2513"
-							key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
-		</HeroTemplate>
-	</BountyDefinition>
-
-	<BountyDefinition id="hideout_boss_bounty" spawnType="HideoutBoss">
-		<Name>Hideout Boss</Name>
-		<Description>A bandit chieftain has holed up in a nearby hideout, wanted by the Separatists.</Description>
-		<ValueRange min="500" max="5000" />
-		<ExpiryDaysRange min="10" max="30" />
+	<BountyDefinition id="cis_hideout_boss" spawnType="HideoutBoss">
+		<Name>Slaver Chieftain</Name>
+		<Description>A rogue raider chieftain has been hitting Trade Federation freighters from a nearby hideout.</Description>
+		<ValueRange min="1600" max="5000" />
+		<ExpiryDaysRange min="21" max="45" />
 		<FactionId>separatist</FactionId>
 		<HeroTemplate>
 			<CharacterTemplateId>jabba</CharacterTemplateId>
-			<NameText>Bandit Chieftain</NameText>
-			<AgeRange min="25" max="45" />
-			<BodyProperties version="4" age="22.12" weight="0.388" build="0.2513"
-							key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+			<NameText>Boss Krassk</NameText>
+			<AgeRange min="28" max="46" />
+			<BodyProperties version="4" age="34.0" weight="0.46" build="0.42"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
 		</HeroTemplate>
 	</BountyDefinition>
 
-	<BountyDefinition id="alley_bounty" spawnType="Alley">
-		<Name>Alley Boss</Name>
-		<Description>A Separatist gang has muscled into a back alley of a Republic town.</Description>
-		<ValueRange min="500" max="5000" />
-		<ExpiryDaysRange min="10" max="30" />
-		<FactionId>galactic_republic</FactionId>
-		<TargetFactionId>separatist</TargetFactionId>
-		<Troop id="looter" count="4" />
+	<BountyDefinition id="cis_tavern_informant" spawnType="Tavern">
+		<Name>Republic Informant</Name>
+		<Description>A Republic spy master has taken over a Separatist cantina with armed bodyguards. Capture them alive for interrogation.</Description>
+		<ValueRange min="1400" max="5200" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>separatist</FactionId>
+		<TargetFactionId>galactic_republic</TargetFactionId>
+		<ThugCount>3</ThugCount>
+		<Troop id="trandoshan_slavers_raider" count="3" />
 		<HeroTemplate>
 			<CharacterTemplateId>jabba</CharacterTemplateId>
-			<NameText>Alley Boss</NameText>
-			<AgeRange min="25" max="45" />
-			<BodyProperties version="4" age="22.12" weight="0.388" build="0.2513"
-							key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
+			<NameText>Orven Kade</NameText>
+			<AgeRange min="27" max="44" />
+			<BodyProperties version="4" age="33.0" weight="0.39" build="0.32"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
 		</HeroTemplate>
 	</BountyDefinition>
 
-	<BountyDefinition id="in_settlement_bounty" spawnType="InSettlement">
-		<Name>Hidden Fugitive</Name>
-		<Description>A Separatist agent is hiding among the villagers in Republic territory, unarmed but dangerous.</Description>
-		<ValueRange min="500" max="5000" />
-		<ExpiryDaysRange min="10" max="30" />
-		<FactionId>galactic_republic</FactionId>
-		<TargetFactionId>separatist</TargetFactionId>
+	<!-- ================= MANDALORIAN & HUTT CONTRACTS ================= -->
+
+	<BountyDefinition id="mando_death_watch_patrol" spawnType="PatrolParty">
+		<Name>Death Watch Raider Squad</Name>
+		<Description>A renegade Mandalorian warband has been terrorizing neutral systems. Bring their leader in to answer for their raids.</Description>
+		<ValueRange min="1800" max="5500" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>death_watch</FactionId>
+		<BountyFactionId>neutral_systems</BountyFactionId>
+		<PatrolRadius>16</PatrolRadius>
+		<Troop id="sc_mandalorian_warrior" count="8" />
 		<HeroTemplate>
-			<CharacterTemplateId>jabba</CharacterTemplateId>
-			<NameText>Hidden Fugitive</NameText>
-			<AgeRange min="25" max="45" />
-			<BodyProperties version="4" age="22.12" weight="0.388" build="0.2513"
-							key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
-			<Equipment>
-				<Slot name="Weapon0" item="sword_1_t2" />
-			</Equipment>
+			<CharacterTemplateId>vizsla</CharacterTemplateId>
+			<NameText>Tor Vizsla's Enforcer</NameText>
+			<AgeRange min="26" max="45" />
+			<BodyProperties version="4" age="34.0" weight="0.45" build="0.45"
+				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
 		</HeroTemplate>
 	</BountyDefinition>
 
-	<BountyDefinition id="tavern_bounty" spawnType="Tavern">
-		<Name>Gang Boss</Name>
-		<Description>A Separatist gang has taken over the local tavern, and its boss holds court there.</Description>
-		<ValueRange min="500" max="6000" />
-		<ExpiryDaysRange min="10" max="30" />
-		<FactionId>galactic_republic</FactionId>
+	<BountyDefinition id="hutt_tavern_defector" spawnType="Tavern">
+		<Name>Cartel Defector</Name>
+		<Description>A former spice runner skimmed credits from the Hutt Cartel and is hiding out in a cantina with hired thugs.</Description>
+		<ValueRange min="1500" max="5800" />
+		<ExpiryDaysRange min="21" max="45" />
+		<FactionId>hutt_cartel</FactionId>
 		<TargetFactionId>separatist</TargetFactionId>
-		<ThugCount>2</ThugCount>
-		<Troop id="looter" count="2" />
+		<ThugCount>3</ThugCount>
+		<Troop id="zygerrian_slavers_raider" count="3" />
 		<HeroTemplate>
 			<CharacterTemplateId>jabba</CharacterTemplateId>
-			<NameText>Gang Boss</NameText>
-			<AgeRange min="25" max="45" />
-			<BodyProperties version="4" age="22.12" weight="0.388" build="0.2513"
+			<NameText>Zoltan Griss</NameText>
+			<AgeRange min="25" max="44" />
+			<BodyProperties version="4" age="31.5" weight="0.42" build="0.34"
 				key="0005200D81A0055BB87CA7BE46828398C99688DB5A89995B4569949693B8724D00B466030B54798700000000000000000000000000000000000000005D6C1042" />
 		</HeroTemplate>
 	</BountyDefinition>

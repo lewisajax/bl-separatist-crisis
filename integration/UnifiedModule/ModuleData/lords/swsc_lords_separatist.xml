@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <NPCCharacter id="dooku" default_group="Infantry" age="80" voice="earnest" is_hero="true" culture="Culture.separatist" occupation="Lord" skill_template="SkillSet.spc_sc_tactician_skills" name="Count Dooku" face_mesh_cache="true" is_female="false">
     <face>
@@ -28,14 +28,14 @@
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.windu_robes" />
-        <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
         <equipment slot="Item0" id="Item.obiwan_lightsaber" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.windu_robes" />
-        <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
         <equipment slot="Item0" id="Item.obiwan_lightsaber" />
       </EquipmentRoster>
     </Equipments>
@@ -374,14 +374,14 @@
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.obiwan_robes" />
-        <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
         <equipment slot="Item0" id="Item.obiwan_lightsaber" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.obiwan_robes" />
-        <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
         <equipment slot="Item0" id="Item.obiwan_lightsaber" />
       </EquipmentRoster>
     </Equipments>

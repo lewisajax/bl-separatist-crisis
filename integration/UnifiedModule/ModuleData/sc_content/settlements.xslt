@@ -33,21 +33,6 @@
   <xsl:template match="@culture[.='Culture.darshi']">
     <xsl:attribute name="culture">Culture.hutt</xsl:attribute>
   </xsl:template>
-  <xsl:template match="@culture[.='Culture.sea_raiders']">
-    <xsl:attribute name="culture">Culture.quarren_raiders</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="@culture[.='Culture.mountain_bandits']">
-    <xsl:attribute name="culture">Culture.weequay_pirates</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="@culture[.='Culture.forest_bandits']">
-    <xsl:attribute name="culture">Culture.weequay_pirates</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="@culture[.='Culture.desert_bandits']">
-    <xsl:attribute name="culture">Culture.zygerrian_slavers</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="@culture[.='Culture.steppe_bandits']">
-    <xsl:attribute name="culture">Culture.trandoshan_slavers</xsl:attribute>
-  </xsl:template>
   <xsl:template match="@culture[.='Culture.neutral_culture']">
     <xsl:attribute name="culture">Culture.republic</xsl:attribute>
   </xsl:template>

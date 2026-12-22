@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <NPCCharacters>
-  <NPCCharacter id="swsc_clone_barc_trooper" default_group="HorseArcher" level="21" name="BARC Speeder Trooper" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_clone_barc_trooper" default_group="HorseArcher" level="26" name="BARC Speeder Trooper" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -17,7 +17,7 @@
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_barc_dl18_pistol" />
-        <equipment slot="Item1" id="Item.swsc_test_blue_bolts" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
         <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />

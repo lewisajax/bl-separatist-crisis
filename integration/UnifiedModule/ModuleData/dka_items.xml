@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item id="dka_guns" name="Droideka Twin Blasters" value="0" body_name="bo_cross_bow_heavy" mesh="blaster_bolt_invisible" culture="Culture.vlandia" weight="0.5" appearance="0" difficulty="0" Type="Crossbow" is_merchandise="false" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.3, 0.05, -0.3" holster_mesh="blaster_bolt_invisible" holster_mesh_with_weapon="blaster_bolt_invisible">
     <ItemComponent>
@@ -10,7 +10,7 @@
   </Item>
   <Item id="dka_charge" name="Droideka Gun Charge" body_name="bo_capsule_arrow" holster_body_name="bo_axe_short" mesh="blaster_bolt_invisible" holster_mesh="blaster_bolt_invisible" holster_mesh_with_weapon="blaster_bolt_invisible" flying_mesh="blaster_bolt_invisible" weight="0.05" appearance="1" Type="Bolts" is_merchandise="false" item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
     <ItemComponent>
-      <Weapon weapon_class="Bolt" stack_amount="200" thrust_speed="0" thrust_damage_type="Pierce" thrust_damage="2" speed_rating="0" missile_speed="100" weapon_length="153" item_usage="" rotation="180, 0, 0" physics_material="missile" sticking_position="0,-0.37,0" sticking_rotation="90,0,0" center_of_mass="0,0,-0.1">
+      <Weapon weapon_class="Bolt" stack_amount="200" thrust_speed="0" thrust_damage_type="Pierce" thrust_damage="2" speed_rating="0" missile_speed="100" weapon_length="153" item_usage="" rotation="180, 0, 0" physics_material="missile" sticking_position="0,-0.37,0" sticking_rotation="90,0,0" center_of_mass="0,0,-0.1" passby_sound_code="swsc/blaster/bolt_flyby">
         <WeaponFlags AttachAmmoToVisual="false" Consumable="true" AmmoSticksWhenShot="false" AmmoBreaksOnBounceBack="true" />
       </Weapon>
     </ItemComponent>
@@ -18,7 +18,7 @@
   </Item>
   <Item id="dka_bolt" name="Droideka Bolt" body_name="bo_capsule_arrow" holster_body_name="bo_axe_short" mesh="blaster_bolt_long_red" holster_mesh="sw_empty" holster_mesh_with_weapon="sw_empty" flying_mesh="blaster_bolt_long_red" weight="0.05" appearance="1" Type="Bolts" is_merchandise="false" value="0" item_holsters="quiver_bolts:quiver_bolts_2:quiver_back_middle:quiver_back_top">
     <ItemComponent>
-      <Weapon weapon_class="Bolt" stack_amount="80" thrust_speed="0" thrust_damage_type="Pierce" thrust_damage="48" speed_rating="0" missile_speed="190" weapon_length="37" item_usage="" rotation="180, 0, 0" physics_material="missile" sticking_position="0,-0.37,0" sticking_rotation="90,0,0" center_of_mass="0,0,-0.1">
+      <Weapon weapon_class="Bolt" stack_amount="80" thrust_speed="0" thrust_damage_type="Pierce" thrust_damage="48" speed_rating="0" missile_speed="190" weapon_length="37" item_usage="" rotation="180, 0, 0" physics_material="missile" sticking_position="0,-0.37,0" sticking_rotation="90,0,0" center_of_mass="0,0,-0.1" passby_sound_code="swsc/blaster/bolt_flyby">
         <WeaponFlags Consumable="true" AttachAmmoToVisual="false" AmmoSticksWhenShot="false" AmmoBreaksOnBounceBack="true" />
       </Weapon>
     </ItemComponent>

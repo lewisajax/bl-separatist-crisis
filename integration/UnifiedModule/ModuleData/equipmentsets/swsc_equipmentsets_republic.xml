@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EquipmentRosters>
     <EquipmentRoster id="republic_clone_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
@@ -52,7 +52,7 @@
 			<Equipment slot="Head" id="Item.republic_officer_hat" />
 			<Equipment slot="Body" id="Item.republic_officer_second_lt" /> <!-- We probably shouldnt have 5 different uniforms just to change the insignia -->
 			<!-- <Equipment slot="Gloves" id="Item.republic_officer_gloves" /> --> <!-- Need the gloves -->
-			<!-- <Equipment slot="Leg" id="Item.republic_officer_boots" /> --> <!-- Need the boots -->
+			<Equipment slot="Leg" id="Item.republic_officer_boots" /> <!-- Need the boots -->
 		</EquipmentSet>
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_senate_commando_civilian_template_t1" culture="Culture.republic">
@@ -283,8 +283,7 @@
 			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
 			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
 		</EquipmentSet>
-		<Flags
-			IsLordTemplate="true" />
+		<Flags IsLordTemplate="true" />
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_template_heavy" culture="Culture.republic">
 		<EquipmentSet>
@@ -331,7 +330,6 @@
 			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
 			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
 		</EquipmentSet>
-		<Flags
-			IsLordTemplate="true" />
+		<Flags IsLordTemplate="true" />
 	</EquipmentRoster>
 </EquipmentRosters>

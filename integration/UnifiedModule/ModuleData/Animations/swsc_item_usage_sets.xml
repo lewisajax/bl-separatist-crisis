@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <item_usage_sets>
 	<item_usage_set id="blaster" has_single_stance="true" last_arrow_sound="event:/mission/combat/last_arrow" equip_sound="event:/mission/combat/equip/bow_equip" unequip_sound="event:/mission/combat/equip/bow_unequip">
 		<flags>
@@ -975,13 +975,59 @@
       <flag name="requires_no_shield" />
     <flag name="requires_no_mount" /></flags>
     <idles>
-      <idle action="act_swsc_tripo_worn_galactic_pistol_idle" is_left_stance="false" require_free_left_hand="false" />
+      <idle action="act_sc_b2_wrist_idle" is_left_stance="false" require_free_left_hand="false" />
+    </idles>
+    <movement_sets>
+      <movement_set id="swsc_tripo_relby_k23_pistol_movement" />
+    </movement_sets>
+    <usages>
+      <usage style="attack_any" ready_action="act_sc_b2_wrist_ready" release_action="act_sc_b2_wrist_release" ready_continue_ranged_action="act_sc_b2_wrist_ready_continue" reload_action="act_swsc_tripo_relby_k23_pistol_reload" is_mounted="false" require_free_left_hand="false" strike_type="thrust" />
+      </usages>
+  </item_usage_set>
+  <item_usage_set id="sc_mando_pistol_fitted_usage" has_single_stance="true">
+    <flags>
+      <flag name="requires_no_shield" />
+    </flags>
+    <idles>
+      <idle action="act_sc_mando_pistol_fitted_idle" is_left_stance="false" require_free_left_hand="false" />
     </idles>
     <movement_sets>
       <movement_set id="swsc_tripo_worn_galactic_pistol_movement" />
     </movement_sets>
+    <rider_idles>
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_idle_1" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_idle_2" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_idle_3" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_idle_4" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_stand_1" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_stand_2" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_stand_3" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" required_mount_action="act_horse_stand_4" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_idle_crossbow_1" require_free_left_hand="true" required_mount_action="act_camel_idle_1" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_idle_crossbow_2" require_free_left_hand="true" required_mount_action="act_camel_idle_2" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_idle_crossbow_3" require_free_left_hand="true" required_mount_action="act_camel_idle_3" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_idle_crossbow_4" require_free_left_hand="true" required_mount_action="act_camel_idle_4" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_idle_crossbow_5" require_free_left_hand="true" required_mount_action="act_camel_idle_5" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_stand_crossbow_1" require_free_left_hand="true" required_mount_action="act_camel_stand_1" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_stand_crossbow_2" require_free_left_hand="true" required_mount_action="act_camel_stand_2" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_stand_crossbow_3" require_free_left_hand="true" required_mount_action="act_camel_stand_3" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_stand_crossbow_4" require_free_left_hand="true" required_mount_action="act_camel_stand_4" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_stand_crossbow_5" require_free_left_hand="true" required_mount_action="act_camel_stand_5" />
+      <rider_idle mount_id="horse" pace="0" action="act_swsc_barc_rider_carry" require_free_left_hand="true" />
+      <rider_idle mount_id="horse" pace="1" action="act_swsc_barc_rider_carry" require_free_left_hand="true" />
+      <rider_idle mount_id="horse" pace="2" action="act_swsc_barc_rider_carry" require_free_left_hand="true" />
+      <rider_idle mount_id="horse" pace="3" action="act_swsc_barc_rider_carry" require_free_left_hand="true" />
+      <rider_idle mount_id="horse" pace="4" action="act_swsc_barc_rider_carry" require_free_left_hand="true" />
+      <rider_idle mount_id="horse" pace="5" action="act_swsc_barc_rider_carry" require_free_left_hand="true" />
+      <rider_idle mount_id="camel" pace="0" action="act_camel_rider_stand_crossbow_pace_0" require_free_left_hand="true" />
+      <rider_idle mount_id="camel" pace="1" action="act_camel_rider_stand_crossbow_pace_1" require_free_left_hand="true" />
+      <rider_idle mount_id="camel" pace="2" action="act_camel_rider_stand_crossbow_pace_2" require_free_left_hand="true" />
+      <rider_idle mount_id="camel" pace="3" action="act_camel_rider_stand_crossbow_pace_3" require_free_left_hand="true" />
+      <rider_idle mount_id="camel" pace="4" action="act_camel_rider_stand_crossbow_pace_4" require_free_left_hand="true" />
+      <rider_idle mount_id="camel" pace="5" action="act_camel_rider_stand_crossbow_pace_5" require_free_left_hand="true" />
+    </rider_idles>
     <usages>
       <usage style="attack_any" ready_action="act_swsc_tripo_worn_galactic_pistol_ready" release_action="act_swsc_tripo_worn_galactic_pistol_release_native_650" ready_continue_ranged_action="act_swsc_tripo_worn_galactic_pistol_ready_continue" reload_action="act_swsc_tripo_worn_galactic_pistol_reload" is_mounted="false" require_free_left_hand="false" strike_type="thrust" />
-      </usages>
-  </item_usage_set>
-  </item_usage_sets>
+      <usage style="attack_any" ready_action="act_swsc_barc_rider_ready" release_action="act_swsc_barc_rider_release" ready_continue_ranged_action="act_swsc_barc_rider_aim" reload_action="act_swsc_barc_rider_reload" is_mounted="true" require_free_left_hand="false" strike_type="thrust" />
+    </usages>
+  </item_usage_set></item_usage_sets>

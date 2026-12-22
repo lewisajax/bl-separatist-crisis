@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <NPCCharacter id="sw_magnaguard" race="mg_droid" default_group="Infantry" level="31" name="IG-100 MagnaGuard" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="160" />
+      <skill id="TwoHanded" value="150" />
+      <skill id="Polearm" value="170" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="40" />
+      <skill id="Throwing" value="40" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sw_mgstaff" />
+        <equipment slot="Head" id="Item.sw_mg_head" />
+        <equipment slot="Body" id="Item.sw_mg_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_mg_head" />
+        <equipment slot="Body" id="Item.sw_mg_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sw_bx_commando_droid" race="bx_droid" default_group="Ranged" level="26" name="BX Commando Droid" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="155" />
+      <skill id="Throwing" value="40" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  <upgrade_targets><upgrade_target id="NPCCharacter.sc_goal_bx_saboteur" /><upgrade_target id="NPCCharacter.sc_goal_bx_security" /><upgrade_target id="NPCCharacter.sc_goal_bx_scout" /></upgrade_targets></NPCCharacter>
+</NPCCharacters>

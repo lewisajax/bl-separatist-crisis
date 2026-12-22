@@ -1,0 +1,546 @@
+<Items>
+  <Item id="swsc_gingy_acp_repeater_gun_sc_v16_worn" name="Worn ACP Repeater Gun" value="638" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_acp_repeater_gun" culture="Culture.empire" weight="2.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.267329, -0.034494, 0.427949" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.14,-0.12,-0.48">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="45" thrust_speed="75" speed_rating="63" missile_speed="200" weapon_length="54" accuracy="83" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_g28_04_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="15,-64,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_acp_repeater_gun_sc_v16_refined" name="Refined ACP Repeater Gun" value="1232" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_acp_repeater_gun" culture="Culture.empire" weight="2.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.267329, -0.034494, 0.427949" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.14,-0.12,-0.48">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="45" thrust_speed="75" speed_rating="63" missile_speed="200" weapon_length="54" accuracy="100" thrust_damage="126" thrust_damage_type="Pierce" item_usage="swsc_g28_04_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="15,-64,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="a_280_rifle_sc_v16_refined" name="Refined A280 Blaster Rifle" value="2320" body_name="bo_cross_bow_heavy" mesh="swsc_a280_userfinal_mesh" culture="Culture.empire" weight="3.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.636736, -0.009443, 0.523029" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.3,0.05,-0.3" is_merchandise="false">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="68" missile_speed="235" weapon_length="94" accuracy="99" thrust_damage="106" thrust_damage_type="Pierce" item_usage="swsc_a280f_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07, 0.02, -0.04" rotation="-5,-64,45">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="ee_3_carbine_sc_v16_refined" name="Refined E-10 Blaster" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_rb4_sci_fi_blaster_rifle" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.489058, -0.008763, 0.133182" item_holsters="swsc_hol_e10:bow_back:bow_back_2" holster_position_shift="0.03,-0.1,-0.32" scale_factor="0.9706610" is_merchandise="false">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="98" thrust_damage="155" thrust_damage_type="Pierce" item_usage="swsc_tripo_sci_fi_rifle_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.09,0.04,-0.01" rotation="15,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_ionblaster_sc_v16_worn" name="Worn Jawa Ion Blaster" value="450" body_name="bo_cross_bow_heavy" mesh="sw_jawa_ionblaster" culture="Culture.hutt" weight="2.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.294, 0.008, -0.045" is_merchandise="false">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="70" speed_rating="80" missile_speed="180" weapon_length="61" accuracy="83" thrust_damage="51" thrust_damage_type="Pierce" item_usage="swsc_hemp_original_rifle" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, -0.075, 0.06" rotation="0, 0, 0">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="sw_jawa_ionblaster_sc_v16_refined" name="Refined Jawa Ion Blaster" value="870" body_name="bo_cross_bow_heavy" mesh="sw_jawa_ionblaster" culture="Culture.hutt" weight="2.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.294, 0.008, -0.045" is_merchandise="false">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="70" speed_rating="80" missile_speed="180" weapon_length="61" accuracy="91" thrust_damage="76" thrust_damage_type="Pierce" item_usage="swsc_hemp_original_rifle" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, -0.075, 0.06" rotation="0, 0, 0">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15sa_pistol_sc_v16_worn" name="Worn DC 15SA Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dc_15sa_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.282977, -0.038084, 0.205266" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15sa_pistol_sc_v16_refined" name="Refined DC 15SA Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dc_15sa_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.282977, -0.038084, 0.205266" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_mandalorian_heavy_pistol_sc_v16_worn" name="Worn Mandalorian Heavy Blaster Pistol" value="2625" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_mandalorian_heavy_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.314184, -0.035104, 0.173187" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="46" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="sc_mando_pistol_fitted_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_mandalorian_heavy_pistol_sc_v16_refined" name="Refined Mandalorian Heavy Blaster Pistol" value="5075" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_mandalorian_heavy_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.314184, -0.035104, 0.173187" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="46" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="sc_mando_pistol_fitted_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15a_rifle_commando_sc_v16_worn" name="Worn DC-15A Commando Blaster Rifle" value="1575" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15a_rifle_commando" culture="Culture.empire" weight="5.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.765441, -0.465682, 0.703818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.21,0.08,-0.22">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="151" accuracy="83" thrust_damage="96" thrust_damage_type="Pierce" item_usage="swsc_g28_05_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="-5,-64,45">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15a_rifle_commando_sc_v16_refined" name="Refined DC-15A Commando Blaster Rifle" value="3045" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15a_rifle_commando" culture="Culture.empire" weight="5.6" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.765441, -0.465682, 0.703818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="-0.21,0.08,-0.22">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="151" accuracy="100" thrust_damage="144" thrust_damage_type="Pierce" item_usage="swsc_g28_05_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="-5,-64,45">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_rg_4d_pistol_sc_v16_worn" name="Worn RG-4D Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_rg_4d_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.409150, -0.059306, 0.183400" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="56" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_rg_4d_pistol_sc_v16_refined" name="Refined RG-4D Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_rg_4d_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.409150, -0.059306, 0.183400" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="56" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_17m_rifle_sc_v16_worn" name="Worn DC-17M ICWS Rifle Config" value="4725" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_17m_rifle" culture="Culture.empire" weight="4.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.260800, 0.003177, 0.465589" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0.01,-0.1,-0.57">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="64" accuracy="83" thrust_damage="108" thrust_damage_type="Pierce" item_usage="swsc_g28_02_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_17m_rifle_sc_v16_refined" name="Refined DC-17M ICWS Rifle Config" value="9135" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_17m_rifle" culture="Culture.empire" weight="4.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.260800, 0.003177, 0.465589" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0.01,-0.1,-0.57">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="64" accuracy="100" thrust_damage="161" thrust_damage_type="Pierce" item_usage="swsc_g28_02_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07,0.02,-0.04" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_shadow_repeater_sc_v16_worn" name="Worn Shadow Repeater" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_shadow_repeater" weight="5.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.393432, -0.041460, 0.557271" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="80" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="72" thrust_damage="62" thrust_damage_type="Pierce" item_usage="swsc_shadow_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="15,-69,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_shadow_repeater_sc_v16_refined" name="Refined Shadow Repeater" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_shadow_repeater" weight="5.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.393432, -0.041460, 0.557271" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="80" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="77" thrust_damage="92" thrust_damage_type="Pierce" item_usage="swsc_shadow_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="15,-69,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_e_5c_rifle_sc_v16_refined" name="Refined E 5C Blaster Rifle" value="1812" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_e_5c_rifle" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.391348, -0.012201, 0.537836" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.10,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="45" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="104" accuracy="100" thrust_damage="126" thrust_damage_type="Pierce" item_usage="swsc_g28_08_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_lj_50_concussion_rifle_sc_v16_worn" name="Worn LJ-50 Concussion Rifle" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_rb4_lj_50_concussion_rifle" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.580529, 0.093942, 0.121982" item_holsters="swsc_hol_lj50:bow_back:bow_back_2" holster_position_shift="0.03,-0.10,-0.32" scale_factor="0.8739799">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="83" thrust_damage="104" thrust_damage_type="Pierce" item_usage="swsc_tripo_lj50_concussion_rifle_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="10,-69,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_lj_50_concussion_rifle_sc_v16_refined" name="Refined LJ-50 Concussion Rifle" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_rb4_lj_50_concussion_rifle" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.580529, 0.093942, 0.121982" item_holsters="swsc_hol_lj50:bow_back:bow_back_2" holster_position_shift="0.03,-0.10,-0.32" scale_factor="0.8739799">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="98" thrust_damage="155" thrust_damage_type="Pierce" item_usage="swsc_tripo_lj50_concussion_rifle_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="10,-69,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_mk_ii_paladin_blaster_rifle_sc_v16_worn" name="Worn Mk II Paladin Blaster Rifle" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_mk_ii_paladin_blaster_rifle" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.589544, -0.442645, 0.335840" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.01,-0.52">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="83" thrust_damage="104" thrust_damage_type="Pierce" item_usage="swsc_paladin_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="-15,-64,45">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_mk_ii_paladin_blaster_rifle_sc_v16_refined" name="Refined Mk II Paladin Blaster Rifle" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_mk_ii_paladin_blaster_rifle" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.589544, -0.442645, 0.335840" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.01,-0.52">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="98" thrust_damage="155" thrust_damage_type="Pierce" item_usage="swsc_paladin_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="-15,-64,45">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_dh_447_sniper_rifle_sc_v16_worn" name="Worn DH-447 Sniper Rifle" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_dh_447_sniper_rifle" weight="6.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.654979, 0.051949, 0.649867" item_holsters="swsc_hol_dh447:bow_back:bow_back_2" holster_position_shift="0.04,-0.11,-0.4">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="5" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="83" thrust_damage="142" thrust_damage_type="Pierce" item_usage="swsc_dh447_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.05,-0.05" rotation="20,-69,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_dh_447_sniper_rifle_sc_v16_refined" name="Refined DH-447 Sniper Rifle" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_dh_447_sniper_rifle" weight="6.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.654979, 0.051949, 0.649867" item_holsters="swsc_hol_dh447:bow_back:bow_back_2" holster_position_shift="0.04,-0.11,-0.4">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="5" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="100" thrust_damage="213" thrust_damage_type="Pierce" item_usage="swsc_dh447_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.05,-0.05" rotation="20,-69,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_dlt_19x_sniper_rifle_sc_v16_worn" name="Worn DLT-19X Sniper Rifle" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_dlt_19x_sniper_rifle" weight="6.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.570785, 0.001030, 0.527032" item_holsters="swsc_dlt19x_back_holster:bow_back:bow_back_2" holster_position_shift="0.17,-0.39,-0.9">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="4" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="83" thrust_damage="150" thrust_damage_type="Pierce" item_usage="swsc_shared_rifle_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.05,-0.06" rotation="15,-69,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_dlt_19x_sniper_rifle_sc_v16_refined" name="Refined DLT-19X Sniper Rifle" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_dlt_19x_sniper_rifle" weight="6.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.570785, 0.001030, 0.527032" item_holsters="swsc_dlt19x_back_holster:bow_back:bow_back_2" holster_position_shift="0.17,-0.39,-0.9">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="4" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="100" thrust_damage="224" thrust_damage_type="Pierce" item_usage="swsc_shared_rifle_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.05,-0.06" rotation="15,-69,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_17m_sniper_sc_v16_worn" name="Worn DC-17M ICWS Sniper Config" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_17m_sniper" culture="Culture.empire" value="7875" weight="5.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.490120, -0.006468, 0.697773" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,-0.02,-0.28">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="97" accuracy="83" thrust_damage="150" thrust_damage_type="Pierce" item_usage="swsc_g28_03_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_17m_sniper_sc_v16_refined" name="Refined DC-17M ICWS Sniper Config" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_17m_sniper" culture="Culture.empire" value="15225" weight="5.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.490120, -0.006468, 0.697773" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,-0.02,-0.28">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="97" accuracy="100" thrust_damage="224" thrust_damage_type="Pierce" item_usage="swsc_g28_03_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_westar_34_pistol_sc_v16_worn" name="Worn WESTAR 34 Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_westar_34_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.317937, -0.033333, 0.155953" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_westar_34_pistol_sc_v16_refined" name="Refined WESTAR 34 Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_westar_34_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.317937, -0.033333, 0.155953" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_westar_35_pistol_sc_v16_worn" name="Worn WESTAR 35 Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_westar_35_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.349965, -0.034145, 0.159574" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="46" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_westar_35_pistol_sc_v16_refined" name="Refined WESTAR 35 Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_westar_35_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.349965, -0.034145, 0.159574" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="46" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_a_180_pistol_sc_v16_worn" name="Worn A 180 Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_a_180_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.297299, -0.031591, 0.155834" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="40" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_a_180_pistol_sc_v16_refined" name="Refined A 180 Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_a_180_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.297299, -0.031591, 0.155834" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="40" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dp_23_shotgun_sc_v16_worn" name="Worn DP 23 SHOTGUN" value="938" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dp_23_shotgun" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.380580, 0.005912, 0.446279" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.1,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="88" accuracy="83" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_g28_07_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.05,0.04,-0.01" rotation="5,-64,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dp_23_shotgun_sc_v16_refined" name="Refined DP 23 SHOTGUN" value="1812" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dp_23_shotgun" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.380580, 0.005912, 0.446279" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.1,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="88" accuracy="100" thrust_damage="126" thrust_damage_type="Pierce" item_usage="swsc_g28_07_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.05,0.04,-0.01" rotation="5,-64,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_dl_18_pistol_sc_v16_worn" name="Worn DL-18 Blaster Pistol" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dl_18_pistol" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.312729, -0.039296, 0.171719" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" scale_factor="1.1388097">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="75" thrust_damage="73" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_dl_18_pistol_sc_v16_refined" name="Refined DL-18 Blaster Pistol" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dl_18_pistol" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.312729, -0.039296, 0.171719" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" scale_factor="1.1388097">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="80" thrust_damage="109" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15s_carbine_sc_v16_refined" name="Refined DC-15S Blaster Carbine" value="1812" body_name="bo_cross_bow_heavy" mesh="swsc_dc15sf_mesh" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.448981, -0.030436, 0.341878" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.1,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="69" accuracy="100" thrust_damage="126" thrust_damage_type="Pierce" item_usage="swsc_dc15sf_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="-5,-64,45">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15x_sniper_sc_v16_worn" name="Worn DC-15X Sniper Rifle" value="2400" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15x_sniper" culture="Culture.empire" weight="6.7" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.691390, -0.393388, 0.636818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,-0.02,-0.28">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="300" weapon_length="146" accuracy="83" thrust_damage="139" thrust_damage_type="Pierce" item_usage="swsc_g28_06_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.09,0.07,-0.08" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_15x_sniper_sc_v16_refined" name="Refined DC-15X Sniper Rifle" value="4640" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_dc_15x_sniper" culture="Culture.empire" weight="6.7" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.691390, -0.393388, 0.636818" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,-0.02,-0.28">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="300" weapon_length="146" accuracy="100" thrust_damage="207" thrust_damage_type="Pierce" item_usage="swsc_g28_06_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.09,0.07,-0.08" rotation="15,-64,30">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_worn_galactic_blaster_sc_v16_worn" name="Worn Galactic Blaster" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_rb5_worn_galactic_blaster" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.300915, -0.030932, 0.142336" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="75" thrust_damage="73" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_worn_galactic_blaster_sc_v16_refined" name="Refined Galactic Blaster" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_rb5_worn_galactic_blaster" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.300915, -0.030932, 0.142336" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="80" thrust_damage="109" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_mandalorian_pistol_sc_v16_worn" name="Worn Mandalorian Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_mandalorian_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.315306, -0.035367, 0.157059" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="sc_mando_pistol_fitted_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_mandalorian_pistol_sc_v16_refined" name="Refined Mandalorian Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_mandalorian_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.315306, -0.035367, 0.157059" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="sc_mando_pistol_fitted_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_model_73_pistol_sc_v16_worn" name="Worn Model 73 Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_model_73_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.328673, -0.027563, 0.164631" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_model_73_pistol_sc_v16_refined" name="Refined Model 73 Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_model_73_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.328673, -0.027563, 0.164631" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="43" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_il_25x_blaster_sc_v16_worn" name="Worn IL-25X Blaster" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_il25x_gripcal_test" weight="4.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.245594, 0.159063, 0.502446" item_holsters="swsc_hol_il25:bow_back:bow_back_2" holster_position_shift="0.03,-0.10,-0.35">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="83" thrust_damage="112" thrust_damage_type="Pierce" item_usage="swsc_il25x_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.06,-0.03" rotation="13,-69,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_il_25x_blaster_sc_v16_refined" name="Refined IL-25X Blaster" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_il25x_gripcal_test" weight="4.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.245594, 0.159063, 0.502446" item_holsters="swsc_hol_il25:bow_back:bow_back_2" holster_position_shift="0.03,-0.10,-0.35">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="99" thrust_damage="167" thrust_damage_type="Pierce" item_usage="swsc_il25x_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.06,-0.03" rotation="13,-69,40">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_ca_87_blaster_sc_v16_worn" name="Worn CA 87 BLASTER" value="938" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_ca_87_blaster" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.385859, -0.061279, 0.482046" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.10,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="74" accuracy="83" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_g28_10_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_ca_87_blaster_sc_v16_refined" name="Refined CA 87 BLASTER" value="1812" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_ca_87_blaster" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.385859, -0.061279, 0.482046" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.10,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="240" weapon_length="74" accuracy="100" thrust_damage="126" thrust_damage_type="Pierce" item_usage="swsc_g28_10_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.07, 0.02, -0.04" rotation="15,-64,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_quarren_spear_blaster_sc_v16_worn" name="Worn Quarren Spear Blaster" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_rb5_quarren_spear_blaster" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-1.113923, 0.089022, -0.179651" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.05,0" scale_factor="1">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="83" thrust_damage="104" thrust_damage_type="Pierce" item_usage="swsc_tripo_quarren_spear_a_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="5,-54,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_quarren_spear_blaster_sc_v16_refined" name="Refined Quarren Spear Blaster" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_rb5_quarren_spear_blaster" weight="4.0" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-1.113923, 0.089022, -0.179651" item_holsters="crossbow_back:bow_back:bow_back_2" holster_position_shift="0,0.05,0" scale_factor="1">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="98" thrust_damage="155" thrust_damage_type="Pierce" item_usage="swsc_tripo_quarren_spear_a_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.07,0.02,-0.04" rotation="5,-54,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_17_pistol_sc_v16_worn" name="Worn DC-17 Hand Blaster" value="675" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dc_17_pistol" culture="Culture.empire" weight="1.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.196747, -0.025218, 0.101838" item_holsters="swsc_forward_sw_thigh_pistol_r:swsc_forward_sw_thigh_pistol_r_2:swsc_forward_sw_thigh_pistol_r_3:swsc_forward_sw_thigh_pistol_r_4" holster_position_shift="0, 0, 0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="76" missile_speed="205" weapon_length="28" accuracy="83" thrust_damage="57" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dc_17_pistol_sc_v16_refined" name="Refined DC-17 Hand Blaster" value="1305" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dc_17_pistol" culture="Culture.empire" weight="1.2" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.196747, -0.025218, 0.101838" item_holsters="swsc_forward_sw_thigh_pistol_r:swsc_forward_sw_thigh_pistol_r_2:swsc_forward_sw_thigh_pistol_r_3:swsc_forward_sw_thigh_pistol_r_4" holster_position_shift="0, 0, 0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="75" speed_rating="76" missile_speed="205" weapon_length="28" accuracy="99" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dg_29_pistol_sc_v16_worn" name="Worn DG 29 Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dg_29_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.396663, -0.033173, 0.143977" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="48" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_dg_29_pistol_sc_v16_refined" name="Refined DG 29 Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_dg_29_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.396663, -0.033173, 0.143977" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="48" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_de_10_pistol_sc_v16_worn" name="Worn DE 10 Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_de_10_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.301602, -0.030705, 0.135906" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="40" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_de_10_pistol_sc_v16_refined" name="Refined DE 10 Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_de_10_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.301602, -0.030705, 0.135906" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="40" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_z_6_cannon_sc_v16_worn" name="Worn Z 6 CANNON" value="938" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_z_6_cannon" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.845958, -0.125685, 0.598387" item_holsters="swsc_hol_z6:bow_back:bow_back_2" holster_position_shift="-0.19,-0.10,-0.39">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="200" thrust_speed="100" speed_rating="100" missile_speed="240" weapon_length="111" accuracy="83" thrust_damage="85" thrust_damage_type="Pierce" item_usage="swsc_g28_09_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.08,0.06,0" rotation="-5,-59,50">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_z_6_cannon_sc_v16_refined" name="Refined Z 6 CANNON" value="1812" body_name="bo_cross_bow_heavy" mesh="swsc_g28approved_z_6_cannon" culture="Culture.empire" weight="3.3" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.845958, -0.125685, 0.598387" item_holsters="swsc_hol_z6:bow_back:bow_back_2" holster_position_shift="-0.19,-0.10,-0.39">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="200" thrust_speed="100" speed_rating="100" missile_speed="240" weapon_length="111" accuracy="100" thrust_damage="126" thrust_damage_type="Pierce" item_usage="swsc_g28_09_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.08,0.06,0" rotation="-5,-59,50">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_cdef_pistol_sc_v16_worn" name="Worn CDEF Blaster Pistol" value="1650" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_cdef_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.417258, -0.038301, 0.186997" item_holsters="swsc_forward_dagger_right_hip:swsc_forward_mace_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,-0.28">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="53" accuracy="83" thrust_damage="65" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_gingy_cdef_pistol_sc_v16_refined" name="Refined CDEF Blaster Pistol" value="3190" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_cdef_pistol" culture="Culture.empire" weight="1.2" appearance="1" difficulty="0" Type="Crossbow" AmmoOffset="-0.417258, -0.038301, 0.186997" item_holsters="swsc_forward_dagger_right_hip:swsc_forward_mace_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,-0.28">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="260" weapon_length="53" accuracy="100" thrust_damage="98" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.2" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="false" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_relby_k23_blaster_pistol_sc_v16_worn" name="Worn Relby K-23 Blaster Pistol" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_relby_k23_blaster_pistol" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.176170, -0.010168, 0.106933" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" scale_factor="0.7239848">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="75" thrust_damage="73" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_relby_k23_blaster_pistol_sc_v16_refined" name="Refined Relby K-23 Blaster Pistol" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_relby_k23_blaster_pistol" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.176170, -0.010168, 0.106933" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" scale_factor="0.7239848">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="80" thrust_damage="109" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_q2_blaster_pistol_sc_v16_worn" name="Worn Q2 Blaster Pistol" value="825" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_q2_blaster_pistol" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.165027, -0.019796, 0.114877" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" scale_factor="0.8872598">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="75" thrust_damage="73" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+  <Item id="swsc_q2_blaster_pistol_sc_v16_refined" name="Refined Q2 Blaster Pistol" value="1595" body_name="bo_cross_bow_heavy" mesh="swsc_wgstd_q2_blaster_pistol" weight="2.5" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="-0.165027, -0.019796, 0.114877" item_holsters="swsc_forward_mace_right_hip:swsc_forward_dagger_right_hip:swsc_forward_dagger_left_hip" holster_position_shift="0,0.05,0" scale_factor="0.8872598">
+    <ItemComponent>
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="18" thrust_speed="75" speed_rating="63" missile_speed="230" weapon_length="66" accuracy="80" thrust_damage="109" thrust_damage_type="Pierce" item_usage="swsc_tripo_worn_galactic_pistol_usage" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0.1,0.04,-0.06" rotation="5,-74,35">
+        <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="false" MultiplePenetration="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags />
+  </Item>
+</Items>

@@ -1,0 +1,410 @@
+<NPCCharacters>
+  <NPCCharacter id="sc_jedi_initiate" is_female="false" name="Force Initiate" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="35" />
+      <skill id="OneHanded" value="35" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_jedi_apprentice" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_apprentice" is_female="false" name="Temple Apprentice" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="67" />
+      <skill id="OneHanded" value="67" />
+      <skill id="TwoHanded" value="67" />
+      <skill id="Polearm" value="67" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_jedi_padawan" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_padawan" is_female="false" name="Jedi Padawan" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="99" />
+      <skill id="OneHanded" value="99" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_jedi_knight" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_jedi_boots" />
+        <equipment slot="Body" id="Item.obiwan_robes" />
+        <equipment slot="Item0" id="Item.obiwan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_knight" is_female="false" name="Jedi Knight" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="131" />
+      <skill id="OneHanded" value="131" />
+      <skill id="TwoHanded" value="131" />
+      <skill id="Polearm" value="131" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_jedi_guardian" />
+      <upgrade_target id="NPCCharacter.sc_jedi_consular" />
+      <upgrade_target id="NPCCharacter.sc_jedi_sentinel" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_jedi_boots" />
+        <equipment slot="Body" id="Item.obiwan_robes" />
+        <equipment slot="Item0" id="Item.anakin_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_guardian" is_female="false" name="Jedi Guardian" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="163" />
+      <skill id="OneHanded" value="193" />
+      <skill id="TwoHanded" value="193" />
+      <skill id="Polearm" value="163" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_jedi_master" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_jedi_boots" />
+        <equipment slot="Body" id="Item.obiwan_robes" />
+        <equipment slot="Item0" id="Item.obiwan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_consular" is_female="false" name="Jedi Consular" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="163" />
+      <skill id="OneHanded" value="143" />
+      <skill id="TwoHanded" value="143" />
+      <skill id="Polearm" value="163" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_jedi_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.ahsoka_main_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_sentinel" is_female="false" name="Jedi Sentinel" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="198" />
+      <skill id="OneHanded" value="163" />
+      <skill id="TwoHanded" value="163" />
+      <skill id="Polearm" value="163" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_jedi_boots" />
+        <equipment slot="Body" id="Item.obiwan_robes" />
+        <equipment slot="Item0" id="Item.ahsoka_shoto_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_jedi_master" is_female="false" name="Jedi Master" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="195" />
+      <skill id="OneHanded" value="195" />
+      <skill id="TwoHanded" value="195" />
+      <skill id="Polearm" value="195" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_jedi_boots" />
+        <equipment slot="Body" id="Item.obiwan_robes" />
+        <equipment slot="Item0" id="Item.ahsoka_main_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_initiate" is_female="false" name="Sith Force Initiate" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="16">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="35" />
+      <skill id="OneHanded" value="35" />
+      <skill id="TwoHanded" value="35" />
+      <skill id="Polearm" value="35" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_sith_apprentice" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_apprentice" is_female="false" name="Sith Temple Apprentice" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="21">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="67" />
+      <skill id="OneHanded" value="67" />
+      <skill id="TwoHanded" value="67" />
+      <skill id="Polearm" value="67" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_sith_padawan" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_padawan" is_female="false" name="Sith Apprentice" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="26">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="99" />
+      <skill id="OneHanded" value="99" />
+      <skill id="TwoHanded" value="99" />
+      <skill id="Polearm" value="99" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_sith_knight" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.darth_revan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_knight" is_female="false" name="Sith Knight" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="131" />
+      <skill id="OneHanded" value="131" />
+      <skill id="TwoHanded" value="131" />
+      <skill id="Polearm" value="131" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_sith_guardian" />
+      <upgrade_target id="NPCCharacter.sc_sith_consular" />
+      <upgrade_target id="NPCCharacter.sc_sith_sentinel" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.darth_revan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_guardian" is_female="false" name="Sith Guardian" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="163" />
+      <skill id="OneHanded" value="193" />
+      <skill id="TwoHanded" value="193" />
+      <skill id="Polearm" value="163" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_sith_master" />
+    </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.darth_revan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_consular" is_female="false" name="Sith Consular" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="163" />
+      <skill id="OneHanded" value="143" />
+      <skill id="TwoHanded" value="143" />
+      <skill id="Polearm" value="163" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.darth_revan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_sentinel" is_female="false" name="Sith Sentinel" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="198" />
+      <skill id="OneHanded" value="163" />
+      <skill id="TwoHanded" value="163" />
+      <skill id="Polearm" value="163" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.darth_revan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_sith_master" is_female="false" name="Sith Master" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire_veteran" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="195" />
+      <skill id="OneHanded" value="195" />
+      <skill id="TwoHanded" value="195" />
+      <skill id="Polearm" value="195" />
+      <skill id="Riding" value="20" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="20" />
+      <skill id="Throwing" value="20" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Leg" id="Item.sc_robe_fitted_utility_sith_boots" />
+        <equipment slot="Body" id="Item.windu_robes" />
+        <equipment slot="Item0" id="Item.darth_revan_lightsaber" />
+        <equipment slot="Gloves" id="Item.sc_robe_fitted_utility_gloves" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

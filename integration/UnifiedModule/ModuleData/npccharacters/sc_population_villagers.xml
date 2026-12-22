@@ -1,10 +1,12 @@
-<?xml version='1.0' encoding='utf-8'?>
-<NPCCharacters><NPCCharacter id="sc_population_villager_jedi" default_group="Infantry" level="1" name="Jedi Civilian" occupation="Villager" culture="Culture.jedi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+  <NPCCharacter id="sc_population_villager_jedi" default_group="Infantry" level="1" name="Jedi Civilian" occupation="Villager" culture="Culture.jedi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
     <face>
       <face_key_template value="BodyProperty.villager_empire" />
     </face>
     <Equipments>
       <EquipmentRoster>
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <equipment slot="Body" id="Item.sc_civilian_suit" />
         <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         <equipment slot="Leg" id="Item.sc_civilian_boots" />
@@ -22,6 +24,7 @@
     </face>
     <Equipments>
       <EquipmentRoster>
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <equipment slot="Body" id="Item.sc_civilian_suit" />
         <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         <equipment slot="Leg" id="Item.sc_civilian_boots" />
@@ -39,6 +42,7 @@
     </face>
     <Equipments>
       <EquipmentRoster>
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <equipment slot="Body" id="Item.sc_civilian_suit" />
         <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         <equipment slot="Leg" id="Item.sc_civilian_boots" />
@@ -56,6 +60,7 @@
     </face>
     <Equipments>
       <EquipmentRoster>
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <equipment slot="Body" id="Item.sc_civilian_suit" />
         <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         <equipment slot="Leg" id="Item.sc_civilian_boots" />
@@ -67,4 +72,4 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  </NPCCharacters>
+</NPCCharacters>

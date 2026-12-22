@@ -1,0 +1,4 @@
+# Alpha runtime handoff (2026-12-22)
+Editable standalone runtime project sources recovered from the installed Core module. Build each project with BannerlordGameFolder and HarmonyDll MSBuild properties as required; the live installed build was validated, but portable path substitutions have not been rebuilt here. Integration/UnifiedModule is the campaign configuration overlay, not a standalone install. The legacy items repository snapshot is the existing runtime delivery layout. Do not merge automatically into the team main branch.
+
+AI elite recruitment now uses owning clan IDs, including Republic, CIS and Mandalorian specialist lines. Common troops remain faction-specific; the existing player elite menu is unchanged. Validation: 1,835 NPCs and 901 item references checked; no reported invalid references or upgrade edges; no live campaign regression run yet.

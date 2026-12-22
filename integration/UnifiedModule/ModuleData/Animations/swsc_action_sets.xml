@@ -1,6 +1,8 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <action_sets>
   <action_set id="as_human_warrior" skeleton="human_skeleton" movement_system="bipedal">
+    <action type="act_inventory_idle" animation="inventory_idle" />
+    <action type="act_inventory_idle_start" animation="inventory_idle_start" />
     <action type="act_run_idle_blaster" animation="stand_crossbow" />
     <action type="act_run_forward_blaster" animation="run_forward_crossbow" />
     <action type="act_run_right_blaster" animation="run_right_crossbow" />
@@ -542,26 +544,26 @@
     <action type="act_swsc_tripo_quarren_spear_a_ready" animation="swsc_rb2_quarren_spear_a_ready_157_clip" />
     <action type="act_swsc_tripo_quarren_spear_a_ready_continue" animation="swsc_rb2_quarren_spear_a_aim_157_clip" />
     <action type="act_swsc_tripo_quarren_spear_a_reload" animation="swsc_rb2_quarren_spear_a_reload_157_clip" />
-    <action type="act_swsc_tripo_relby_k23_pistol_idle" animation="swsc_rb2_relby_k23_pistol_idle_157_clip" />
+    <action type="act_swsc_tripo_relby_k23_pistol_idle" animation="anim_childhood_schooled" />
     <action type="act_swsc_tripo_relby_k23_pistol_ready" animation="swsc_rb2_relby_k23_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_relby_k23_pistol_ready_continue" animation="swsc_rb2_relby_k23_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_relby_k23_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_3" />
-    <action type="act_swsc_tripo_dl18_pistol_idle" animation="swsc_rb2_dl18_pistol_idle_157_clip" />
+    <action type="act_swsc_tripo_dl18_pistol_idle" animation="anim_childhood_schooled" />
     <action type="act_swsc_tripo_dl18_pistol_ready" animation="swsc_rb2_dl18_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_dl18_pistol_ready_continue" animation="swsc_rb2_dl18_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_dl18_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_1" />
-    <action type="act_swsc_tripo_worn_galactic_pistol_idle" animation="swsc_rb2_worn_galactic_pistol_idle_157_clip" />
+    <action type="act_swsc_tripo_worn_galactic_pistol_idle" animation="anim_childhood_schooled" />
     <action type="act_swsc_tripo_worn_galactic_pistol_ready" animation="swsc_rb2_worn_galactic_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_worn_galactic_pistol_ready_continue" animation="swsc_rb2_worn_galactic_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_worn_galactic_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_4" />
-    <action type="act_swsc_tripo_q2_pistol_idle" animation="swsc_rb2_q2_pistol_idle_157_clip" />
+    <action type="act_swsc_tripo_q2_pistol_idle" animation="anim_childhood_schooled" />
     <action type="act_swsc_tripo_q2_pistol_ready" animation="swsc_rb2_q2_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_q2_pistol_ready_continue" animation="swsc_rb2_q2_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_q2_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_2" />
     <action type="act_swsc_tripo_sci_fi_rifle_reload_continue" animation="swsc_human_finish1213_swsc_tripo_sci_fi_rifle_reload_continue" />
-    <action type="act_swsc_tripo_lj50_concussion_rifle_reload_continue" animation="swsc_human_finish1213_swsc_tripo_lj50_concussion_rifle_reload_continue" />
-    <action type="act_swsc_tripo_mon_calamari_spear_a_reload_continue" animation="swsc_human_finish1213_swsc_tripo_mon_calamari_spear_a_reload_continue" />
-    <action type="act_swsc_tripo_quarren_spear_a_reload_continue" animation="swsc_human_finish1213_swsc_tripo_quarren_spear_a_reload_continue" />
+    <action type="act_swsc_tripo_lj50_concussion_rifle_reload_continue" animation="swsc_h1213_swsc_tripo_lj50_concussion_rifle_reload_continue" />
+    <action type="act_swsc_tripo_mon_calamari_spear_a_reload_continue" animation="swsc_h1213_swsc_tripo_mon_calamari_spear_a_reload_continue" />
+    <action type="act_swsc_tripo_quarren_spear_a_reload_continue" animation="swsc_h1213_swsc_tripo_quarren_spear_a_reload_continue" />
     <action type="act_swsc_tripo_relby_k23_pistol_reload_continue" animation="swsc_pistol_reload_approved_1212_finish_3_clip" />
     <action type="act_swsc_tripo_dl18_pistol_reload_continue" animation="swsc_pistol_reload_approved_1212_finish_1_clip" />
     <action type="act_swsc_tripo_worn_galactic_pistol_reload_continue" animation="swsc_pistol_reload_approved_1212_finish_4_clip" />
@@ -711,10 +713,10 @@
     <action type="act_camel_forward_gallop_left_foot" animation="swsc_barc_rider_drive_clip" />
     <action type="act_camel_forward_gallop_left_foot_strafe_right" animation="swsc_barc_rider_drive_clip" />
     <action type="act_camel_forward_gallop_left_foot_strafe_left" animation="swsc_barc_rider_drive_clip" />
-    <action type="act_camel_turn_right" animation="sw_rs_turn_right" />
-    <action type="act_camel_turn_left" animation="sw_rs_turn_left" />
-    <action type="act_camel_strafe_right" animation="sw_rs_strafe_right" />
-    <action type="act_camel_strafe_left" animation="sw_rs_strafe_left" />
+    <action type="act_camel_turn_right" animation="swsc_barc_rider_drive_clip" />
+    <action type="act_camel_turn_left" animation="swsc_barc_rider_drive_clip" />
+    <action type="act_camel_strafe_right" animation="swsc_barc_rider_drive_clip" />
+    <action type="act_camel_strafe_left" animation="swsc_barc_rider_drive_clip" />
     <action type="act_camel_kick" animation="rider_kick" />
     <action type="act_camel_lancer_charge_parried" animation="lancer_charge_parried" />
     <action type="act_camel_lancer_ride_4" animation="lancer_ride_4" />
@@ -815,7 +817,7 @@
     <action type="act_sw_pistol_ready" animation="swsc_rb2_dl18_pistol_ready_157_clip" />
     <action type="act_sw_pistol_ready_continue" animation="swsc_rb2_dl18_pistol_aim_157_clip" />
     <action type="act_sw_pistol_release" animation="swsc_next_dl18_pistol_aim_157_clip" />
-    <action type="act_sw_pistol_idle" animation="swsc_rb2_dl18_pistol_idle_157_clip" />
+    <action type="act_sw_pistol_idle" animation="anim_childhood_schooled" />
     <action type="act_sw_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_0" />
     <action type="act_sw_pistol_reload_continue" animation="swsc_pistol_reload_approved_1212_finish_0_clip" />
     <action type="act_sw_rifle_reload" animation="sw_rifle_reload" />
@@ -1321,7 +1323,7 @@
     <action type="act_swsc_g28_10_move_crouch_run_left_back_crossbow" animation="swsc_g28_10_move_crouch_run_left_back_crossbow_clip" />
     <action type="act_swsc_g28_10_move_crouch_run_left_to_right_crossbow" animation="swsc_g28_10_move_crouch_run_left_to_right_crossbow_clip" />
     <action type="act_swsc_g28_10_move_crouch_run_right_to_left_crossbow" animation="swsc_g28_10_move_crouch_run_right_to_left_crossbow_clip" />
-    <action type="act_swsc_cdef_pilot_idle" animation="swsc_rb2_dl18_pistol_idle_157_clip" />
+    <action type="act_swsc_cdef_pilot_idle" animation="anim_childhood_schooled" />
     <action type="act_swsc_cdef_pilot_ready" animation="swsc_rb2_dl18_pistol_ready_157_clip" />
     <action type="act_swsc_cdef_pilot_ready_continue" animation="swsc_rb2_dl18_pistol_aim_157_clip" />
     <action type="act_swsc_cdef_pilot_release" animation="swsc_next_dl18_pistol_aim_157_clip" />
@@ -1415,7 +1417,18 @@
     <action type="act_swsc_dc15sf_move_crouch_run_left_back_crossbow" animation="swsc_dc15sf_move_crouch_run_left_back_crossbow_clip" />
     <action type="act_swsc_dc15sf_move_crouch_run_left_to_right_crossbow" animation="swsc_dc15sf_move_crouch_run_left_to_right_crossbow_clip" />
     <action type="act_swsc_dc15sf_move_crouch_run_right_to_left_crossbow" animation="swsc_dc15sf_move_crouch_run_right_to_left_crossbow_clip" />
-  <action type="act_swsc_lj50_nativefire" animation="swsc_lj50_nativefire" /><action type="act_swsc_quarren_nativefire" animation="swsc_quarren_nativefire" /><action type="act_swsc_native_blaster_sound" animation="swsc_snd_01" /></action_set>
+  <action type="act_swsc_lj50_nativefire" animation="swsc_lj50_nativefire" /><action type="act_swsc_quarren_nativefire" animation="swsc_quarren_nativefire" /><action type="act_swsc_native_blaster_sound" animation="swsc_snd_01" /><action type="act_sw_jet_hover_rifle" animation="sw_jetpck_hover_rifle" />
+		<action type="act_sw_jet_hover_pistol" animation="sw_jetpck_hover_pistol" />
+		<action type="act_sw_jet_hover_saber" animation="sw_jetpck_hover_saber" />
+		<action type="act_sw_jet_fall" animation="sw_jetpck_fall" />
+		<action type="act_sw_jet_takeoff" animation="sw_jetpck_takeoff" />
+		<action type="act_sw_jet_land_soft" animation="sw_jetpck_land_soft" />
+		<action type="act_sw_jet_land_hard" animation="sw_jetpck_land_hard" />
+		    <action type="act_sc_b2_wrist_idle" animation="swsc_rb2_relby_k23_pistol_idle_157_clip" />
+    <action type="act_sc_b2_wrist_ready" animation="sw_pistol_ready" />
+    <action type="act_sc_b2_wrist_ready_continue" animation="sw_pistol_ready_continue" />
+    <action type="act_sc_b2_wrist_release" animation="sw_pistol_release" />
+<action type="act_sc_mando_pistol_fitted_idle" animation="swsc_rb2_worn_galactic_pistol_idle_157_clip" /></action_set>
   <action_set id="as_swsc_barc" base_set="as_horse">
     <action type="act_horse_stand_for_movement_data" animation="sw_spd_stand_move" />
     <action type="act_horse_stand_1" animation="sw_spd_idle" alternative_group="horse_stand_alternative_group" />
@@ -144703,4 +144716,171 @@
     <action type="act_swsc_droideka_v8_brake" animation="swsc_droideka_v8_brake_clip" />
     <action type="act_swsc_droideka_v8_deploy" animation="swsc_droideka_v8_deploy_clip" />
   </action_set>
-  </action_sets>
+  <action_set id="as_sw_atrt" base_set="as_horse">
+		<action type="act_horse_stand_for_movement_data" animation="sw_atrt_stand_move" />
+		<action type="act_horse_stand_1" animation="sw_atrt_idle" alternative_group="horse_stand_alternative_group" />
+		<action type="act_horse_stand_2" animation="sw_atrt_idle" alternative_group="horse_stand_alternative_group" />
+		<action type="act_horse_stand_3" animation="sw_atrt_idle" alternative_group="horse_stand_alternative_group" />
+		<action type="act_horse_stand_4" animation="sw_atrt_idle" alternative_group="horse_stand_alternative_group" />
+		<action type="act_horse_riderless_idle_1" animation="sw_atrt_idle" alternative_group="riderless_idle_alternative_group" />
+		<action type="act_horse_riderless_idle_2" animation="sw_atrt_idle" alternative_group="riderless_idle_alternative_group" />
+		<action type="act_horse_riderless_idle_3" animation="sw_atrt_idle" alternative_group="riderless_idle_alternative_group" />
+		<action type="act_horse_riderless_idle_4" animation="sw_atrt_idle" alternative_group="riderless_idle_alternative_group" />
+		<action type="act_horse_idle_1" animation="sw_atrt_idle" alternative_group="idle_horse" />
+		<action type="act_horse_idle_2" animation="sw_atrt_idle" alternative_group="idle_horse" />
+		<action type="act_horse_idle_3" animation="sw_atrt_idle" alternative_group="idle_horse" />
+		<action type="act_horse_idle_4" animation="sw_atrt_idle" alternative_group="idle_horse" />
+		<action type="act_hero_mount_idle_horse" animation="sw_atrt_hero_idle" />
+		<action type="act_horse_forward_walk_stand" animation="sw_atrt_walk_stand" />
+		<action type="act_horse_forward_walk" animation="sw_atrt_walk" />
+		<action type="act_horse_forward_walk_strafe_right" animation="sw_atrt_walk_strafe_r" />
+		<action type="act_horse_forward_walk_strafe_left" animation="sw_atrt_walk_strafe_l" />
+		<action type="act_horse_forward_trot_stand" animation="sw_atrt_trot_stand" />
+		<action type="act_horse_forward_trot" animation="sw_atrt_trot" />
+		<action type="act_horse_forward_trot_strafe_right" animation="sw_atrt_trot_strafe_r" />
+		<action type="act_horse_forward_trot_strafe_left" animation="sw_atrt_trot_strafe_l" />
+		<action type="act_horse_forward_canter_stand" animation="sw_atrt_canter_stand" />
+		<action type="act_horse_forward_canter" animation="sw_atrt_canter" />
+		<action type="act_horse_forward_canter_strafe_right" animation="sw_atrt_canter_strafe_r" />
+		<action type="act_horse_forward_canter_strafe_left" animation="sw_atrt_canter_strafe_l" />
+		<action type="act_horse_forward_gallop_right_foot_stand" animation="sw_atrt_gallop_rf_stand" />
+		<action type="act_horse_forward_gallop_right_foot" animation="sw_atrt_gallop_rf" />
+		<action type="act_horse_forward_gallop_right_foot_strafe_right" animation="sw_atrt_gallop_rf_strafe_r" />
+		<action type="act_horse_forward_gallop_right_foot_strafe_left" animation="sw_atrt_gallop_rf_strafe_l" />
+		<action type="act_horse_forward_gallop_left_foot_stand" animation="sw_atrt_gallop_lf_stand" />
+		<action type="act_horse_forward_gallop_left_foot" animation="sw_atrt_gallop_lf" />
+		<action type="act_horse_forward_gallop_left_foot_strafe_right" animation="sw_atrt_gallop_lf_strafe_r" />
+		<action type="act_horse_forward_gallop_left_foot_strafe_left" animation="sw_atrt_gallop_lf_strafe_l" />
+		<action type="act_horse_backward_walk_stand" animation="sw_atrt_back_stand" />
+		<action type="act_horse_backward_walk" animation="sw_atrt_back" />
+		<action type="act_horse_backward_walk_strafe_right" animation="sw_atrt_back_strafe_r" />
+		<action type="act_horse_backward_walk_strafe_left" animation="sw_atrt_back_strafe_l" />
+		<action type="act_horse_rear" animation="sw_atrt_jolt" />
+		<action type="act_horse_rear_damaged" animation="sw_atrt_jolt" />
+		<action type="act_horse_kick" animation="sw_atrt_tailswipe" />
+		<action type="act_horse_jump_start" animation="sw_atrt_lift_start" />
+		<action type="act_horse_dash" animation="sw_atrt_dash" />
+		<action type="act_horse_quick_stop" animation="sw_atrt_stop" />
+		<action type="act_horse_quick_stop_when_fast" animation="sw_atrt_stop_fast" />
+		<action type="act_horse_hit_object" animation="sw_atrt_collide" />
+		<action type="act_horse_hit_object_while_falling" animation="sw_atrt_collide_air" />
+		<action type="act_horse_jump_high" animation="sw_atrt_jump_high" />
+		<action type="act_horse_jump_high_loop" animation="sw_atrt_jump_high_loop" />
+		<action type="act_horse_jump_high_end" animation="sw_atrt_jump_high_end" />
+		<action type="act_horse_jump_high_end_hard" animation="sw_atrt_jump_end_hard" />
+		<action type="act_horse_jump_forward" animation="sw_atrt_jump_fwd" />
+		<action type="act_horse_jump_forward_loop" animation="sw_atrt_jump_fwd_loop" />
+		<action type="act_horse_jump_forward_end" animation="sw_atrt_jump_fwd_end" />
+		<action type="act_horse_jump_forward_end_hard" animation="sw_atrt_jump_end_hard" />
+		<action type="act_horse_turn_right" animation="sw_atrt_turn_r" />
+		<action type="act_horse_turn_left" animation="sw_atrt_turn_l" />
+		<action type="act_horse_strafe_right" animation="sw_atrt_slide_r" />
+		<action type="act_horse_strafe_left" animation="sw_atrt_slide_l" />
+		<action type="act_horse_turn_right_head" animation="sw_atrt_bank_stand_r" />
+		<action type="act_horse_turn_left_head" animation="sw_atrt_bank_stand_l" />
+		<action type="act_horse_walk_turn_right_head" animation="sw_atrt_bank_walk_r" />
+		<action type="act_horse_walk_turn_left_head" animation="sw_atrt_bank_walk_l" />
+		<action type="act_horse_trot_turn_right_head" animation="sw_atrt_bank_trot_r" />
+		<action type="act_horse_trot_turn_left_head" animation="sw_atrt_bank_trot_l" />
+		<action type="act_horse_canter_turn_right_head" animation="sw_atrt_bank_canter_r" />
+		<action type="act_horse_canter_turn_left_head" animation="sw_atrt_bank_canter_l" />
+		<action type="act_horse_gallop_turn_right_head" animation="sw_atrt_bank_gallop_r" />
+		<action type="act_horse_gallop_turn_left_head" animation="sw_atrt_bank_gallop_l" />
+		<action type="act_horse_gallop_acceleration_head" animation="sw_atrt_accel_layer" />
+		<action type="act_horse_strike_back" animation="sw_atrt_hit_back" />
+		<action type="act_horse_strike_front" animation="sw_atrt_hit_front" />
+		<action type="act_mount_strike_back_while_moving" animation="sw_atrt_hit_back_moving" />
+		<action type="act_mount_strike_front_while_moving" animation="sw_atrt_hit_front_moving" />
+		<action type="act_horse_death_pose_01" animation="sw_atrt_crash_pose" />
+		<action type="act_horse_fall_right" animation="sw_atrt_crash_r" />
+		<action type="act_horse_fall_left" animation="sw_atrt_crash_l" />
+		<action type="act_horse_fall_right_continue" animation="sw_atrt_crash_r_hold" />
+		<action type="act_horse_fall_left_continue" animation="sw_atrt_crash_l_hold" />
+		<action type="act_horse_fall_roll" animation="sw_atrt_crash_front" />
+		<action type="act_horse_fall_roll_continue" animation="sw_atrt_crash_front_hold" />
+		<action type="act_horse_fall_backwards" animation="sw_atrt_crash_back" />
+		<action type="act_horse_fall_slow_right" animation="sw_atrt_crash_slow_r" />
+		<action type="act_horse_fall_slow_right_continue" animation="sw_atrt_crash_slow_r_hold" />
+		<action type="act_horse_fall_slow_left" animation="sw_atrt_crash_slow_l" />
+		<action type="act_horse_fall_slow_left_continue" animation="sw_atrt_crash_slow_l_hold" />
+		<action type="act_camel_stand_for_movement_data" animation="sw_atrt_stand_move" />
+		<action type="act_hero_mount_idle_camel" animation="sw_atrt_hero_idle" />
+		<action type="act_camel_stand_1" animation="sw_atrt_idle" alternative_group="camel_stand_alternative_group" />
+		<action type="act_camel_stand_2" animation="sw_atrt_idle" alternative_group="camel_stand_alternative_group" />
+		<action type="act_camel_stand_3" animation="sw_atrt_idle" alternative_group="camel_stand_alternative_group" />
+		<action type="act_camel_stand_4" animation="sw_atrt_idle" alternative_group="camel_stand_alternative_group" />
+		<action type="act_camel_stand_5" animation="sw_atrt_idle" alternative_group="camel_stand_alternative_group" />
+		<action type="act_camel_idle_1" animation="sw_atrt_idle" alternative_group="camel_idle_alternative_group" />
+		<action type="act_camel_idle_2" animation="sw_atrt_idle" alternative_group="camel_idle_alternative_group" />
+		<action type="act_camel_idle_3" animation="sw_atrt_idle" alternative_group="camel_idle_alternative_group" />
+		<action type="act_camel_idle_4" animation="sw_atrt_idle" alternative_group="camel_idle_alternative_group" />
+		<action type="act_camel_idle_5" animation="sw_atrt_idle" alternative_group="camel_idle_alternative_group" />
+		<action type="act_camel_forward_walk_stand" animation="sw_atrt_walk_stand" />
+		<action type="act_camel_forward_walk" animation="sw_atrt_walk" />
+		<action type="act_camel_forward_walk_strafe_right" animation="sw_atrt_walk_strafe_r" />
+		<action type="act_camel_forward_walk_strafe_left" animation="sw_atrt_walk_strafe_l" />
+		<action type="act_camel_forward_trot_stand" animation="sw_atrt_trot_stand" />
+		<action type="act_camel_forward_trot" animation="sw_atrt_trot" />
+		<action type="act_camel_forward_trot_strafe_right" animation="sw_atrt_trot_strafe_r" />
+		<action type="act_camel_forward_trot_strafe_left" animation="sw_atrt_trot_strafe_l" />
+		<action type="act_camel_forward_canter_stand" animation="sw_atrt_canter_stand" />
+		<action type="act_camel_forward_canter" animation="sw_atrt_canter" />
+		<action type="act_camel_forward_canter_strafe_right" animation="sw_atrt_canter_strafe_r" />
+		<action type="act_camel_forward_canter_strafe_left" animation="sw_atrt_canter_strafe_l" />
+		<action type="act_camel_forward_gallop_right_foot_stand" animation="sw_atrt_gallop_rf_stand" />
+		<action type="act_camel_forward_gallop_right_foot" animation="sw_atrt_gallop_rf" />
+		<action type="act_camel_forward_gallop_right_foot_strafe_right" animation="sw_atrt_gallop_rf_strafe_r" />
+		<action type="act_camel_forward_gallop_right_foot_strafe_left" animation="sw_atrt_gallop_rf_strafe_l" />
+		<action type="act_camel_forward_gallop_left_foot_stand" animation="sw_atrt_gallop_lf_stand" />
+		<action type="act_camel_forward_gallop_left_foot" animation="sw_atrt_gallop_lf" />
+		<action type="act_camel_forward_gallop_left_foot_strafe_right" animation="sw_atrt_gallop_lf_strafe_r" />
+		<action type="act_camel_forward_gallop_left_foot_strafe_left" animation="sw_atrt_gallop_lf_strafe_l" />
+		<action type="act_camel_backward_walk_stand" animation="sw_atrt_back_stand" />
+		<action type="act_camel_backward_walk" animation="sw_atrt_back" />
+		<action type="act_camel_backward_walk_strafe_right" animation="sw_atrt_back_strafe_r" />
+		<action type="act_camel_backward_walk_strafe_left" animation="sw_atrt_back_strafe_l" />
+		<action type="act_camel_rear" animation="sw_atrt_jolt" />
+		<action type="act_camel_rear_damaged" animation="sw_atrt_jolt" />
+		<action type="act_camel_kick" animation="sw_atrt_tailswipe" />
+		<action type="act_camel_jump_start" animation="sw_atrt_lift_start" />
+		<action type="act_camel_dash" animation="sw_atrt_dash" />
+		<action type="act_camel_quick_stop" animation="sw_atrt_stop" />
+		<action type="act_camel_quick_stop_when_fast" animation="sw_atrt_stop_fast" />
+		<action type="act_camel_hit_object" animation="sw_atrt_collide" />
+		<action type="act_camel_hit_object_while_falling" animation="sw_atrt_collide_air" />
+		<action type="act_camel_turn_right" animation="sw_atrt_turn_r" />
+		<action type="act_camel_turn_left" animation="sw_atrt_turn_l" />
+		<action type="act_camel_strafe_right" animation="sw_atrt_slide_r" />
+		<action type="act_camel_strafe_left" animation="sw_atrt_slide_l" />
+		<action type="act_camel_jump_high" animation="sw_atrt_jump_high" />
+		<action type="act_camel_jump_high_loop" animation="sw_atrt_jump_high_loop" />
+		<action type="act_camel_jump_high_end" animation="sw_atrt_jump_high_end" />
+		<action type="act_camel_jump_high_end_hard" animation="sw_atrt_jump_end_hard" />
+		<action type="act_camel_jump_forward" animation="sw_atrt_jump_fwd" />
+		<action type="act_camel_jump_forward_loop" animation="sw_atrt_jump_fwd_loop" />
+		<action type="act_camel_jump_forward_end" animation="sw_atrt_jump_fwd_end" />
+		<action type="act_camel_jump_forward_end_hard" animation="sw_atrt_jump_end_hard" />
+		<action type="act_camel_walk_turn_right_head" animation="sw_atrt_bank_walk_r" />
+		<action type="act_camel_walk_turn_left_head" animation="sw_atrt_bank_walk_l" />
+		<action type="act_camel_trot_turn_right_head" animation="sw_atrt_bank_trot_r" />
+		<action type="act_camel_trot_turn_left_head" animation="sw_atrt_bank_trot_l" />
+		<action type="act_camel_canter_turn_right_head" animation="sw_atrt_bank_canter_r" />
+		<action type="act_camel_canter_turn_left_head" animation="sw_atrt_bank_canter_l" />
+		<action type="act_camel_gallop_turn_right_head" animation="sw_atrt_bank_gallop_r" />
+		<action type="act_camel_gallop_turn_left_head" animation="sw_atrt_bank_gallop_l" />
+		<action type="act_camel_strike_back" animation="sw_atrt_hit_back" />
+		<action type="act_camel_strike_front" animation="sw_atrt_hit_front" />
+		<action type="act_camel_fall_right" animation="sw_atrt_crash_r" />
+		<action type="act_camel_fall_left" animation="sw_atrt_crash_l" />
+		<action type="act_camel_fall_roll" animation="sw_atrt_crash_front" />
+		<action type="act_camel_fall_roll_continue" animation="sw_atrt_crash_front_hold" />
+		<action type="act_camel_conversation_start" animation="horse_conversation_start" />
+		<action type="act_camel_tableau_pose" animation="sw_atrt_idle" />
+	</action_set>
+	<action_set id="as_sw_atrt_map" base_set="as_sw_atrt">
+		<action type="act_map_mount_attack_1h" animation="sw_atrt_idle" />
+		<action type="act_map_mount_attack_spear" animation="sw_atrt_idle" />
+		<action type="act_map_mount_attack_swing" animation="sw_atrt_idle" />
+		<action type="act_map_mount_attack_unarmed" animation="sw_atrt_idle" />
+	</action_set>
+	</action_sets>

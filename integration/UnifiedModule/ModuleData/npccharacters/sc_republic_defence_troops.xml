@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <NPCCharacter id="sc_republic_defence_volunteer" name="Republic Defence Volunteer" level="6" occupation="Soldier" default_group="Ranged" culture="Culture.republic" is_basic_troop="true">
     <face>
@@ -15,19 +15,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
@@ -49,19 +49,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
@@ -83,19 +83,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Body" id="Item.p1_clone_armor_corporal" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_damaged" />
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Body" id="Item.p1_clone_armor_corporal" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
+        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_damaged" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_damaged" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_damaged" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_damaged" />
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
@@ -117,19 +117,19 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_sc_worn" />
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_sc_worn" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_sc_worn" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_sc_worn" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_sc_worn" />
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />

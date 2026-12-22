@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item id="sc_book_force_push" name="Force Handbook: Push" mesh="merchandise_linen" item_category="velvet" value="800" weight="0.5" IsFood="false" Type="Goods"><Flags Civilian="true" /></Item>
+  <Item id="sc_book_force_choke" name="Force Handbook: Choke" mesh="merchandise_linen" item_category="velvet" value="1200" weight="0.5" IsFood="false" Type="Goods"><Flags Civilian="true" /></Item>
+  <Item id="sc_book_force_lightning" name="Force Handbook: Lightning" mesh="merchandise_linen" item_category="velvet" value="1800" weight="0.5" IsFood="false" Type="Goods"><Flags Civilian="true" /></Item>
+</Items>

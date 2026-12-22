@@ -24,7 +24,7 @@
   <Hero id="deechi" faction="Faction.umbara" text="Mee Deechi serves with Umbaran Government during the Clone Wars." />
   <Hero id="sy_myrth_placeholder_1" faction="Faction.sy_myrth" text="Toonbuck Toora serves with Sy Myrth during the Clone Wars." />
   <Hero id="agamar_placeholder_1" faction="Faction.agamar" text="Neris Orrel is an original Separatist Crisis regional representative serving Agamar during the Clone Wars." />
-  <Hero id="agamar_placeholder_2" faction="Faction.agamar" text="Ressa Rallis is an original Separatist Crisis regional representative serving Agamar during the Clone Wars." />
+  <Hero id="agamar_placeholder_2" faction="Faction.kardoa" text="Ressa Rallis is an original Separatist Crisis regional representative serving Agamar during the Clone Wars." />
   <Hero id="ciutric_placeholder_1" faction="Faction.ciutric" text="Cassian Dane is an original Separatist Crisis regional representative serving Pestage Family during the Clone Wars." />
   <Hero id="retail_caucus_placeholder_1" faction="Faction.retail_caucus" text="Elian Korr is an original Separatist Crisis regional representative serving Retail Caucus during the Clone Wars." />
   <Hero id="karfeddion_placeholder_1" faction="Faction.karfeddion" text="Tovan Merin is an original Separatist Crisis regional representative serving Karfeddion during the Clone Wars." />

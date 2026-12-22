@@ -1,0 +1,34 @@
+<Items>
+  <CraftedItem id="sc_force_saber_blue" name="Blue Training Order Lightsaber" crafting_template="Lightsaber" is_merchandise="false">
+    <Pieces>
+      <Piece id="lightsaber_blade_blue" Type="Blade" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_emitter" Type="Guard" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_handle" Type="Handle" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
+  <CraftedItem id="sc_force_saber_green" name="Green Training Order Lightsaber" crafting_template="Lightsaber" is_merchandise="false">
+    <Pieces>
+      <Piece id="lightsaber_blade_green" Type="Blade" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_emitter" Type="Guard" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_handle" Type="Handle" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
+  <CraftedItem id="sc_force_saber_yellow" name="Yellow Training Order Lightsaber" crafting_template="Lightsaber" is_merchandise="false">
+    <Pieces>
+      <Piece id="lightsaber_blade_yellow" Type="Blade" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_emitter" Type="Guard" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_handle" Type="Handle" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
+  <CraftedItem id="sc_force_saber_red" name="Red Training Order Lightsaber" crafting_template="Lightsaber" is_merchandise="false">
+    <Pieces>
+      <Piece id="lightsaber_blade_red" Type="Blade" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_emitter" Type="Guard" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_handle" Type="Handle" scale_factor="100" />
+      <Piece id="lightsaber_obiwan_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
+</Items>

@@ -2815,16 +2815,16 @@
     <xsl:attribute name="{name()}">Culture.neutral_systems</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.sea_raiders']">
-    <xsl:attribute name="{name()}">Culture.quarren_raiders</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.forest_bandits</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.mountain_bandits' or .='Culture.forest_bandits']">
-    <xsl:attribute name="{name()}">Culture.weequay_pirates</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.sea_raiders</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.desert_bandits']">
-    <xsl:attribute name="{name()}">Culture.zygerrian_slavers</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.desert_bandits</xsl:attribute>
   </xsl:template>
   <xsl:template match="@*[.='Culture.steppe_bandits']">
-    <xsl:attribute name="{name()}">Culture.trandoshan_slavers</xsl:attribute>
+    <xsl:attribute name="{name()}">Culture.mountain_bandits</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='facgen_template_test_char_0']">
     <NPCCharacter id="facgen_template_test_char_0" is_template="true" default_group="Infantry" formation_position_preference="Front" level="11" culture="Culture.republic" occupation="Townsfolk" name="Republic Citizen" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills" is_hidden_encyclopedia="true">
@@ -22252,7 +22252,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='sea_raiders_raider']">
-    <NPCCharacter id="sea_raiders_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="sea_raiders_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -22324,7 +22324,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='sea_raiders_chief']">
-    <NPCCharacter id="sea_raiders_chief" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="sea_raiders_chief" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -22498,7 +22498,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='mountain_bandits_raider']">
-    <NPCCharacter id="mountain_bandits_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="mountain_bandits_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -22570,7 +22570,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='mountain_bandits_chief']">
-    <NPCCharacter id="mountain_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="mountain_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -22764,7 +22764,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='forest_bandits_raider']">
-    <NPCCharacter id="forest_bandits_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="forest_bandits_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -22836,7 +22836,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='forest_bandits_chief']">
-    <NPCCharacter id="forest_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="forest_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23030,7 +23030,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='desert_bandits_raider']">
-    <NPCCharacter id="desert_bandits_raider" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="desert_bandits_raider" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23122,7 +23122,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='desert_bandits_chief']">
-    <NPCCharacter id="desert_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="desert_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23214,7 +23214,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='steppe_bandits_bandit']">
-    <NPCCharacter id="steppe_bandits_bandit" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="steppe_bandits_bandit" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23306,7 +23306,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='steppe_bandits_raider']">
-    <NPCCharacter id="steppe_bandits_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="steppe_bandits_raider" default_group="Infantry" name="{{=ZKdiaaFo}}Brigand" level="16" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23378,7 +23378,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='steppe_bandits_chief']">
-    <NPCCharacter id="steppe_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="steppe_bandits_chief" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23470,7 +23470,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='sea_raiders_boss']">
-    <NPCCharacter id="sea_raiders_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="sea_raiders_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23506,7 +23506,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='mountain_bandits_boss']">
-    <NPCCharacter id="mountain_bandits_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="mountain_bandits_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23542,7 +23542,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='forest_bandits_boss']">
-    <NPCCharacter id="forest_bandits_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="forest_bandits_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23578,7 +23578,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='desert_bandits_boss']">
-    <NPCCharacter id="desert_bandits_boss" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="desert_bandits_boss" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23670,7 +23670,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='steppe_bandits_boss']">
-    <NPCCharacter id="steppe_bandits_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="steppe_bandits_boss" default_group="Infantry" name="{{=ziOBJSzR}}Weequay Pirates Boss" level="26" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>
@@ -23808,7 +23808,7 @@
     </NPCCharacter>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='mounted_ransacker']">
-    <NPCCharacter id="mounted_ransacker" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.weequay_pirates" is_hidden_encyclopedia="true">
+    <NPCCharacter id="mounted_ransacker" default_group="Cavalry" name="{{=P6Md9DpR}}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders" is_hidden_encyclopedia="true">
       <face>
         <face_key_template value="BodyProperty.fighter_weequay_pirates" />
       </face>

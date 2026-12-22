@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>SCRegionalClones</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyDll)</HintPath><Private>false</Private></Reference>
+    <Reference Include="SeparatistCrisis"><HintPath>$(BannerlordGameFolder)\Modules\SeparatistCrisis.Core\bin\Win64_Shipping_Client\SeparatistCrisis.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include='TaleWorlds.Library'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.Library.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.CampaignSystem'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.CampaignSystem.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.Core'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.Core.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.Engine'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.Engine.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.Localization'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.Localization.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.ObjectSystem'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.ObjectSystem.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.DotNet'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.DotNet.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.MountAndBlade'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.Engine.GauntletUI'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.Engine.GauntletUI.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.GauntletUI'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.GauntletUI.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.GauntletUI.Data'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.GauntletUI.Data.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.ScreenSystem'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.ScreenSystem.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.CampaignSystem.ViewModelCollection'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.CampaignSystem.ViewModelCollection.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.Core.ViewModelCollection'><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.Core.ViewModelCollection.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='TaleWorlds.MountAndBlade.View'><HintPath>$(BannerlordGameFolder)\Modules\Native\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.View.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='SandBox.ViewModelCollection'><HintPath>$(BannerlordGameFolder)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.ViewModelCollection.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='SandBox.View'><HintPath>$(BannerlordGameFolder)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.View.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='SandBox.GauntletUI'><HintPath>$(BannerlordGameFolder)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.GauntletUI.dll</HintPath><Private>false</Private></Reference>
+<Reference Include='SandBox'><HintPath>$(BannerlordGameFolder)\Modules\SandBox\bin\Win64_Shipping_Client\SandBox.dll</HintPath><Private>false</Private></Reference>
+  <Reference Include="TaleWorlds.MountAndBlade.ViewModelCollection"><HintPath>$(BannerlordGameFolder)\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.ViewModelCollection.dll</HintPath><Private>false</Private></Reference></ItemGroup>
+</Project>
+

@@ -1,5 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <strings>
+  <string id="str_faction_ruler" text="ruler" />
   <string id="str_culture_rich_name.republic" text="Galactic Republic" />
   <string id="str_culture_description.republic" text="The trillions of sentient beings who inhabit the ecumenopolis world of Coruscant are known as the Coruscanti. The Coruscanti are not just one species, but are comprised of a multitude of species from all across the galaxy. The people of Coruscant lead very diverse lives, some barely scrape a living in the city-planet's underworld, while others lead extremely lavish lives dwelling in places such as 500 Republica. Generally, the Coruscanti are a very principled and well educated people, and are far better off than those living in many of the outer rim worlds." />
   <string id="str_culture_rich_name.separatist" text="Confederacy of Independent Systems" />
@@ -8,4 +9,279 @@
   <string id="str_culture_description.new_mandalorians" text="Disavowing the warrior culture of the Mandalorians, the New Mandalorians choose diplomacy over blasters and Beskar'gam. This new way of thinking has been spearheaded by Duchess Satine Kryze who seeks to replace the lust for battle that Mandalorians are notorious for and instead opt for a more diplomatic approach with other governments. This new ideology has spread to much of the culture, leading to new pursuits such as the arts and higher education, creating a society of scholars rather than soldiers." />
   <string id="str_culture_rich_name.hutt" text="Hutt Cartel" />
   <string id="str_culture_description.hutt" text="The scum and villains of the galaxy, criminals engage in any act that brings in credits regardless of the morality of their ventures. Selling spice on the black market, trading in slaves, ransacking cargo freighters, it's all the same to them so long as they bring in currency. The upstart criminals tend to join the ranks of one of the Five Crime Syndicates, hoping to survive long enough to lead a crew and start their own venture. Their line of work has placed them in the crosshairs of every civilized government, it's a risky profession but a well paying one." />
+  <string id="str_faction_noble_name_with_title.republic" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.republic" text="republican" />
+  <string id="str_faction_formal_name_for_culture.republic" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.republic" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.republic_f" text="chancellor" />
+  <string id="str_faction_official.republic" text="an official" />
+  <string id="str_faction_ruler.republic" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.republic" text="the Republic" />
+  <string id="str_neutral_term_for_culture.republic" text="Republic citizens" />
+  <string id="str_faction_official.republic_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.republic" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.jedi" text="council member {RULER.NAME}" />
+  <string id="str_adjective_for_culture.jedi" text="Jedi" />
+  <string id="str_faction_formal_name_for_culture.jedi" text="Jedi Order" />
+  <string id="str_faction_ruler_name_with_title.jedi" text="grand master {RULER.NAME}" />
+  <string id="str_faction_ruler.jedi_f" text="grand master" />
+  <string id="str_faction_official.jedi" text="a council member" />
+  <string id="str_faction_ruler.jedi" text="grand master" />
+  <string id="str_faction_informal_name_for_culture.jedi" text="the Jedi Order" />
+  <string id="str_neutral_term_for_culture.jedi" text="Jedi" />
+  <string id="str_faction_official.jedi_f" text="a council member" />
+  <string id="str_faction_ruler_term_in_speech.jedi" text="the grand master {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.212_battalion" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.212_battalion" text="republican" />
+  <string id="str_faction_formal_name_for_culture.212_battalion" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.212_battalion" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.212_battalion_f" text="chancellor" />
+  <string id="str_faction_official.212_battalion" text="an official" />
+  <string id="str_faction_ruler.212_battalion" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.212_battalion" text="the Republic" />
+  <string id="str_neutral_term_for_culture.212_battalion" text="Republic citizens" />
+  <string id="str_faction_official.212_battalion_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.212_battalion" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.104_battalion" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.104_battalion" text="republican" />
+  <string id="str_faction_formal_name_for_culture.104_battalion" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.104_battalion" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.104_battalion_f" text="chancellor" />
+  <string id="str_faction_official.104_battalion" text="an official" />
+  <string id="str_faction_ruler.104_battalion" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.104_battalion" text="the Republic" />
+  <string id="str_neutral_term_for_culture.104_battalion" text="Republic citizens" />
+  <string id="str_faction_official.104_battalion_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.104_battalion" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.501_legion" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.501_legion" text="republican" />
+  <string id="str_faction_formal_name_for_culture.501_legion" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.501_legion" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.501_legion_f" text="chancellor" />
+  <string id="str_faction_official.501_legion" text="an official" />
+  <string id="str_faction_ruler.501_legion" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.501_legion" text="the Republic" />
+  <string id="str_neutral_term_for_culture.501_legion" text="Republic citizens" />
+  <string id="str_faction_official.501_legion_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.501_legion" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.327_star" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.327_star" text="republican" />
+  <string id="str_faction_formal_name_for_culture.327_star" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.327_star" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.327_star_f" text="chancellor" />
+  <string id="str_faction_official.327_star" text="an official" />
+  <string id="str_faction_ruler.327_star" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.327_star" text="the Republic" />
+  <string id="str_neutral_term_for_culture.327_star" text="Republic citizens" />
+  <string id="str_faction_official.327_star_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.327_star" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.21_nova" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.21_nova" text="republican" />
+  <string id="str_faction_formal_name_for_culture.21_nova" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.21_nova" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.21_nova_f" text="chancellor" />
+  <string id="str_faction_official.21_nova" text="an official" />
+  <string id="str_faction_ruler.21_nova" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.21_nova" text="the Republic" />
+  <string id="str_neutral_term_for_culture.21_nova" text="Republic citizens" />
+  <string id="str_faction_official.21_nova_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.21_nova" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.9_assault" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.9_assault" text="republican" />
+  <string id="str_faction_formal_name_for_culture.9_assault" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.9_assault" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.9_assault_f" text="chancellor" />
+  <string id="str_faction_official.9_assault" text="an official" />
+  <string id="str_faction_ruler.9_assault" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.9_assault" text="the Republic" />
+  <string id="str_neutral_term_for_culture.9_assault" text="Republic citizens" />
+  <string id="str_faction_official.9_assault_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.9_assault" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.91_recon" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.91_recon" text="republican" />
+  <string id="str_faction_formal_name_for_culture.91_recon" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.91_recon" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.91_recon_f" text="chancellor" />
+  <string id="str_faction_official.91_recon" text="an official" />
+  <string id="str_faction_ruler.91_recon" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.91_recon" text="the Republic" />
+  <string id="str_neutral_term_for_culture.91_recon" text="Republic citizens" />
+  <string id="str_faction_official.91_recon_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.91_recon" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.kamino" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.kamino" text="republican" />
+  <string id="str_faction_formal_name_for_culture.kamino" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.kamino" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.kamino_f" text="chancellor" />
+  <string id="str_faction_official.kamino" text="an official" />
+  <string id="str_faction_ruler.kamino" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.kamino" text="the Republic" />
+  <string id="str_neutral_term_for_culture.kamino" text="Republic citizens" />
+  <string id="str_faction_official.kamino_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.kamino" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.separatist" text="delegate {RULER.NAME}" />
+  <string id="str_adjective_for_culture.separatist" text="Separatist" />
+  <string id="str_faction_formal_name_for_culture.separatist" text="Separatist Alliance" />
+  <string id="str_faction_ruler_name_with_title.separatist" text="chairperson {RULER.NAME}" />
+  <string id="str_faction_ruler.separatist_f" text="chairperson" />
+  <string id="str_faction_official.separatist" text="a delegate" />
+  <string id="str_faction_ruler.separatist" text="chairperson" />
+  <string id="str_faction_informal_name_for_culture.separatist" text="the Separatists" />
+  <string id="str_neutral_term_for_culture.separatist" text="Separatists" />
+  <string id="str_faction_official.separatist_f" text="a delegate" />
+  <string id="str_faction_ruler_term_in_speech.separatist" text="the chairperson {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.new_mandalorians" text="clan representative {RULER.NAME}" />
+  <string id="str_adjective_for_culture.new_mandalorians" text="Mandalorian" />
+  <string id="str_faction_formal_name_for_culture.new_mandalorians" text="Mandalorian territories" />
+  <string id="str_faction_ruler_name_with_title.new_mandalorians" text="ruler {RULER.NAME}" />
+  <string id="str_faction_ruler.new_mandalorians_f" text="ruler" />
+  <string id="str_faction_official.new_mandalorians" text="a clan representative" />
+  <string id="str_faction_ruler.new_mandalorians" text="ruler" />
+  <string id="str_faction_informal_name_for_culture.new_mandalorians" text="the Mandalorians" />
+  <string id="str_neutral_term_for_culture.new_mandalorians" text="Mandalorians" />
+  <string id="str_faction_official.new_mandalorians_f" text="a clan representative" />
+  <string id="str_faction_ruler_term_in_speech.new_mandalorians" text="the ruler {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.neutral_systems" text="envoy {RULER.NAME}" />
+  <string id="str_adjective_for_culture.neutral_systems" text="neutral" />
+  <string id="str_faction_formal_name_for_culture.neutral_systems" text="Neutral Systems" />
+  <string id="str_faction_ruler_name_with_title.neutral_systems" text="governor {RULER.NAME}" />
+  <string id="str_faction_ruler.neutral_systems_f" text="governor" />
+  <string id="str_faction_official.neutral_systems" text="an envoy" />
+  <string id="str_faction_ruler.neutral_systems" text="governor" />
+  <string id="str_faction_informal_name_for_culture.neutral_systems" text="the Neutral Systems" />
+  <string id="str_neutral_term_for_culture.neutral_systems" text="neutral citizens" />
+  <string id="str_faction_official.neutral_systems_f" text="an envoy" />
+  <string id="str_faction_ruler_term_in_speech.neutral_systems" text="the governor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.death_watch" text="clan commander {RULER.NAME}" />
+  <string id="str_adjective_for_culture.death_watch" text="Mandalorian" />
+  <string id="str_faction_formal_name_for_culture.death_watch" text="Mandalorian territories" />
+  <string id="str_faction_ruler_name_with_title.death_watch" text="commander {RULER.NAME}" />
+  <string id="str_faction_ruler.death_watch_f" text="commander" />
+  <string id="str_faction_official.death_watch" text="a clan commander" />
+  <string id="str_faction_ruler.death_watch" text="commander" />
+  <string id="str_faction_informal_name_for_culture.death_watch" text="the Death Watch" />
+  <string id="str_neutral_term_for_culture.death_watch" text="Mandalorians" />
+  <string id="str_faction_official.death_watch_f" text="a clan commander" />
+  <string id="str_faction_ruler_term_in_speech.death_watch" text="the commander {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.hutt" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.hutt" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.hutt" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.hutt" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.hutt_f" text="crime lord" />
+  <string id="str_faction_official.hutt" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.hutt" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.hutt" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.hutt" text="Cartel associates" />
+  <string id="str_faction_official.hutt_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.hutt" text="the crime lord {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.naboo" text="official {RULER.NAME}" />
+  <string id="str_adjective_for_culture.naboo" text="republican" />
+  <string id="str_faction_formal_name_for_culture.naboo" text="Republic" />
+  <string id="str_faction_ruler_name_with_title.naboo" text="chancellor {RULER.NAME}" />
+  <string id="str_faction_ruler.naboo_f" text="chancellor" />
+  <string id="str_faction_official.naboo" text="an official" />
+  <string id="str_faction_ruler.naboo" text="chancellor" />
+  <string id="str_faction_informal_name_for_culture.naboo" text="the Republic" />
+  <string id="str_neutral_term_for_culture.naboo" text="Republic citizens" />
+  <string id="str_faction_official.naboo_f" text="an official" />
+  <string id="str_faction_ruler_term_in_speech.naboo" text="the chancellor {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.geonosis" text="delegate {RULER.NAME}" />
+  <string id="str_adjective_for_culture.geonosis" text="Separatist" />
+  <string id="str_faction_formal_name_for_culture.geonosis" text="Separatist Alliance" />
+  <string id="str_faction_ruler_name_with_title.geonosis" text="chairperson {RULER.NAME}" />
+  <string id="str_faction_ruler.geonosis_f" text="chairperson" />
+  <string id="str_faction_official.geonosis" text="a delegate" />
+  <string id="str_faction_ruler.geonosis" text="chairperson" />
+  <string id="str_faction_informal_name_for_culture.geonosis" text="the Separatists" />
+  <string id="str_neutral_term_for_culture.geonosis" text="Separatists" />
+  <string id="str_faction_official.geonosis_f" text="a delegate" />
+  <string id="str_faction_ruler_term_in_speech.geonosis" text="the chairperson {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.zygerria" text="delegate {RULER.NAME}" />
+  <string id="str_adjective_for_culture.zygerria" text="Separatist" />
+  <string id="str_faction_formal_name_for_culture.zygerria" text="Separatist Alliance" />
+  <string id="str_faction_ruler_name_with_title.zygerria" text="chairperson {RULER.NAME}" />
+  <string id="str_faction_ruler.zygerria_f" text="chairperson" />
+  <string id="str_faction_official.zygerria" text="a delegate" />
+  <string id="str_faction_ruler.zygerria" text="chairperson" />
+  <string id="str_faction_informal_name_for_culture.zygerria" text="the Separatists" />
+  <string id="str_neutral_term_for_culture.zygerria" text="Separatists" />
+  <string id="str_faction_official.zygerria_f" text="a delegate" />
+  <string id="str_faction_ruler_term_in_speech.zygerria" text="the chairperson {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.nimbus" text="delegate {RULER.NAME}" />
+  <string id="str_adjective_for_culture.nimbus" text="Separatist" />
+  <string id="str_faction_formal_name_for_culture.nimbus" text="Separatist Alliance" />
+  <string id="str_faction_ruler_name_with_title.nimbus" text="chairperson {RULER.NAME}" />
+  <string id="str_faction_ruler.nimbus_f" text="chairperson" />
+  <string id="str_faction_official.nimbus" text="a delegate" />
+  <string id="str_faction_ruler.nimbus" text="chairperson" />
+  <string id="str_faction_informal_name_for_culture.nimbus" text="the Separatists" />
+  <string id="str_neutral_term_for_culture.nimbus" text="Separatists" />
+  <string id="str_faction_official.nimbus_f" text="a delegate" />
+  <string id="str_faction_ruler_term_in_speech.nimbus" text="the chairperson {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.mountain_bandits" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.mountain_bandits" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.mountain_bandits" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.mountain_bandits" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.mountain_bandits_f" text="crime lord" />
+  <string id="str_faction_official.mountain_bandits" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.mountain_bandits" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.mountain_bandits" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.mountain_bandits" text="Cartel associates" />
+  <string id="str_faction_official.mountain_bandits_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.mountain_bandits" text="the crime lord {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.desert_bandits" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.desert_bandits" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.desert_bandits" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.desert_bandits" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.desert_bandits_f" text="crime lord" />
+  <string id="str_faction_official.desert_bandits" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.desert_bandits" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.desert_bandits" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.desert_bandits" text="Cartel associates" />
+  <string id="str_faction_official.desert_bandits_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.desert_bandits" text="the crime lord {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.sea_raiders" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.sea_raiders" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.sea_raiders" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.sea_raiders" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.sea_raiders_f" text="crime lord" />
+  <string id="str_faction_official.sea_raiders" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.sea_raiders" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.sea_raiders" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.sea_raiders" text="Cartel associates" />
+  <string id="str_faction_official.sea_raiders_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.sea_raiders" text="the crime lord {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.forest_bandits" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.forest_bandits" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.forest_bandits" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.forest_bandits" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.forest_bandits_f" text="crime lord" />
+  <string id="str_faction_official.forest_bandits" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.forest_bandits" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.forest_bandits" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.forest_bandits" text="Cartel associates" />
+  <string id="str_faction_official.forest_bandits_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.forest_bandits" text="the crime lord {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.steppe_bandits" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.steppe_bandits" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.steppe_bandits" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.steppe_bandits" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.steppe_bandits_f" text="crime lord" />
+  <string id="str_faction_official.steppe_bandits" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.steppe_bandits" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.steppe_bandits" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.steppe_bandits" text="Cartel associates" />
+  <string id="str_faction_official.steppe_bandits_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.steppe_bandits" text="the crime lord {RULER.NAME}" />
+  <string id="str_faction_noble_name_with_title.looters" text="cartel lieutenant {RULER.NAME}" />
+  <string id="str_adjective_for_culture.looters" text="Cartel" />
+  <string id="str_faction_formal_name_for_culture.looters" text="Hutt Cartel" />
+  <string id="str_faction_ruler_name_with_title.looters" text="crime lord {RULER.NAME}" />
+  <string id="str_faction_ruler.looters_f" text="crime lord" />
+  <string id="str_faction_official.looters" text="a cartel lieutenant" />
+  <string id="str_faction_ruler.looters" text="crime lord" />
+  <string id="str_faction_informal_name_for_culture.looters" text="the Cartel" />
+  <string id="str_neutral_term_for_culture.looters" text="Cartel associates" />
+  <string id="str_faction_official.looters_f" text="a cartel lieutenant" />
+  <string id="str_faction_ruler_term_in_speech.looters" text="the crime lord {RULER.NAME}" />
 </strings>

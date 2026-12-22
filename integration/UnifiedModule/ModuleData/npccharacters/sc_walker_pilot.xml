@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+  <NPCCharacter id="sc_atst_pilot" default_group="HorseArcher" level="31" name="327th AT-ST Pilot" occupation="Soldier" culture="Culture.327_star">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="160" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="150" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sw_atrt_gun_control" />
+        <equipment slot="Item1" id="Item.sw_atrt_gun_charge" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_first_lt" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_first_lt" />
+        <equipment slot="Body" id="Item.p1_clone_armor_first_lt" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_first_lt" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_first_lt" />
+        <equipment slot="Horse" id="Item.sw_atst" />
+        <equipment slot="HorseHarness" id="Item.sw_speeder_plating" />
+      </EquipmentRoster>
+      <EquipmentSet id="327_clone_barc_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

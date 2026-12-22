@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version='1.0' encoding='utf-8'?>
 <NPCCharacters>
-  <NPCCharacter id="swsc_clone_gunship_gunner" default_group="Ranged" level="21" name="Clone Gunship Gunner" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_clone_gunship_gunner" default_group="Ranged" level="21" name="Clone Gunship Gunner" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -17,7 +17,7 @@
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
-        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
         <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
         <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
@@ -26,7 +26,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="swsc_clone_gunship_pilot" default_group="HorseArcher" level="21" name="LAAT Gunship" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_clone_gunship_pilot" default_group="HorseArcher" level="31" name="LAAT Gunship" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -49,11 +49,11 @@
         <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
         <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
         <equipment slot="Horse" id="Item.swsc_laat_gunship_mount" />
-        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="swsc_clone_laat_cockpit" default_group="Infantry" level="21" name="Clone Gunship Pilot" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_clone_laat_cockpit" default_group="Infantry" level="21" name="Clone Gunship Pilot" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -77,7 +77,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="swsc_sith_gunship_pilot" default_group="HorseArcher" level="21" name="Sith Gunship" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_sith_gunship_pilot" default_group="HorseArcher" level="31" name="Sith Gunship" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -100,11 +100,11 @@
         <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
         <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
         <equipment slot="Horse" id="Item.swsc_laat_gunship_mount" />
-        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="swsc_sith_gunship_gunner" default_group="Ranged" level="21" name="Sith Gunship Gunner" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_sith_gunship_gunner" default_group="Ranged" level="21" name="Sith Gunship Gunner" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -121,7 +121,7 @@
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_mk_ii_paladin_blaster_rifle" />
-        <equipment slot="Item1" id="Item.swsc_test_red_bolts" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
         <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
         <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
@@ -130,7 +130,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="swsc_sith_gunship_cockpit" default_group="Infantry" level="21" name="Sith Gunship Pilot" occupation="Soldier" culture="Culture.empire">
+  <NPCCharacter id="swsc_sith_gunship_cockpit" default_group="Infantry" level="21" name="Sith Gunship Pilot" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>

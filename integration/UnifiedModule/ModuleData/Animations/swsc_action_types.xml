@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <action_types>
     <action name="act_rider_stand_blaster_pace_0" />
 	<action name="act_rider_stand_blaster_pace_1" />
@@ -1219,4 +1219,22 @@
 <action name="act_swsc_lj50_nativefire" type="actt_release_ranged" action_stage="as_attack_release" />
   <action name="act_swsc_quarren_nativefire" type="actt_release_ranged" action_stage="as_attack_release" />
   <action name="act_swsc_native_blaster_sound" type="actt_release_ranged" action_stage="as_attack_release" />
-	</action_types>
+	<action name="act_sw_jet_hover_rifle" type="actt_jump" />
+	
+<action name="act_sw_jet_hover_pistol" type="actt_jump" />
+	
+<action name="act_sw_jet_hover_saber" type="actt_jump" />
+	
+<action name="act_sw_jet_fall" type="actt_jump" />
+	
+<action name="act_sw_jet_takeoff" />
+	
+<action name="act_sw_jet_land_soft" />
+	
+<action name="act_sw_jet_land_hard" />
+	
+    <action name="act_sc_b2_wrist_idle" type="actt_idle" />
+    <action name="act_sc_b2_wrist_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+    <action name="act_sc_b2_wrist_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+    <action name="act_sc_b2_wrist_release" type="actt_release_ranged" action_stage="as_attack_release" />
+<action name="act_sc_mando_pistol_fitted_idle" type="actt_idle" /></action_types>
