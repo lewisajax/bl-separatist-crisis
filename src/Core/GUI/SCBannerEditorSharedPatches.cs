@@ -75,21 +75,8 @@ namespace SeparatistCrisis.GUI
         public override string Value => @"SC.UI.Slider.Standard.Knob";
     }
 
-    [PrefabExtension("BannerEditor", @"descendant::ColorButtonWidget[@Brush='Creation.ColorCard']")]
-    internal sealed class SC_BE30_ColorCards : PrefabExtensionSetAttributePatch
-    {
-        public override string Id => "SC_BE30_ColorCards";
-        public override string Attribute => "Brush";
-        public override string Value => @"SC.UI.Selection.Card";
-    }
-
-    [PrefabExtension("BannerEditor", @"descendant::ImageWidget[@Brush='Creation.ColorCard.Selection']")]
-    internal sealed class SC_BE30_ColorCardSelection : PrefabExtensionSetAttributePatch
-    {
-        public override string Id => "SC_BE30_ColorCardSelection";
-        public override string Attribute => "Brush";
-        public override string Value => @"SC.UI.Selection.Border";
-    }
+    // Palette swatches and selection are owned by the custom BannerEditor prefab.
+    // Do not register the obsolete native color-card patches here.
 
     [PrefabExtension("BannerEditor", @"descendant::ButtonWidget[@Brush='Standard.BackButton']")]
     internal sealed class SC_BE30_BackButton : PrefabExtensionSetAttributePatch
