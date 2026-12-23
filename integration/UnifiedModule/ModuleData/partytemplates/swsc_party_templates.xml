@@ -127,8 +127,6 @@
       <PartyTemplateStack min_value="11" max_value="19" troop="NPCCharacter.zygerrian_slavers_bandit" />
       <PartyTemplateStack min_value="4" max_value="8" troop="NPCCharacter.zygerrian_slavers_raider" />
       <PartyTemplateStack min_value="0" max_value="1" troop="NPCCharacter.zygerrian_slavers_chief" />
-      
-      
     </stacks>
   </MBPartyTemplate>
   <MBPartyTemplate id="sc_weequay_pirates_roaming_template">
@@ -295,14 +293,12 @@
     <stacks>
       <PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.sc_hutt_recruit" />
       <PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.sc_hutt_volunteer" />
-      
     </stacks>
   </MBPartyTemplate>
   <MBPartyTemplate id="sc_population_hutt_elite_caravan">
     <stacks>
       <PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.sc_hutt_volunteer" />
       <PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.sc_hemp_hutt_bruiser" />
-      
       <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_guard_hutt" />
     </stacks>
   </MBPartyTemplate>
@@ -330,16 +326,20 @@
     <stacks>
       <PartyTemplateStack troop="NPCCharacter.sc_new_mandalorians_recruit" min_value="5" max_value="5" />
       <PartyTemplateStack troop="NPCCharacter.sc_new_mandalorians_volunteer" min_value="8" max_value="8" />
-      <PartyTemplateStack troop="NPCCharacter.sc_mandalorian_warrior" min_value="3" max_value="3" /><PartyTemplateStack troop="NPCCharacter.sc_goal_mando_guard_0" min_value="2" max_value="2" />
-      <PartyTemplateStack troop="NPCCharacter.sc_guard_mandalorian" min_value="2" max_value="2" /><PartyTemplateStack troop="NPCCharacter.sc_goal_mando_guard_1" min_value="1" max_value="1" />
+      <PartyTemplateStack troop="NPCCharacter.sc_mandalorian_warrior" min_value="3" max_value="3" />
+      <PartyTemplateStack troop="NPCCharacter.sc_goal_mando_guard_0" min_value="2" max_value="2" />
+      <PartyTemplateStack troop="NPCCharacter.sc_guard_mandalorian" min_value="2" max_value="2" />
+      <PartyTemplateStack troop="NPCCharacter.sc_goal_mando_guard_1" min_value="1" max_value="1" />
       <PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.sc_hemp_mando_initiate" />
     </stacks>
   </MBPartyTemplate>
   <MBPartyTemplate id="sc_republic_kingdom_hero_party_template">
     <stacks>
       <PartyTemplateStack min_value="16" max_value="16" troop="NPCCharacter.republic_clone_recruit" />
-      <PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.republic_clone_trooper" /><PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.sc_goal_clone_marksman_trooper" />
-      <PartyTemplateStack min_value="6" max_value="6" troop="NPCCharacter.republic_clone_corporal" /><PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_goal_clone_spec_corporal" />
+      <PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.republic_clone_trooper" />
+      <PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.sc_goal_clone_marksman_trooper" />
+      <PartyTemplateStack min_value="6" max_value="6" troop="NPCCharacter.republic_clone_corporal" />
+      <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_goal_clone_spec_corporal" />
       <PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.republic_clone_sergeant" />
       <PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.republic_clone_veteran" />
       <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.republic_clone_commando" />
@@ -380,8 +380,11 @@
     <stacks>
       <PartyTemplateStack min_value="6" max_value="6" troop="NPCCharacter.sc_guard_hutt" />
       <PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.sc_hutt_recruit" />
-      <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_hutt_volunteer" /><PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_goal_merc_0" /><PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_goal_criminal_0" />
-      <PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.sc_hemp_hutt_bruiser" /><PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.sc_goal_criminal_1" />
+      <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_hutt_volunteer" />
+      <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_goal_merc_0" />
+      <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.sc_goal_criminal_0" />
+      <PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.sc_hemp_hutt_bruiser" />
+      <PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.sc_goal_criminal_1" />
     </stacks>
   </MBPartyTemplate>
   <MBPartyTemplate id="sc_mandalorian_vassal_reward_troops">
@@ -394,7 +397,8 @@
       <PartyTemplateStack min_value="18" max_value="18" troop="NPCCharacter.separatist_b1_battle_droid" />
       <PartyTemplateStack min_value="9" max_value="9" troop="NPCCharacter.separatist_b1_battle_droid_veteran" />
       <PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.separatist_b1_security_droid" />
-      <PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.separatist_b1_marksman_droid" /><PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.sw_bx_commando_droid" />
+      <PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.separatist_b1_marksman_droid" />
+      <PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.sw_bx_commando_droid" />
       <PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.separatist_b1_heavy_battle_droid" />
       <PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.swsc_b2_super_battle_droid" />
       <PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.separatist_b1_droid_commander" />
@@ -541,4 +545,33 @@
       <PartyTemplateStack troop="NPCCharacter.separatist_b1_battle_droid_veteran" min_value="2" max_value="2" />
     </stacks>
   </MBPartyTemplate>
-<MBPartyTemplate id="sc_tatooine_nomads_roaming_template"><stacks><PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_scout" min_value="8" max_value="13" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_raider" min_value="4" max_value="7" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_warrior" min_value="1" max_value="3" /></stacks></MBPartyTemplate><MBPartyTemplate id="sc_tatooine_nomads_boss_template"><stacks><PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_raider" min_value="2" max_value="4" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_warrior" min_value="1" max_value="2" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_chief" min_value="1" max_value="1" /></stacks></MBPartyTemplate><MBPartyTemplate id="sc_jawa_nomads_roaming_template"><stacks><PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_6" min_value="6" max_value="10" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_11" min_value="2" max_value="5" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_16" min_value="1" max_value="3" /></stacks></MBPartyTemplate><MBPartyTemplate id="sc_jawa_nomads_boss_template"><stacks><PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_6" min_value="2" max_value="4" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_11" min_value="1" max_value="2" /><PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_16" min_value="1" max_value="1" /></stacks></MBPartyTemplate></partyTemplates>
+  <MBPartyTemplate id="sc_tatooine_nomads_roaming_template">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_scout" min_value="8" max_value="13" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_raider" min_value="4" max_value="7" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_warrior" min_value="1" max_value="3" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_gaffi_warrior" min_value="1" max_value="3" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="sc_tatooine_nomads_boss_template">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_raider" min_value="2" max_value="4" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_warrior" min_value="1" max_value="2" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_tusken_chief" min_value="1" max_value="1" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="sc_jawa_nomads_roaming_template">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_6" min_value="6" max_value="10" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_11" min_value="2" max_value="5" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_16" min_value="1" max_value="3" />
+    </stacks>
+  </MBPartyTemplate>
+  <MBPartyTemplate id="sc_jawa_nomads_boss_template">
+    <stacks>
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_6" min_value="2" max_value="4" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_11" min_value="1" max_value="2" />
+      <PartyTemplateStack troop="NPCCharacter.sc_hemp_jawa_16" min_value="1" max_value="1" />
+    </stacks>
+  </MBPartyTemplate>
+</partyTemplates>

@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?><Prefab>
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Prefab>
   <Constants>
     <Constant Name="Button.SuggestedWidth" Value="338" />
     <Constant Name="Button.SuggestedHeight" Value="47" />
@@ -25,11 +26,11 @@
             <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" VerticalAlignment="Center">
               <Children>
                 <InitialMenuAnimControllerWidget OptionsList="..\MenuItemsParent\ScrollablePanel\ClipRect\MenuItems" InitialWaitTime="0.1" WaitTimeBetweenOptions="0.05" OptionFadeInTime="0.1" IsAnimEnabled="false" />
-                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="195" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="100" Brush="SC.Menu.InitialMenu.Logo" IsVisible="true" ForcePixelPerfectRenderPlacement="true" PositionXOffset="1298" PositionYOffset="703" />
+                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="195" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="100" Brush="SC.Menu.InitialMenu.Logo" IsVisible="true" ForcePixelPerfectRenderPlacement="true" PositionXOffset="1298" PositionYOffset="703" DoNotAcceptEvents="true" />
                 <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Logo.WarSails.Width" SuggestedHeight="!Logo.WarSails.Height" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="100" Brush="InitialMenu.Logo.WarSails" IsVisible="false" ForcePixelPerfectRenderPlacement="true" />
-                <Widget Id="MenuItemsParent" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="290" MarginBottom="30" MarginLeft="10" MarginRight="10">
+                <Widget Id="MenuItemsParent" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="180" MarginBottom="30" MarginLeft="10" MarginRight="10">
                   <Children>
-                    <ScrollablePanel Id="ScrollablePanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AutoHideScrollBars="true" ClipRect="ClipRect" InnerPanel="ClipRect\MenuItems" VerticalScrollbar="..\VerticalScrollbar" PositionYOffset="-110">
+                    <ScrollablePanel Id="ScrollablePanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AutoHideScrollBars="true" ClipRect="ClipRect" InnerPanel="ClipRect\MenuItems" VerticalScrollbar="..\VerticalScrollbar" PositionYOffset="0">
                       <Children>
                         <Widget Id="ClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" PositionXOffset="-4" PositionYOffset="-5">
                           <Children>

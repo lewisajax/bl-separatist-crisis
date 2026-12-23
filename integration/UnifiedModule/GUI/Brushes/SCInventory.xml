@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Brushes>
+  <Brush Name="SC.Inventory.Panel">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.SearchBox" TransitionDuration="0.15">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.HeaderFont" Font="Galahad" TextHorizontalAlignment="Right" TextVerticalAlignment="Center" FontSize="28" TextColor="#FFFFFFEE">
+    <Styles>
+      <Style Name="Default" FontColor="#FFFFFFEE" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.GoldFont" Font="Galahad" TextHorizontalAlignment="Right" TextVerticalAlignment="Center" FontSize="20" TextColor="#E5E5E5FF">
+    <Styles>
+      <Style Name="Default" FontColor="#E5E5E5FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.WeightFont" Font="Galahad" TextHorizontalAlignment="Right" TextVerticalAlignment="Center" FontSize="20" TextColor="#E5E5E5FF">
+    <Styles>
+      <Style Name="Default" FontColor="#E5E5E5FF" />
+    </Styles>
+  </Brush>
+  <!-- Direct native overrides: Frames, Panels, Tuples, Slots, Headers -->
+  <Brush Name="Frame1.Broken.Left">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#08080AE8" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#08080AE8" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Frame1.Broken.Right">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#08080AE8" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#08080AE8" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Frame1Brush">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#08080AF0" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#08080AF0" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Inventory.EquipedItemControls.Background">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="Inventory\toolbox" Color="#465767F5" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="Inventory.Tuple.Extension">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+      </Style>
+    </Styles>
+  </Brush>
+  <!-- Equipment Slots -->
+  <Brush Name="InventoryArmorSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\armorSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\armorSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\armorSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryBannerSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\bannerSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\bannerSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\bannerSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryBootSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\bootSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\bootSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\bootSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryCloakSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\cloakSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\cloakSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\cloakSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryGloveSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\gloveSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\gloveSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\gloveSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryHelmetSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\helmetSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\helmetSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\helmetSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryMountArmorSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\mountArmorSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\mountArmorSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\mountArmorSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryMountSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\mountSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\mountSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\mountSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="InventoryWeaponSlot">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Icon" Sprite="Inventory\weaponSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\weaponSlot" Color="#BFC7D18C" AlphaFactor="0.30" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Icon" Sprite="Inventory\weaponSlotHighlight" Color="#FFFFFFFF" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.Mode.Civilian" TransitionDuration="0.07">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="Inventory\mode_left" Color="#FFFFFFFF" AlphaFactor="0" SaturationFactor="-100" />
+      <BrushLayer Name="Highlighted" Sprite="Inventory\mode_left_highlighted" Color="#FFFFFFFF" AlphaFactor="0" SaturationFactor="-100" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Highlighted" SaturationFactor="-60" ColorFactor="0.25" AlphaFactor="1" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Highlighted" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Highlighted" ColorFactor="0.8" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.2" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds />
+      <EventSounds>
+        <EventSound EventName="Click" Audio="tab" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.Inventory.Mode.Battle" TransitionDuration="0.07">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="Inventory\mode_center" Color="#FFFFFFFF" AlphaFactor="0" SaturationFactor="-100" />
+      <BrushLayer Name="Highlighted" Sprite="Inventory\mode_center_highlighted" Color="#FFFFFFFF" AlphaFactor="0" SaturationFactor="-100" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Highlighted" SaturationFactor="-60" ColorFactor="0.25" AlphaFactor="1" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Highlighted" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Highlighted" ColorFactor="0.8" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.2" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds />
+      <EventSounds>
+        <EventSound EventName="Click" Audio="tab" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.Inventory.Mode.Stealth" TransitionDuration="0.07">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="Inventory\mode_right" Color="#FFFFFFFF" AlphaFactor="0" SaturationFactor="-100" />
+      <BrushLayer Name="Highlighted" Sprite="Inventory\mode_right_highlighted" Color="#FFFFFFFF" AlphaFactor="0" SaturationFactor="-100" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Highlighted" SaturationFactor="-60" ColorFactor="0.25" AlphaFactor="1" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Highlighted" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Highlighted" ColorFactor="0.8" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.2" AlphaFactor="1" SaturationFactor="-100" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds />
+      <EventSounds>
+        <EventSound EventName="Click" Audio="tab" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.Inventory.CharacterName" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center" FontSize="28" TextColor="#FFFFFFEE">
+    <Styles>
+      <Style Name="Default" FontColor="#FFFFFFEE" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.SearchText" BaseBrush="SaveLoad.Search.InputText" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center" FontSize="21" TextColor="#DEE5ECFF">
+    <Styles>
+      <Style Name="Default" FontColor="#DEE5ECFF" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.Row">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#465767F5" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#E3ECF3FF" AlphaFactor="0.32" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#465767F5" />
+        <BrushLayer Name="Frame" Color="#E3ECF3FF" AlphaFactor="0.32" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.Action" TransitionDuration="0.12">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_button_secondary_9_slice" Color="#B6C2CDFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" Color="#B6C2CDFF" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" Color="#FFFFFFFF" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" Color="#8D9AA7FF" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" Color="#646C75AA" />
+      </Style>
+    </Styles>
+  </Brush>
+</Brushes>

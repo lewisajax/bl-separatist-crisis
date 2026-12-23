@@ -21,7 +21,7 @@ namespace SCSiegeDefence
         private const string Id = "separatistcrisis.hempire.defenderpanel";
         protected override void OnSubModuleLoad()
         {
-            base.OnSubModuleLoad(); SaveMenuRig.Install(); CampaignPolish.Install(); RaceCompanions.Install(); DroidArmorRules.Install(); QuestMarketRepair.Install();
+            base.OnSubModuleLoad(); SaveMenuRig.Install(); CampaignPolish.Install(); RaceCompanions.Install(); FactionWanderers.Install(); DroidArmorRules.Install(); BattleFreezeTrace.Install(); QuestMarketRepair.Install();
             var harmony = new Harmony(Id);
             try
             {
@@ -42,7 +42,7 @@ namespace SCSiegeDefence
                 Hooks.Log("Panel unavailable: " + e);
             }
         }
-        protected override void OnGameStart(Game game, IGameStarter starter) { base.OnGameStart(game,starter); if(starter is TaleWorlds.CampaignSystem.CampaignGameStarter c) {c.AddBehavior(new CampaignPolish());c.AddBehavior(new DroidCreationFinal());} }
+        protected override void OnGameStart(Game game, IGameStarter starter) { base.OnGameStart(game,starter); if(starter is TaleWorlds.CampaignSystem.CampaignGameStarter c) {c.AddBehavior(new CampaignPolish());c.AddBehavior(new DroidCreationFinal());c.AddBehavior(new DroidMarketsAndWanderers());} }
         public override void OnMissionBehaviorInitialize(Mission mission) { base.OnMissionBehaviorInitialize(mission); if(mission.GetMissionBehavior<ForceLightningLifetime>()==null) mission.AddMissionBehavior(new ForceLightningLifetime()); }
         public override void OnGameEnd(Game game)
         {

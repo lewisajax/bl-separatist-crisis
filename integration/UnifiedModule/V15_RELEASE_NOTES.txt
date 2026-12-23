@@ -1,0 +1,24 @@
+SEPARATIST CRISIS - ALPHA V15 RELEASE CANDIDATE
+This is the complete module, not a V14 hotfix. Bannerlord was NOT launched during V15 development.
+
+Implemented:
+- Battle crash investigation: dumps 17176 and 24836 both have CLR exception 0xE0434352, HResult 0x80131534 and MovementOrder type initializer stack, with a null reference. Native MovementOrder constructor depends on Mission.Current.CurrentTime. Deferred SCCombatFix OrderController.SetOrder Harmony hook from startup to the first active mission tick. Existing XP, audio and reload changes are untouched. Exact premature initializer caller is not conclusively established; verify a battle with and without a jetpack.
+- Moved the independent accessory slot to armor side directly beneath boots. Added dedicated drag/drop handling from party inventory, replacement of equipped packs and return to bag, using a private drop tag and synthetic view-model identity, not a new engine equipment slot. Existing click selection remains. Shop packs must first be transferred to the party inventory. Pending changes still follow Done/Cancel and preserve item modifier data.
+- Reframe custom gauntlet thumbnails using the actual rendered entity bounds. No inventory stats, item mesh, or combat rig were changed.
+- Both banner color grids now use dedicated flat swatches and an independent neutral/white selection frame; removed old Creation.ColorCard and Selection artwork from the banner editor only. Preserved navigation, radio selection and click callbacks.
+- Corrected four custom banner atlas RGBA channels from red-only to native green fill, preserving original source masks, emblem IDs, texture GUIDs and palette entries. Native sigil selection writes only icon color ID and background selection writes only background IDs. Existing Hemp symbol package uses external runtime data cache and was retained. All 42 custom colors and 72 custom icon IDs remain non-overlapping with native IDs.
+
+Static results:
+- SCFlight compiled (0 errors, 14 existing/reference and source warnings).
+- SCCombatFix modified and IL readback verified.
+- Four texture packages decoded after save and pixel bytes verified; 2048x2048, GUIDs unchanged. Texture format now RGBA8, packed with TPAC compression instead of BC7.
+- No changes to locked main menu, ESC menu, skill icons, loading sequence, inventory backdrop, or faction color table.
+- Release testing still required: battle entry and charge, gauntlet thumbnail/tooltip, both banner swatch grids and flag emblem saved/reloaded, accessory drag equip/swap/unequip/cancel, hero switching and reload save, with inventory item count verification. Not a confirmed crash-free public build until those checks pass.
+XML parsed: 270, XML errors: 0, missing registered client DLLs: 0, accessory insertion targets: 1, swatch fills: 2
+Additional V15 fixes:
+- V14 tester logs and the local jetpack battle-entry logs (17176/24836) corroborate the same MovementOrder initialization failure. The V15 combat fix remains enabled; jetpacks and all new troops are retained. Static audit checked 19 expansion troops and 352 item references, upgrade chains and cultures, and verified both face template names exist. No missing references identified in that audit.
+- Lightsaber audio is mission-scoped: stop/release looping hum on agent removal, mission end, behavior removal and mission finalization; detach only the saber-specific weapon-change handlers to prevent late recreation. Normal one-shot and in-mission sounds preserved. JediSabers compiled with 0 errors and 1 dependency-unification warning. Verify exiting battle with saber drawn, switching scenes and drawing/sheathing again.
+
+- Banner picker: regrouped all 72 custom icon IDs into five themes. Imperial Remnant 9203 is reserved (not selectable) as a visual duplicate of 9202; original material/texture index stays in AllIcons for existing banners. Existing 9203 flags continue rendering and can be replaced by the equivalent 9202; no selected cell until a new icon is chosen. All 42 colors and values untouched. Static validation: 72 preserved IDs, 71 selectable, 2 dedicated flat swatches; visual verification in-game pending.
+
+- Player jetpacks can land on collision terrain without AI navmesh, including hills inside the scene boundary. Removed the no-footing HUD warning; a renewed boost clears descent recovery, touchdown resets the recovery timer. AI navigation, fuel, collision, boundary and genuine no-floor recovery remain. Build passed; landing and relaunch require gameplay verification.

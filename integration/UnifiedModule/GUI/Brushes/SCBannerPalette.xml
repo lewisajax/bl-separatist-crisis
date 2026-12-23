@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Brushes>
+  <Brush Name="SC.BannerPalette.Frame" TransitionDuration="0.08">
+    <Layers>
+      <BrushLayer Name="Frame" Sprite="BlankWhiteSquare_9" Color="#747A80FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Frame" Color="#747A80FF" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Frame" Color="#D0D8E0FF" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Frame" Color="#FFFFFFFF" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Frame" Color="#FFFFFFFF" /></Style>
+      <Style Name="SelectedHovered"><BrushLayer Name="Frame" Color="#FFFFFFFF" /></Style>
+      <Style Name="SelectedPressed"><BrushLayer Name="Frame" Color="#FFFFFFFF" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Frame" Color="#555A60FF" /></Style>
+    </Styles>
+  </Brush>
+</Brushes>

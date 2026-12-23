@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item id="sw_mg_head" name="MagnaGuard Head" mesh="sw_mg_head" culture="Culture.separatist" weight="3" appearance="1" Type="HeadArmor" is_merchandise="false">
+  <Item id="sw_mg_head" name="MagnaGuard Head" mesh="sw_mg_head" culture="Culture.separatist" weight="3" appearance="1" Type="HeadArmor" is_merchandise="true" value="2400">
     <ItemComponent>
       <Armor head_armor="35" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
     </ItemComponent>
     <Flags />
   </Item>
-  <Item id="sw_bx_head" name="BX Commando Droid Head" mesh="sw_bx_head" culture="Culture.separatist" weight="2" appearance="1" Type="HeadArmor" is_merchandise="false">
+  <Item id="sw_bx_head" name="BX Commando Droid Head" mesh="sw_bx_head" culture="Culture.separatist" weight="2" appearance="1" Type="HeadArmor" is_merchandise="true" value="1700">
     <ItemComponent>
       <Armor head_armor="22" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
     </ItemComponent>
@@ -20,12 +20,12 @@
     </ItemComponent>
     <Flags DoNotScaleBodyAccordingToWeaponLength="true" />
   </Item>
-<Item id="sw_mg_plating" name="MagnaGuard Chassis Plating" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="11780" is_merchandise="false">
+<Item id="sw_mg_plating" name="MagnaGuard Chassis Plating" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="11780" is_merchandise="true">
 		<ItemComponent>
 			<Armor body_armor="55" leg_armor="36" arm_armor="40" modifier_group="plate" material_type="Plate" />
 		</ItemComponent>
 		<Flags />
-	</Item><Item id="sw_bx_plating" name="Commando Droid Chassis Plating" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="9424" is_merchandise="false">
+	</Item><Item id="sw_bx_plating" name="Commando Droid Chassis Plating" mesh="sw_empty" culture="Culture.separatist" weight="13" appearance="1" Type="BodyArmor" value="9424" is_merchandise="true">
 		<ItemComponent>
 			<Armor body_armor="44" leg_armor="28" arm_armor="32" modifier_group="plate" material_type="Plate" />
 		</ItemComponent>

@@ -15,6 +15,7 @@ namespace SWTC.Sound {
    Register(m,"sw_walker_rig",(f,s)=>new WalkerRigBehavior(f,s));
    Register(m,"sw_atrt_gun",(f,s)=>new AtrtGunBehavior(f,s));
    Register(m,"sw_walker_hull",(f,s)=>new WalkerHullBehavior(f,s));
+   if(File.Exists(Path.Combine(Swtc.ModuleDir,"ModuleData","sw_explosives.txt")) && m.GetMissionBehavior<ExplosiveBehavior>()==null) m.AddMissionBehavior(new ExplosiveBehavior());
   }
  }
 }

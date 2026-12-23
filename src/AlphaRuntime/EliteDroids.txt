@@ -1,0 +1,1 @@
+Hemp / Hempsire - BX and MagnaGuard models, materials, textures, race data and troop definitions from Fractured Timelines. Core adaptation uses E-5C, BX vibrosword, native polearm animations and temporary bo staff mesh. No bundled SWTC DLL.

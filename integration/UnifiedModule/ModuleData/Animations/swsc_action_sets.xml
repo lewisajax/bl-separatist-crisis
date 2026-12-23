@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <action_sets>
   <action_set id="as_human_warrior" skeleton="human_skeleton" movement_system="bipedal">
     <action type="act_inventory_idle" animation="inventory_idle" />
@@ -544,19 +544,19 @@
     <action type="act_swsc_tripo_quarren_spear_a_ready" animation="swsc_rb2_quarren_spear_a_ready_157_clip" />
     <action type="act_swsc_tripo_quarren_spear_a_ready_continue" animation="swsc_rb2_quarren_spear_a_aim_157_clip" />
     <action type="act_swsc_tripo_quarren_spear_a_reload" animation="swsc_rb2_quarren_spear_a_reload_157_clip" />
-    <action type="act_swsc_tripo_relby_k23_pistol_idle" animation="anim_childhood_schooled" />
+    <action type="act_swsc_tripo_relby_k23_pistol_idle" animation="swsc_rb2_relby_k23_pistol_idle_157_clip" />
     <action type="act_swsc_tripo_relby_k23_pistol_ready" animation="swsc_rb2_relby_k23_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_relby_k23_pistol_ready_continue" animation="swsc_rb2_relby_k23_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_relby_k23_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_3" />
-    <action type="act_swsc_tripo_dl18_pistol_idle" animation="anim_childhood_schooled" />
+    <action type="act_swsc_tripo_dl18_pistol_idle" animation="swsc_rb2_dl18_pistol_idle_157_clip" />
     <action type="act_swsc_tripo_dl18_pistol_ready" animation="swsc_rb2_dl18_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_dl18_pistol_ready_continue" animation="swsc_rb2_dl18_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_dl18_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_1" />
-    <action type="act_swsc_tripo_worn_galactic_pistol_idle" animation="anim_childhood_schooled" />
+    <action type="act_swsc_tripo_worn_galactic_pistol_idle" animation="swsc_rb2_worn_galactic_pistol_idle_157_clip" />
     <action type="act_swsc_tripo_worn_galactic_pistol_ready" animation="swsc_rb2_worn_galactic_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_worn_galactic_pistol_ready_continue" animation="swsc_rb2_worn_galactic_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_worn_galactic_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_4" />
-    <action type="act_swsc_tripo_q2_pistol_idle" animation="anim_childhood_schooled" />
+    <action type="act_swsc_tripo_q2_pistol_idle" animation="swsc_rb2_q2_pistol_idle_157_clip" />
     <action type="act_swsc_tripo_q2_pistol_ready" animation="swsc_rb2_q2_pistol_ready_157_clip" />
     <action type="act_swsc_tripo_q2_pistol_ready_continue" animation="swsc_rb2_q2_pistol_aim_157_clip" />
     <action type="act_swsc_tripo_q2_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_2" />
@@ -817,7 +817,7 @@
     <action type="act_sw_pistol_ready" animation="swsc_rb2_dl18_pistol_ready_157_clip" />
     <action type="act_sw_pistol_ready_continue" animation="swsc_rb2_dl18_pistol_aim_157_clip" />
     <action type="act_sw_pistol_release" animation="swsc_next_dl18_pistol_aim_157_clip" />
-    <action type="act_sw_pistol_idle" animation="anim_childhood_schooled" />
+    <action type="act_sw_pistol_idle" animation="sw_pistol_idle" />
     <action type="act_sw_pistol_reload" animation="swsc_pistol_reload_approved_1212_route_0" />
     <action type="act_sw_pistol_reload_continue" animation="swsc_pistol_reload_approved_1212_finish_0_clip" />
     <action type="act_sw_rifle_reload" animation="sw_rifle_reload" />
@@ -1323,7 +1323,7 @@
     <action type="act_swsc_g28_10_move_crouch_run_left_back_crossbow" animation="swsc_g28_10_move_crouch_run_left_back_crossbow_clip" />
     <action type="act_swsc_g28_10_move_crouch_run_left_to_right_crossbow" animation="swsc_g28_10_move_crouch_run_left_to_right_crossbow_clip" />
     <action type="act_swsc_g28_10_move_crouch_run_right_to_left_crossbow" animation="swsc_g28_10_move_crouch_run_right_to_left_crossbow_clip" />
-    <action type="act_swsc_cdef_pilot_idle" animation="anim_childhood_schooled" />
+    <action type="act_swsc_cdef_pilot_idle" animation="swsc_rb2_dl18_pistol_idle_157_clip" />
     <action type="act_swsc_cdef_pilot_ready" animation="swsc_rb2_dl18_pistol_ready_157_clip" />
     <action type="act_swsc_cdef_pilot_ready_continue" animation="swsc_rb2_dl18_pistol_aim_157_clip" />
     <action type="act_swsc_cdef_pilot_release" animation="swsc_next_dl18_pistol_aim_157_clip" />
@@ -1424,7 +1424,7 @@
 		<action type="act_sw_jet_takeoff" animation="sw_jetpck_takeoff" />
 		<action type="act_sw_jet_land_soft" animation="sw_jetpck_land_soft" />
 		<action type="act_sw_jet_land_hard" animation="sw_jetpck_land_hard" />
-		    <action type="act_sc_b2_wrist_idle" animation="swsc_rb2_relby_k23_pistol_idle_157_clip" />
+		    <action type="act_sc_b2_wrist_idle" animation="sw_pistol_idle" />
     <action type="act_sc_b2_wrist_ready" animation="sw_pistol_ready" />
     <action type="act_sc_b2_wrist_ready_continue" animation="sw_pistol_ready_continue" />
     <action type="act_sc_b2_wrist_release" animation="sw_pistol_release" />

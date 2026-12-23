@@ -1,0 +1,42 @@
+using System;
+using System.IO;
+using System.Text;
+public static class FlightAudioV16 {
+ const int Rate=44100;
+ const double Tau=6.283185307179586;
+ static double Sat(double x){return Math.Tanh(x);}
+ static double Smooth(double x){x=Math.Max(0,Math.Min(1,x));return x*x*(3-2*x);}
+ public static string Render(string path,string name,int seed){
+  bool looping=name=="loop"||name=="glide";
+  double duration=looping?6:name=="ignite"?.30:name=="launch"?.72:name=="dash"?.52:name=="cutoff"?.40:.42;
+  int n=(int)(duration*Rate), blend=looping?Rate/2:0;
+  var r=new Random(seed);var raw=new double[n+blend];double lo=0,lm=0,hi=0,phase=0,fan=0;
+  for(int i=0;i<raw.Length;i++){
+   double t=i/(double)Rate,u=Math.Min(1,t/duration),noise=2*r.NextDouble()-1;
+   lo+=.017*(noise-lo);lm+=.075*(noise-lm);hi+=.32*(noise-hi);
+   double thrust=looping?(name=="glide"?.48:1):name=="ignite"?.26+.85*Smooth(u):name=="cutoff"?1-.85*Smooth(u):name=="land"?.7*(1-u):.85+.3*Math.Exp(-u*7);
+   double freq=looping?(name=="glide"?71:96):name=="ignite"?38+92*Smooth(u):name=="cutoff"?100-68*Smooth(u):name=="land"?63-25*u:72+75*Smooth(u);
+   phase+=Tau*freq/Rate;fan+=Tau*(freq*4.01+18)/Rate;
+   double wobble=1+.055*Math.Sin(Tau*3*t)+.025*Math.Sin(Tau*7*t+.4);
+   double roar=lo*2.6+(lm-lo)*1.5+(hi-lm)*.62;
+   double motor=.21*Math.Sin(phase)+.095*Math.Sin(2*phase+.2)+.045*Math.Sin(3*phase);
+   double turbine=.045*Math.Sin(fan+.45*Math.Sin(Tau*4*t))+.023*Math.Sin(fan*2.003)+.025*Math.Sin(Tau*31*t)*Math.Sin(fan);
+   double v=thrust*wobble*(roar+motor+turbine);
+   if(!looping){
+    if(name=="launch"||name=="dash")v+=.38*Math.Exp(-t*18)*Math.Sin(Tau*(48*t-16*t*t))+.58*(hi-lm)*Math.Exp(-t*10);
+    if(name=="ignite")v+=.35*(hi-lo)*Math.Exp(-t*40)+.05*Math.Sin(Tau*730*t)*Math.Exp(-t*9);
+    if(name=="land")v+=.42*Math.Exp(-t*22)*Math.Sin(Tau*51*t);
+    double env=Smooth(t/.012)*Smooth((duration-t)/.10);
+    if(name=="cutoff"||name=="land")env*=Math.Exp(-u*2.2);
+    v*=env;
+   }
+   raw[i]=Sat(v*.95);
+  }
+  double[] sig=new double[n];double sum=0,peak=0;
+  for(int i=0;i<n;i++){double x=raw[i];if(looping&&i<blend){double w=Smooth(i/(double)blend);x=raw[n+i]*(1-w)+raw[i]*w;}sig[i]=x;sum+=x*x;peak=Math.Max(peak,Math.Abs(x));}
+  double rms=Math.Sqrt(sum/n),target=name=="glide"?.071:name=="loop"?.125:name=="ignite"?.105:name=="land"?.095:.15;
+  double gain=Math.Min(target/Math.Max(.0001,rms),.76/Math.Max(.0001,peak));
+  using(var w=new BinaryWriter(File.Create(path))){w.Write(Encoding.ASCII.GetBytes("RIFF"));w.Write(36+n*2);w.Write(Encoding.ASCII.GetBytes("WAVEfmt "));w.Write(16);w.Write((short)1);w.Write((short)1);w.Write(Rate);w.Write(Rate*2);w.Write((short)2);w.Write((short)16);w.Write(Encoding.ASCII.GetBytes("data"));w.Write(n*2);for(int i=0;i<n;i++)w.Write((short)(32767*Math.Max(-1,Math.Min(1,sig[i]*gain))));}
+  return name+" "+duration+"s "+Math.Round(20*Math.Log10(rms*gain),1)+" dBFS RMS, peak "+Math.Round(20*Math.Log10(peak*gain),1)+" dBFS";
+ }
+}

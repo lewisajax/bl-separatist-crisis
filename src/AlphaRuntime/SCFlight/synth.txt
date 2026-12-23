@@ -1,0 +1,23 @@
+using System;
+using System.IO;
+public class FlightAudio {
+ public static void Render(string path,string name,int seed) {
+  bool loop=name=="loop", alarm=name=="lowfuel"||name=="fail"||name=="emergency";
+  int n=loop?88200:alarm?13230:22050;
+  var rng=new Random(seed);
+  using(var writer=new BinaryWriter(File.Create(path))){
+   writer.Write(System.Text.Encoding.ASCII.GetBytes("RIFF")); writer.Write(36+n*2);
+   writer.Write(System.Text.Encoding.ASCII.GetBytes("WAVEfmt ")); writer.Write(16);writer.Write((short)1);writer.Write((short)1);writer.Write(44100);writer.Write(88200);writer.Write((short)2);writer.Write((short)16);
+   writer.Write(System.Text.Encoding.ASCII.GetBytes("data"));writer.Write(n*2);
+   double low=0,mid=0;
+   for(int i=0;i<n;i++){
+    double t=i/44100.0,u=(double)i/n,r=2*rng.NextDouble()-1;
+    low+=.033*(r-low);mid+=.29*(r-mid);
+    double env=Math.Min(1,i/350.0)*Math.Min(1,(n-i)/350.0);
+    double v=alarm?.17*Math.Sin(6.2831853*t*(460+seed*51))*Math.Pow(Math.Sin(2*Math.PI*u),2):
+     (loop?1:Math.Exp(-u*4))*(low*1.6+mid*.41+.067*Math.Sin(2*Math.PI*t*(loop?86:70+seed*11+100*(1-u))));
+    writer.Write((short)(18000*env*Math.Max(-1,Math.Min(1,v))));
+   }
+  }
+ }
+}

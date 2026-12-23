@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" DoNotPassEventsToChildren="true">
+      <Children>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="246" SuggestedHeight="68" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="35" MarginBottom="185" IsVisible="@IsVisible" DoNotAcceptEvents="true" IsEnabled="false">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#101D2BFF" AlphaFactor="0.80" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="60" PositionXOffset="4" PositionYOffset="4" Sprite="BlankWhiteSquare_9" Color="#233748FF" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="52" PositionXOffset="8" PositionYOffset="8" Sprite="sc_skill_bow" Color="#FFFFFFFF" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="60" PositionXOffset="4" PositionYOffset="4" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.66" IsVisible="@IsCooling" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="60" PositionXOffset="4" PositionYOffset="4" Text="@CooldownText" IsVisible="@IsCooling" Brush.FontSize="29" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="170" SuggestedHeight="33" PositionXOffset="73" PositionYOffset="6" Text="@NameText" Brush.FontSize="22" Brush.FontColor="#FFFFFFFF" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="170" SuggestedHeight="24" PositionXOffset="73" PositionYOffset="40" Text="@Status" Brush.FontSize="15" Brush.FontColor="#82D3FFFF" />
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

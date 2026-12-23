@@ -932,4 +932,622 @@
         <equipment slot="Body" id="Item.sw_bx_plating" />
       </EquipmentRoster>
     </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_01" race="b1_droid" default_group="Ranged" level="16" name="B1-64 Vector" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="40" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="55" />
+      <skill id="TwoHanded" value="20" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="40" />
+      <skill id="Throwing" value="15" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_veteran_head_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_b1_veteran_backpack_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_b1_veteran_body_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_b1_veteran_hands_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_b1_veteran_feet_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_b1_veteran_head_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_b1_veteran_backpack_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_b1_veteran_body_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_b1_veteran_hands_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_b1_veteran_feet_sc_damaged" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_02" race="b1_droid" default_group="Ranged" level="21" name="B1-72 Relay" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="70" />
+      <skill id="Riding" value="40" />
+      <skill id="OneHanded" value="70" />
+      <skill id="TwoHanded" value="30" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="70" />
+      <skill id="Throwing" value="30" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
+        <!-- Electropole -->
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_security_head_sc_worn" />
+        <!-- b1_droid_head_security -->
+        <equipment slot="Cape" id="Item.sc_b1_security_backpack_sc_worn" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_security_body_sc_worn" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_security_hands_sc_worn" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_security_feet_sc_worn" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <!-- Electropole -->
+        <equipment slot="Head" id="Item.sc_b1_security_head_sc_worn" />
+        <!-- b1_droid_head_security -->
+        <equipment slot="Cape" id="Item.sc_b1_security_backpack_sc_worn" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_security_body_sc_worn" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_security_hands_sc_worn" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_security_feet_sc_worn" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_03" race="b1_droid" default_group="Ranged" level="31" name="B1-84 Echo" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_commander_head" />
+        <!-- b1_droid_head_security -->
+        <equipment slot="Cape" id="Item.sc_b1_commander_backpack" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_commander_body" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_commander_hands" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_commander_feet" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_b1_commander_head" />
+        <!-- b1_droid_head_security -->
+        <equipment slot="Cape" id="Item.sc_b1_commander_backpack" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_commander_body" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_commander_hands" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_commander_feet" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_04" race="b1_droid" default_group="Ranged" level="26" name="B1-93 Bolt" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="60" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <!-- E-5S Sniper Rifle -->
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <!-- Long bolts -->
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_marksman_head" />
+        <!-- b1_droid_head_marksman -->
+        <equipment slot="Cape" id="Item.sc_b1_marksman_backpack" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_marksman_body" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_marksman_hands" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_marksman_feet" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <!-- E-5S Sniper Rifle -->
+        <!-- Long bolts -->
+        <equipment slot="Head" id="Item.sc_b1_marksman_head" />
+        <!-- b1_droid_head_marksman -->
+        <equipment slot="Cape" id="Item.sc_b1_marksman_backpack" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_marksman_body" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_marksman_hands" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_marksman_feet" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_05" race="b1_droid" default_group="Ranged" level="21" name="B1-105 Warden" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="70" />
+      <skill id="Riding" value="40" />
+      <skill id="OneHanded" value="70" />
+      <skill id="TwoHanded" value="30" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="70" />
+      <skill id="Throwing" value="30" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <!-- E-5C Heavy Blaster Rifle -->
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_heavy_head_sc_worn" />
+        <equipment slot="Cape" id="Item.sc_b1_heavy_backpack_sc_worn" />
+        <equipment slot="Body" id="Item.sc_b1_heavy_body_sc_worn" />
+        <equipment slot="Gloves" id="Item.sc_b1_heavy_hands_sc_worn" />
+        <equipment slot="Leg" id="Item.sc_b1_heavy_feet_sc_worn" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <!-- E-5C Heavy Blaster Rifle -->
+        <equipment slot="Head" id="Item.sc_b1_heavy_head_sc_worn" />
+        <equipment slot="Cape" id="Item.sc_b1_heavy_backpack_sc_worn" />
+        <equipment slot="Body" id="Item.sc_b1_heavy_body_sc_worn" />
+        <equipment slot="Gloves" id="Item.sc_b1_heavy_hands_sc_worn" />
+        <equipment slot="Leg" id="Item.sc_b1_heavy_feet_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_06" race="b1_droid" default_group="Ranged" level="16" name="B1-119 Scout" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="40" />
+      <skill id="Riding" value="15" />
+      <skill id="OneHanded" value="55" />
+      <skill id="TwoHanded" value="20" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="5" />
+      <skill id="Crossbow" value="40" />
+      <skill id="Throwing" value="15" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_veteran_head_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_b1_veteran_backpack_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_b1_veteran_body_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_b1_veteran_hands_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_b1_veteran_feet_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_b1_veteran_head_sc_damaged" />
+        <equipment slot="Cape" id="Item.sc_b1_veteran_backpack_sc_damaged" />
+        <equipment slot="Body" id="Item.sc_b1_veteran_body_sc_damaged" />
+        <equipment slot="Gloves" id="Item.sc_b1_veteran_hands_sc_damaged" />
+        <equipment slot="Leg" id="Item.sc_b1_veteran_feet_sc_damaged" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_07" race="b2_droid" default_group="Ranged" level="31" name="B2-17 Rampart" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Item2" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Head" id="Item.swsc_b2_head_cover" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Item2" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Head" id="Item.swsc_b2_head_cover" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.swsc_b2_head_cover" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_08" race="b2_droid" default_group="Ranged" level="23" name="B2-55 Hammer" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="78" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="78" />
+      <skill id="TwoHanded" value="36" />
+      <skill id="Polearm" value="48" />
+      <skill id="Bow" value="12" />
+      <skill id="Crossbow" value="78" />
+      <skill id="Throwing" value="36" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Item2" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Head" id="Item.swsc_b2_head_cover_sc_damaged" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Item2" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Head" id="Item.swsc_b2_head_cover_sc_damaged" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_damaged" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.swsc_b2_head_cover_sc_damaged" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_damaged" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_09" race="b2_droid" default_group="Ranged" level="27" name="B2-81 Atlas" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="104" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="104" />
+      <skill id="TwoHanded" value="48" />
+      <skill id="Polearm" value="64" />
+      <skill id="Bow" value="16" />
+      <skill id="Crossbow" value="104" />
+      <skill id="Throwing" value="48" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Item2" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Head" id="Item.swsc_b2_head_cover_sc_worn" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_worn" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_b2_wrist_blaster" />
+        <equipment slot="Item1" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Item2" id="Item.blaster_bolt_b2_red" />
+        <equipment slot="Head" id="Item.swsc_b2_head_cover_sc_worn" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_worn" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.swsc_b2_head_cover_sc_worn" />
+        <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_worn" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_10" race="bx_droid" default_group="Ranged" level="26" name="BX-21 Vantage" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="155" />
+      <skill id="Throwing" value="40" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_11" race="bx_droid" default_group="Ranged" level="26" name="BX-67 Ghost" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="120" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="40" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="155" />
+      <skill id="Throwing" value="40" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.bx_droid_vibrosword" />
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_bx_head" />
+        <equipment slot="Body" id="Item.sw_bx_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_cis_12" race="mg_droid" default_group="Infantry" level="31" name="IG-83 Aegis" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.fighter_empire" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="140" />
+      <skill id="Riding" value="0" />
+      <skill id="OneHanded" value="160" />
+      <skill id="TwoHanded" value="150" />
+      <skill id="Polearm" value="170" />
+      <skill id="Bow" value="10" />
+      <skill id="Crossbow" value="40" />
+      <skill id="Throwing" value="40" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.sw_mgstaff" />
+        <equipment slot="Head" id="Item.sw_mg_head" />
+        <equipment slot="Body" id="Item.sw_mg_plating" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sw_mg_head" />
+        <equipment slot="Body" id="Item.sw_mg_plating" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_01" default_group="Ranged" level="31" name="CT-582 Flint" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+      <skill id="Tactics" value="135" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_major" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_02" default_group="Ranged" level="31" name="CT-609 Anchor" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="170" />
+      <skill id="Riding" value="60" />
+      <skill id="OneHanded" value="140" />
+      <skill id="TwoHanded" value="220" />
+      <skill id="Polearm" value="50" />
+      <skill id="Bow" value="220" />
+      <skill id="Crossbow" value="220" />
+      <skill id="Throwing" value="40" />
+      <skill id="Leadership" value="155" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_captain" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_captain" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_captain" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_arc_civilian_template_t3" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_03" default_group="Ranged" level="31" name="CT-731 Talon" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="160" />
+      <skill id="Throwing" value="60" />
+      <skill id="Scouting" value="160" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.kal_dagger_durasteel" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_veteran_marksman" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_veteran_marksman" />
+        <equipment slot="Body" id="Item.p1_clone_armor_veteran_marksman" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_veteran_marksman" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_veteran_marksman" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_04" default_group="Ranged" level="31" name="RC-185 Charger" occupation="Wanderer" culture="Culture.212_battalion" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="155" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+        <equipment slot="Head" id="Item.clone_paratrooper_helmet" />
+        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
+        <equipment slot="Cape" id="Item.sw_jet_clone" />
+      </EquipmentRoster>
+      <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_05" default_group="Ranged" level="31" name="CT-923 Sable" occupation="Wanderer" culture="Culture.104_battalion" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+      <skill id="Engineering" value="145" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant_major" />
+      </EquipmentRoster>
+      <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_06" default_group="Infantry" level="31" name="CT-107 Kestrel" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="130" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="60" />
+      <skill id="Throwing" value="80" />
+      <skill id="Medicine" value="125" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item1" id="Item.clone_riot_shield" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant_major" />
+        <equipment slot="Item2" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.bothan_stun_stick" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shock_sergeant_major" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shock_sergeant_major" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shock_sergeant_major" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shock_sergeant_major" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shock_sergeant_major" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
   </NPCCharacter></NPCCharacters>

@@ -1,0 +1,7 @@
+<Brushes>
+  <Brush Name="SC.Mission.Health.Canvas"><Layers><BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#233443EB" /></Layers><Styles><Style Name="Default"><BrushLayer Name="Default" Color="#233443EB" /></Style><Style Name="Passive"><BrushLayer Name="Default" Color="#233443D9" /></Style></Styles></Brush>
+  <Brush Name="SC.Mission.Health.Fill"><Layers><BrushLayer Name="DefaultFill" Sprite="BlankWhiteSquare_9" Color="#DA4B58FF" /></Layers><Styles><Style Name="Default"><BrushLayer Name="DefaultFill" Color="#DA4B58FF" /></Style><Style Name="Passive"><BrushLayer Name="DefaultFill" Color="#DA4B58FF" /></Style></Styles></Brush>
+  <Brush Name="SC.Mission.Health.Damage"><Layers><BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#FFADB4FF" /></Layers><Styles><Style Name="Default"><BrushLayer Name="Default" /></Style></Styles></Brush>
+  <Brush Name="SC.Mission.Health.Glow"><Layers><BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#FFB1B9B0" /></Layers><Styles><Style Name="Default"><BrushLayer Name="Default" /></Style><Style Name="Passive"><BrushLayer Name="Default" /></Style></Styles></Brush>
+  <Brush Name="SC.Mission.Health.Icon"><Layers><BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#233443EB" /></Layers><Styles><Style Name="Default"><BrushLayer Name="Default" /></Style><Style Name="Passive"><BrushLayer Name="Default" /></Style></Styles></Brush>
+</Brushes>

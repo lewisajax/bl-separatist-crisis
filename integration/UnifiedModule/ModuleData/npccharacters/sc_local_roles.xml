@@ -10161,7 +10161,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_0" name="Republic Independent Specialist" voice="curt" age="25" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_0_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_0" name="Aren Venn" voice="curt" age="25" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_0_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10182,7 +10182,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_1" name="Republic Independent Specialist" voice="earnest" age="24" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_1_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_1" name="Bex Renn" voice="earnest" age="24" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_1_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10204,7 +10204,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_2" name="Republic Independent Specialist" voice="softspoken" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_2_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_2" name="Cora Voss" voice="softspoken" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_2_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10226,7 +10226,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_3" name="Republic Independent Specialist" voice="ironic" age="33" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_3_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_3" name="Dain Tarr" voice="ironic" age="33" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_3_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10248,7 +10248,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_4" name="Republic Independent Specialist" voice="ironic" age="19" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_4_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_4" name="Eris Kesh" voice="ironic" age="19" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_4_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10270,7 +10270,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_5" name="Republic Independent Specialist" voice="curt" age="28" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_5_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_5" name="Fenn Drift" voice="curt" age="28" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_5_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10292,7 +10292,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_6" name="Republic Independent Specialist" voice="curt" age="19" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_6_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_6" name="Gara Korr" voice="curt" age="19" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_6_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10314,7 +10314,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_7" name="Republic Independent Specialist" voice="ironic" age="20" is_template="true" default_group="Infantry" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_7_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_7" name="Hale Vey" voice="ironic" age="20" is_template="true" default_group="Infantry" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_7_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_empire" />
     </face>
@@ -10335,7 +10335,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_8" name="Republic Independent Specialist" voice="curt" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_8_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_8" name="Ilen Dane" voice="curt" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_8_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_empire" />
     </face>
@@ -10356,7 +10356,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_9" name="Republic Independent Specialist" voice="curt" age="18" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_9_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_9" name="Jora Sorn" voice="curt" age="18" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_9_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_empire" />
     </face>
@@ -10377,7 +10377,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_10" name="Republic Independent Specialist" voice="ironic" is_template="true" age="30" default_group="Infantry" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_10_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_10" name="Kess Varr" voice="ironic" is_template="true" age="30" default_group="Infantry" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_10_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_empire" />
     </face>
@@ -10400,7 +10400,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_empire_11" name="Republic Independent Specialist" voice="earnest" age="23" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_11_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_empire_11" name="Lira Nox" voice="earnest" age="23" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.republic" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_empire_11_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_empire" />
     </face>
@@ -10421,7 +10421,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_0" name="Mandalorian Independent Specialist" voice="softspoken" age="23" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_0_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_0" name="Marek Rook" voice="softspoken" age="23" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_0_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_sturgia" />
     </face>
@@ -10442,7 +10442,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_1" name="Mandalorian Independent Specialist" voice="earnest" age="22" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_1_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_1" name="Nira Senn" voice="earnest" age="22" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_1_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_sturgia" />
     </face>
@@ -10464,7 +10464,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_2" name="Mandalorian Independent Specialist" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_2_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_2" name="Oren Daro" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_2_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_sturgia" />
     </face>
@@ -10485,7 +10485,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_3" name="Mandalorian Independent Specialist" voice="curt" age="32" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_3_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_3" name="Pax Voss" voice="curt" age="32" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_3_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_sturgia" />
     </face>
@@ -10506,7 +10506,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_4" name="Mandalorian Independent Specialist" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_4_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_4" name="Quin Kade" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_4_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_sturgia" />
     </face>
@@ -10527,7 +10527,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_5" name="Mandalorian Independent Specialist" voice="curt" age="28" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_5_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_5" name="Rell Tern" voice="curt" age="28" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_5_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_sturgia" />
     </face>
@@ -10550,7 +10550,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_6" name="Mandalorian Independent Specialist" voice="curt" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_6_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_6" name="Sera Aven" voice="curt" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_6_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_sturgia" />
     </face>
@@ -10572,7 +10572,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_7" name="Mandalorian Independent Specialist" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_7_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_7" name="Tav Vale" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_7_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_sturgia" />
     </face>
@@ -10593,7 +10593,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_8" name="Mandalorian Independent Specialist" voice="curt" age="24" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_8_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_8" name="Ulen Nell" voice="curt" age="24" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_8_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_sturgia" />
     </face>
@@ -10614,7 +10614,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_sturgia_9" name="Mandalorian Independent Specialist" voice="ironic" age="22" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_9_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_sturgia_9" name="Vara Dune" voice="ironic" age="22" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_sturgia_9_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_sturgia" />
     </face>
@@ -10636,7 +10636,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_0" name="Independent Independent Specialist" voice="ironic" age="28" is_female="true" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_0_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_0" name="Wren Merr" voice="ironic" age="28" is_female="true" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_0_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_battania" />
     </face>
@@ -10658,7 +10658,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_1" name="Independent Independent Specialist" voice="earnest" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_1_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_1" name="Xan Rusk" voice="earnest" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_1_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_battania" />
     </face>
@@ -10680,7 +10680,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_2" name="Independent Independent Specialist" voice="ironic" age="25" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_2_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_2" name="Aren Renn" voice="ironic" age="25" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_2_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_battania" />
     </face>
@@ -10701,7 +10701,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_3" name="Independent Independent Specialist" voice="ironic" age="32" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_3_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_3" name="Bex Voss" voice="ironic" age="32" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_3_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_battania" />
     </face>
@@ -10723,7 +10723,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_4" name="Independent Independent Specialist" voice="ironic" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_4_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_4" name="Cora Tarr" voice="ironic" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_4_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_battania" />
     </face>
@@ -10744,7 +10744,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_5" name="Independent Independent Specialist" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_5_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_5" name="Dain Kesh" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_5_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_battania" />
     </face>
@@ -10766,7 +10766,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_6" name="Independent Independent Specialist" voice="ironic" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_6_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_6" name="Eris Drift" voice="ironic" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_6_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_battania" />
     </face>
@@ -10788,7 +10788,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_7" name="Independent Independent Specialist" voice="ironic" age="18" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_7_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_7" name="Fenn Korr" voice="ironic" age="18" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_7_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_battania" />
     </face>
@@ -10809,7 +10809,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_8" name="Independent Independent Specialist" voice="curt" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_8_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_8" name="Gara Vey" voice="curt" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_8_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_battania" />
     </face>
@@ -10831,7 +10831,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_battania_9" name="Independent Independent Specialist" voice="ironic" age="18" is_female="false" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_9_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_battania_9" name="Hale Dane" voice="ironic" age="18" is_female="false" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_9_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_battania" />
     </face>
@@ -10853,7 +10853,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_0" name="Mandalorian Independent Specialist" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_0" name="Ilen Sorn" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -10874,7 +10874,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_1" name="Mandalorian Independent Specialist" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_1" name="Jora Varr" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -10896,7 +10896,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_2" name="Mandalorian Independent Specialist" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_2" name="Kess Nox" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -10918,7 +10918,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_3" name="Mandalorian Independent Specialist" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_3" name="Lira Rook" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -10939,7 +10939,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_4" name="Mandalorian Independent Specialist" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_4" name="Marek Senn" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -10961,7 +10961,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_5" name="Mandalorian Independent Specialist" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_5_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_5" name="Nira Daro" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_5_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -10982,7 +10982,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_6" name="Mandalorian Independent Specialist" voice="curt" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_6_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_6" name="Oren Voss" voice="curt" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_6_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -11003,7 +11003,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_7" name="Mandalorian Independent Specialist" voice="ironic" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_7_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_7" name="Pax Kade" voice="ironic" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_7_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_vlandia" />
     </face>
@@ -11024,7 +11024,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_8" name="Mandalorian Independent Specialist" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_female="false" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_8_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_8" name="Quin Tern" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_female="false" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_8_skills">
     <face>
       <face_key_template value="BodyProperty.townsman_vlandia" />
     </face>
@@ -11046,7 +11046,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_9" name="Mandalorian Independent Specialist" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_9_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_9" name="Rell Aven" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_9_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_vlandia" />
     </face>
@@ -11069,7 +11069,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_10" name="Mandalorian Independent Specialist" voice="ironic" age="21" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_10_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_10" name="Sera Vale" voice="ironic" age="21" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_10_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_vlandia" />
     </face>
@@ -11091,7 +11091,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_11" name="Mandalorian Independent Specialist" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_11_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_11" name="Tav Nell" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_11_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -11112,7 +11112,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_vlandia_12" name="Mandalorian Independent Specialist" voice="softspoken" age="23" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_12_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_vlandia_12" name="Ulen Dune" voice="softspoken" age="23" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.new_mandalorians" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_12_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_vlandia" />
     </face>
@@ -11133,7 +11133,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_0" name="Outer Rim Independent Specialist" voice="ironic" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_0_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_0" name="Vara Merr" voice="ironic" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_0_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11154,7 +11154,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_1" name="Outer Rim Independent Specialist" voice="earnest" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_1_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_1" name="Wren Rusk" voice="earnest" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_1_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11175,7 +11175,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_2" name="Outer Rim Independent Specialist" voice="ironic" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_2_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_2" name="Xan Venn" voice="ironic" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_2_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11196,7 +11196,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_3" name="Outer Rim Independent Specialist" voice="softspoken" age="32" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_3_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_3" name="Aren Voss" voice="softspoken" age="32" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_3_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11218,7 +11218,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_4" name="Outer Rim Independent Specialist" voice="ironic" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_4_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_4" name="Bex Tarr" voice="ironic" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_4_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11240,7 +11240,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_5" name="Outer Rim Independent Specialist" voice="curt" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_5_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_5" name="Cora Kesh" voice="curt" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_5_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11262,7 +11262,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_6" name="Outer Rim Independent Specialist" voice="curt" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_6_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_6" name="Dain Drift" voice="curt" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_6_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_aserai" />
     </face>
@@ -11283,7 +11283,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_7" name="Outer Rim Independent Specialist" voice="curt" age="20" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_7_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_7" name="Eris Korr" voice="curt" age="20" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_7_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_aserai" />
     </face>
@@ -11304,7 +11304,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_8" name="Outer Rim Independent Specialist" voice="softspoken" age="24" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_8_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_8" name="Fenn Vey" voice="softspoken" age="24" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_8_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_aserai" />
     </face>
@@ -11325,7 +11325,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_9" name="Outer Rim Independent Specialist" voice="ironic" age="19" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_9_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_9" name="Gara Dane" voice="ironic" age="19" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_9_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_aserai" />
     </face>
@@ -11346,7 +11346,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_aserai_10" name="Outer Rim Independent Specialist" voice="ironic" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_10_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_aserai_10" name="Hale Sorn" voice="ironic" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_aserai_10_skills">
     <face>
       <face_key_template value="BodyProperty.villager_aserai" />
     </face>
@@ -11367,7 +11367,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_0" name="Outer Rim Independent Specialist" voice="softspoken" age="28" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_0_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_0" name="Ilen Varr" voice="softspoken" age="28" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_0_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11388,7 +11388,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_1" name="Outer Rim Independent Specialist" voice="curt" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_1_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_1" name="Jora Nox" voice="curt" age="22" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_1_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11410,7 +11410,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_2" name="Outer Rim Independent Specialist" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_2_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_2" name="Kess Rook" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_2_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11433,7 +11433,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_3" name="Outer Rim Independent Specialist" voice="curt" age="32" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_3_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_3" name="Lira Senn" voice="curt" age="32" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_3_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11455,7 +11455,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_4" name="Outer Rim Independent Specialist" voice="ironic" age="19" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_4_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_4" name="Marek Daro" voice="ironic" age="19" default_group="Infantry" is_hero="false" is_template="true" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_4_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11476,7 +11476,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_5" name="Outer Rim Independent Specialist" voice="softspoken" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_5_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_5" name="Nira Voss" voice="softspoken" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_5_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11497,7 +11497,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_6" name="Outer Rim Independent Specialist" voice="curt" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_6_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_6" name="Oren Kade" voice="curt" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_6_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -11518,7 +11518,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_7" name="Outer Rim Independent Specialist" voice="curt" age="24" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_7_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_7" name="Pax Tern" voice="curt" age="24" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_7_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_khuzait" />
     </face>
@@ -11540,7 +11540,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_8" name="Outer Rim Independent Specialist" voice="curt" age="22" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_8_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_8" name="Quin Aven" voice="curt" age="22" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_8_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_khuzait" />
     </face>
@@ -11562,7 +11562,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_9" name="Outer Rim Independent Specialist" voice="ironic" age="20" is_female="true" is_hero="false" default_group="Infantry" is_template="true" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_9_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_9" name="Rell Vale" voice="ironic" age="20" is_female="true" is_hero="false" default_group="Infantry" is_template="true" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_9_skills">
     <face>
       <face_key_template value="BodyProperty.townswoman_khuzait" />
     </face>
@@ -11584,7 +11584,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_local_spc_wanderer_khuzait_10" name="Outer Rim Independent Specialist" voice="earnest" age="28" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_10_skills">
+  <NPCCharacter id="sc_local_spc_wanderer_khuzait_10" name="Sera Nell" voice="earnest" age="28" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.hutt" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_khuzait_10_skills">
     <face>
       <face_key_template value="BodyProperty.fighter_khuzait" />
     </face>
@@ -24436,4 +24436,25 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-</NPCCharacters>
+<NPCCharacter id="sc_local_spc_wanderer_neutral_extra" name="Jalen Drex" voice="ironic" age="28" is_female="true" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.neutral_systems" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_battania_0_skills">
+    <face>
+      <face_key_template value="BodyProperty.townswoman_battania" />
+    </face>
+    <Traits>
+      <Trait id="Calculating" value="1" />
+      <Trait id="Honor" value="-1" />
+      <Trait id="Generosity" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter></NPCCharacters>

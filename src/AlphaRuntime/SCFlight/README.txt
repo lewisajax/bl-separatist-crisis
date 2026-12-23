@@ -1,0 +1,6 @@
+SCFlight integrates Jetpack.cs and SwtcCore.cs from Hempsire, star-wars-bannerlord-fractured-timelines, revision 523e1686d66cbf49453ba87a250cb90943e248a9. Credit to Hemp for the flight systems and jetpack meshes. FlightEntry, configuration, sound synthesis and Core integration added for Separatist Crisis.
+Build with dotnet build -c Release from this directory on the development PC. Adjust paths in SCFlight.csproj if the game moves.
+Equip either pack in the cape slot. Hold R and steer with WASD. Edit ModuleData/sw_jetpack.txt for controls or set enabled = 0 before launching to disable flight. Check sc_flight.log after mission start. Test on a separate save.
+
+Accessories update
+In battle inventory select a hero in the main party. Click Accessories between weapon 4 and the banner. Select a Mandalorian or Clone jetpack from the party inventory. Click Move pack for a legacy cape-slot jetpack. Use Done to commit or Cancel to restore. This extra slot is independent of native equipment indexes. The Fett Clan Veteran uses the Mandalorian pack through Packs.Troop. The original Cape item type remains for old saves. UIExtenderEx and Harmony are existing module requirements. Always unequip accessories and save before downgrading the module.

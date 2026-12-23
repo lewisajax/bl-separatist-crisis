@@ -2462,7 +2462,7 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.9_clone_arf_walker_sergeant" />
-    </upgrade_targets>
+    <upgrade_target id="NPCCharacter.9_clone_arf_atrt_pilot" /></upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
@@ -2656,4 +2656,60 @@
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-</NPCCharacters>
+<NPCCharacter id="9_clone_arf_atrt_pilot" default_group="HorseArcher" level="26" name="9th ARF AT-RT Pilot" occupation="Soldier" culture="Culture.9_assault">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="100" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets><upgrade_target id="NPCCharacter.9_clone_arf_atrt_veteran" /></upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        
+        
+        
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
+      <equipment slot="Item0" id="Item.sw_atrt_gun_control" /><equipment slot="Item1" id="Item.sw_atrt_gun_charge" /><equipment slot="Item2" id="Item.swept_vibrodagger" /><equipment slot="Horse" id="Item.sw_atrt_light" /><equipment slot="HorseHarness" id="Item.sw_speeder_plating" /></EquipmentRoster>
+      <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="9_clone_arf_atrt_veteran" default_group="HorseArcher" level="31" name="9th ARF AT-RT Veteran" occupation="Soldier" culture="Culture.9_assault">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="130" />
+      <skill id="OneHanded" value="130" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="20" />
+      <skill id="Crossbow" value="130" />
+      <skill id="Throwing" value="60" />
+    </skills>
+    <upgrade_targets></upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        
+        
+        
+        <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
+      <equipment slot="Item0" id="Item.sw_atrt_gun_control" /><equipment slot="Item1" id="Item.sw_atrt_gun_charge" /><equipment slot="Item2" id="Item.swept_vibrodagger" /><equipment slot="Horse" id="Item.sw_atrt_light" /><equipment slot="HorseHarness" id="Item.sw_speeder_plating" /></EquipmentRoster>
+      <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter></NPCCharacters>

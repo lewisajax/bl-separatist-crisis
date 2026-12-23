@@ -38,7 +38,7 @@ namespace SCDroidekaTableauFix {
  }
  public static class Render {
   internal static Action<GameEntity,Scene,float> Attach;
-  sealed class State { public GameEntity Root; public Scene Scene; public bool Failed; }
+  sealed class State { public GameEntity Root; public WeakGameEntity Weak; public Scene Scene; public bool Failed; }
   static readonly ConditionalWeakTable<CharacterTableau,State> States=new ConditionalWeakTable<CharacterTableau,State>();
   static bool logged;
   public static bool SkipLegacy()=>false;
@@ -48,8 +48,8 @@ namespace SCDroidekaTableauFix {
     equipment!=null&&equipment[EquipmentIndex.Body].Item?.StringId=="dka_frame";
   }
   static void Remove(State s){
-   if(s.Root!=null){s.Root.SetVisibilityExcludeParents(false);s.Root.Remove(100);}
-   s.Root=null;s.Scene=null;s.Failed=false;
+   if(s.Root!=null&&s.Weak.IsValid){s.Root.SetVisibilityExcludeParents(false);s.Root.Remove(100);}
+   s.Root=null;s.Weak=default;s.Scene=null;s.Failed=false;
   }
   static void ShowTree(GameEntity e){
    e.SetVisibilityExcludeParents(true);
@@ -65,11 +65,11 @@ namespace SCDroidekaTableauFix {
    var s=States.GetValue(__instance,_=>new State());
    try{
     if(s.Scene!=null&&s.Scene!=____tableauScene)Remove(s);
-    if(s.Failed)return;
+    if(s.Failed)return; if(s.Root!=null&&!s.Weak.IsValid){s.Root=null;s.Scene=null;s.Failed=true;return;}
     if(s.Root==null){
      s.Scene=____tableauScene;
      s.Root=GameEntity.CreateEmpty(____tableauScene,false,false,false);
-     s.Root.Name="sc_droideka_independent_preview";
+     s.Weak=s.Root.WeakEntity;s.Root.Name="sc_droideka_independent_preview";
      Attach(s.Root,____tableauScene,1.05f);
      if(s.Root.ChildCount==0)throw new InvalidOperationException("Droideka pose returned no meshes");
      ShowTree(s.Root);
@@ -89,7 +89,8 @@ namespace SCDroidekaTableauFix {
    }
   }
   public static void FinalizeTableau(CharacterTableau __instance){
-   if(States.TryGetValue(__instance,out var s)){try{Remove(s);}catch(Exception ex){Error(ex);}States.Remove(__instance);}
+   // Native CharacterTableau.OnFinalize owns scene destruction; never remove native entities during teardown.
+   States.Remove(__instance);
   }
  }
 }

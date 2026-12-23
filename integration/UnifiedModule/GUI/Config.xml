@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Config>
   <SpriteCategory Name="ui_sc_menu">
     <AlwaysLoad />
@@ -13,6 +13,15 @@
     <AlwaysLoad />
   </SpriteCategory>
   <SpriteCategory Name="ui_sc_factions">
+    <AlwaysLoad />
+  </SpriteCategory>
+  <SpriteCategory Name="ui_sc_skills">
+    <AlwaysLoad />
+  </SpriteCategory>
+  <SpriteCategory Name="ui_sc_maphud">
+    <AlwaysLoad />
+  </SpriteCategory>
+  <SpriteCategory Name="ui_sc_inventorybackdrop">
     <AlwaysLoad />
   </SpriteCategory>
 </Config>

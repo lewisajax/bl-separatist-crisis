@@ -1,0 +1,98 @@
+<Brushes>
+  <Brush Name="SC.Escape.ButtonBrush1">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_button_primary_9_slice" ExtendLeft="0" ExtendTop="0" ExtendRight="0" ExtendBottom="0" WidthPolicy="StretchToTarget" HeightPolicy="StretchToTarget" />
+      <BrushLayer Name="HoverLayer" Sprite="sc_ui_button_primary_hover_9_slice" ExtendLeft="0" ExtendTop="0" ExtendRight="0" ExtendBottom="0" WidthPolicy="StretchToTarget" HeightPolicy="StretchToTarget" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" />
+        <BrushLayer Name="HoverLayer" IsHidden="true" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" IsHidden="true" />
+        <BrushLayer Name="HoverLayer" AlphaFactor="1" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" AlphaFactor="1" ColorFactor="0.8" />
+        <BrushLayer Name="HoverLayer" IsHidden="true" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="1" SaturationFactor="-50" ValueFactor="-50" />
+        <BrushLayer Name="HoverLayer" IsHidden="true" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Escape.ButtonBrush2">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_button_secondary_9_slice" ExtendLeft="0" ExtendTop="0" ExtendRight="0" ExtendBottom="0" WidthPolicy="StretchToTarget" HeightPolicy="StretchToTarget" />
+      <BrushLayer Name="HoverLayer" Sprite="sc_ui_button_secondary_hover_9_slice" ExtendLeft="0" ExtendTop="0" ExtendRight="0" ExtendBottom="0" WidthPolicy="StretchToTarget" HeightPolicy="StretchToTarget" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" AlphaFactor="1" ColorFactor="1.0" />
+        <BrushLayer Name="HoverLayer" AlphaFactor="0" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="HoverLayer" AlphaFactor="1" SaturationFactor="10" HueFactor="0" ValueFactor="10" />
+        <BrushLayer Name="Default" AlphaFactor="0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" AlphaFactor="0" ColorFactor="1.0" />
+        <BrushLayer Name="HoverLayer" AlphaFactor="1" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" AlphaFactor="1" ColorFactor="0.8" />
+        <BrushLayer Name="HoverLayer" AlphaFactor="0" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" AlphaFactor="1" SaturationFactor="-50" ValueFactor="-30" />
+        <BrushLayer Name="HoverLayer" AlphaFactor="0" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Escape.ButtonRightArrowBrush1">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_arrow_left_small" Color="#FFFFFFFF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.5" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.85" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds />
+      <EventSounds>
+        <EventSound EventName="Click" Audio="transfer" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.Escape.ButtonLeftArrowBrush1">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_arrow_left_small" HorizontalFlip="true" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.5" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.85" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds />
+      <EventSounds>
+        <EventSound EventName="Click" Audio="transfer" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+</Brushes>

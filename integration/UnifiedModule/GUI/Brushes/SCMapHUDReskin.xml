@@ -1,0 +1,173 @@
+﻿<Brushes>
+  <Brush Name="SC.MapBar.Left.Button">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.7" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#FFFFFFFF" ColorFactor="1.5" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.5" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapBar.Fleet.Button" BaseBrush="SC.MapBar.Left.Button">
+    <Layers><BrushLayer Name="Default" Sprite="sc_maphud_nav_standard" /></Layers>
+  </Brush>
+  <Brush Name="SC.MapBar.Left.Button.Backgrounds">
+    <Layers>
+      <BrushLayer Name="escape_menu" Sprite="sc_maphud_nav_exit" />
+      <BrushLayer Name="character_developer" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="inventory" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="party" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="quest" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="clan" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="manage_fleet" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="sc_achievements" Sprite="sc_maphud_nav_standard" />
+      <BrushLayer Name="kingdom" Sprite="sc_maphud_nav_wide" />
+    </Layers>
+  </Brush>
+  <Brush Name="SC.MapBar.Left.Generic.Icon">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="0.9" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.2" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.7" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" Color="#FFFFFFFF" ColorFactor="1.4" />
+      </Style>
+      <Style Name="Disabled">
+        <BrushLayer Name="Default" ColorFactor="0.6" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapBar.Left.Icons">
+    <Layers>
+      <BrushLayer Name="escape_menu" Sprite="sc_maphud_icon_0" ExtendTop="-3" ExtendBottom="-3" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="character_developer" Sprite="sc_maphud_icon_1" ExtendTop="-2" ExtendBottom="-2" ExtendLeft="-2" ExtendRight="-2" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="inventory" Sprite="sc_maphud_icon_2" ExtendTop="-1" ExtendBottom="-1" ExtendLeft="-1" ExtendRight="-1" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="party" Sprite="sc_maphud_icon_3" YOffset="1" ExtendTop="-2" ExtendBottom="-2" ExtendLeft="-2" ExtendRight="-2" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="quest" Sprite="sc_maphud_icon_4" ExtendTop="-4" ExtendBottom="-4" ExtendLeft="-4" ExtendRight="-4" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="clan" Sprite="sc_maphud_icon_5" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="manage_fleet" Sprite="sc_maphud_icon_6" ExtendTop="3" ExtendBottom="3" ExtendLeft="3" ExtendRight="3" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="sc_achievements" Sprite="sc_maphud_icon_4" ExtendTop="-4" ExtendBottom="-4" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+      <BrushLayer Name="kingdom" Sprite="sc_maphud_icon_7" XOffset="-11" ExtendTop="-5" ExtendBottom="-5" ExtendRight="-5" ExtendLeft="-5" ImageFit.Type="Contain" ImageFit.VerticalAlignment="Center" ImageFit.HorizontalAlignment="Center" />
+    </Layers>
+  </Brush>
+  <Brush Name="SC.MapBar.Center.Button">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_maphud_center_ring" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.5" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="2.0" />
+      </Style>
+      <Style Name="Selected">
+        <BrushLayer Name="Default" IsHidden="false" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapBar.GatherArmy.Background">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_maphud_army_background" AlphaFactor="0" />
+    </Layers>
+    <Styles />
+  </Brush>
+  <Brush Name="SC.MapBar.GatherArmy.Button" BaseBrush="SC.MapBar.Left.Button">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_maphud_army_front" AlphaFactor="1" />
+    </Layers>
+    <Styles>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.4" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapInfoBarExtendButtonBrush">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_maphud_expand" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" ColorFactor="1.0" />
+      </Style>
+      <Style Name="Hovered">
+        <BrushLayer Name="Default" ColorFactor="1.5" />
+      </Style>
+      <Style Name="Pressed">
+        <BrushLayer Name="Default" ColorFactor="0.85" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapTextBrushGal" Font="FiraSansExtraCondensed-Regular">
+    <Layers />
+    <Styles>
+      <Style Name="Default" FontColor="#E4E4E4FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="17" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapTextBrushWithAnim" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center">
+    <Layers>
+      <BrushLayer Name="Default" />
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#F1F1F1FF" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" AnimationToPlayOnBegin="ValueChangeAnimation" FontSize="21" />
+      <Style Name="Negative" AnimationToPlayOnBegin="NegativeValueChangeAnimation" />
+      <Style Name="Positive" AnimationToPlayOnBegin="PositiveValueChangeAnimation" />
+    </Styles>
+    <Animations>
+      <Animation Name="PositiveValueChangeAnimation" Duration="0.3" Loop="false">
+        <AnimationProperty PropertyName="FontColor">
+          <KeyFrame Time="0.01" Value="#A8D521FF" />
+          <KeyFrame Time="0.15" Value="#A8D521FF" />
+        </AnimationProperty>
+      </Animation>
+      <Animation Name="NegativeValueChangeAnimation" Duration="0.3" Loop="false">
+        <AnimationProperty PropertyName="FontColor">
+          <KeyFrame Time="0.01" Value="#FF0000FF" />
+          <KeyFrame Time="0.15" Value="#FF0000FF" />
+        </AnimationProperty>
+      </Animation>
+    </Animations>
+  </Brush>
+  <Brush Name="SC.Map.Paused.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#E1E1E1FF" TextGlowColor="#000000FF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" TextGlowRadius="0.1" TextBlur="0.5" FontSize="35" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.MapBar.Secondary.Backgrounds">
+    <Layers>
+      <BrushLayer Name="escape_menu" Sprite="sc_maphud_nav_exit" AlphaFactor="0" />
+      <BrushLayer Name="character_developer" Sprite="sc_maphud_nav_standard" AlphaFactor="0" />
+      <BrushLayer Name="inventory" Sprite="sc_maphud_nav_standard" AlphaFactor="0" />
+      <BrushLayer Name="party" Sprite="sc_maphud_nav_standard" AlphaFactor="0" />
+      <BrushLayer Name="quest" Sprite="sc_maphud_nav_standard" AlphaFactor="0" />
+      <BrushLayer Name="clan" Sprite="sc_maphud_nav_standard" AlphaFactor="0" />
+      <BrushLayer Name="manage_fleet" Sprite="sc_maphud_nav_standard" AlphaFactor="0" />
+      <BrushLayer Name="kingdom" Sprite="sc_maphud_nav_wide" AlphaFactor="0" />
+    </Layers>
+  </Brush>
+</Brushes>

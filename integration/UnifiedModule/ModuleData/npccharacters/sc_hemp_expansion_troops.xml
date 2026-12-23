@@ -48,7 +48,8 @@
         <equipment slot="Item0" id="Item.swsc_gingy_acp_repeater_gun" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-      <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" /></EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+      </EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_hut_hvy_armor" />
         <equipment slot="Gloves" id="Item.sc_hut_hvy_gloves_fitted" />
@@ -56,7 +57,8 @@
         <equipment slot="Item0" id="Item.a_280_rifle" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-      <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" /></EquipmentRoster>
+        <equipment slot="Head" id="Item.sc_hut_hvy_helmet_visual" />
+      </EquipmentRoster>
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_hemp_hutt_elite" />
@@ -263,7 +265,8 @@
       <skill id="Riding" value="35" />
       <skill id="Throwing" value="35" />
       <skill id="TwoHanded" value="35" />
-    <skill id="Crossbow" value="35" /></skills>
+      <skill id="Crossbow" value="35" />
+    </skills>
     <Equipments>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
@@ -327,7 +330,8 @@
       <skill id="Riding" value="55" />
       <skill id="Throwing" value="55" />
       <skill id="TwoHanded" value="55" />
-    <skill id="Crossbow" value="55" /></skills>
+      <skill id="Crossbow" value="55" />
+    </skills>
     <Equipments>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
@@ -377,6 +381,7 @@
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_hemp_tusken_warrior" />
+      <upgrade_target id="NPCCharacter.sc_hemp_tusken_gaffi_warrior" />
     </upgrade_targets>
   </NPCCharacter>
   <NPCCharacter id="sc_hemp_tusken_warrior" default_group="Ranged" name="Tusken Warrior" level="21" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
@@ -391,7 +396,8 @@
       <skill id="Riding" value="75" />
       <skill id="Throwing" value="75" />
       <skill id="TwoHanded" value="75" />
-    <skill id="Crossbow" value="75" /></skills>
+      <skill id="Crossbow" value="75" />
+    </skills>
     <Equipments>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
@@ -443,6 +449,61 @@
       <upgrade_target id="NPCCharacter.sc_hemp_tusken_chief" />
     </upgrade_targets>
   </NPCCharacter>
+  <NPCCharacter id="sc_hemp_tusken_gaffi_warrior" default_group="Infantry" name="Tusken Gaffi Warrior" level="21" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
+    <face>
+      <face_key_template value="BodyProperty.fighter_zygerrian_slavers" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="90" />
+      <skill id="Bow" value="75" />
+      <skill id="OneHanded" value="100" />
+      <skill id="Polearm" value="75" />
+      <skill id="Riding" value="75" />
+      <skill id="Throwing" value="75" />
+      <skill id="TwoHanded" value="75" />
+      <skill id="Crossbow" value="20" />
+    </skills>
+    <Equipments>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
+        <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
+        <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
+        <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
+        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
+      </EquipmentRoster>
+    </Equipments>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.sc_hemp_tusken_chief" />
+    </upgrade_targets>
+  </NPCCharacter>
   <NPCCharacter id="sc_hemp_tusken_chief" default_group="Ranged" name="Tusken Chief" level="26" occupation="Bandit" culture="Culture.sc_tatooine_nomads">
     <face>
       <face_key_template value="BodyProperty.fighter_zygerrian_slavers" />
@@ -455,7 +516,8 @@
       <skill id="Riding" value="95" />
       <skill id="Throwing" value="95" />
       <skill id="TwoHanded" value="95" />
-    <skill id="Crossbow" value="95" /></skills>
+      <skill id="Crossbow" value="95" />
+    </skills>
     <Equipments>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_tsk_chief_armor" />

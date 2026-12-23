@@ -242,7 +242,7 @@ namespace SWTC.Sound
                         if (m != null && m.ShooterAgent == shooterAgent && !m.Weapon.IsEmpty && m.Weapon.Item != null)
                         {
                             ExplosiveDef d;
-                            if (_explosives.TryGetValue(m.Weapon.Item.StringId, out d))
+                            if (_explosives.TryGetValue(m.Weapon.Item.StringId, out d) && (d.Id != "sc_b2_rocket_charge" || (shooterAgent.Character != null && shooterAgent.Character.Race == TaleWorlds.Core.FaceGen.GetRaceOrDefault("b2_droid") && !shooterAgent.Equipment[weaponIndex].IsEmpty && shooterAgent.Equipment[weaponIndex].Item.StringId == "sc_b2_wrist_rocket_launcher")))
                             {
                                 Track(m.Index, d, shooterAgent);
                                 Log("shot " + d.Id + " by " + shooterAgent.Name + " missile " + m.Index);
@@ -266,7 +266,8 @@ namespace SWTC.Sound
                 Tracked t;
                 if (!_tracked.TryGetValue(index, out t)) return;
                 _tracked.Remove(index);   // explode once, on the first collision (bounces are ignored)
-                if (collisionData.MissileGoneOutOfBorder) { Log("missile " + index + " left the map - no blast"); return; }
+                if (isCanceled) return; // Do not apply splash from a canceled native collision.
+                  if (collisionData.MissileGoneOutOfBorder) { Log("missile " + index + " left the map - no blast"); return; }
                 if (collisionData.MissileGoneUnderWater && !t.Def.Water) { Log("missile " + index + " went under water - no blast"); return; }
                 Vec3 dir = collisionData.MissileVelocity;
                 if (dir.LengthSquared > 1e-4f) dir.Normalize(); else dir = new Vec3(0f, 0f, -1f, -1f);

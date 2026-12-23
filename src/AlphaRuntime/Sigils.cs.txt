@@ -1,0 +1,84 @@
+using System;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.IO;
+using System.Text;
+public class Sigils {
+ static Graphics g;
+ static Brush red=Brushes.Red, cut=Brushes.Transparent;
+ static void Shape(Brush b,params int[] p){
+ var v=new Point[p.Length/2];for(int i=0;i<v.Length;i++)v[i]=new Point(p[i*2],p[i*2+1]); g.FillPolygon(b,v);
+ }
+ static void Disc(Brush b,int x,int y,int r){g.FillEllipse(b,x-r,y-r,2*r,2*r);}
+ static void Radial(int n,int r,int w,int h,Brush b){
+ for(int i=0;i<n;i++){g.FillRectangle(b,-w/2,-r,w,h);g.RotateTransform(360f/n);}
+ }
+ static void Seal(int k,int v){
+ int n=5+v;
+ if(v==0){Disc(red,0,0,214);Disc(cut,0,0,196);}
+ if(v==1||v==4){for(int i=0;i<2;i++){Shape(red,-208,-92,-168,-142,-182,56,-72,184,-200,110);g.ScaleTransform(-1,1);}}
+ if(v==2){Radial(12,217,25,35,red);}
+ if(v==3){for(int i=0;i<3;i++){Shape(red,-105,-169,0,-227,105,-169,0,-193);g.RotateTransform(120);}}
+ if(v==4){Disc(red,0,-184,23);Disc(red,0,180,23);}
+ if(v==5){Disc(red,0,0,216);Disc(cut,0,0,188);Radial(8,225,50,46,cut);}
+ g.ScaleTransform(.82f,.82f);
+ switch(k){
+ case 0:
+ Shape(red,-170,100,-124,-58,-22-v*12,-178,64,-157,143,2,172,100,0,180);
+ Shape(cut,-116,15,0,-76,116,15,70,91,-70,91);
+ Disc(red,-43,20,16+v);Disc(red,43,20,16+v);g.FillRectangle(cut,-42,116,84,11);break;
+ case 1:
+ Disc(red,0,0,166);Disc(cut,0,0,130);Radial(n,178,28,76,red);
+ Shape(red,-108,0,0,-74,108,0,0,74);Disc(cut,0,0,40);Shape(red,0,-39,12,0,0,39,-12,0);break;
+ case 2:
+ for(int i=0;i<2;i++){Shape(red,-20,-92,-94,-56,-163,-170,-155,-18,-85,38,-55,150,-19,174,-9,58);Shape(cut,-96,-29,-25,2,-38,26);g.ScaleTransform(-1,1);}
+ Shape(red,-48,-83,0,-150+v*8,48,-83,0,27);break;
+ case 3:
+ for(int i=0;i<6;i++){Shape(red,-85,-153,85,-153,52,-103,-52,-103);g.RotateTransform(60);}
+ Disc(red,0,0,81);Disc(cut,0,0,56);Radial(n,70,13,48,red);break;
+ case 4:
+ Disc(red,0,0,174);Disc(cut,0,0,146);Radial(n,158,32,106,red);Disc(red,0,0,83);Disc(cut,0,0,49);Disc(red,0,0,24);break;
+ case 5:
+ Shape(red,-143,-88,-64,-152,64,-152,143,-88,127,87,56,159,-56,159,-127,87);
+ Shape(cut,-132,-55,0,-27,132,-55,100,-3,30,17,14,123,-14,123,-30,17,-100,-3);
+ for(int i=0;i<=v;i++)g.FillRectangle(cut,-v*13+i*26-6,-156,12,73);
+ for(int i=0;i<2;i++){Shape(cut,-113,36,-48,56,-51,116);g.ScaleTransform(-1,1);}break;
+ case 6:
+ for(int i=0;i<n;i++){Shape(red,0,-182,58,-90,8,-53,-22,-96);g.RotateTransform(360f/n);}
+ Disc(red,0,0,66);Disc(cut,0,0,38);break;
+ case 7:
+ Radial(n+3,178,45,55,red);Disc(red,0,0,146);Disc(cut,0,0,118);
+ Shape(red,-101,-58,0,-109,101,-58,101,58,0,109,-101,58);
+ g.FillRectangle(cut,-78,-37,156,54);Disc(red,0,-10,20);g.FillRectangle(cut,-29,43,58,14);break;
+ }}
+ static void Bits(byte[] a,ref int pos,int value,int count){
+ for(int i=0;i<count;i++,pos++)if((value&(1<<i))!=0)a[pos/8]|=(byte)(1<<(pos%8));}
+ static void Replace(byte[] a,byte[] from,byte[] to){
+ if(from.Length!=to.Length)throw new Exception("name length");
+ int hits=0;
+ for(int j=0;j<=a.Length-from.Length;j++){int i=0;while(i<from.Length&&a[j+i]==from[i])i++;if(i==from.Length){to.CopyTo(a,j);hits++;}}
+ if(hits==0)throw new Exception("missing field");}
+ public static void Run(string src,string dst,int page){
+ string old="sc_faction_banner_",name="sc_legions_0"+page+"_art_";
+ using(var bmp=new Bitmap(2048,2048)){
+ using(g=Graphics.FromImage(bmp)){
+ g.CompositingMode=CompositingMode.SourceCopy;g.SmoothingMode=SmoothingMode.AntiAlias;
+ for(int j=0;j<16;j++){g.ResetTransform();g.TranslateTransform(256+512*(j%4),256+512*(j/4));Seal(j%8,page*2+j/8);}}
+ bmp.Save(dst+name+"atlas.png",System.Drawing.Imaging.ImageFormat.Png);
+ var tex=File.ReadAllBytes(src+old+"atlas_tex.tpac");var mat=File.ReadAllBytes(src+old+"icons_mtl.tpac");
+ if(tex.Length!=651+4194304)throw new Exception("format");
+ byte[] id=new byte[16];Array.Copy(tex,52,id,0,16);var next=Guid.NewGuid().ToByteArray();
+ foreach(var a in new byte[][]{tex,mat}){Replace(a,id,next);Replace(a,Encoding.ASCII.GetBytes(old),Encoding.ASCII.GetBytes(name));Guid.NewGuid().ToByteArray().CopyTo(a,8);}
+ Guid.NewGuid().ToByteArray().CopyTo(mat,52);
+ Array.Clear(tex,651,4194304);int pos=651*8;var values=new int[16];
+ for(int y=0;y<2048;y+=4)for(int x=0;x<2048;x+=4){
+ for(int i=0;i<16;i++)values[i]=(bmp.GetPixel(x+i%4,y+i/4).A+8)/17;
+ bool flip=values[0]>=8;Bits(tex,ref pos,64,7);
+ for(int c=0;c<4;c++)for(int e=0;e<2;e++)Bits(tex,ref pos,(c==0||c==3)&&((e==1)^flip)?127:0,7);
+ Bits(tex,ref pos,flip?1:2,2);
+ for(int i=0;i<16;i++)Bits(tex,ref pos,flip?15-values[i]:values[i],i==0?3:4);
+ }
+ if(pos!=tex.Length*8)throw new Exception("length");
+ File.WriteAllBytes(dst+name+"atlas_tex.tpac",tex);File.WriteAllBytes(dst+name+"icons_mtl.tpac",mat);
+ }}
+}

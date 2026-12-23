@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Brushes>
   <Brush Name="SC.CC.NextButton" TransitionDuration="0.15">
     <Layers>
@@ -330,7 +330,7 @@
   </Brush>
   <Brush Name="SC.CC.MaleCard" TransitionDuration="0.15">
     <Layers>
-      <BrushLayer Name="Default" Sprite="sc_cc_male_card" />
+      <BrushLayer Name="Default" Sprite="General\CharacterCreation\gender_symbol_male" />
     </Layers>
     <Styles>
       <Style Name="Default">
@@ -352,7 +352,7 @@
   </Brush>
   <Brush Name="SC.CC.FemaleCard" TransitionDuration="0.15">
     <Layers>
-      <BrushLayer Name="Default" Sprite="sc_cc_female_card" />
+      <BrushLayer Name="Default" Sprite="General\CharacterCreation\gender_symbol_female" />
     </Layers>
     <Styles>
       <Style Name="Default">
@@ -745,20 +745,20 @@
   </Brush>
   <Brush Name="SC.Menu.HoverFrame" TransitionDuration="0.15">
     <Layers>
-      <BrushLayer Name="Default" Sprite="sc_menu_hover_frame" Color="#FFFFFF00" />
+      <BrushLayer Name="Default" Sprite="sc_menu_hover_frame" Color="#F3C66400" />
     </Layers>
     <Styles>
       <Style Name="Default">
-        <BrushLayer Name="Default" Color="#FFFFFF00" />
+        <BrushLayer Name="Default" Color="#F3C66400" />
       </Style>
       <Style Name="Hovered">
-        <BrushLayer Name="Default" Color="#FFFFFFFF" />
+        <BrushLayer Name="Default" Color="#F3C664FF" />
       </Style>
       <Style Name="Pressed">
-        <BrushLayer Name="Default" Color="#FFFFFFDD" />
+        <BrushLayer Name="Default" Color="#F3C664DD" />
       </Style>
       <Style Name="Disabled">
-        <BrushLayer Name="Default" Color="#FFFFFF00" />
+        <BrushLayer Name="Default" Color="#F3C66400" />
       </Style>
     </Styles>
   </Brush>
@@ -1368,6 +1368,16 @@
         <BrushLayer Name="Default" Sprite="sc_faction_hutt" />
       </Style>
       <Style Name="Default" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Archive.Panel">
+    <Layers>
+      <BrushLayer Name="Base" Sprite="SPGeneral\Frame1\frame" Color="#555555FF" SaturationFactor="-100" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Base" />
+      </Style>
     </Styles>
   </Brush>
 </Brushes>
