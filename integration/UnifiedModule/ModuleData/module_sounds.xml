@@ -223,9 +223,7 @@
       <variation path="hemp_private/blaster/sw_relby_shot_2.wav" weight="1.0" />
       <variation path="hemp_private/blaster/sw_relby_shot_3.wav" weight="1.0" />
     </module_sound>
-    <module_sound name="swsc/hemp/bf2_dl44" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
-      <variation path="hemp_private/blaster/sw_bf2_dl44_shot_1.wav" weight="1.0" />
-    </module_sound>
+    <module_sound name="swsc/hemp/bf2_dl44" is_2d="false" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03" path="hemp_private/blaster/sw_bf2_dl44_shot_1.wav" />
     <module_sound name="swsc/hemp/dc17" sound_category="mission_combat" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
       <variation path="hemp_private/blaster/sw_dc17_shot_1.wav" weight="1.0" />
       <variation path="hemp_private/blaster/sw_dc17_shot_2.wav" weight="1.0" />
@@ -288,7 +286,7 @@
     <module_sound name="swsc/barc/recorded_hum_3" sound_category="mission_ambient_3d_medium">
       <variation path="hemp_private/speeder/sw_spd_hum_3.wav" weight="1.0" />
     </module_sound>
-    <module_sound name="swsc/hemp/blaster_reload" sound_category="mission_combat" path="hemp_private/blaster/sw_dc15a_kit_reload_1.wav" />
+    <module_sound name="swsc/hemp/blaster_reload" sound_category="mission_combat" path="blastersounds/swsc_blaster_cooldown_steam_hiss.wav" />
     <module_sound name="swsc/laat/bubble_fire" is_2d="false" sound_category="mission_combat" path="laat/laat_bubble_fire.wav" />
     <module_sound name="event:/swtc/voice/sep_b2/ack" sound_category="mission_voice_shout" min_pitch_multiplier="0.97" max_pitch_multiplier="1.03">
       <variation path="swtc_voice/sep_b2/sep_b2_ack_01.wav" weight="1.0" />
@@ -393,5 +391,10 @@
       <variation path="blastersounds/sc_bolt_flyby_2.wav" weight="1.0" />
       <variation path="blastersounds/sc_bolt_flyby_3.wav" weight="1.0" />
     </module_sound>
+    <!-- AT-TE development: reuse existing authorized mechanical and cannon recordings with a heavier pitch. -->
+    <module_sound name="sc/atte/footfall" sound_category="mission_combat" path="SCWalker/step.wav" min_pitch_multiplier="0.72" max_pitch_multiplier="0.80" />
+    <module_sound name="sc/atte/servo" sound_category="mission_combat" path="SCWalker/servo.wav" min_pitch_multiplier="0.78" max_pitch_multiplier="0.87" />
+    <!-- Secondary gun report now uses event:/sc/atte/secondary_fire in the native FMOD bank. -->
+<!-- Main cannon now uses native FMOD ram-hit event. -->
   </module_sounds>
 </base>

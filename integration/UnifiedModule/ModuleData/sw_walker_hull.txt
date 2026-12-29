@@ -1,5 +1,5 @@
 enabled = 1
-debug = 1
+debug = 0
 detail_lines = 30
 hulls = atst
 atst.match = sw_atst

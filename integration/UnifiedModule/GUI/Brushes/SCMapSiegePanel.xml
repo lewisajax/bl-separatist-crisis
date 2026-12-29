@@ -24,20 +24,20 @@
 
 	<Brush Name="SC.SiegePanel.Card" TransitionDuration="0.07">
 		<Layers>
-			<BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#1E2230E6" />
+			<BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#343A42FF" />
 		</Layers>
 		<Styles>
 			<Style Name="Default">
 				<BrushLayer Name="Default" />
 			</Style>
 			<Style Name="Hovered">
-				<BrushLayer Name="Default" Color="#2C3346E6" />
+				<BrushLayer Name="Default" Color="#565F69FF" />
 			</Style>
 			<Style Name="Pressed">
 				<BrushLayer Name="Default" Color="#151821E6" />
 			</Style>
 			<Style Name="Selected">
-				<BrushLayer Name="Default" Color="#5A4A22F0" />
+				<BrushLayer Name="Default" Color="#626D79FF" />
 			</Style>
 		</Styles>
 		<SoundProperties>
@@ -49,19 +49,19 @@
 
 	<Brush Name="SC.SiegePanel.Title.Text" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
 		<Styles>
-			<Style Name="Default" FontColor="#EBDABEFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" FontSize="20" />
+			<Style Name="Default" FontColor="#FFFFFFFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" FontSize="20" />
 		</Styles>
 	</Brush>
 
 	<Brush Name="SC.SiegePanel.Name.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
 		<Styles>
-			<Style Name="Default" FontColor="#EBDABEFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" FontSize="17" />
+			<Style Name="Default" FontColor="#FFFFFFFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" FontSize="17" />
 		</Styles>
 	</Brush>
 
 	<Brush Name="SC.SiegePanel.Small.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
 		<Styles>
-			<Style Name="Default" FontColor="#B8AE9CFF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" FontSize="14" />
+			<Style Name="Default" FontColor="#D9DDE3FF" TextOutlineColor="#000000FF" TextOutlineAmount="0.3" FontSize="14" />
 		</Styles>
 	</Brush>
 </Brushes>

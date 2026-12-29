@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <NPCCharacter id="sc_goal_clone_spec_recruit" name="Clone Spec Ops Recruit" level="11" default_group="Ranged" occupation="Soldier" culture="Culture.republic">
     <face>
@@ -50,7 +50,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="75" />
-      <skill id="Throwing" value="34" />
+      <skill id="Throwing" value="75" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_clone_spec_corporal" />
@@ -87,7 +87,7 @@
       <skill id="Polearm" value="63" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="105" />
-      <skill id="Throwing" value="47" />
+      <skill id="Throwing" value="105" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_clone_spec_sergeant" />
@@ -125,7 +125,7 @@
       <skill id="Polearm" value="81" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="135" />
-      <skill id="Throwing" value="61" />
+      <skill id="Throwing" value="135" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_clone_spec_veteran" />
@@ -163,7 +163,7 @@
       <skill id="Polearm" value="99" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
-      <skill id="Throwing" value="74" />
+      <skill id="Throwing" value="165" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -199,7 +199,7 @@
       <skill id="Polearm" value="81" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="135" />
-      <skill id="Throwing" value="61" />
+      <skill id="Throwing" value="135" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_clone_covert_1" />
@@ -237,7 +237,7 @@
       <skill id="Polearm" value="99" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
-      <skill id="Throwing" value="74" />
+      <skill id="Throwing" value="165" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -273,7 +273,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="75" />
-      <skill id="Throwing" value="34" />
+      <skill id="Throwing" value="75" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_clone_marksman_corporal" />
@@ -310,7 +310,7 @@
       <skill id="Polearm" value="63" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="105" />
-      <skill id="Throwing" value="47" />
+      <skill id="Throwing" value="105" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_clone_marksman_sergeant" />
@@ -419,7 +419,7 @@
       <skill id="Polearm" value="85" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="141" />
-      <skill id="Throwing" value="63" />
+      <skill id="Throwing" value="141" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_bx_assassin" />
@@ -451,7 +451,7 @@
       <skill id="Polearm" value="95" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="159" />
-      <skill id="Throwing" value="72" />
+      <skill id="Throwing" value="159" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_bx_captain" />
@@ -483,7 +483,7 @@
       <skill id="Polearm" value="99" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
-      <skill id="Throwing" value="74" />
+      <skill id="Throwing" value="165" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -513,7 +513,7 @@
       <skill id="Polearm" value="85" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="141" />
-      <skill id="Throwing" value="63" />
+      <skill id="Throwing" value="141" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_bx_diplomat" />
@@ -545,7 +545,7 @@
       <skill id="Polearm" value="99" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
-      <skill id="Throwing" value="74" />
+      <skill id="Throwing" value="165" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -575,7 +575,7 @@
       <skill id="Polearm" value="85" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="141" />
-      <skill id="Throwing" value="63" />
+      <skill id="Throwing" value="141" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_bx_scout_veteran" />
@@ -607,7 +607,7 @@
       <skill id="Polearm" value="99" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
-      <skill id="Throwing" value="74" />
+      <skill id="Throwing" value="165" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -785,7 +785,6 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Head" id="Item.sw_hut_thug_helmet" />
         <equipment slot="Body" id="Item.sw_hut_thug_armor" />
         <equipment slot="Leg" id="Item.sw_hut_thug_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_thug_gloves" />
@@ -794,7 +793,6 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.sw_hut_thug_helmet" />
         <equipment slot="Body" id="Item.sw_hut_thug_armor" />
         <equipment slot="Leg" id="Item.sw_hut_thug_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_thug_gloves" />
@@ -923,7 +921,7 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -932,7 +930,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -1200,7 +1198,6 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -1209,7 +1206,6 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -1373,7 +1369,7 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -1382,7 +1378,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -1581,7 +1577,7 @@
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -1590,7 +1586,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -2296,7 +2292,7 @@
       <skill id="Polearm" value="63" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="105" />
-      <skill id="Throwing" value="47" />
+      <skill id="Throwing" value="105" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_neutral_spec_saboteur" />
@@ -2336,7 +2332,7 @@
     <upgrade_targets />
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -2345,7 +2341,7 @@
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.sw_hut_enf_helmet" />
+        
         <equipment slot="Body" id="Item.sw_hut_enf_armor" />
         <equipment slot="Leg" id="Item.sw_hut_enf_boots" />
         <equipment slot="Gloves" id="Item.sw_hut_enf_gloves" />
@@ -2529,7 +2525,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_mando_royal_0" name="Mandalorian Royal Guard Initiate" level="6" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians">
+  <NPCCharacter id="sc_goal_mando_royal_0" name="Mandalorian Royal Guard Initiate" level="6" default_group="Infantry" occupation="Soldier" culture="Culture.new_mandalorians" is_basic_troop="true">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -2744,6 +2740,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="75" />
       <skill id="Throwing" value="34" />
+      <skill id="Crafting" value="65" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_death_watch_1" />
@@ -2781,6 +2778,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="105" />
       <skill id="Throwing" value="47" />
+      <skill id="Crafting" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_death_watch_2" />
@@ -2818,7 +2816,8 @@
       <skill id="Polearm" value="81" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="135" />
-      <skill id="Throwing" value="61" />
+      <skill id="Throwing" value="135" />
+      <skill id="Crafting" value="140" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_death_watch_3" />
@@ -2856,7 +2855,8 @@
       <skill id="Polearm" value="99" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
-      <skill id="Throwing" value="74" />
+      <skill id="Throwing" value="165" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -2893,6 +2893,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="135" />
       <skill id="Throwing" value="61" />
+      <skill id="Crafting" value="140" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_goal_death_watch_nite_1" />
@@ -2928,6 +2929,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="165" />
       <skill id="Throwing" value="74" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -3200,7 +3202,7 @@
       <skill id="Polearm" value="15" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="15" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="15" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -3241,7 +3243,7 @@
       <skill id="Polearm" value="20" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="20" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_501_corporal" />
@@ -3395,7 +3397,7 @@
       <skill id="Polearm" value="15" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="15" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="15" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -3467,7 +3469,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="75" />
-      <skill id="Throwing" value="34" />
+      <skill id="Throwing" value="75" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_91_sergeant" />
@@ -3504,7 +3506,7 @@
       <skill id="Polearm" value="63" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="105" />
-      <skill id="Throwing" value="47" />
+      <skill id="Throwing" value="105" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_91_veteran" />
@@ -3613,7 +3615,7 @@
       <skill id="Polearm" value="15" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="15" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="15" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -3654,7 +3656,7 @@
       <skill id="Polearm" value="20" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="20" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_kamino_corporal" />
@@ -3727,7 +3729,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_kamino_veteran" />
@@ -3768,7 +3770,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_kamino_elite" />
@@ -3809,7 +3811,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets />
     <Equipments>

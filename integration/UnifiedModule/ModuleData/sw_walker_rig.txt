@@ -1,5 +1,5 @@
 enabled = 1
-debug = 1
+debug = 0
 hierarchy = 1
 lod_near = 40
 lod_mid = 100
@@ -62,3 +62,4 @@ atst.twin_centre = 0
 hover_engine = 0
 hover_engine_max = 8
 hover_engine_log = 60
+native_atrt_seat_offset = 0.0, -0.35, 0.85

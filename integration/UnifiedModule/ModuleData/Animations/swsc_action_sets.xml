@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <action_sets>
   <action_set id="as_human_warrior" skeleton="human_skeleton" movement_system="bipedal">
     <action type="act_inventory_idle" animation="inventory_idle" />
@@ -1428,7 +1428,14 @@
     <action type="act_sc_b2_wrist_ready" animation="sw_pistol_ready" />
     <action type="act_sc_b2_wrist_ready_continue" animation="sw_pistol_ready_continue" />
     <action type="act_sc_b2_wrist_release" animation="sw_pistol_release" />
-<action type="act_sc_mando_pistol_fitted_idle" animation="swsc_rb2_worn_galactic_pistol_idle_157_clip" /></action_set>
+<action type="act_sc_mando_pistol_fitted_idle" animation="swsc_rb2_worn_galactic_pistol_idle_157_clip" />
+    <action type="act_sw_atrt_gun_idle" animation="sw_atrt_hold_ready_continue" />
+    <action type="act_sw_atrt_gun_ready" animation="sw_atrt_hold_ready" />
+    <action type="act_sw_atrt_gun_ready_continue" animation="sw_atrt_hold_ready_continue" />
+    <action type="act_sw_atrt_gun_release" animation="sw_atrt_hold_release" />
+    <action type="act_sw_atrt_gun_reload" animation="sw_atrt_hold_reload" />
+    <action type="act_sw_atrt_gun_reload_continue" animation="sw_atrt_hold_reload_continue" />
+  </action_set>
   <action_set id="as_swsc_barc" base_set="as_horse">
     <action type="act_horse_stand_for_movement_data" animation="sw_spd_stand_move" />
     <action type="act_horse_stand_1" animation="sw_spd_idle" alternative_group="horse_stand_alternative_group" />

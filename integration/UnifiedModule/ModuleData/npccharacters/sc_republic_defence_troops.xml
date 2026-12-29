@@ -9,6 +9,7 @@
       <skill id="Athletics" value="30" />
       <skill id="OneHanded" value="30" />
       <skill id="Riding" value="10" />
+      <skill id="Throwing" value="30" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_republic_defence_trooper" />
@@ -43,6 +44,7 @@
       <skill id="Athletics" value="50" />
       <skill id="OneHanded" value="50" />
       <skill id="Riding" value="15" />
+      <skill id="Throwing" value="55" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_republic_defence_corporal" />
@@ -77,6 +79,7 @@
       <skill id="Athletics" value="70" />
       <skill id="OneHanded" value="70" />
       <skill id="Riding" value="20" />
+      <skill id="Throwing" value="80" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_republic_defence_sergeant" />
@@ -111,6 +114,7 @@
       <skill id="Athletics" value="90" />
       <skill id="OneHanded" value="90" />
       <skill id="Riding" value="25" />
+      <skill id="Throwing" value="105" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_republic_defence_veteran" />
@@ -145,6 +149,7 @@
       <skill id="Athletics" value="110" />
       <skill id="OneHanded" value="110" />
       <skill id="Riding" value="30" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_republic_defence_officer" />
@@ -179,6 +184,7 @@
       <skill id="Athletics" value="130" />
       <skill id="OneHanded" value="130" />
       <skill id="Riding" value="35" />
+      <skill id="Throwing" value="155" />
     </skills>
     <Equipments>
       <EquipmentRoster>

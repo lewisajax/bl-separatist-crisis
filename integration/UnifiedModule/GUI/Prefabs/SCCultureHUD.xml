@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prefab><Window><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" DoNotPassEventsToChildren="true"><Children>
+<Widget Id="CulturePanel" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="184" SuggestedHeight="275" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="24" MarginBottom="28" DoNotAcceptEvents="true"><Children>
+<Widget Id="Frame" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+<Widget Id="Ring" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+<Widget Id="Ability" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="81" SuggestedHeight="81" PositionXOffset="51" PositionYOffset="60" />
+<Widget Id="DimBlaster" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+<Widget Id="DimJetpack" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+<Widget Id="FuelTrack" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="58" SuggestedHeight="3" PositionXOffset="109" PositionYOffset="264" Sprite="BlankWhiteSquare_9" Color="#0C1218FF" />
+<Widget Id="Fuel" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="58" SuggestedHeight="3" PositionXOffset="109" PositionYOffset="264" Sprite="BlankWhiteSquare_9" Color="#D6EFF5FF" />
+<TextWidget Id="Countdown" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="124" SuggestedHeight="82" PositionXOffset="29" PositionYOffset="59" Brush.FontSize="42" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+</Children></Widget></Children></Widget></Window></Prefab>

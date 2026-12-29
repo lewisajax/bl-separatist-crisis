@@ -35533,4 +35533,5 @@
       </Equipments>
     </NPCCharacter>
   </xsl:template>
+  <xsl:template match="equipment[@slot='Head' and (@id='Item.sw_hut_thug_helmet' or @id='Item.head_wrapped')]" priority="10" />
 </xsl:stylesheet>

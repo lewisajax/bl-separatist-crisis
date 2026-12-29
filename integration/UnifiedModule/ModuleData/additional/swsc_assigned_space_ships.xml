@@ -1,69 +1,217 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!-- Individual NPC Ships -->
 <!-- Assigned ships for individual lords/characters. Will override the clan, kingdom and culture defaults -->
 <AssignedSpaceShips>
-	<AssignedSpaceShip id="asp_main_hero" character="main_hero" ship="SpaceShip.v_wing" />
-	<AssignedSpaceShip id="asp_palpatine" character="palpatine" ship="SpaceShip.v_wing" />
-
-	<!-- Culture Ship Templates -->
-	<!-- Could be used to have default ships for the lords or patrols etc -->
-	<CultureSpaceShips>
-		<CultureSpaceShip culture="empire" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="sturgia" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="aserai" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="khuzait" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="battania" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="vlandia" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="republic" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="separatist" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="new_mandalorians" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="death_watch" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="crime_syndicates" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="jedi" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="neutral_systems" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="hutt" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="nimbus" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="looters" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="mountain_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="desert_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="sea_raiders" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="forest_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="steppe_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-
-		<!-- Most of these will be deleted -->
-		<CultureSpaceShip culture="212_battalion" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="104_battalion" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="501_legion" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="327_star" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="21_nova" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="9_assault" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="91_recon" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="kamino" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="naboo" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="geonosis" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="zygerria" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="jedi" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="neutral_systems" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="hutt" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="nimbus" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="looters" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="mountain_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="desert_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="sea_raiders" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="forest_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		<CultureSpaceShip culture="steppe_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
-		
-	</CultureSpaceShips>
-
-	<!-- Kingdom Ship Templates -->
-	<!-- For specific kingdoms with a shared culture. If there's no kingdom template, we fall back to the culture defaults  -->
-	<KingdomSpaceShips>
-		<KingdomSpaceShip kingdom="galactic_republic" lord_default="SpaceShip.v_wing" />
-	</KingdomSpaceShips>
-
-	<!-- Clan Ship Templates -->
-	<!-- If there's no clan template, we fall back to the kingdom template -->
-	<ClanSpaceShips>
-		<ClanSpaceShip clan="galactic_senate" lord_default="SpaceShip.v_wing" />
-	</ClanSpaceShips>
+  <AssignedSpaceShip id="asp_main_hero" character="main_hero" ship="SpaceShip.v_wing" />
+  <AssignedSpaceShip id="asp_palpatine" character="palpatine" ship="SpaceShip.sc_fleet_venator" />
+  <AssignedSpaceShip id="asp_fleet_jabiim_placeholder_1" character="jabiim_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <!-- Culture Ship Templates -->
+  <!-- Could be used to have default ships for the lords or patrols etc -->
+  <AssignedSpaceShip id="asp_fleet_aaloth_placeholder_1" character="aaloth_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_aeos_placeholder_1" character="aeos_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_aeos_placeholder_2" character="aeos_placeholder_2" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_agamar_placeholder_1" character="agamar_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_agamar_placeholder_2" character="agamar_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_ahsoka" character="ahsoka" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_alamass_placeholder_1" character="alamass_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_anaxes_placeholder_1" character="anaxes_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_ando_placeholder_1" character="ando_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_ansion_placeholder_1" character="ansion_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_arakyd_industries_placeholder_1" character="arakyd_industries_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_bacara" character="bacara" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_bail_organa" character="bail_organa" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_banking_clan_placeholder_1" character="banking_clan_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_banking_clan_placeholder_2" character="banking_clan_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_barriss" character="barriss" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_belsavis_placeholder_1" character="belsavis_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_bestine_placeholder_1" character="bestine_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_bly" character="bly" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_botajef_placeholder_1" character="botajef_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_byblos_placeholder_1" character="byblos_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_carida_placeholder_1" character="carida_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_celanon_placeholder_1" character="celanon_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_centares_placeholder_1" character="centares_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_chardaan_placeholder_1" character="chardaan_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_charros_placeholder_1" character="charros_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_charros_placeholder_2" character="charros_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_charros_placeholder_3" character="charros_placeholder_3" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_chewbacca" character="chewbacca" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_christophsis_placeholder_1" character="christophsis_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_ciutric_placeholder_1" character="ciutric_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_cody" character="cody" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_commenor_placeholder_1" character="commenor_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_commerce_guild_placeholder_2" character="commerce_guild_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_commerce_guild_placeholder_3" character="commerce_guild_placeholder_3" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_corellia_placeholder_1" character="corellia_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_corporate_alliance_placeholder_1" character="corporate_alliance_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_corporate_alliance_placeholder_2" character="corporate_alliance_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_corporate_alliance_placeholder_3" character="corporate_alliance_placeholder_3" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_cyclor_placeholder_1" character="cyclor_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_dantooine_placeholder_1" character="dantooine_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_dassyne" character="dassyne" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_deechi" character="deechi" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_dod" character="dod" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_dooku" character="dooku" ship="SpaceShip.sc_fleet_lucrehulk" />
+  <AssignedSpaceShip id="asp_fleet_dorin_placeholder_1" character="dorin_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_ephemera_placeholder_1" character="ephemera_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_eriadu_placeholder_1" character="eriadu_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_espirion_placeholder_1" character="espirion_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_ferrix_placeholder_1" character="ferrix_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_fondor_placeholder_1" character="fondor_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_gallia" character="gallia" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_gerrenthum_placeholder_1" character="gerrenthum_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_gerrenthum_placeholder_2" character="gerrenthum_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_gizer_placeholder_1" character="gizer_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_glee_anselm_placeholder_1" character="glee_anselm_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_grakchawwaa" character="grakchawwaa" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_gree" character="gree" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_grievous" character="grievous" ship="SpaceShip.sc_fleet_invisible_hand" />
+  <AssignedSpaceShip id="asp_fleet_gunray" character="gunray" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_gwongdeen_placeholder_1" character="gwongdeen_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_gyndine_placeholder_1" character="gyndine_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_hynestia_placeholder_1" character="hynestia_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_ithor_placeholder_1" character="ithor_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_jamillia" character="jamillia" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kabal_placeholder_1" character="kabal_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_kafrene_placeholder_1" character="kafrene_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kal_shebbol_placeholder_1" character="kal_shebbol_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kalani" character="kalani" ship="SpaceShip.sc_fleet_recusant" />
+  <AssignedSpaceShip id="asp_fleet_karfeddion_placeholder_1" character="karfeddion_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_karkaris_placeholder_1" character="karkaris_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_kashyyyk_placeholder_1" character="kashyyyk_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kashyyyk_placeholder_2" character="kashyyyk_placeholder_2" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kashyyyk_placeholder_3" character="kashyyyk_placeholder_3" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kelen_biolabs_placeholder_1" character="kelen_biolabs_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kenobi" character="kenobi" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kitel_phard_placeholder_1" character="kitel_phard_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kriselist_placeholder_1" character="kriselist_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_kuat_placeholder_1" character="kuat_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_lama" character="lama" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_lantillies_placeholder_1" character="lantillies_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_lawise" character="lawise" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_lothal_placeholder_1" character="lothal_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_luminara" character="luminara" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_malastare_placeholder_1" character="malastare_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_manda_placeholder_1" character="manda_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_mikkia_placeholder_1" character="mikkia_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_milagro_placeholder_1" character="milagro_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_mina" character="mina" ship="SpaceShip.sc_fleet_recusant" />
+  <AssignedSpaceShip id="asp_fleet_mirial_placeholder_1" character="mirial_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_mon_cala_placeholder_1" character="mon_cala_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_mon_mothma" character="mon_mothma" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_monastery_placeholder_1" character="monastery_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_mundi" character="mundi" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_nakadia_placeholder_1" character="nakadia_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_nala" character="nala" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_nanthri_placeholder_1" character="nanthri_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_nanthri_placeholder_2" character="nanthri_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_neyo" character="neyo" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_nouane_placeholder_1" character="nouane_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_nudo" character="nudo" ship="SpaceShip.sc_fleet_recusant" />
+  <AssignedSpaceShip id="asp_fleet_onaconda" character="onaconda" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_onderon_placeholder_1" character="onderon_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_palanhi_placeholder_1" character="palanhi_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_pantora_placeholder_1" character="pantora_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_phatrong_placeholder_1" character="phatrong_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_plo" character="plo" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_poggle" character="poggle" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_ponds" character="ponds" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_quell_placeholder_1" character="quell_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_quellor_placeholder_1" character="quellor_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_quermia_placeholder_1" character="quermia_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_rattatak_placeholder_1" character="rattatak_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_rendili_placeholder_1" character="rendili_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_retail_caucus_placeholder_1" character="retail_caucus_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_rex" character="rex" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_riflor_placeholder_1" character="riflor_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_robb" character="robb" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_rodia_placeholder_1" character="rodia_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_ryloth_placeholder_1" character="ryloth_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_saleucami_placeholder_1" character="saleucami_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_scintel" character="scintel" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_secura" character="secura" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_sernpidal_placeholder_1" character="sernpidal_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_sevarcos_placeholder_1" character="sevarcos_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_shili_placeholder_1" character="shili_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_shu" character="shu" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_skywalker" character="skywalker" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_sluis_van_placeholder_1" character="sluis_van_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_spar" character="spar" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_stobar_placeholder_1" character="stobar_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_sullust_placeholder_1" character="sullust_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_sy_myrth_placeholder_1" character="sy_myrth_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_tambor" character="tambor" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_taris_placeholder_1" character="taris_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_tayan_placeholder_1" character="tayan_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_techno_union_placeholder_2" character="techno_union_placeholder_2" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_techno_union_placeholder_3" character="techno_union_placeholder_3" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_thrass" character="thrass" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_thrawn" character="thrawn" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_thyferra_placeholder_1" character="thyferra_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_tikkes" character="tikkes" ship="SpaceShip.sc_fleet_recusant" />
+  <AssignedSpaceShip id="asp_fleet_tirahnn_placeholder_1" character="tirahnn_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_toong_l_placeholder_1" character="toong_l_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_trench" character="trench" ship="SpaceShip.sc_fleet_recusant" />
+  <AssignedSpaceShip id="asp_fleet_tynna_placeholder_1" character="tynna_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_umbara_placeholder_1" character="umbara_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_uviuy_exen_placeholder_1" character="uviuy_exen_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_vallt_placeholder_1" character="vallt_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_ventress" character="ventress" ship="SpaceShip.sc_fleet_recusant" />
+  <AssignedSpaceShip id="asp_fleet_vondarc_placeholder_1" character="vondarc_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_wayland_placeholder_1" character="wayland_placeholder_1" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_windu" character="windu" ship="SpaceShip.sc_fleet_acclamator" />
+  <AssignedSpaceShip id="asp_fleet_wolffe" character="wolffe" ship="SpaceShip.sc_fleet_dreadnaught" />
+  <AssignedSpaceShip id="asp_fleet_yagdhul_placeholder_1" character="yagdhul_placeholder_1" ship="SpaceShip.sc_fleet_providence" />
+  <AssignedSpaceShip id="asp_fleet_yoda" character="yoda" ship="SpaceShip.sc_fleet_acclamator" />
+  <CultureSpaceShips>
+    <CultureSpaceShip culture="empire" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="sturgia" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="aserai" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="khuzait" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="battania" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="vlandia" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="republic" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="separatist" lord_default="SpaceShip.sc_fleet_recusant" patrol_default="SpaceShip.sc_fleet_munificent" />
+    <CultureSpaceShip culture="new_mandalorians" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="death_watch" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="crime_syndicates" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="jedi" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="neutral_systems" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="hutt" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="nimbus" lord_default="SpaceShip.sc_fleet_recusant" patrol_default="SpaceShip.sc_fleet_munificent" />
+    <CultureSpaceShip culture="looters" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="mountain_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="desert_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="sea_raiders" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="forest_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <CultureSpaceShip culture="steppe_bandits" lord_default="SpaceShip.v_wing" patrol_default="SpaceShip.v_wing" />
+    <!-- Most of these will be deleted -->
+    <CultureSpaceShip culture="212_battalion" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="104_battalion" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="501_legion" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="327_star" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="21_nova" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="9_assault" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="91_recon" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="kamino" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="naboo" lord_default="SpaceShip.sc_fleet_dreadnaught" patrol_default="SpaceShip.sc_fleet_arquitens" />
+    <CultureSpaceShip culture="geonosis" lord_default="SpaceShip.sc_fleet_recusant" patrol_default="SpaceShip.sc_fleet_munificent" />
+    <CultureSpaceShip culture="zygerria" lord_default="SpaceShip.sc_fleet_recusant" patrol_default="SpaceShip.sc_fleet_munificent" />
+  </CultureSpaceShips>
+  <!-- Kingdom Ship Templates -->
+  <!-- For specific kingdoms with a shared culture. If there's no kingdom template, we fall back to the culture defaults  -->
+  <KingdomSpaceShips>
+    <KingdomSpaceShip kingdom="galactic_republic" lord_default="SpaceShip.sc_fleet_dreadnaught" />
+    <KingdomSpaceShip kingdom="mon_cala" lord_default="SpaceShip.sc_fleet_dreadnaught" />
+    <KingdomSpaceShip kingdom="techno_union" lord_default="SpaceShip.sc_fleet_recusant" />
+    <KingdomSpaceShip kingdom="separatist" lord_default="SpaceShip.sc_fleet_recusant" />
+    <KingdomSpaceShip kingdom="trade_federation" lord_default="SpaceShip.sc_fleet_recusant" />
+    <KingdomSpaceShip kingdom="corellia" lord_default="SpaceShip.sc_fleet_dreadnaught" />
+    <KingdomSpaceShip kingdom="jabiim" lord_default="SpaceShip.sc_fleet_recusant" />
+  </KingdomSpaceShips>
+  <!-- Clan Ship Templates -->
+  <!-- If there's no clan template, we fall back to the kingdom template -->
+  <ClanSpaceShips>
+    <ClanSpaceShip clan="galactic_senate" lord_default="SpaceShip.sc_fleet_dreadnaught" />
+  </ClanSpaceShips>
 </AssignedSpaceShips>

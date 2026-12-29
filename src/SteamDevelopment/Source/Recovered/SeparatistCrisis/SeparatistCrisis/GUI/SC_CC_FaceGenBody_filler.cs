@@ -1,0 +1,14 @@
+using Bannerlord.UIExtenderEx.Attributes;
+using Bannerlord.UIExtenderEx.Prefabs;
+
+namespace SeparatistCrisis.GUI;
+
+[PrefabExtension("FaceGenBody", "descendant::SliderWidget[@Id='ScrollBar']/Children/Widget[@Id='Filler']")]
+internal class SC_CC_FaceGenBody_filler : PrefabExtensionSetAttributePatch
+{
+	public override string Id => "SC_CC_FaceGenBody_filler";
+
+	public override string Attribute => "Sprite";
+
+	public override string Value => "sc_cc_slider_fill";
+}

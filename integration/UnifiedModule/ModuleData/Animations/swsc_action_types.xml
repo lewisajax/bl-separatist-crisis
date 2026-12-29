@@ -1237,4 +1237,11 @@
     <action name="act_sc_b2_wrist_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
     <action name="act_sc_b2_wrist_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
     <action name="act_sc_b2_wrist_release" type="actt_release_ranged" action_stage="as_attack_release" />
-<action name="act_sc_mando_pistol_fitted_idle" type="actt_idle" /></action_types>
+<action name="act_sc_mando_pistol_fitted_idle" type="actt_idle" />
+  <action name="act_sw_atrt_gun_idle" />
+  <action name="act_sw_atrt_gun_ready" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_atrt_gun_ready_continue" type="actt_ready_ranged" action_stage="as_attack_ready" />
+  <action name="act_sw_atrt_gun_release" type="actt_release_ranged" action_stage="as_attack_release" />
+  <action name="act_sw_atrt_gun_reload" type="actt_reload" action_stage="as_reload_mid_phase" />
+  <action name="act_sw_atrt_gun_reload_continue" type="actt_reload" action_stage="as_reload_last_phase" />
+</action_types>

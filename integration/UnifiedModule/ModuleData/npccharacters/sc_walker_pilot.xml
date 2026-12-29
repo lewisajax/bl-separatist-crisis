@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <NPCCharacter id="sc_atst_pilot" default_group="HorseArcher" level="31" name="327th AT-ST Pilot" occupation="Soldier" culture="Culture.327_star">
     <face>
@@ -12,13 +12,15 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="150" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="150" />
     </skills>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.sw_atrt_gun_control" />
         <equipment slot="Item1" id="Item.sw_atrt_gun_charge" />
+        
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        
         <equipment slot="Head" id="Item.p1_clone_helmet_first_lt" />
         <equipment slot="Cape" id="Item.p1_clone_pauldrons_first_lt" />
         <equipment slot="Body" id="Item.p1_clone_armor_first_lt" />

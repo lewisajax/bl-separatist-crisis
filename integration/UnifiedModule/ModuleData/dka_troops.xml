@@ -1,4 +1,4 @@
-﻿<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <NPCCharacter id="separatist_droideka_test" race="dka_droideka" default_group="HorseArcher" level="31" name="Droideka" occupation="Soldier" culture="Culture.separatist">
     <face>
@@ -12,7 +12,7 @@
       <skill id="Polearm" value="10" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="120" />
-      <skill id="Throwing" value="10" />
+      <skill id="Throwing" value="120" />
     </skills>
     <Equipments>
       <EquipmentRoster>

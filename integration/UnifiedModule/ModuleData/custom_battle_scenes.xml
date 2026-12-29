@@ -7,7 +7,6 @@
   <Scene id="sc_battle_desert_village_01" name="{=tBZ507q1}[SWSC] Desert Village" terrain="Plain">
   </Scene>
   <Scene id="Alderaan_battlemap_04" name="[SWSC] Alderaan 04" terrain="Plain" />
-  <Scene id="Alderaan_battlemap_05" name="[SWSC] Alderaan 05" terrain="Plain" />
   <Scene id="Alderaan_battlemap_06" name="[SWSC] Alderaan 06" terrain="Plain" />
   <Scene id="Alderaan_battlemap_08" name="[SWSC] Alderaan 08" terrain="Plain" />
   <Scene id="geonosis_battlemap_01a" name="[SWSC] geonosis 01a" terrain="Plain" />

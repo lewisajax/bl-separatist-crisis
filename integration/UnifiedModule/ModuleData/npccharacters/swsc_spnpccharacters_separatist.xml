@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <!-- Separatist Base Line -->
   <NPCCharacter id="separatist_b1_battle_droid" race="b1_droid" default_group="Ranged" level="11" name="B1 Battle Droid" occupation="Soldier" is_basic_troop="true" culture="Culture.separatist">
@@ -13,7 +13,7 @@
       <skill id="Polearm" value="20" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="20" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_battle_droid_veteran" />
@@ -23,7 +23,8 @@
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.b1_droid_head_factory_new_sc_damaged" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.b1_droid_head_factory_new_sc_damaged" />
         <equipment slot="Cape" id="Item.b1_droid_backpack_factory_new_sc_damaged" />
         <equipment slot="Body" id="Item.b1_droid_body_factory_new_sc_damaged" />
         <equipment slot="Gloves" id="Item.b1_droid_hands_factory_new_sc_damaged" />
@@ -50,7 +51,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_security_droid" />
@@ -61,7 +62,8 @@
         <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
         <equipment slot="Item2" id="Item.thermal_detonator" />
-        <equipment slot="Item3" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_veteran_head_sc_damaged" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_veteran_head_sc_damaged" />
         <equipment slot="Cape" id="Item.sc_b1_veteran_backpack_sc_damaged" />
         <equipment slot="Body" id="Item.sc_b1_veteran_body_sc_damaged" />
         <equipment slot="Gloves" id="Item.sc_b1_veteran_hands_sc_damaged" />
@@ -88,7 +90,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_security_droid_veteran" />
@@ -100,7 +102,8 @@
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
         <equipment slot="Item2" id="Item.thermal_detonator" />
         <!-- Electropole -->
-        <equipment slot="Item3" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_security_head_sc_worn" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_security_head_sc_worn" />
         <!-- b1_droid_head_security -->
         <equipment slot="Cape" id="Item.sc_b1_security_backpack_sc_worn" />
         <!-- b1_droid_backpack_security -->
@@ -138,17 +141,18 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_droid_commander" />
-    <upgrade_target id="NPCCharacter.sw_magnaguard" />
+      <upgrade_target id="NPCCharacter.sw_magnaguard" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_security_head" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_security_head" />
         <!-- b1_droid_head_security -->
         <equipment slot="Cape" id="Item.sc_b1_security_backpack" />
         <!-- b1_droid_backpack_security -->
@@ -185,7 +189,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -193,7 +197,8 @@
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_e_5c_rifle" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_commander_head" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_commander_head" />
         <!-- b1_droid_head_security -->
         <equipment slot="Cape" id="Item.sc_b1_commander_backpack" />
         <!-- b1_droid_backpack_security -->
@@ -234,14 +239,16 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.swsc_b2_super_battle_droid" />
-    <upgrade_target id="NPCCharacter.separatist_b1_marksman_droid_veteran" /></upgrade_targets>
+      <upgrade_target id="NPCCharacter.separatist_b1_marksman_droid_veteran" />
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_dlt_19x_sniper_rifle" />
         <!-- E-5S Sniper Rifle -->
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red_sc_v16_sniper" />
         <!-- Long bolts -->
-        <equipment slot="Item2" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_marksman_head" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_marksman_head" />
         <!-- b1_droid_head_marksman -->
         <equipment slot="Cape" id="Item.sc_b1_marksman_backpack" />
         <!-- b1_droid_backpack_security -->
@@ -290,7 +297,8 @@
         <!-- E-5S Sniper Rifle -->
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red_sc_v16_sniper" />
         <!-- Long bolts -->
-        <equipment slot="Item2" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_marksman_head" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_marksman_head" />
         <!-- b1_droid_head_marksman -->
         <equipment slot="Cape" id="Item.sc_b1_marksman_backpack" />
         <!-- b1_droid_backpack_security -->
@@ -329,18 +337,20 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_heavy_battle_droid_aa" />
-    <upgrade_target id="NPCCharacter.swsc_b2_damaged" /></upgrade_targets>
+      <upgrade_target id="NPCCharacter.swsc_b2_damaged" />
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_acp_repeater_gun" />
         <!-- E-5C Heavy Blaster Rifle -->
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.thermal_detonator" />
-        <equipment slot="Item3" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_heavy_head_sc_worn" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_heavy_head_sc_worn" />
         <equipment slot="Cape" id="Item.sc_b1_heavy_backpack_sc_worn" />
         <equipment slot="Body" id="Item.sc_b1_heavy_body_sc_worn" />
         <equipment slot="Gloves" id="Item.sc_b1_heavy_hands_sc_worn" />
@@ -368,7 +378,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_heavy_battle_droid_veteran" />
@@ -380,7 +390,8 @@
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
         <!-- Missiles -->
         <equipment slot="Item2" id="Item.thermal_detonator" />
-        <equipment slot="Item3" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_heavy_head" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_heavy_head" />
         <equipment slot="Cape" id="Item.sc_b1_heavy_backpack" />
         <equipment slot="Body" id="Item.sc_b1_heavy_body" />
         <equipment slot="Gloves" id="Item.sc_b1_heavy_hands" />
@@ -409,7 +420,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -419,7 +430,8 @@
         <!-- Z-6 Rotary Cannon -->
         <equipment slot="Item1" id="Item.blaster_bolt_medium_red_sc_v16_heavy" />
         <equipment slot="Item2" id="Item.thermal_detonator" />
-        <equipment slot="Item3" id="Item.block_vibrodagger" /><equipment slot="Head" id="Item.sc_b1_heavy_head" />
+        <equipment slot="Item3" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_heavy_head" />
         <equipment slot="Cape" id="Item.sc_b1_heavy_backpack" />
         <equipment slot="Body" id="Item.sc_b1_heavy_body" />
         <equipment slot="Gloves" id="Item.sc_b1_heavy_hands" />
@@ -451,12 +463,13 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1_grapple_droid" />
+      <upgrade_target id="NPCCharacter.separatist_b1_staap_rider" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <!-- Electropole -->
-        <equipment slot="Item1" id="Item.clone_riot_shield" />
+        <equipment slot="Item1" id="Item.commando_droid_shield" />
         <equipment slot="Head" id="Item.sc_b1_enforcer_head_sc_damaged" />
         <equipment slot="Cape" id="Item.sc_b1_enforcer_backpack_sc_damaged" />
         <equipment slot="Body" id="Item.sc_b1_enforcer_body_sc_damaged" />
@@ -489,13 +502,13 @@
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1a_air_battle_droid" />
-    <upgrade_target id="NPCCharacter.sw_bx_commando_droid" />
+      <upgrade_target id="NPCCharacter.sw_bx_commando_droid" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <!-- Grapple Claws with nothing else-->
-        <equipment slot="Item1" id="Item.clone_riot_shield" />
+        
         <equipment slot="Head" id="Item.sc_b1_grapple_head_sc_worn" />
         <!-- b1_grapple_droid_head -->
         <equipment slot="Cape" id="Item.sc_b1_grapple_backpack_sc_worn" />
@@ -535,15 +548,16 @@
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="45" />
       <skill id="Throwing" value="60" />
+      <skill id="Crafting" value="140" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.separatist_b1a_air_battle_droid_veteran" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <!-- Wrist-mounted blasters with medium red bolts -->
-        <equipment slot="Item1" id="Item.clone_riot_shield" />
+        <equipment slot="Item1" id="Item.commando_droid_shield" />
         <!-- Wrist-mounted blades -->
         <equipment slot="Head" id="Item.sc_b1_air_head" />
         <!-- b1a_air_battle_droid_head -->
@@ -585,14 +599,15 @@
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="60" />
       <skill id="Throwing" value="80" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.clone_riot_baton" />
+        <equipment slot="Item0" id="Item.bothan_stun_stick" />
         <!-- Wrist-mounted blasters with medium red bolts -->
-        <equipment slot="Item1" id="Item.clone_riot_shield" />
+        <equipment slot="Item1" id="Item.commando_droid_shield" />
         <!-- Wrist-mounted blades -->
         <equipment slot="Head" id="Item.sc_b1_air_head" />
         <!-- b1a_air_battle_droid_head -->
@@ -618,6 +633,52 @@
         <!-- b1a_air_battle_droid_hands -->
         <equipment slot="Leg" id="Item.sc_b1_air_feet" />
         <!-- b1a_air_battle_droid_feet -->
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="separatist_b1_staap_rider" race="b1_droid" default_group="HorseArcher" level="21" name="B1 STAAP Rider" occupation="Soldier" culture="Culture.separatist">
+    <face>
+      <face_key_template value="BodyProperty.b1_droid_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="100" />
+      <skill id="Riding" value="130" />
+      <skill id="OneHanded" value="100" />
+      <skill id="TwoHanded" value="45" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="100" />
+      <skill id="Throwing" value="100" />
+    </skills>
+    
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Horse" id="Item.swsc_barc_speeder_mount_red" />
+        <equipment slot="Item0" id="Item.swsc_barc_dl18_pistol" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
+        <equipment slot="Item2" id="Item.block_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_b1_security_head" />
+        <!-- b1_droid_head_security -->
+        <equipment slot="Cape" id="Item.sc_b1_security_backpack" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_security_body" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_security_hands" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_security_feet" />
+        <!-- b1_droid_feet_security -->
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Head" id="Item.sc_b1_security_head" />
+        <!-- b1_droid_head_security -->
+        <equipment slot="Cape" id="Item.sc_b1_security_backpack" />
+        <!-- b1_droid_backpack_security -->
+        <equipment slot="Body" id="Item.sc_b1_security_body" />
+        <!-- b1_droid_body_security -->
+        <equipment slot="Gloves" id="Item.sc_b1_security_hands" />
+        <!-- b1_droid_hands_security -->
+        <equipment slot="Leg" id="Item.sc_b1_security_feet" />
+        <!-- b1_droid_feet_security -->
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>

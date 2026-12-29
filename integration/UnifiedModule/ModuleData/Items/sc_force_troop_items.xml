@@ -31,4 +31,12 @@
       <Piece id="lightsaber_obiwan_pommel" Type="Pommel" scale_factor="100" />
     </Pieces>
   </CraftedItem>
+  <CraftedItem id="sc_weak_training_lightsaber" name="Low-Power Training Lightsaber" crafting_template="Lightsaber" is_merchandise="true" culture="Culture.neutral_culture" value="1250" has_modifier="false">
+    <Pieces>
+      <Piece id="sc_weak_lightsaber_blade_blue" Type="Blade" scale_factor="100" />
+      <Piece id="sc_weak_lightsaber_emitter" Type="Guard" scale_factor="100" />
+      <Piece id="sc_weak_lightsaber_handle" Type="Handle" scale_factor="100" />
+      <Piece id="sc_weak_lightsaber_pommel" Type="Pommel" scale_factor="100" />
+    </Pieces>
+  </CraftedItem>
 </Items>

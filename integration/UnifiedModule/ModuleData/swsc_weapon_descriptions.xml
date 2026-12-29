@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 
 <WeaponDescriptions>
 	<WeaponDescription id="Lightsaber" weapon_class="OneHandedSword" item_usage_features="onehanded:block:shield:swing:thrust">
@@ -40,6 +40,10 @@
 			<AvailablePiece id="lightsaber_ahsoka_main_pommel"/>
 			<AvailablePiece id="lightsaber_ahsoka_shoto_pommel"/>
 			<AvailablePiece id="lightsaber_obiwan_pommel"/>
+          <AvailablePiece id="sc_weak_lightsaber_blade_blue"/>
+          <AvailablePiece id="sc_weak_lightsaber_emitter"/>
+          <AvailablePiece id="sc_weak_lightsaber_handle"/>
+          <AvailablePiece id="sc_weak_lightsaber_pommel"/>
 
 		</AvailablePieces>
 	</WeaponDescription>
@@ -83,6 +87,10 @@
 			<AvailablePiece id="lightsaber_ahsoka_main_pommel"/>
 			<AvailablePiece id="lightsaber_ahsoka_shoto_pommel"/>
 			<AvailablePiece id="lightsaber_obiwan_pommel"/>
+          <AvailablePiece id="sc_weak_lightsaber_blade_blue"/>
+          <AvailablePiece id="sc_weak_lightsaber_emitter"/>
+          <AvailablePiece id="sc_weak_lightsaber_handle"/>
+          <AvailablePiece id="sc_weak_lightsaber_pommel"/>
 
 		</AvailablePieces>
 	</WeaponDescription>

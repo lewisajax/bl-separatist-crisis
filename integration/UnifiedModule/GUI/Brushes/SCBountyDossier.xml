@@ -1,0 +1,21 @@
+<Brushes>
+  <Brush Name="SC.Bounty.Row" TransitionDuration="0.12">
+    <Layers><BrushLayer Name="Base" Sprite="BlankWhiteSquare_9" Color="#292929FF" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Base" Color="#292929FF" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Base" Color="#3C3C3CFF" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Base" Color="#484848FF" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Base" Color="#4D4D4DFF" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Base" Color="#1D1D1DFF" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Bounty.Primary" TransitionDuration="0.12">
+    <Layers><BrushLayer Name="Base" Sprite="BlankWhiteSquare_9" Color="#E0E0E0FF" /></Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Base" Color="#E0E0E0FF" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Base" Color="#FFFFFFFF" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Base" Color="#B6B6B6FF" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Base" Color="#767676FF" /></Style>
+    </Styles>
+  </Brush>
+</Brushes>

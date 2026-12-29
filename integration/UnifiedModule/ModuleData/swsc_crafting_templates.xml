@@ -62,6 +62,10 @@
 		<UsablePiece piece_id="lightsaber_ahsoka_main_pommel"/>
 		<UsablePiece piece_id="lightsaber_ahsoka_shoto_pommel"/>
 		<UsablePiece piece_id="lightsaber_obiwan_pommel"/>
+        <UsablePiece piece_id="sc_weak_lightsaber_blade_blue"/>
+        <UsablePiece piece_id="sc_weak_lightsaber_emitter"/>
+        <UsablePiece piece_id="sc_weak_lightsaber_handle"/>
+        <UsablePiece piece_id="sc_weak_lightsaber_pommel"/>
 		
     </UsablePieces>
   </CraftingTemplate>

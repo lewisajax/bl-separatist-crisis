@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Heroes>
+	<!--Hutt Cartel-->
+	<Hero id="jabba"
+		faction="Faction.hutt_cartel"
+		text="Placeholder" />
+
+	<!--Black Sun-->
+	<Hero id="grunseit"
+		faction="Faction.black_sun"
+		text="Placeholder" />
+
+	<!--Pyke Syndicate-->
+	<Hero id="lom"
+		faction="Faction.pyke_syndicate"
+		text="Placeholder" />
+
+</Heroes>

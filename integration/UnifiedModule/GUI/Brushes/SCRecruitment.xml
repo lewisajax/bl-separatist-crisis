@@ -1,0 +1,146 @@
+<Brushes>
+  <Brush Name="SC.Recruitment.Frame">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_panel_background_9_slice" />
+      
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+        
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Panel.Left">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_panel_dent_9_slice" SaturationFactor="20" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Panel.Right">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_panel_dent_9_slice" SaturationFactor="20" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Owner.Brush">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_selection_card_default" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" />
+      </Style>
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Troop.Brush">
+    <Layers>
+      <BrushLayer Name="Available" Sprite="sc_ui_selection_card_default" IsHidden="true" Color="#E7E7E7FF" />
+      <BrushLayer Name="Unavailable" Sprite="sc_ui_selection_card_default" IsHidden="true" Color="#686868FF" />
+      <BrushLayer Name="EmptyNoRelation" Sprite="sc_ui_selection_card_default" IsHidden="true" Color="#353535FF" />
+      <BrushLayer Name="EmptyEnoughRelation" Sprite="sc_ui_selection_card_default" IsHidden="true" Color="#858585FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Available">
+        <BrushLayer Name="Available" IsHidden="false" />
+      </Style>
+      <Style Name="Unavailable">
+        <BrushLayer Name="Unavailable" IsHidden="false" />
+      </Style>
+      <Style Name="EmptyNoRelation">
+        <BrushLayer Name="EmptyNoRelation" IsHidden="false" />
+      </Style>
+      <Style Name="EmptyEnoughRelation">
+        <BrushLayer Name="EmptyEnoughRelation" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds>
+      </StateSounds>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="transfer" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.Recruitment.Troop.Cart.Brush">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="sc_ui_selection_card_selected" IsHidden="true" Color="#D0D0D0FF" />
+    </Layers>
+    <Styles>
+      <Style Name="Default">
+        <BrushLayer Name="Default" IsHidden="false" />
+      </Style>
+    </Styles>
+    <SoundProperties>
+      <StateSounds>
+      </StateSounds>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="transfer" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="SC.Recruitment.Notable.Name.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" BaseBrush="Info.Text">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="30" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Troop.Cart.CostText" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center" BaseBrush="Info.Text">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="30" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Info.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Left">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="30" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.WageInfo.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center">
+    <Layers>
+    </Layers>
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="30" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Popup.Title.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="24" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.RecruitAllButton.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Right">
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="28" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Popup.Done.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#E9E9E9FF" TextGlowColor="#000000FF" TextOutlineColor="#FFFFFF00" TextOutlineAmount="0" TextGlowRadius="0" TextBlur="0" FontSize="24" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Recruitment.Popup.DoneButton" BaseBrush="Standard.TriplePopupCloseButtons.DoneButton">
+    <Layers>
+    </Layers>
+    <Styles>
+    </Styles>
+    <SoundProperties>
+      <StateSounds>
+      </StateSounds>
+      <EventSounds>
+        <EventSound EventName="Click" Audio="inventory/onehanded" />
+      </EventSounds>
+    </SoundProperties>
+  </Brush>
+</Brushes>

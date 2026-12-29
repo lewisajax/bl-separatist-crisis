@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Monsters>
-  <Monster id="swsc_barc_speeder_monster" weight="330" hit_points="180" absorbed_damage_ratio="1.0" base_monster="horse" action_set="as_swsc_barc" monster_usage="camel">
+  <Monster id="swsc_barc_speeder_monster" weight="330" hit_points="180" absorbed_damage_ratio="1.0" base_monster="horse" action_set="as_swsc_barc" monster_usage="camel" sound_and_collision_info_class="sc_barc_speeder">
     <Capsules>
       <body_capsule radius="0.5" pos1="0, 3.07, 1.22" pos2="0, -1.23, 1.22" />
     </Capsules>

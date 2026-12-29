@@ -12,6 +12,12 @@
     <DependedModule Id="Bannerlord.Harmony" />
     <DependedModule Id="Bannerlord.ButterLib" />
     <DependedModule Id="Bannerlord.UIExtenderEx" />
+    <DependedModule Id="Bannerlord.MBOptionScreen" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="CustomBattle" />
+    <DependedModule Id="StoryMode" />
   </DependedModules>
   <SubModules>
     <SubModule>
@@ -276,6 +282,18 @@
       <Name value="SC Regional Clone Recruitment" />
       <DLLName value="SCRegionalClones.dll" />
       <SubModuleClassType value="SCRegionalClones.SubModule" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SCBountyBoardRestore" />
+      <DLLName value="SCBountyBoardRestore.dll" />
+      <SubModuleClassType value="SCBountyBoardRestore.Entry" />
+      <Tags />
+    </SubModule>
+    <SubModule>
+      <Name value="SC Proton Audio Fix" />
+      <DLLName value="SCProtonAudioFix.dll" />
+      <SubModuleClassType value="SCProtonAudioFix.Entry" />
       <Tags />
     </SubModule>
   </SubModules>
@@ -1274,6 +1292,13 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
+      <XmlName id="Items" path="Filters/banner_preview_shield" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
       <XmlName id="Items" path="Items/" />
       <IncludedGameTypes>
         <GameType value="Campaign" />
@@ -1444,6 +1469,9 @@
         <GameType value="Campaign" />
         <GameType value="CampaignStoryMode" />
       </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="sc_combat_key_strings" />
     </XmlNode>
   </Xmls>
 </Module>

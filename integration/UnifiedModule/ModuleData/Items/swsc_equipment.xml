@@ -1973,4 +1973,274 @@
     </ItemComponent>
     <Flags Civilian="true" UseTeamColor="false" />
   </Item>
+  <Item id="sc_basic_green_recruit_helmet" name="Damaged Green Phase I Clone Recruit Helmet" mesh="p1_clone_helmet_corporal" culture="Culture.republic" weight="0.6" appearance="1" Type="HeadArmor" value="144" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_recruit_armor" name="Damaged Green Phase I Clone Recruit Armor" mesh="p1_clone_armor_corporal" culture="Culture.republic" weight="2.1" appearance="1" Type="BodyArmor" value="750" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="9" leg_armor="4" arm_armor="2" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_recruit_pauldrons" name="Damaged Green Phase I Clone Recruit Pauldrons" mesh="p1_clone_pauldrons_corporal" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="456" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="9" arm_armor="4" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_recruit_gauntlets" name="Damaged Green Phase I Clone Recruit Gauntlets" mesh="p1_clone_gauntlets_corporal" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="156">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_recruit_boots" name="Damaged Green Phase I Clone Recruit Boots" mesh="p1_clone_boots_corporal" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="342" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_helmet" name="Damaged Green Phase I Clone Trooper Helmet" mesh="p1_clone_helmet_corporal" culture="Culture.republic" weight="0.6" appearance="1" Type="HeadArmor" value="144" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_armor" name="Damaged Green Phase I Clone Trooper Armor" mesh="p1_clone_armor_corporal" culture="Culture.republic" weight="2.1" appearance="1" Type="BodyArmor" value="750" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="9" leg_armor="4" arm_armor="2" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_pauldrons" name="Damaged Green Phase I Clone Trooper Pauldrons" mesh="p1_clone_pauldrons_corporal" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="456" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="9" arm_armor="4" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_gauntlets" name="Damaged Green Phase I Clone Trooper Gauntlets" mesh="p1_clone_gauntlets_corporal" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="156">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_boots" name="Damaged Green Phase I Clone Trooper Boots" mesh="p1_clone_boots_corporal" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="342" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_helmet_alt2" name="Damaged Green Phase I Clone Trooper Helmet" mesh="p1_clone_helmet_corporal" culture="Culture.republic" weight="0.6" appearance="1" Type="HeadArmor" value="144" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="6" covers_head="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_armor_alt2" name="Damaged Green Phase I Clone Trooper Armor" mesh="p1_clone_armor_corporal" culture="Culture.republic" weight="2.1" appearance="1" Type="BodyArmor" value="750" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="9" leg_armor="4" arm_armor="2" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_pauldrons_alt2" name="Damaged Green Phase I Clone Trooper Pauldrons" mesh="p1_clone_pauldrons_corporal" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="456" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="9" arm_armor="4" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_gauntlets_alt2" name="Damaged Green Phase I Clone Trooper Gauntlets" mesh="p1_clone_gauntlets_corporal" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="156">
+    <ItemComponent>
+      <Armor arm_armor="6" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_trooper_boots_alt2" name="Damaged Green Phase I Clone Trooper Boots" mesh="p1_clone_boots_corporal" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="342" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="9" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_helmet" name="Worn Green Phase I Clone Corporal Helmet" mesh="p1_clone_helmet_corporal" culture="Culture.republic" weight="0.8" appearance="1" Type="HeadArmor" value="256" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="9" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_armor" name="Worn Green Phase I Clone Corporal Armor" mesh="p1_clone_armor_corporal" culture="Culture.republic" weight="2.5" appearance="1" Type="BodyArmor" value="1624" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="14" leg_armor="8" arm_armor="5" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_pauldrons" name="Worn Green Phase I Clone Corporal Pauldrons" mesh="p1_clone_pauldrons_corporal" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="608" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="12" arm_armor="5" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_gauntlets" name="Worn Green Phase I Clone Corporal Gauntlets" mesh="p1_clone_gauntlets_corporal" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="208">
+    <ItemComponent>
+      <Armor arm_armor="8" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_boots" name="Worn Green Phase I Clone Corporal Boots" mesh="p1_clone_boots_corporal" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="456" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_helmet_alt2" name="Worn Green Phase I Clone Corporal Helmet" mesh="p1_clone_helmet_corporal" culture="Culture.republic" weight="0.8" appearance="1" Type="HeadArmor" value="288" is_merchandise="false">
+    <ItemComponent>
+      <Armor head_armor="10" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_armor_alt2" name="Worn Green Phase I Clone Corporal Armor" mesh="p1_clone_armor_corporal" culture="Culture.republic" weight="2.4" appearance="1" Type="BodyArmor" value="1872" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="15" leg_armor="8" arm_armor="6" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_pauldrons_alt2" name="Worn Green Phase I Clone Corporal Pauldrons" mesh="p1_clone_pauldrons_corporal" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="608" is_merchandise="false">
+    <ItemComponent>
+      <Armor body_armor="12" arm_armor="5" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_gauntlets_alt2" name="Worn Green Phase I Clone Corporal Gauntlets" mesh="p1_clone_gauntlets_corporal" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="false" value="208">
+    <ItemComponent>
+      <Armor arm_armor="8" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_corporal_boots_alt2" name="Worn Green Phase I Clone Corporal Boots" mesh="p1_clone_boots_corporal" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="456" is_merchandise="false">
+    <ItemComponent>
+      <Armor leg_armor="12" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_helmet" name="Green Phase I Clone Sergeant Helmet" mesh="p1_clone_helmet_sergeant" culture="Culture.republic" weight="1" appearance="1" Type="HeadArmor" value="410">
+    <ItemComponent>
+      <Armor head_armor="14" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_armor" name="Green Phase I Clone Sergeant Armor" mesh="p1_clone_armor_sergeant" culture="Culture.republic" weight="2.9" appearance="1" Type="BodyArmor" value="3010">
+    <ItemComponent>
+      <Armor body_armor="21" leg_armor="13" arm_armor="10" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_pauldrons" name="Green Phase I Clone Sergeant Pauldrons" mesh="p1_clone_pauldrons_sergeant" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="760">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_gauntlets" name="Green Phase I Clone Sergeant Gauntlets" mesh="p1_clone_gauntlets_sergeant" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="true" value="260">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_boots" name="Green Phase I Clone Sergeant Boots" mesh="p1_clone_boots_sergeant" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="570">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_helmet_alt2" name="Green Phase I Clone Sergeant Helmet" mesh="p1_clone_helmet_sergeant" culture="Culture.republic" weight="1.1" appearance="1" Type="HeadArmor" value="460">
+    <ItemComponent>
+      <Armor head_armor="15" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_armor_alt2" name="Green Phase I Clone Sergeant Armor" mesh="p1_clone_armor_sergeant" culture="Culture.republic" weight="3.1" appearance="1" Type="BodyArmor" value="3770">
+    <ItemComponent>
+      <Armor body_armor="23" leg_armor="15" arm_armor="12" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_pauldrons_alt2" name="Green Phase I Clone Sergeant Pauldrons" mesh="p1_clone_pauldrons_sergeant" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="760">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_gauntlets_alt2" name="Green Phase I Clone Sergeant Gauntlets" mesh="p1_clone_gauntlets_sergeant" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="true" value="260">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_sergeant_boots_alt2" name="Green Phase I Clone Sergeant Boots" mesh="p1_clone_boots_sergeant" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="570">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_helmet" name="Green Phase I Clone Veteran Helmet" mesh="p1_clone_helmet_sergeant" culture="Culture.republic" weight="1.2" appearance="1" Type="HeadArmor" value="520">
+    <ItemComponent>
+      <Armor head_armor="16" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_armor" name="Green Phase I Clone Veteran Armor" mesh="p1_clone_armor_sergeant" culture="Culture.republic" weight="3.3" appearance="1" Type="BodyArmor" value="4180">
+    <ItemComponent>
+      <Armor body_armor="24" leg_armor="16" arm_armor="13" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_pauldrons" name="Green Phase I Clone Veteran Pauldrons" mesh="p1_clone_pauldrons_sergeant" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="760">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_gauntlets" name="Green Phase I Clone Veteran Gauntlets" mesh="p1_clone_gauntlets_sergeant" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="true" value="260">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_boots" name="Green Phase I Clone Veteran Boots" mesh="p1_clone_boots_sergeant" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="570">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_helmet_alt2" name="Green Phase I Clone Veteran Helmet" mesh="p1_clone_helmet_sergeant" culture="Culture.republic" weight="1" appearance="1" Type="HeadArmor" value="410">
+    <ItemComponent>
+      <Armor head_armor="14" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_armor_alt2" name="Green Phase I Clone Veteran Armor" mesh="p1_clone_armor_sergeant" culture="Culture.republic" weight="3.3" appearance="1" Type="BodyArmor" value="4180">
+    <ItemComponent>
+      <Armor body_armor="24" leg_armor="16" arm_armor="13" covers_body="true" covers_hands="false" covers_legs="false" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_pauldrons_alt2" name="Green Phase I Clone Veteran Pauldrons" mesh="p1_clone_pauldrons_sergeant" culture="Culture.republic" weight="3.8" appearance="1" Type="Cape" value="760">
+    <ItemComponent>
+      <Armor body_armor="16" arm_armor="7" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_gauntlets_alt2" name="Green Phase I Clone Veteran Gauntlets" mesh="p1_clone_gauntlets_sergeant" culture="Culture.republic" weight="3" appearance="1" Type="HandArmor" is_merchandise="true" value="260">
+    <ItemComponent>
+      <Armor arm_armor="10" covers_hands="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
+  <Item id="sc_basic_green_veteran_boots_alt2" name="Green Phase I Clone Veteran Boots" mesh="p1_clone_boots_sergeant" culture="Culture.republic" weight="2" appearance="1" Type="LegArmor" value="570">
+    <ItemComponent>
+      <Armor leg_armor="16" covers_legs="true" modifier_group="plate" material_type="Plate" />
+    </ItemComponent>
+    <Flags Civilian="true" UseTeamColor="false" />
+  </Item>
 </Items>

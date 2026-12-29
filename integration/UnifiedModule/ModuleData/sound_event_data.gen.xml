@@ -101,5 +101,12 @@
     <event path="event:/sc/effects/universal_ship_engine_a" guid="{a4a7b37a-9cb8-4a1f-85a8-8dc865ff19f5}" length="-1" max_distance="30" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
     <event path="event:/sc/effects/universal_ship_engine_b" guid="{95144a3a-574d-4efb-8818-c8f984f5366c}" length="-1" max_distance="30" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
     <event path="event:/sc/effects/universal_steam_burst_a" guid="{d049e3cb-8d0b-4b82-be60-91294f67be5d}" length="4.010666666666666" max_distance="30" priority_multiplier="1" bassgid="-1" parameter_indices="" send_is_player="false" send_occlusion="false" />
+    <event path="event:/mission/siege/batteringram/hit" send_occlusion="true" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{1974e0c1-b86e-461c-b4fe-6ed1fe252d40}" max_distance="500" parameter_indices="Occlusion" length="1.25" />
+    <event path="event:/mission/siege/batteringram/swing" send_occlusion="false" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{8180a245-aad7-4d2d-8577-198e81455b8f}" max_distance="50" parameter_indices="" length="0.25" />
+    <event path="event:/mission/siege/batteringram/swing_weak" send_occlusion="false" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{c8ee8e0f-7a94-4b10-85f1-2cde827229ba}" max_distance="20" parameter_indices="" length="0.25" />
+    <event path="event:/mission/siege/batteringram/swing_weakest" send_occlusion="false" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{82d692fb-a817-44f3-9607-e95923e98876}" max_distance="20" parameter_indices="" length="0.25" />
+    <event path="event:/mission/siege/batteringram/move" send_occlusion="true" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{c16d51a2-2d52-4fd8-86a5-3bd447338889}" max_distance="500" parameter_indices="Occlusion" length="-1" />
+    <event path="event:/mission/siege/batteringram/break" send_occlusion="false" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{9c504b85-c9b1-40ba-9ed8-481c40d073af}" max_distance="300" parameter_indices="" length="1.6499999999999999" />
+    <event path="event:/sc/atte/secondary_fire" send_occlusion="true" priority_multiplier="1.5" send_is_player="false" bassgid="-1" guid="{c807f5a4-c165-4c45-9d1e-1b03ace38c1e}" max_distance="200" parameter_indices="Occlusion" length="0.90852607709750566" />
   </events>
 </base>

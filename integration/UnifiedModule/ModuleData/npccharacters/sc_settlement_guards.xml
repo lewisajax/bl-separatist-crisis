@@ -8,7 +8,7 @@
       <skill id="Crossbow" value="120" />
       <skill id="OneHanded" value="120" />
       <skill id="Athletics" value="120" />
-    </skills>
+    <skill id="Throwing" value="120" /></skills>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
@@ -40,7 +40,7 @@
       <skill id="Crossbow" value="120" />
       <skill id="OneHanded" value="120" />
       <skill id="Athletics" value="120" />
-    </skills>
+    <skill id="Throwing" value="120" /></skills>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
@@ -139,11 +139,11 @@
       <skill id="Polearm" value="15" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="15" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="15" />
     </skills>
     <Equipments>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
         <equipment slot="Head" id="Item.clone_cadet_helmet" />
@@ -153,7 +153,7 @@
         <equipment slot="Leg" id="Item.clone_cadet_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.swsc_gingy_dc_17_pistol_sc_v16_recruit" />
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
         <equipment slot="Head" id="Item.clone_cadet_helmet" />
@@ -166,9 +166,6 @@
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_recruit" />
-      <upgrade_target id="NPCCharacter.sc_goal_clone_spec_recruit" />
-      <upgrade_target id="NPCCharacter.republic_clone_arc_recruit" />
-      <upgrade_target id="NPCCharacter.republic_officer_2nd_lt" />
     </upgrade_targets>
   </NPCCharacter>
   <NPCCharacter id="sc_b1_fresh_recruit" race="b1_droid" default_group="Ranged" level="6" name="B1 Recruit Droid" occupation="Soldier" is_basic_troop="true" culture="Culture.separatist">
@@ -183,7 +180,7 @@
       <skill id="Polearm" value="15" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="15" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="15" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -207,7 +204,7 @@
       <upgrade_target id="NPCCharacter.separatist_b1_battle_droid" />
     </upgrade_targets>
   </NPCCharacter>
-  <NPCCharacter id="sc_212_fresh_recruit" default_group="Ranged" level="6" name="212th Clone Recruit" occupation="Soldier" culture="Culture.212_battalion" is_hidden_encyclopedia="true" is_basic_troop="true">
+  <NPCCharacter id="sc_212_fresh_recruit" default_group="Ranged" level="6" name="212th Clone Recruit" occupation="Soldier" culture="Culture.212_battalion" is_hidden_encyclopedia="false" is_basic_troop="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -238,7 +235,7 @@
       <upgrade_target id="NPCCharacter.212_clone_airborne_recruit" />
     </upgrade_targets>
   </NPCCharacter>
-  <NPCCharacter id="sc_104_fresh_recruit" default_group="Ranged" level="6" name="104th Clone Recruit" occupation="Soldier" culture="Culture.104_battalion" is_hidden_encyclopedia="true" is_basic_troop="true">
+  <NPCCharacter id="sc_104_fresh_recruit" default_group="Ranged" level="6" name="104th Clone Recruit" occupation="Soldier" culture="Culture.104_battalion" is_hidden_encyclopedia="false" is_basic_troop="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -269,7 +266,7 @@
       <upgrade_target id="NPCCharacter.104_clone_flame_trooper_recruit" />
     </upgrade_targets>
   </NPCCharacter>
-  <NPCCharacter id="sc_327_fresh_recruit" default_group="Ranged" level="6" name="327th Clone Recruit" occupation="Soldier" culture="Culture.327_star" is_hidden_encyclopedia="true" is_basic_troop="true">
+  <NPCCharacter id="sc_327_fresh_recruit" default_group="Ranged" level="6" name="327th Clone Recruit" occupation="Soldier" culture="Culture.327_star" is_hidden_encyclopedia="false" is_basic_troop="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -300,7 +297,7 @@
       <upgrade_target id="NPCCharacter.327_clone_barc_recruit" />
     </upgrade_targets>
   </NPCCharacter>
-  <NPCCharacter id="sc_9_fresh_recruit" default_group="Ranged" level="6" name="9th Clone Recruit" occupation="Soldier" culture="Culture.9_assault" is_hidden_encyclopedia="true" is_basic_troop="true">
+  <NPCCharacter id="sc_9_fresh_recruit" default_group="Ranged" level="6" name="9th Clone Recruit" occupation="Soldier" culture="Culture.9_assault" is_hidden_encyclopedia="false" is_basic_troop="true">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -366,7 +363,7 @@
       <skill id="Crossbow" value="45" />
       <skill id="OneHanded" value="45" />
       <skill id="Athletics" value="45" />
-    </skills>
+    <skill id="Throwing" value="45" /></skills>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Head" id="Item.b1_droid_head_factory_new" />
@@ -422,7 +419,7 @@
       <skill id="Crossbow" value="85" />
       <skill id="OneHanded" value="85" />
       <skill id="Athletics" value="85" />
-    </skills>
+    <skill id="Throwing" value="85" /></skills>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Head" id="Item.b1_droid_head_factory_new" />

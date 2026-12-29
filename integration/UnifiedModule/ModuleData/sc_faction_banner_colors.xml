@@ -5,11 +5,11 @@
       <!--Galactic Republic-->
       <Icon id="9101" material_name="sc_faction_banner_icons" texture_index="0" is_reserved="false" />
       <!--New Republic-->
-      <Icon id="9201" material_name="swtc_symbols_01" texture_index="0" is_reserved="false" />
+      <Icon id="9201" material_name="sc_legacy_banner_primary_icons" texture_index="0" is_reserved="false" />
       <!--Empire-->
-      <Icon id="9202" material_name="swtc_symbols_01" texture_index="1" is_reserved="false" />
+      <Icon id="9202" material_name="sc_legacy_banner_primary_icons" texture_index="1" is_reserved="false" />
       <!--Imperial Remnant - legacy duplicate; retained for saved banners-->
-      <Icon id="9203" material_name="swtc_symbols_01" texture_index="2" is_reserved="true" />
+      <Icon id="9203" material_name="sc_legacy_banner_primary_icons" texture_index="2" is_reserved="true" />
       <!--Player - lightsaber-->
       <Icon id="9115" material_name="sc_faction_banner_icons" texture_index="14" is_reserved="false" />
       <!--Player - crossed lightsabers-->
@@ -43,7 +43,7 @@
       <!--Separatist Alliance-->
       <Icon id="9102" material_name="sc_faction_banner_icons" texture_index="1" is_reserved="false" />
       <!--CIS-->
-      <Icon id="9205" material_name="swtc_symbols_01" texture_index="4" is_reserved="false" />
+      <Icon id="9205" material_name="sc_legacy_banner_primary_icons" texture_index="4" is_reserved="false" />
       <!--Trade Federation - freight seal-->
       <Icon id="9106" material_name="sc_faction_banner_icons" texture_index="5" is_reserved="false" />
       <!--Techno Union - circuit hub-->
@@ -77,7 +77,7 @@
     </BannerIconGroup>
     <BannerIconGroup id="93" name="Mandalorians and Frontier Clans" is_pattern="false">
       <!--Mandalorian Clans-->
-      <Icon id="9206" material_name="swtc_symbols_01" texture_index="5" is_reserved="false" />
+      <Icon id="9206" material_name="sc_legacy_banner_primary_icons" texture_index="5" is_reserved="false" />
       <!--Mandalorian houses-->
       <Icon id="9303" material_name="sc_legions_00_art_icons" texture_index="2" is_reserved="false" />
       <!--Mandalorian houses-->
@@ -91,7 +91,7 @@
       <!--Mandalorian houses-->
       <Icon id="9511" material_name="sc_legions_02_art_icons" texture_index="10" is_reserved="false" />
       <!--Tusken Raiders-->
-      <Icon id="9209" material_name="swtc_symbols_01" texture_index="8" is_reserved="false" />
+      <Icon id="9209" material_name="sc_legacy_banner_primary_icons" texture_index="8" is_reserved="false" />
       <!--Jawa clans-->
       <Icon id="9301" material_name="sc_legions_00_art_icons" texture_index="0" is_reserved="false" />
       <!--Jawa clans-->
@@ -109,7 +109,7 @@
       <!--Hutt Cartel-->
       <Icon id="9104" material_name="sc_faction_banner_icons" texture_index="3" is_reserved="false" />
       <!--Hutt Cartel-->
-      <Icon id="9207" material_name="swtc_symbols_01" texture_index="6" is_reserved="false" />
+      <Icon id="9207" material_name="sc_legacy_banner_primary_icons" texture_index="6" is_reserved="false" />
       <!--Hutt Cartel-->
       <Icon id="9302" material_name="sc_legions_00_art_icons" texture_index="1" is_reserved="false" />
       <!--Hutt Cartel-->
@@ -153,7 +153,7 @@
       <!--Nightsisters - lunar talon-->
       <Icon id="9112" material_name="sc_faction_banner_icons" texture_index="11" is_reserved="false" />
       <!--Kashyyyk-->
-      <Icon id="9208" material_name="swtc_symbols_01" texture_index="7" is_reserved="false" />
+      <Icon id="9208" material_name="sc_legacy_banner_primary_icons" texture_index="7" is_reserved="false" />
     </BannerIconGroup>
     <BannerColors>
       <Color id="9001" hex="FF2878C7" player_can_choose_for_sigil="true" player_can_choose_for_background="true" />

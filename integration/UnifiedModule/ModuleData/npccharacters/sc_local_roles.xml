@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
   <NPCCharacter id="sc_local_facgen_template_test_char_0" is_template="true" default_group="Infantry" formation_position_preference="Front" level="11" culture="Culture.republic" occupation="Townsfolk" name="Republic Citizen" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
     <face>
@@ -487,7 +487,7 @@
       <face_key_template value="BodyProperty.villager_empire" />
     </face>
     <upgrade_targets>
-      <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
+      <upgrade_target id="NPCCharacter.republic_senate_commando" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
@@ -24457,4 +24457,1192 @@
         <equipment slot="Leg" id="Item.sc_civilian_boots" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter></NPCCharacters>
+  </NPCCharacter>  <NPCCharacter id="weapon_practice_stage_1_empire" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.republic" name="Republic Civilian" skill_template="SkillSet.weapon_practice_stage_1_empire">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_empire" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.republic" name="Republic Civilian" skill_template="SkillSet.weapon_practice_stage_2_empire">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_empire" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.republic" name="Republic Civilian" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_republic" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.republic" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_republic" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.republic" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_republic" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.republic" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_jedi" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.jedi" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_jedi" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.jedi" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_jedi" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.jedi" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_212_battalion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.212_battalion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_212_battalion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.212_battalion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_212_battalion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.212_battalion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_104_battalion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.104_battalion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_104_battalion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.104_battalion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_104_battalion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.104_battalion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_501_legion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.501_legion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_501_legion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.501_legion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_501_legion" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.501_legion" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_327_star" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.327_star" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_327_star" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.327_star" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_327_star" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.327_star" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_21_nova" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.21_nova" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_21_nova" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.21_nova" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_21_nova" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.21_nova" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_9_assault" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.9_assault" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_9_assault" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.9_assault" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_9_assault" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.9_assault" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_91_recon" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.91_recon" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_91_recon" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.91_recon" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_91_recon" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.91_recon" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_kamino" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.kamino" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_kamino" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.kamino" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_kamino" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.kamino" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_separatist" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.separatist" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_separatist" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.separatist" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_separatist" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.separatist" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_new_mandalorians" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.new_mandalorians" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_new_mandalorians" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.new_mandalorians" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_new_mandalorians" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.new_mandalorians" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_neutral_systems" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.neutral_systems" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_neutral_systems" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.neutral_systems" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_neutral_systems" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.neutral_systems" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_death_watch" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.death_watch" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_death_watch" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.death_watch" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_death_watch" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.death_watch" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_hutt" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.hutt" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_hutt" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.hutt" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_hutt" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.hutt" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_naboo" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.naboo" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_naboo" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.naboo" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_naboo" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.naboo" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_geonosis" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.geonosis" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_geonosis" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.geonosis" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_geonosis" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.geonosis" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_zygerria" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.zygerria" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_zygerria" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.zygerria" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_zygerria" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.zygerria" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_nimbus" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.nimbus" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_nimbus" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.nimbus" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_nimbus" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.nimbus" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_sc_tatooine_nomads" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.sc_tatooine_nomads" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_sc_tatooine_nomads" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.sc_tatooine_nomads" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_sc_tatooine_nomads" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.sc_tatooine_nomads" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_1_sc_jawa_nomads" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.sc_jawa_nomads" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_robe" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_2_sc_jawa_nomads" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.sc_jawa_nomads" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_travel_clothes" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="weapon_practice_stage_3_sc_jawa_nomads" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.sc_jawa_nomads" name="Arena Fighter" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+    <face>
+      <face_key_template value="BodyProperty.guard" />
+    </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.clone_riot_baton" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Body" id="Item.sc_civilian_suit" />
+        <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
+        <equipment slot="Leg" id="Item.sc_civilian_boots" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

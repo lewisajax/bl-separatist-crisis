@@ -2823,4 +2823,5 @@
   <xsl:template match="@*[.='Culture.steppe_bandits']">
     <xsl:attribute name="{name()}">Culture.mountain_bandits</xsl:attribute>
   </xsl:template>
+  <xsl:template match="equipment[@slot='Head' and (@id='Item.sw_hut_thug_helmet' or @id='Item.head_wrapped')]" priority="10" />
 </xsl:stylesheet>

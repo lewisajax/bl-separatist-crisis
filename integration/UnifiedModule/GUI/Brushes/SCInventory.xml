@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Brushes>
   <Brush Name="SC.Inventory.Panel">
     <Layers>
@@ -364,6 +364,19 @@
   <Brush Name="SC.Inventory.SearchText" BaseBrush="SaveLoad.Search.InputText" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center" FontSize="21" TextColor="#DEE5ECFF">
     <Styles>
       <Style Name="Default" FontColor="#DEE5ECFF" />
+    </Styles>
+  </Brush>
+  <Brush Name="SC.Inventory.Incompatible">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#682C35F5" />
+      <BrushLayer Name="Frame" Sprite="sc_ui_frame_standard_9_slice" Color="#F49799FF" AlphaFactor="0.65" />
+    </Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" Color="#682C35F5" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" Color="#823B46FF" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" Color="#98414BFF" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" Color="#56212AFF" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" Color="#682C35F5" /></Style>
     </Styles>
   </Brush>
   <Brush Name="SC.Inventory.Row">

@@ -11,7 +11,7 @@
       <skill id="Polearm" value="10" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="120" />
-      <skill id="Throwing" value="10" />
+      <skill id="Throwing" value="120" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -144,13 +144,15 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="150" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="150" />
     </skills>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.sw_atrt_gun_control" />
         <equipment slot="Item1" id="Item.sw_atrt_gun_charge" />
+        
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        
         <equipment slot="Head" id="Item.p1_clone_helmet_first_lt" />
         <equipment slot="Cape" id="Item.p1_clone_pauldrons_first_lt" />
         <equipment slot="Body" id="Item.p1_clone_armor_first_lt" />
@@ -174,7 +176,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -209,7 +211,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -256,7 +258,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -301,7 +303,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -349,7 +351,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -386,7 +388,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
       <skill id="Tactics" value="135" />
     </skills>
     <upgrade_targets />
@@ -456,7 +458,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="160" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="160" />
       <skill id="Scouting" value="160" />
     </skills>
     <upgrade_targets />
@@ -486,7 +488,8 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -516,7 +519,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
       <skill id="Engineering" value="145" />
     </skills>
     <upgrade_targets />
@@ -609,6 +612,7 @@
       <skill id="OneHanded" value="95" />
       <skill id="Athletics" value="95" />
       <skill id="Scouting" value="140" />
+      <skill id="Crafting" value="140" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -641,6 +645,7 @@
       <skill id="OneHanded" value="95" />
       <skill id="Athletics" value="95" />
       <skill id="Tactics" value="145" />
+      <skill id="Crafting" value="140" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -880,7 +885,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-<NPCCharacter id="sc_companion_mg_01" race="mg_droid" default_group="Infantry" level="31" name="IG-74 Bastion" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  <NPCCharacter id="sc_companion_mg_01" race="mg_droid" default_group="Infantry" level="31" name="IG-74 Bastion" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -905,7 +910,8 @@
         <equipment slot="Body" id="Item.sw_mg_plating" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_bx_01" race="bx_droid" default_group="Ranged" level="26" name="BX-09 Cipher" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_bx_01" race="bx_droid" default_group="Ranged" level="26" name="BX-09 Cipher" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -917,7 +923,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="155" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="155" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -932,7 +938,8 @@
         <equipment slot="Body" id="Item.sw_bx_plating" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_01" race="b1_droid" default_group="Ranged" level="16" name="B1-64 Vector" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_01" race="b1_droid" default_group="Ranged" level="16" name="B1-64 Vector" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.b1_droid_base" />
     </face>
@@ -944,7 +951,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -966,7 +973,8 @@
         <equipment slot="Leg" id="Item.sc_b1_veteran_feet_sc_damaged" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_02" race="b1_droid" default_group="Ranged" level="21" name="B1-72 Relay" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_02" race="b1_droid" default_group="Ranged" level="21" name="B1-72 Relay" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.b1_droid_base" />
     </face>
@@ -978,7 +986,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -1012,7 +1020,8 @@
         <!-- b1_droid_feet_security -->
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_03" race="b1_droid" default_group="Ranged" level="31" name="B1-84 Echo" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_03" race="b1_droid" default_group="Ranged" level="31" name="B1-84 Echo" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.b1_droid_base" />
     </face>
@@ -1024,7 +1033,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -1056,7 +1065,8 @@
         <!-- b1_droid_feet_security -->
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_04" race="b1_droid" default_group="Ranged" level="26" name="B1-93 Bolt" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_04" race="b1_droid" default_group="Ranged" level="26" name="B1-93 Bolt" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.b1_droid_base" />
     </face>
@@ -1068,7 +1078,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -1103,7 +1113,8 @@
         <!-- b1_droid_feet_security -->
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_05" race="b1_droid" default_group="Ranged" level="21" name="B1-105 Warden" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_05" race="b1_droid" default_group="Ranged" level="21" name="B1-105 Warden" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.b1_droid_base" />
     </face>
@@ -1115,7 +1126,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -1139,7 +1150,8 @@
         <equipment slot="Leg" id="Item.sc_b1_heavy_feet_sc_worn" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_06" race="b1_droid" default_group="Ranged" level="16" name="B1-119 Scout" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_06" race="b1_droid" default_group="Ranged" level="16" name="B1-119 Scout" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.b1_droid_base" />
     </face>
@@ -1151,7 +1163,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -1173,7 +1185,8 @@
         <equipment slot="Leg" id="Item.sc_b1_veteran_feet_sc_damaged" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_07" race="b2_droid" default_group="Ranged" level="31" name="B2-17 Rampart" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_07" race="b2_droid" default_group="Ranged" level="31" name="B2-17 Rampart" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1207,7 +1220,8 @@
         <equipment slot="Body" id="Item.swsc_b2_heavy_plating" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_08" race="b2_droid" default_group="Ranged" level="23" name="B2-55 Hammer" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_08" race="b2_droid" default_group="Ranged" level="23" name="B2-55 Hammer" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1241,7 +1255,8 @@
         <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_damaged" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_09" race="b2_droid" default_group="Ranged" level="27" name="B2-81 Atlas" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_09" race="b2_droid" default_group="Ranged" level="27" name="B2-81 Atlas" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1275,7 +1290,8 @@
         <equipment slot="Body" id="Item.swsc_b2_heavy_plating_sc_worn" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_10" race="bx_droid" default_group="Ranged" level="26" name="BX-21 Vantage" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_10" race="bx_droid" default_group="Ranged" level="26" name="BX-21 Vantage" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1287,7 +1303,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="155" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="155" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -1302,7 +1318,8 @@
         <equipment slot="Body" id="Item.sw_bx_plating" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_11" race="bx_droid" default_group="Ranged" level="26" name="BX-67 Ghost" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_11" race="bx_droid" default_group="Ranged" level="26" name="BX-67 Ghost" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1314,7 +1331,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="155" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="155" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -1329,7 +1346,8 @@
         <equipment slot="Body" id="Item.sw_bx_plating" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_cis_12" race="mg_droid" default_group="Infantry" level="31" name="IG-83 Aegis" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_cis_12" race="mg_droid" default_group="Infantry" level="31" name="IG-83 Aegis" occupation="Wanderer" culture="Culture.separatist" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1354,7 +1372,8 @@
         <equipment slot="Body" id="Item.sw_mg_plating" />
       </EquipmentRoster>
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_01" default_group="Ranged" level="31" name="CT-582 Flint" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_extra_01" default_group="Ranged" level="31" name="CT-582 Flint" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1366,7 +1385,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
       <skill id="Tactics" value="135" />
     </skills>
     <upgrade_targets />
@@ -1393,7 +1412,8 @@
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_02" default_group="Ranged" level="31" name="CT-609 Anchor" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_extra_02" default_group="Ranged" level="31" name="CT-609 Anchor" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1422,7 +1442,8 @@
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t3" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_03" default_group="Ranged" level="31" name="CT-731 Talon" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_extra_03" default_group="Ranged" level="31" name="CT-731 Talon" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1434,7 +1455,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="160" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="160" />
       <skill id="Scouting" value="160" />
     </skills>
     <upgrade_targets />
@@ -1451,7 +1472,8 @@
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_04" default_group="Ranged" level="31" name="RC-185 Charger" occupation="Wanderer" culture="Culture.212_battalion" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_extra_04" default_group="Ranged" level="31" name="RC-185 Charger" occupation="Wanderer" culture="Culture.212_battalion" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1463,7 +1485,8 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -1480,7 +1503,8 @@
       </EquipmentRoster>
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_05" default_group="Ranged" level="31" name="CT-923 Sable" occupation="Wanderer" culture="Culture.104_battalion" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_extra_05" default_group="Ranged" level="31" name="CT-923 Sable" occupation="Wanderer" culture="Culture.104_battalion" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1492,7 +1516,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
       <skill id="Engineering" value="145" />
     </skills>
     <upgrade_targets />
@@ -1510,7 +1534,8 @@
       </EquipmentRoster>
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="sc_companion_clone_extra_06" default_group="Infantry" level="31" name="CT-107 Kestrel" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_extra_06" default_group="Infantry" level="31" name="CT-107 Kestrel" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" age="28">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1550,4 +1575,226 @@
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter></NPCCharacters>
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_dogma" default_group="Ranged" level="26" name="CT-6922 Dogma" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" is_female="false" age="26">
+    <face><face_key_template value="BodyProperty.clone_base" /></face>
+    <skills>
+      <skill id="Athletics" value="130" />
+      <skill id="Riding" value="55" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="155" />
+      <skill id="Throwing" value="100" />
+      <skill id="Steward" value="130" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_501_skin_p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.sc_501_skin_p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.sc_501_skin_p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.sc_501_skin_p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.sc_501_skin_p1_clone_boots_trooper" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.sc_501_skin_p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.sc_501_skin_p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.sc_501_skin_p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.sc_501_skin_p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.sc_501_skin_p1_clone_boots_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_fives" default_group="Ranged" level="31" name="ARC Fives" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" is_female="false" age="28">
+    <face><face_key_template value="BodyProperty.clone_base" /></face>
+    <skills>
+      <skill id="Athletics" value="160" />
+      <skill id="Riding" value="55" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="195" />
+      <skill id="Throwing" value="100" />
+      <skill id="Tactics" value="170" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_hevy" default_group="Ranged" level="28" name="CT-782 Hevy" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" is_female="false" age="26">
+    <face><face_key_template value="BodyProperty.clone_base" /></face>
+    <skills>
+      <skill id="Athletics" value="155" />
+      <skill id="Riding" value="55" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="195" />
+      <skill id="Throwing" value="100" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_z_6_cannon" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue_sc_v16_heavy" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_echo" default_group="Ranged" level="31" name="ARC Echo" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" is_female="false" age="28">
+    <face><face_key_template value="BodyProperty.clone_base" /></face>
+    <skills>
+      <skill id="Athletics" value="155" />
+      <skill id="Riding" value="55" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="180" />
+      <skill id="Throwing" value="100" />
+      <skill id="Engineering" value="175" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_lieutenant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_lieutenant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_lieutenant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_lieutenant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_lieutenant" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_arc_lieutenant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_arc_lieutenant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_lieutenant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arc_lieutenant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_arc_lieutenant" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_oniner" default_group="Ranged" level="29" name="CT-19-7409 O'Niner" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" is_female="false" age="29">
+    <face><face_key_template value="BodyProperty.clone_base" /></face>
+    <skills>
+      <skill id="Athletics" value="145" />
+      <skill id="Riding" value="55" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="170" />
+      <skill id="Throwing" value="100" />
+      <skill id="Leadership" value="175" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant" />
+        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+  <NPCCharacter id="sc_companion_clone_droidbait" default_group="Ranged" level="24" name="CT-00-2010 Droidbait" occupation="Wanderer" culture="Culture.republic" is_template="true" is_hero="false" is_female="false" age="25">
+    <face><face_key_template value="BodyProperty.clone_base" /></face>
+    <skills>
+      <skill id="Athletics" value="125" />
+      <skill id="Riding" value="55" />
+      <skill id="OneHanded" value="110" />
+      <skill id="TwoHanded" value="60" />
+      <skill id="Polearm" value="45" />
+      <skill id="Bow" value="15" />
+      <skill id="Crossbow" value="135" />
+      <skill id="Throwing" value="100" />
+      <skill id="Scouting" value="130" />
+    </skills>
+    <upgrade_targets />
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
+      </EquipmentRoster>
+    </Equipments>
+  </NPCCharacter>
+</NPCCharacters>

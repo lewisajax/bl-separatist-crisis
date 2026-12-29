@@ -1,0 +1,10 @@
+<Brushes>
+  <Brush Name="SC.Notification.Panel">
+    <Layers><BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#181818FF" /></Layers>
+    <Styles><Style Name="Default"><BrushLayer Name="Default" Color="#181818FF" /></Style></Styles>
+  </Brush>
+  <Brush Name="SC.Notification.Text" Font="FiraSansExtraCondensed-Regular" TextHorizontalAlignment="Center">
+    <Layers />
+    <Styles><Style Name="Default" FontColor="#F5F5F5FF" TextGlowRadius="0" TextBlur="0" TextShadowOffset="0" TextOutlineAmount="0.0" TextOutlineColor="#00000000" FontSize="26" /></Styles>
+  </Brush>
+</Brushes>

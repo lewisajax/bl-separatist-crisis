@@ -129,54 +129,82 @@
                 </Widget>
                 <Widget Id="SpaceBalanceWidget" IsHidden="@ShowShieldHealthBar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="8" />
                 <!-- Shield Health info -->
-                <AgentHealthWidget Id="ShieldHealthWidget" VisualDefinition="HeroShieldBar.Parent" Health="@ShieldHealth" MaxHealth="@ShieldHealthMax" HealthBar="Canvas\FillBar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.ShieldHealthBar.Frame.Width" SuggestedHeight="!Mission.MainAgentHUD.ShieldHealthBar.Frame.Height" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="40" MarginBottom="10" ShowHealthBar="@ShowShieldHealthBar" HealthDropContainer="Canvas\HealthDropContainer" HealthDropBrush="Mission.MainAgentHUD.ShieldHealthBar.FillChange">
+                <AgentHealthWidget Id="ShieldHealthWidget" VisualDefinition="HeroShieldBar.Parent" Health="@ShieldHealth" MaxHealth="@ShieldHealthMax" HealthBar="Canvas\FillBar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="230" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="0" MarginBottom="10" ShowHealthBar="@ShowShieldHealthBar" HealthDropContainer="Canvas\HealthDropContainer" HealthDropBrush="SC.Mission.Shield.Damage">
                   <Children>
-                    <BrushWidget Id="Canvas" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.ShieldHealthBar.Canvas.Width" SuggestedHeight="!Mission.MainAgentHUD.ShieldHealthBar.Canvas.Height" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="Mission.MainAgentHUD.ShieldHealthBar.Canvas">
+                    <BrushWidget Id="Canvas" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="230" SuggestedHeight="24" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="SC.Mission.Health.Canvas">
                       <Children>
-                        <Widget Id="HealthDropContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.ShieldHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="4" MarginLeft="12" MarginRight="16">
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget Id="HealthDropContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="14" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5">
                           <Children>
                           </Children>
                         </Widget>
-                        <FillBarWidget Id="FillBar" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.ShieldHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="4" MarginLeft="12" MarginRight="16" FillWidget="FillVisual">
+                        <FillBarWidget Id="FillBar" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="14" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5" FillWidget="FillVisual">
                           <Children>
-                            <BrushWidget Id="FillVisual" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Mission.MainAgentHUD.ShieldHealthBar.Canvas.Width" HorizontalAlignment="Left" Brush="Mission.MainAgentHUD.ShieldHealthBar.Fill">
+                            <BrushWidget Id="FillVisual" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" Brush="SC.Mission.Shield.Fill">
                               <Children>
-                                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.ShieldHealthBar.FillGlow.Width" SuggestedHeight="!Mission.MainAgentHUD.ShieldHealthBar.FillGlow.Height" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="Mission.MainAgentHUD.ShieldHealthBar.FillGlow" />
+                                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="14" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="SC.Mission.Shield.Glow" />
                               </Children>
                             </BrushWidget>
                           </Children>
                         </FillBarWidget>
                       </Children>
                     </BrushWidget>
-                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Mission.MainAgentHUD.ShieldHealthBar.Frame" />
-                    <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.ShieldHealthBar.Icon.Width" SuggestedHeight="!Mission.MainAgentHUD.ShieldHealthBar.Icon.Height" VerticalAlignment="Center" HorizontalAlignment="Left" PositionXOffset="-33" PositionYOffset="-8" Brush="Mission.MainAgentHUD.ShieldHealthBar.Icon" />
+                    <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" VerticalAlignment="Center" HorizontalAlignment="Left" PositionXOffset="-35" MarginBottom="0" Brush="SC.Mission.Health.Icon" DoNotAcceptEvents="true">
+                      <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                        <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="14" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="8" PositionYOffset="6" SuggestedHeight="4" HorizontalAlignment="Left" />
+                        <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="12" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="9" PositionYOffset="10" SuggestedHeight="7" HorizontalAlignment="Left" />
+                        <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="8" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="11" PositionYOffset="17" SuggestedHeight="4" HorizontalAlignment="Left" />
+                        <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="4" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="13" PositionYOffset="21" SuggestedHeight="3" HorizontalAlignment="Left" />
+                      </Children>
+                    </BrushWidget>
                     <BoolStateChangerBrushWidget TargetWidget="..\." BooleanCheck="@IsAgentStatusPrioritized" TrueState="Default" FalseState="Passive" />
                   </Children>
                 </AgentHealthWidget>
               </Children>
             </ListPanel>
             <!-- Mount Health info -->
-            <AgentHealthWidget Id="HorseHealthWidget" Health="@HorseHealth" MaxHealth="@HorseHealthMax" HealthBar="Canvas\FillBar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.MountHealthBar.Frame.Width" SuggestedHeight="!Mission.MainAgentHUD.MountHealthBar.Frame.Height" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginBottom="80" MarginRight="80" ShowHealthBar="@ShowMountHealthBar" HealthDropContainer="Canvas\HealthDropContainer" HealthDropBrush="Mission.MainAgentHUD.MountHealthBar.FillChange">
+            <AgentHealthWidget Id="HorseHealthWidget" Health="@HorseHealth" MaxHealth="@HorseHealthMax" HealthBar="Canvas\FillBar" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="230" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginBottom="56" MarginRight="40" ShowHealthBar="@ShowMountHealthBar" HealthDropContainer="Canvas\HealthDropContainer" HealthDropBrush="SC.Mission.Mount.Damage">
               <Children>
-                <BrushWidget Id="Canvas" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.MountHealthBar.Canvas.Width" SuggestedHeight="!Mission.MainAgentHUD.MountHealthBar.Canvas.Height" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="Mission.MainAgentHUD.MountHealthBar.Canvas">
+                <BrushWidget Id="Canvas" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="230" SuggestedHeight="24" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="SC.Mission.Health.Canvas">
                   <Children>
-                    <Widget Id="HealthDropContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.MountHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="-4" MarginLeft="12" MarginRight="17">
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget Id="HealthDropContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="14" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5">
                       <Children>
                       </Children>
                     </Widget>
-                    <FillBarWidget Id="FillBar" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.MountHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="-4" MarginLeft="12" MarginRight="17" FillWidget="FillVisual">
+                    <FillBarWidget Id="FillBar" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="14" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5" FillWidget="FillVisual">
                       <Children>
-                        <BrushWidget Id="FillVisual" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Mission.MainAgentHUD.MountHealthBar.Canvas.Width" HorizontalAlignment="Left" Brush="Mission.MainAgentHUD.MountHealthBar.Fill" MarginBottom="2">
+                        <BrushWidget Id="FillVisual" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" Brush="SC.Mission.Mount.Fill">
                           <Children>
-                            <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.MountHealthBar.FillGlow.Width" SuggestedHeight="!Mission.MainAgentHUD.MountHealthBar.FillGlow.Height" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="Mission.MainAgentHUD.MountHealthBar.FillGlow" MarginBottom="2" />
+                            <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="14" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="SC.Mission.Mount.Glow" />
                           </Children>
                         </BrushWidget>
                       </Children>
                     </FillBarWidget>
                   </Children>
                 </BrushWidget>
-                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Mission.MainAgentHUD.MountHealthBar.Frame" />
-                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.MountHealthBar.Icon.Width" SuggestedHeight="!Mission.MainAgentHUD.MountHealthBar.Icon.Height" VerticalAlignment="Center" HorizontalAlignment="Left" PositionXOffset="-35" PositionYOffset="8" Brush="Mission.MainAgentHUD.MountHealthBar.Icon" />
+                <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" VerticalAlignment="Center" HorizontalAlignment="Left" PositionXOffset="-35" MarginBottom="0" Brush="SC.Mission.Health.Icon" DoNotAcceptEvents="true">
+                  <Children>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="10" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="10" PositionYOffset="7" SuggestedHeight="4" HorizontalAlignment="Left" />
+                    <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="20" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="5" PositionYOffset="11" SuggestedHeight="7" HorizontalAlignment="Left" />
+                    <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="5" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="6" PositionYOffset="18" SuggestedHeight="4" HorizontalAlignment="Left" />
+                    <Widget HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" VerticalAlignment="Top" SuggestedWidth="5" DoNotAcceptEvents="true" Color="#F3F7FFFF" WidthSizePolicy="Fixed" PositionXOffset="19" PositionYOffset="18" SuggestedHeight="4" HorizontalAlignment="Left" />
+                  </Children>
+                </BrushWidget>
               </Children>
             </AgentHealthWidget>
             <!-- Agent Health info -->
@@ -185,19 +213,33 @@
                 <BrushWidget Id="Canvas" VisualDefinition="HeroHealthBar.Canvas" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.HeroHealthBar.Canvas.Width" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.Canvas.Height" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="SC.Mission.Health.Canvas">
                   <Children>
                     <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-<Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-<Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-<Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" /><Widget Id="HealthDropContainer" VisualDefinition="HeroHealthBar.HealthDropContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5"><Children></Children></Widget><FillBarWidget Id="FillBar" VisualDefinition="HeroHealthBar.Bar" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5" FillWidget="FillVisual"><Children><BrushWidget Id="FillVisual" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" Brush="SC.Mission.Health.Fill"><Children><BrushWidget VisualDefinition="HeroHealthBar.FillGlow" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.HeroHealthBar.FillGlow.Width" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.FillGlow.Height" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="SC.Mission.Health.Glow" /></Children></BrushWidget></Children></FillBarWidget></Children>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget Id="HealthDropContainer" VisualDefinition="HeroHealthBar.HealthDropContainer" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5">
+                      <Children>
+                      </Children>
+                    </Widget>
+                    <FillBarWidget Id="FillBar" VisualDefinition="HeroHealthBar.Bar" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.Fill.Height" VerticalAlignment="Center" PositionYOffset="0" MarginLeft="5" MarginRight="5" FillWidget="FillVisual">
+                      <Children>
+                        <BrushWidget Id="FillVisual" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" Brush="SC.Mission.Health.Fill">
+                          <Children>
+                            <BrushWidget VisualDefinition="HeroHealthBar.FillGlow" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.HeroHealthBar.FillGlow.Width" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.FillGlow.Height" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="SC.Mission.Health.Glow" />
+                          </Children>
+                        </BrushWidget>
+                      </Children>
+                    </FillBarWidget>
+                  </Children>
                 </BrushWidget>
                 <BrushWidget VisualDefinition="HeroHealthBar.Icon" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Mission.MainAgentHUD.HeroHealthBar.Icon.Width" SuggestedHeight="!Mission.MainAgentHUD.HeroHealthBar.Icon.Height" VerticalAlignment="Center" HorizontalAlignment="Left" PositionXOffset="-43" MarginBottom="0" Brush="SC.Mission.Health.Icon" DoNotAcceptEvents="true">
                   <Children>
-  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
-  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" MarginLeft="9" MarginRight="9" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#F3F7FFFF" />
-  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="6" MarginTop="9" MarginBottom="9" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#F3F7FFFF" />
-</Children>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#CBD9E5E8" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" MarginLeft="9" MarginRight="9" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#F3F7FFFF" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="6" MarginTop="9" MarginBottom="9" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#F3F7FFFF" />
+                  </Children>
                 </BrushWidget>
                 <BoolStateChangerBrushWidget TargetWidget="..\." BooleanCheck="@IsAgentStatusPrioritized" TrueState="Default" FalseState="Passive" IncludeChildren="true" />
               </Children>

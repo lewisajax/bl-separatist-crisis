@@ -39,6 +39,7 @@
       <skill id="Crossbow" value="95" />
       <skill id="OneHanded" value="95" />
       <skill id="Athletics" value="95" />
+      <skill id="Throwing" value="95" />
     </skills>
     <Equipments>
       <EquipmentRoster>
@@ -230,6 +231,7 @@
       <skill id="Crossbow" value="95" />
       <skill id="OneHanded" value="95" />
       <skill id="Athletics" value="95" />
+      <skill id="Crafting" value="140" />
     </skills>
     <Equipments>
       <EquipmentRoster>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<events>
+  <event id="black_market" title="Unmarked Transmission" text="A freighter on a private frequency offers surplus military stock. No registry matches its transponder." weight="4" cooldown="168">
+    <choice label="Buy a surplus carbine" skill="trade" dc="65" gold="-1100" item="dc_15s_carbine" count="1" failGold="0" success="The dealer transfers a carbine." failure="The dealer rejects the offer." />
+    <choice label="Purchase sealed ammunition" skill="" dc="0" gold="-180" item="blaster_bolt_medium_red" count="2" failGold="0" success="The canisters arrive intact." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="smuggler" title="A Quiet Cargo Run" text="A nervous courier requests help sorting mislabeled cargo before a patrol arrives." weight="4" cooldown="168">
+    <choice label="Untangle the manifest" skill="roguery" dc="55" gold="360" item="" count="1" failGold="-80" success="The courier pays for the discreet help." failure="A misplaced crate costs you a fee." />
+    <choice label="Buy spare provisions" skill="trade" dc="35" gold="-100" item="sc_bandit_field_rations" count="4" failGold="0" success="You secure provisions cheaply." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="distress" title="Distress Beacon" text="A damaged shuttle requests emergency supplies. Several passengers have minor injuries." weight="4" cooldown="168">
+    <choice label="Treat the wounded" skill="medicine" dc="55" gold="280" item="" count="1" failGold="0" success="The survivors recover and pool a reward." failure="The patients stabilize but no reward is offered." />
+    <choice label="Provide emergency supplies" skill="" dc="0" gold="-150" item="" count="1" failGold="0" success="The grateful crew departs safely." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="derelict" title="The Derelict Freighter" text="A powerless freighter drifts off the shipping lane. Its cargo hold remains sealed." weight="4" cooldown="168">
+    <choice label="Restore emergency power" skill="engineering" dc="70" gold="240" item="sc_bandit_preserved_provisions" count="3" failGold="-100" success="You recover intact provisions and salvage." failure="A short circuit destroys your repair components." />
+    <choice label="Search the exterior" skill="scouting" dc="40" gold="120" item="" count="1" failGold="0" success="You find a detachable salvage panel." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="cargo" title="Unclaimed Cargo Pod" text="A small cargo pod tumbles slowly in orbit. Its beacon has faded." weight="4" cooldown="168">
+    <choice label="Scan and recover the pod" skill="scouting" dc="45" gold="180" item="sc_bandit_dry_rations" count="5" failGold="0" success="The cache contains credits and dry rations." failure="The pod is empty." />
+    <choice label="Recover it using a tow cable" skill="" dc="0" gold="80" item="" count="1" failGold="0" success="Only scrap is recovered." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="pirate" title="A Toll in the Dark" text="A ragged patrol demands credits to pass a remote navigation buoy." weight="4" cooldown="168">
+    <choice label="Talk your way through" skill="charm" dc="65" gold="0" item="" count="1" failGold="-160" success="The patrol waves you through." failure="You pay a modest passage fee." />
+    <choice label="Pay their toll" skill="" dc="0" gold="-120" item="" count="1" failGold="0" success="The patrol clears the route." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="refugees" title="A Refugee Convoy" text="Overcrowded transports are running low on power and supplies." weight="4" cooldown="168">
+    <choice label="Organize emergency distribution" skill="steward" dc="50" gold="-100" item="" count="1" failGold="0" success="The transports resume their journey." failure="Supplies are scarce but your effort is appreciated." />
+    <choice label="Help coordinate safe passage" skill="leadership" dc="60" gold="160" item="" count="1" failGold="0" success="The convoy rewards your assistance." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="salvage" title="The Scrapyard Broker" text="An independent salvage operator has a collection of recovered parts and supplies." weight="4" cooldown="168">
+    <choice label="Inspect the machinery" skill="engineering" dc="50" gold="240" item="" count="1" failGold="0" success="You identify a valuable repairable component." failure="The attempt fails. Nothing further happens." />
+    <choice label="Buy preserved provisions" skill="" dc="0" gold="-160" item="sc_bandit_preserved_provisions" count="5" failGold="0" success="The broker transfers the food." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="relic" title="A Faint Echo" text="A salvager shows you a strange old training manuscript that seems to radiate an unusual presence." weight="4" cooldown="168">
+    <choice label="Examine it through the Force" skill="force" dc="65" gold="0" item="sc_book_force_push" count="1" failGold="0" success="You recognize a genuine training text." failure="Its meaning eludes you." />
+    <choice label="Buy the manuscript" skill="" dc="0" gold="-900" item="sc_book_force_push" count="1" failGold="0" success="You secure the manuscript." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="patrol" title="Lost Patrol" text="A tired patrol requests navigation assistance after its charts become corrupted." weight="4" cooldown="168">
+    <choice label="Plot a safe route" skill="scouting" dc="50" gold="220" item="" count="1" failGold="0" success="The patrol pays a navigation fee." failure="The attempt fails. Nothing further happens." />
+    <choice label="Help repair their console" skill="engineering" dc="60" gold="300" item="" count="1" failGold="0" success="The crew transfers a repair reward." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="deserters" title="Stranded Soldiers" text="Former soldiers seek passage to civilization and offer their remaining personal supplies." weight="4" cooldown="168">
+    <choice label="Persuade them to share a safe route" skill="leadership" dc="55" gold="0" item="sc_bandit_field_rations" count="5" failGold="0" success="They share remaining provisions." failure="The attempt fails. Nothing further happens." />
+    <choice label="Purchase their spare ammunition" skill="" dc="0" gold="-200" item="blaster_bolt_medium_green" count="3" failGold="0" success="You purchase the spare cells." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="courier" title="Missing Dispatch" text="An official courier has lost an important data package somewhere in the local debris field." weight="4" cooldown="168">
+    <choice label="Trace the beacon" skill="scouting" dc="65" gold="450" item="" count="1" failGold="0" success="The dispatch is returned." failure="The attempt fails. Nothing further happens." />
+    <choice label="Reconstruct the tracking log" skill="engineering" dc="75" gold="550" item="" count="1" failGold="0" success="Your reconstruction locates the package." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="inspection" title="Routine Customs Sweep" text="A customs officer questions an innocuous discrepancy in your manifest." weight="4" cooldown="168">
+    <choice label="Explain the discrepancy" skill="charm" dc="40" gold="0" item="" count="1" failGold="-90" success="The officer closes the record." failure="You cover the administrative fee." />
+    <choice label="Pay the processing charge" skill="" dc="0" gold="-70" item="" count="1" failGold="0" success="The inspection ends." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="broker" title="Contraband Exchange" text="A masked broker offers a recovered rifle and insists on a quick transfer." weight="4" cooldown="168">
+    <choice label="Negotiate for the rifle" skill="roguery" dc="80" gold="-1600" item="a_280_rifle" count="1" failGold="0" success="The trade is completed." failure="The attempt fails. Nothing further happens." />
+    <choice label="Purchase ammunition" skill="" dc="0" gold="-260" item="blaster_bolt_long_red" count="3" failGold="0" success="The ammunition is delivered." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="medic" title="A Traveling Medic" text="A traveling doctor has spare medical supplies and asks for a second set of hands." weight="4" cooldown="168">
+    <choice label="Assist with treatment" skill="medicine" dc="45" gold="200" item="" count="1" failGold="0" success="The doctor pays you for your assistance." failure="The attempt fails. Nothing further happens." />
+    <choice label="Buy emergency food supplies" skill="" dc="0" gold="-120" item="sc_bandit_dry_rations" count="4" failGold="0" success="You replenish the ship's provisions." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="navigation" title="Faulty Navigation Array" text="A merchant ship broadcasts corrupted navigation signals." weight="4" cooldown="168">
+    <choice label="Repair the array remotely" skill="engineering" dc="80" gold="650" item="" count="1" failGold="0" success="The crew sends a generous repair fee." failure="The attempt fails. Nothing further happens." />
+    <choice label="Guide the ship verbally" skill="scouting" dc="40" gold="180" item="" count="1" failGold="0" success="The merchant rewards your guidance." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="auction" title="Private Auction" text="A contact invites you to inspect surplus gear from a closed outpost." weight="4" cooldown="168">
+    <choice label="Bid on a rifle" skill="trade" dc="75" gold="-1800" item="e_5_rifle" count="1" failGold="0" success="Your bid secures the rifle." failure="The attempt fails. Nothing further happens." />
+    <choice label="Bid on power cells" skill="" dc="0" gold="-220" item="blaster_bolt_long_blue" count="3" failGold="0" success="You win the smaller lot." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="storm" title="Debris Storm" text="A field of micro-debris threatens a nearby civilian transport." weight="4" cooldown="168">
+    <choice label="Plot protective maneuvers" skill="tactics" dc="60" gold="300" item="" count="1" failGold="0" success="The transport escapes unharmed." failure="The attempt fails. Nothing further happens." />
+    <choice label="Warn nearby pilots" skill="leadership" dc="35" gold="120" item="" count="1" failGold="0" success="A grateful pilot rewards your warning." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="repair" title="A Merchant in Need" text="A merchant offers a reward to anyone who can diagnose an overheating power coupling." weight="4" cooldown="168">
+    <choice label="Diagnose the coupling" skill="engineering" dc="45" gold="180" item="" count="1" failGold="0" success="A simple repair solves the issue." failure="The attempt fails. Nothing further happens." />
+    <choice label="Arrange a replacement part" skill="trade" dc="55" gold="300" item="" count="1" failGold="-50" success="You broker an inexpensive replacement." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="merchant" title="Independent Provisioner" text="A small merchant has surplus sealed meals from an abandoned depot." weight="4" cooldown="168">
+    <choice label="Bargain for bulk food" skill="trade" dc="50" gold="-220" item="sc_bandit_field_rations" count="10" failGold="0" success="You acquire a bulk ration shipment." failure="The attempt fails. Nothing further happens." />
+    <choice label="Buy a small shipment" skill="" dc="0" gold="-100" item="sc_bandit_dry_rations" count="4" failGold="0" success="The merchant loads the food." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="archive" title="Lost Research Archive" text="A research team's storage buoy has gone offline." weight="2" cooldown="168">
+    <choice label="Recover the data archive" skill="engineering" dc="85" gold="700" item="" count="1" failGold="0" success="The research team pays its recovery fee." failure="The attempt fails. Nothing further happens." />
+    <choice label="Locate the missing buoy" skill="scouting" dc="55" gold="280" item="" count="1" failGold="0" success="The researchers retrieve the buoy." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="gamblers" title="The Traveling Card Table" text="A crew offers a small informal game of strategy during a communication break." weight="2" cooldown="168">
+    <choice label="Play a careful game" skill="tactics" dc="65" gold="260" item="" count="1" failGold="-130" success="You win the pot." failure="You lose your stake." />
+    <choice label="Decline but trade supplies" skill="" dc="0" gold="-90" item="sc_bandit_dry_rations" count="3" failGold="0" success="They sell you some supplies." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="drone" title="Damaged Maintenance Droid" text="A small maintenance drone circles a cargo vessel, emitting an endless fault alert." weight="2" cooldown="168">
+    <choice label="Restore its control loop" skill="engineering" dc="55" gold="240" item="" count="1" failGold="0" success="Its owner sends a repair reward." failure="The attempt fails. Nothing further happens." />
+    <choice label="Contact its owner" skill="charm" dc="40" gold="100" item="" count="1" failGold="0" success="The owner thanks you with a small payment." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="hunters" title="A Hunter's Cache" text="A hunter has abandoned a survival cache after changing routes." weight="2" cooldown="168">
+    <choice label="Search for useful gear" skill="scouting" dc="60" gold="0" item="blaster_bolt_short_blue" count="4" failGold="0" success="You recover spare ammunition." failure="The attempt fails. Nothing further happens." />
+    <choice label="Collect sealed food" skill="" dc="0" gold="0" item="sc_bandit_preserved_provisions" count="3" failGold="0" success="You recover unspoiled provisions." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="outpost" title="Silent Listening Post" text="A remote listening post requests maintenance before its reserve power fails." weight="2" cooldown="168">
+    <choice label="Restore communications" skill="engineering" dc="95" gold="900" item="" count="1" failGold="0" success="The operators authorize a substantial payment." failure="The attempt fails. Nothing further happens." />
+    <choice label="Relay their emergency message" skill="leadership" dc="45" gold="190" item="" count="1" failGold="0" success="The operators reward your support." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="training" title="A Veteran's Advice" text="A retired instructor offers to share lessons from years of frontier service." weight="2" cooldown="168">
+    <choice label="Discuss combat drills" skill="blasters" dc="55" gold="0" item="" count="1" failGold="0" success="You learn a useful weapons technique." failure="The attempt fails. Nothing further happens." />
+    <choice label="Discuss squad coordination" skill="tactics" dc="55" gold="0" item="" count="1" failGold="0" success="You practice battlefield coordination." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="medicine" title="Quarantine Transport" text="A medical transport needs help classifying a harmless contamination alarm." weight="2" cooldown="168">
+    <choice label="Review the medical samples" skill="medicine" dc="80" gold="500" item="" count="1" failGold="0" success="You identify the false alarm." failure="The attempt fails. Nothing further happens." />
+    <choice label="Coordinate the manifest" skill="steward" dc="55" gold="220" item="" count="1" failGold="0" success="The transport resumes its journey." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="debt" title="A Merchant's Debt" text="A trader requests help renegotiating a disputed delivery fee." weight="2" cooldown="168">
+    <choice label="Mediate the dispute" skill="charm" dc="75" gold="450" item="" count="1" failGold="0" success="Both sides agree to a compromise." failure="The attempt fails. Nothing further happens." />
+    <choice label="Audit the contract" skill="trade" dc="70" gold="420" item="" count="1" failGold="0" success="You find a duplicate charge." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="artifact" title="A Fragment of History" text="A collector offers a weathered manuscript recovered from an ancient site." weight="1" cooldown="360">
+    <choice label="Authenticate the text" skill="force" dc="100" gold="0" item="sc_book_force_choke" count="1" failGold="0" success="The collector leaves the manuscript in your care." failure="The attempt fails. Nothing further happens." />
+    <choice label="Purchase the text" skill="" dc="0" gold="-1500" item="sc_book_force_choke" count="1" failGold="0" success="The collector completes the exchange." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="arms" title="Surplus Armory" text="A quartermaster is disposing of older equipment and ammunition." weight="1" cooldown="360">
+    <choice label="Negotiate for a surplus blaster" skill="trade" dc="90" gold="-1900" item="acp_repeater_gun" count="1" failGold="0" success="You secure a surplus weapon." failure="The attempt fails. Nothing further happens." />
+    <choice label="Purchase spare ammunition" skill="" dc="0" gold="-180" item="blaster_bolt_medium_blue" count="3" failGold="0" success="You collect the power cells." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="signal" title="A Ghost Signal" text="A repeating pulse leads to an abandoned emergency cache hidden near an old transit route." weight="1" cooldown="360">
+    <choice label="Triangulate the signal" skill="scouting" dc="100" gold="900" item="sc_bandit_field_rations" count="5" failGold="0" success="You recover a substantial emergency cache." failure="The attempt fails. Nothing further happens." />
+    <choice label="Trace its power source" skill="engineering" dc="70" gold="350" item="" count="1" failGold="0" success="The power source is worth salvaging." failure="The attempt fails. Nothing further happens." />
+  </event>
+  <event id="rare_text" title="Encrypted Training Record" text="A mysterious traveler offers a rare training record, but only to those who can demonstrate unusual insight." weight="1" cooldown="360">
+    <choice label="Interpret the encrypted lesson" skill="force" dc="125" gold="0" item="sc_book_force_lightning" count="1" failGold="0" success="The traveler entrusts the record to you." failure="The attempt fails. Nothing further happens." />
+    <choice label="Offer to purchase it" skill="" dc="0" gold="-2400" item="sc_book_force_lightning" count="1" failGold="0" success="The traveler accepts your offer." failure="The attempt fails. Nothing further happens." />
+  </event>
+</events>

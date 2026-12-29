@@ -12,22 +12,21 @@
       <skill id="Polearm" value="20" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="20" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_trooper" />
-      <upgrade_target id="NPCCharacter.republic_clone_commando_recruit" />
     </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine_sc_v16_worn" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+        <equipment slot="Head" id="Item.sc_basic_green_recruit_helmet" />
+        <equipment slot="Body" id="Item.sc_basic_green_recruit_armor" />
+        <equipment slot="Cape" id="Item.sc_basic_green_recruit_pauldrons" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_recruit_gauntlets" />
+        <equipment slot="Leg" id="Item.sc_basic_green_recruit_boots" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -44,7 +43,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_corporal" />
@@ -55,21 +54,21 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_trooper_sc_damaged" />
-        <equipment slot="Body" id="Item.p1_clone_armor_trooper_sc_damaged" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper_sc_damaged" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper_sc_damaged" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_trooper_sc_damaged" />
+        <equipment slot="Head" id="Item.sc_basic_green_trooper_helmet" />
+        <equipment slot="Body" id="Item.sc_basic_green_trooper_armor" />
+        <equipment slot="Cape" id="Item.sc_basic_green_trooper_pauldrons" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_trooper_gauntlets" />
+        <equipment slot="Leg" id="Item.sc_basic_green_trooper_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.clone_p1_helmet_501_trooper_sc_damaged" />
-        <equipment slot="Cape" id="Item.clone_p1_pauldrons_501_trooper_sc_damaged" />
-        <equipment slot="Body" id="Item.clone_p1_armor_501_trooper_sc_damaged" />
-        <equipment slot="Gloves" id="Item.clone_p1_gauntlets_501_trooper_sc_damaged" />
-        <equipment slot="Leg" id="Item.clone_p1_boots_501_trooper_sc_damaged" />
+        <equipment slot="Head" id="Item.sc_basic_green_trooper_helmet_alt2" />
+        <equipment slot="Cape" id="Item.sc_basic_green_trooper_pauldrons_alt2" />
+        <equipment slot="Body" id="Item.sc_basic_green_trooper_armor_alt2" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_trooper_gauntlets_alt2" />
+        <equipment slot="Leg" id="Item.sc_basic_green_trooper_boots_alt2" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -86,7 +85,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_sergeant" />
@@ -97,21 +96,21 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_corporal_sc_worn" />
-        <equipment slot="Body" id="Item.p1_clone_armor_corporal_sc_worn" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal_sc_worn" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal_sc_worn" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_corporal_sc_worn" />
+        <equipment slot="Head" id="Item.sc_basic_green_corporal_helmet" />
+        <equipment slot="Body" id="Item.sc_basic_green_corporal_armor" />
+        <equipment slot="Cape" id="Item.sc_basic_green_corporal_pauldrons" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_corporal_gauntlets" />
+        <equipment slot="Leg" id="Item.sc_basic_green_corporal_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_marksman_sc_worn" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_marksman_sc_worn" />
-        <equipment slot="Body" id="Item.p1_clone_armor_marksman_sc_worn" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_marksman_sc_worn" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_marksman_sc_worn" />
+        <equipment slot="Head" id="Item.sc_basic_green_corporal_helmet_alt2" />
+        <equipment slot="Cape" id="Item.sc_basic_green_corporal_pauldrons_alt2" />
+        <equipment slot="Body" id="Item.sc_basic_green_corporal_armor_alt2" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_corporal_gauntlets_alt2" />
+        <equipment slot="Leg" id="Item.sc_basic_green_corporal_boots_alt2" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -128,7 +127,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_veteran" />
@@ -138,21 +137,21 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant" />
-        <equipment slot="Body" id="Item.p1_clone_armor_sergeant" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
+        <equipment slot="Head" id="Item.sc_basic_green_sergeant_helmet" />
+        <equipment slot="Body" id="Item.sc_basic_green_sergeant_armor" />
+        <equipment slot="Cape" id="Item.sc_basic_green_sergeant_pauldrons" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_sergeant_gauntlets" />
+        <equipment slot="Leg" id="Item.sc_basic_green_sergeant_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_vanguard_sergeant" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_vanguard_sergeant" />
-        <equipment slot="Body" id="Item.p1_clone_armor_vanguard_sergeant" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_vanguard_sergeant" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_vanguard_sergeant" />
+        <equipment slot="Head" id="Item.sc_basic_green_sergeant_helmet_alt2" />
+        <equipment slot="Cape" id="Item.sc_basic_green_sergeant_pauldrons_alt2" />
+        <equipment slot="Body" id="Item.sc_basic_green_sergeant_armor_alt2" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_sergeant_gauntlets_alt2" />
+        <equipment slot="Leg" id="Item.sc_basic_green_sergeant_boots_alt2" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -169,7 +168,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -178,21 +177,21 @@
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.swept_vibrodagger" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_sergeant_major" />
-        <equipment slot="Body" id="Item.p1_clone_armor_sergeant_major" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant_major" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant_major" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_sergeant_major" />
+        <equipment slot="Head" id="Item.sc_basic_green_veteran_helmet" />
+        <equipment slot="Body" id="Item.sc_basic_green_veteran_armor" />
+        <equipment slot="Cape" id="Item.sc_basic_green_veteran_pauldrons" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_veteran_gauntlets" />
+        <equipment slot="Leg" id="Item.sc_basic_green_veteran_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
         <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
         <equipment slot="Item2" id="Item.bothan_stun_stick" />
-        <equipment slot="Head" id="Item.p1_clone_helmet_captain" />
-        <equipment slot="Cape" id="Item.p1_clone_pauldrons_captain" />
-        <equipment slot="Body" id="Item.p1_clone_armor_captain" />
-        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_captain" />
-        <equipment slot="Leg" id="Item.p1_clone_boots_captain" />
+        <equipment slot="Head" id="Item.sc_basic_green_veteran_helmet_alt2" />
+        <equipment slot="Cape" id="Item.sc_basic_green_veteran_pauldrons_alt2" />
+        <equipment slot="Body" id="Item.sc_basic_green_veteran_armor_alt2" />
+        <equipment slot="Gloves" id="Item.sc_basic_green_veteran_gauntlets_alt2" />
+        <equipment slot="Leg" id="Item.sc_basic_green_veteran_boots_alt2" />
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
@@ -334,7 +333,8 @@
       <skill id="Polearm" value="110" />
       <skill id="Bow" value="45" />
       <skill id="Crossbow" value="80" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="80" />
+      <skill id="Crafting" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_speeder_sergeant" />
@@ -375,7 +375,8 @@
       <skill id="Polearm" value="160" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="80" />
+      <skill id="Throwing" value="100" />
+      <skill id="Crafting" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -560,7 +561,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_senate_commando_veteran" />
@@ -591,7 +592,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="160" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="160" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_senate_commando_captain" />
@@ -623,7 +624,7 @@
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="220" />
       <skill id="Crossbow" value="220" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="220" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -652,7 +653,7 @@
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="220" />
       <skill id="Crossbow" value="220" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="220" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -681,7 +682,7 @@
       <skill id="Polearm" value="20" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
-      <skill id="Throwing" value="5" />
+      <skill id="Throwing" value="20" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_arc_trooper" />
@@ -867,7 +868,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_arc_heavy_lieutenant" />
@@ -899,7 +900,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="160" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="160" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -930,7 +931,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_arc_infiltrator_sergeant" />
@@ -962,7 +963,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_arc_infiltrator_lieutenant" />
@@ -994,11 +995,40 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
-      <upgrade_target id="NPCCharacter.republic_clone_arc_captain" />
+      <upgrade_target id="NPCCharacter.republic_clone_arc_infiltrator_captain" />
     </upgrade_targets>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
+        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
+        <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
+        <equipment slot="Item3" id="Item.thermal_detonator" />
+        <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
+        <equipment slot="Cape" id="Item.p1_clone_pauldrons_shadow_trooper" />
+        <equipment slot="Body" id="Item.p1_clone_armor_shadow_trooper" />
+        <equipment slot="Gloves" id="Item.p1_clone_gauntlets_shadow_trooper" />
+        <equipment slot="Leg" id="Item.p1_clone_boots_shadow_trooper" />
+      </EquipmentRoster>
+      <EquipmentSet id="republic_clone_arc_civilian_template_t2" equipmentType="Civilian" />
+    </Equipments>
+  </NPCCharacter><NPCCharacter id="republic_clone_arc_infiltrator_captain" default_group="Ranged" level="31" name="Clone ARC Infiltrator Captain" occupation="Soldier" culture="Culture.republic">
+    <face>
+      <face_key_template value="BodyProperty.clone_base" />
+    </face>
+    <skills>
+      <skill id="Athletics" value="170" />
+      <skill id="Riding" value="80" />
+      <skill id="OneHanded" value="140" />
+      <skill id="TwoHanded" value="220" />
+      <skill id="Polearm" value="80" />
+      <skill id="Bow" value="220" />
+      <skill id="Crossbow" value="220" />
+      <skill id="Throwing" value="130" />
+    </skills>
+    <upgrade_targets></upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
@@ -1058,7 +1088,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_commando_corporal" />
@@ -1090,7 +1120,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_commando_sergeant" />
@@ -1121,7 +1151,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_commando_veteran" />
@@ -1152,7 +1182,7 @@
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="220" />
       <skill id="Crossbow" value="220" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="220" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -1242,7 +1272,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_commando_anti_armor_sergeant" />
@@ -1273,7 +1303,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.republic_clone_commando_anti_armor_veteran" />
@@ -1304,7 +1334,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -1322,7 +1352,7 @@
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="212_clone_airborne_recruit" default_group="Ranged" level="11" name="212th Clone Airborne Recruit" occupation="Soldier" culture="Culture.212_battalion" is_hidden_encyclopedia="true">
+  <NPCCharacter id="212_clone_airborne_recruit" default_group="Ranged" level="11" name="212th Clone Airborne Recruit" occupation="Soldier" culture="Culture.212_battalion" is_hidden_encyclopedia="false">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1335,6 +1365,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
       <skill id="Throwing" value="5" />
+      <skill id="Crafting" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.212_clone_airborne_trooper" />
@@ -1365,7 +1396,8 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
+      <skill id="Crafting" value="65" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.212_clone_airborne_corporal" />
@@ -1397,7 +1429,8 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
+      <skill id="Crafting" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.212_clone_airborne_sergeant" />
@@ -1428,7 +1461,8 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
+      <skill id="Crafting" value="140" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.212_clone_airborne_veteran" />
@@ -1460,7 +1494,8 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -1491,7 +1526,8 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
+      <skill id="Crafting" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.212_clone_airborne_at_sergeant" />
@@ -1522,7 +1558,8 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
+      <skill id="Crafting" value="140" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.212_clone_airborne_at_veteran" />
@@ -1553,7 +1590,8 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
+      <skill id="Crafting" value="180" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -1571,7 +1609,7 @@
       <EquipmentSet id="212_clone_airborne_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="104_clone_flame_trooper_recruit" default_group="Ranged" level="11" name="104th Clone Flame Trooper Recruit" occupation="Soldier" culture="Culture.104_battalion" is_hidden_encyclopedia="true">
+  <NPCCharacter id="104_clone_flame_trooper_recruit" default_group="Ranged" level="11" name="104th Clone Flame Trooper Recruit" occupation="Soldier" culture="Culture.104_battalion" is_hidden_encyclopedia="false">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1614,7 +1652,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_flame_trooper_corporal" />
@@ -1645,7 +1683,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_flame_trooper_sergeant" />
@@ -1678,7 +1716,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_flame_trooper_veteran" />
@@ -1709,7 +1747,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -1739,7 +1777,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_heavy_trooper_veteran" />
@@ -1771,7 +1809,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -1802,7 +1840,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.104_clone_blaze_trooper_veteran" />
@@ -1833,7 +1871,7 @@
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="220" />
       <skill id="Crossbow" value="220" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="220" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -1851,7 +1889,7 @@
       <EquipmentSet id="104_clone_flame_trooper_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="327_clone_barc_recruit" default_group="Ranged" level="11" name="327th Clone BARC Recruit" occupation="Soldier" culture="Culture.327_star" is_hidden_encyclopedia="true">
+  <NPCCharacter id="327_clone_barc_recruit" default_group="Ranged" level="11" name="327th Clone BARC Recruit" occupation="Soldier" culture="Culture.327_star" is_hidden_encyclopedia="false">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1864,6 +1902,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="20" />
       <skill id="Throwing" value="5" />
+      <skill id="Crafting" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.327_clone_barc_trooper" />
@@ -1896,6 +1935,7 @@
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
       <skill id="Throwing" value="15" />
+      <skill id="Crafting" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.327_clone_barc_corporal" />
@@ -1928,6 +1968,7 @@
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
       <skill id="Throwing" value="30" />
+      <skill id="Crafting" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.327_clone_barc_sergeant" />
@@ -1961,6 +2002,7 @@
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
       <skill id="Throwing" value="60" />
+      <skill id="Crafting" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.327_clone_barc_veteran" />
@@ -1994,6 +2036,7 @@
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
       <skill id="Throwing" value="60" />
+      <skill id="Crafting" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -2212,7 +2255,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.21_galactic_marine_sergeant" />
@@ -2243,7 +2286,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.21_galactic_marine_veteran" />
@@ -2274,7 +2317,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
     <upgrade_targets>
     </upgrade_targets>
@@ -2304,7 +2347,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.21_galactic_marine_breacher_sergeant" />
@@ -2335,7 +2378,7 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.21_galactic_marine_breacher_veteran" />
@@ -2383,7 +2426,7 @@
       <EquipmentSet id="21_galactic_marine_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="9_clone_arf_recruit" default_group="Ranged" level="11" name="9th Clone ARF Recruit" occupation="Soldier" culture="Culture.9_assault" is_hidden_encyclopedia="true">
+  <NPCCharacter id="9_clone_arf_recruit" default_group="Ranged" level="11" name="9th Clone ARF Recruit" occupation="Soldier" culture="Culture.9_assault" is_hidden_encyclopedia="false">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2426,7 +2469,7 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="5" />
       <skill id="Crossbow" value="40" />
-      <skill id="Throwing" value="15" />
+      <skill id="Throwing" value="40" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.9_clone_arf_corporal" />
@@ -2458,11 +2501,12 @@
       <skill id="Polearm" value="40" />
       <skill id="Bow" value="10" />
       <skill id="Crossbow" value="70" />
-      <skill id="Throwing" value="30" />
+      <skill id="Throwing" value="70" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.9_clone_arf_walker_sergeant" />
-    <upgrade_target id="NPCCharacter.9_clone_arf_atrt_pilot" /></upgrade_targets>
+      <upgrade_target id="NPCCharacter.9_clone_arf_atrt_pilot" />
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
         <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
@@ -2608,7 +2652,7 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="160" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="160" />
     </skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.9_clone_shadow_trooper_veteran" />
@@ -2639,7 +2683,7 @@
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="220" />
       <skill id="Crossbow" value="220" />
-      <skill id="Throwing" value="40" />
+      <skill id="Throwing" value="220" />
     </skills>
     <upgrade_targets />
     <Equipments>
@@ -2656,7 +2700,7 @@
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-<NPCCharacter id="9_clone_arf_atrt_pilot" default_group="HorseArcher" level="26" name="9th ARF AT-RT Pilot" occupation="Soldier" culture="Culture.9_assault">
+  <NPCCharacter id="9_clone_arf_atrt_pilot" default_group="HorseArcher" level="26" name="9th ARF AT-RT Pilot" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2668,23 +2712,30 @@
       <skill id="Polearm" value="45" />
       <skill id="Bow" value="15" />
       <skill id="Crossbow" value="100" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="100" />
     </skills>
-    <upgrade_targets><upgrade_target id="NPCCharacter.9_clone_arf_atrt_veteran" /></upgrade_targets>
+    <upgrade_targets>
+      <upgrade_target id="NPCCharacter.9_clone_arf_atrt_veteran" />
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        
-        
-        
         <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
         <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
         <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
         <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
         <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
-      <equipment slot="Item0" id="Item.sw_atrt_gun_control" /><equipment slot="Item1" id="Item.sw_atrt_gun_charge" /><equipment slot="Item2" id="Item.swept_vibrodagger" /><equipment slot="Horse" id="Item.sw_atrt_light" /><equipment slot="HorseHarness" id="Item.sw_speeder_plating" /></EquipmentRoster>
+        <equipment slot="Item0" id="Item.sw_atrt_gun_control" />
+        <equipment slot="Item1" id="Item.sw_atrt_gun_charge" />
+        
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        
+        <equipment slot="Horse" id="Item.sw_atrt_light" />
+        <equipment slot="HorseHarness" id="Item.sw_speeder_plating" />
+      </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="9_clone_arf_atrt_veteran" default_group="HorseArcher" level="31" name="9th ARF AT-RT Veteran" occupation="Soldier" culture="Culture.9_assault">
+  </NPCCharacter>
+  <NPCCharacter id="9_clone_arf_atrt_veteran" default_group="HorseArcher" level="31" name="9th ARF AT-RT Veteran" occupation="Soldier" culture="Culture.9_assault">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -2696,20 +2747,26 @@
       <skill id="Polearm" value="80" />
       <skill id="Bow" value="20" />
       <skill id="Crossbow" value="130" />
-      <skill id="Throwing" value="60" />
+      <skill id="Throwing" value="130" />
     </skills>
-    <upgrade_targets></upgrade_targets>
+    <upgrade_targets>
+    </upgrade_targets>
     <Equipments>
       <EquipmentRoster>
-        
-        
-        
         <equipment slot="Head" id="Item.p1_clone_helmet_arf_hound" />
         <equipment slot="Cape" id="Item.p1_clone_pauldrons_arf_hound" />
         <equipment slot="Body" id="Item.p1_clone_armor_arf_hound" />
         <equipment slot="Gloves" id="Item.p1_clone_gauntlets_arf_hound" />
         <equipment slot="Leg" id="Item.p1_clone_boots_arf_hound" />
-      <equipment slot="Item0" id="Item.sw_atrt_gun_control" /><equipment slot="Item1" id="Item.sw_atrt_gun_charge" /><equipment slot="Item2" id="Item.swept_vibrodagger" /><equipment slot="Horse" id="Item.sw_atrt_light" /><equipment slot="HorseHarness" id="Item.sw_speeder_plating" /></EquipmentRoster>
+        <equipment slot="Item0" id="Item.sw_atrt_gun_control" />
+        <equipment slot="Item1" id="Item.sw_atrt_gun_charge" />
+        
+        <equipment slot="Item2" id="Item.swept_vibrodagger" />
+        
+        <equipment slot="Horse" id="Item.sw_atrt_light" />
+        <equipment slot="HorseHarness" id="Item.sw_speeder_plating" />
+      </EquipmentRoster>
       <EquipmentSet id="9_clone_arf_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter></NPCCharacters>
+  </NPCCharacter>
+</NPCCharacters>

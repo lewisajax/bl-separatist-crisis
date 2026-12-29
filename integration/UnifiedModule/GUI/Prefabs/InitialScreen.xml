@@ -21,8 +21,9 @@
   <Window>
     <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
       <Children>
-        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="445" MarginLeft="85" Sprite="sc_menu_panel" AlphaFactor="0.925">
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="445" MarginLeft="85" Sprite="General\InitialMenu\main_menu_texture" AlphaFactor="0.925">
           <Children>
+            <Widget WidthSizePolicy="StretchToParent" Sprite="sc_menu_panel" DoNotAcceptEvents="true" HeightSizePolicy="StretchToParent" />
             <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" VerticalAlignment="Center">
               <Children>
                 <InitialMenuAnimControllerWidget OptionsList="..\MenuItemsParent\ScrollablePanel\ClipRect\MenuItems" InitialWaitTime="0.1" WaitTimeBetweenOptions="0.05" OptionFadeInTime="0.1" IsAnimEnabled="false" />
@@ -41,12 +42,16 @@
                                   <Children>
                                     <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Command.Click="ExecuteAction" IsDisabled="@IsDisabled">
                                       <Children>
-                                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="338" SuggestedHeight="54" HorizontalAlignment="Center" VerticalAlignment="Center" UpdateChildrenStates="true">
+                                        <ListPanel WidthSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" StackLayout.LayoutMethod="HorizontalCentered" HeightSizePolicy="CoverChildren" UpdateChildrenStates="true">
                                           <Children>
-                                            <ImageWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="338" SuggestedHeight="54" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="SC.Menu.HoverFrame" DoNotAcceptEvents="true" />
-                                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MaxWidth="320" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="SC.Menu.InitialMenuButtonBrush.SansRegular" Text="@NameText" ClipContents="false" CanBreakWords="false" DoNotAcceptEvents="true" />
+                                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="338" SuggestedHeight="54" HorizontalAlignment="Center" VerticalAlignment="Center" UpdateChildrenStates="true">
+                                              <Children>
+                                                <ImageWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="338" SuggestedHeight="54" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="SC.Menu.HoverFrame" DoNotAcceptEvents="true" />
+                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MaxWidth="320" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="SC.Menu.InitialMenuButtonBrush.SansRegular" Text="@NameText" ClipContents="false" CanBreakWords="false" DoNotAcceptEvents="true" />
+                                              </Children>
+                                            </Widget>
                                           </Children>
-                                        </Widget>
+                                        </ListPanel>
                                         <HintWidget DataSource="{EnabledHint}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsDisabled="true" />
                                       </Children>
                                     </ButtonWidget>
@@ -82,6 +87,7 @@
           </Children>
         </Widget>
         <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="0" SuggestedHeight="0" IsVisible="false" DoNotAcceptEvents="true" />
+        <InitialScreenAnnouncement IsVisible="false" HorizontalAlignment="Left" DataSource="{Announcement}" VerticalAlignment="Bottom" MarginLeft="550" MarginBottom="10" />
       </Children>
     </Widget>
   </Window>

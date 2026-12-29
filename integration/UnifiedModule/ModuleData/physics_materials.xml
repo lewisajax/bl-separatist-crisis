@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base>
+  <physics_materials>
+    <physics_material id="sc_vehicle_default" static_friction="0.800" dynamic_friction="0.400" restitution="0.100" linear_damping="0.050" angular_damping="0.025" display_color="255, 112, 125, 136" sound_fallback_material="default" />
+  </physics_materials>
+  <sound_and_collision_info_class_definitions>
+    <sound_and_collision_info_class_definition name="sc_b1" />
+    <sound_and_collision_info_class_definition name="sc_barc_speeder" />
+    <sound_and_collision_info_class_definition name="sc_clone" />
+    <sound_and_collision_info_class_definition name="sc_laat_gunship" />
+    <sound_and_collision_info_class_definition name="sc_walker_vehicle" />
+    <sound_and_collision_info_class_definition name="sc_atrt_recon" />
+  </sound_and_collision_info_class_definitions>
+</base>

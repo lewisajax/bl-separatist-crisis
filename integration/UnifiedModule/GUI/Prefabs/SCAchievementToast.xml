@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prefab><Window><Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" DoNotPassEventsToChildren="true"><Children>
+<Widget Id="Toast" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="550" SuggestedHeight="99" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="28" DoNotAcceptEvents="true"><Children>
+<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B8BBBFFF" />
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="546" SuggestedHeight="95" PositionXOffset="2" PositionYOffset="2" Sprite="BlankWhiteSquare_9" Color="#101920F4" />
+<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="546" SuggestedHeight="3" PositionXOffset="2" PositionYOffset="94" Sprite="BlankWhiteSquare_9" Color="#D6B86CFF" />
+<Widget Id="Icon" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="76" PositionXOffset="10" PositionYOffset="11" />
+<TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="444" SuggestedHeight="21" PositionXOffset="96" PositionYOffset="7" Text="ACHIEVEMENT UNLOCKED" Brush.FontColor="#E4C879FF" Brush.FontSize="14" />
+<TextWidget Id="Title" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="444" SuggestedHeight="28" PositionXOffset="96" PositionYOffset="26" Brush.FontColor="#FFFFFFFF" Brush.FontSize="24" />
+<TextWidget Id="Description" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="444" SuggestedHeight="41" PositionXOffset="96" PositionYOffset="53" Brush.FontColor="#D5DFE5FF" Brush.FontSize="16" />
+</Children></Widget></Children></Widget></Window></Prefab>

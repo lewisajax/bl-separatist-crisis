@@ -223,7 +223,6 @@
         <equipment slot="Leg" id="Item.fine_town_boots" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
-        <equipment slot="Head" id="Item.head_wrapped" />
         <equipment slot="Body" id="Item.vlandian_dress" />
         <equipment slot="Leg" id="Item.ladys_shoe" />
       </EquipmentRoster>
@@ -1212,7 +1211,6 @@
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.cut_dress" />
         <equipment slot="Leg" id="Item.ladys_shoe" />
-        <equipment slot="Head" id="Item.head_wrapped" />
       </EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.cut_dress_with_pouch" />

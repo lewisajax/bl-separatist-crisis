@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <CraftingPieces>
   <!--Positive Next Piece Offset Moves the Next Piece Closer-->
   <!--Blades-->
@@ -782,6 +782,37 @@
     </Materials>
   </CraftingPiece>
   <CraftingPiece id="mace_bothan_stun_stick_pommel" name="Bothan Stun Stick Pommel" tier="4" piece_type="Pommel" mesh="mace_bothan_stun_stick_pommel" culture="Culture.neutral_culture" length="1.939" weight="0" is_default="true">
+    <Materials>
+      <Material id="Iron2" count="1" />
+    </Materials>
+  </CraftingPiece>
+  <!-- Entry-level training lightsaber only. Original pieces are unchanged. -->
+  <CraftingPiece id="sc_weak_lightsaber_blade_blue" name="Low-Power Blue Crystal" tier="1" piece_type="Blade" mesh="lightsaber_blade_blue" culture="Culture.neutral_culture" length="86.169" weight="0.01" is_default="false">
+    <BladeData stack_amount="1" physics_material="metal_weapon" body_name="bo_sword_one_handed" holster_mesh="lightsaber_holster">
+      <Thrust damage_type="Pierce" damage_factor="5" />
+      <Swing damage_type="Cut" damage_factor="35" />
+    </BladeData>
+    <Flags>
+      <Flag name="Civilian" type="ItemFlags" />
+    </Flags>
+    <Materials>
+      <Material id="Iron2" count="1" />
+    </Materials>
+  </CraftingPiece>
+  <CraftingPiece id="sc_weak_lightsaber_emitter" name="Basic Training Emitter" tier="1" piece_type="Guard" mesh="lightsaber_obiwan_emitter" culture="Culture.neutral_culture" length="11.549" weight="0.01" is_default="false">
+    <BuildData next_piece_offset="1" />
+    <StatContributions armor_bonus="0" />
+    <Materials>
+      <Material id="Iron2" count="1" />
+    </Materials>
+  </CraftingPiece>
+  <CraftingPiece id="sc_weak_lightsaber_handle" name="Basic Training Handle" tier="1" piece_type="Handle" mesh="lightsaber_obiwan_handle" culture="Culture.neutral_culture" length="22.539" weight="0.01" is_default="false">
+    <BuildData piece_offset="0" previous_piece_offset="0" next_piece_offset="0" />
+    <Materials>
+      <Material id="Iron2" count="1" />
+    </Materials>
+  </CraftingPiece>
+  <CraftingPiece id="sc_weak_lightsaber_pommel" name="Basic Training Pommel" tier="1" piece_type="Pommel" mesh="lightsaber_obiwan_pommel" culture="Culture.neutral_culture" length="4.513" weight="0.01" is_default="false">
     <Materials>
       <Material id="Iron2" count="1" />
     </Materials>

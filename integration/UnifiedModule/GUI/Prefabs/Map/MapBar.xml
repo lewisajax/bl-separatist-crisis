@@ -162,7 +162,7 @@
                   <ItemTemplate>
                     <ListPanel DoNotPassEventsToChildren="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="5" MarginRight="5" GamepadNavigationIndex="0">
                       <Children>
-                        <IconBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" VerticalAlignment="Center" IconBrush="MapBar.Right.Icons" IconID="@VisualId" UseStylesFromSourceIcon="true" />
+                        <IconBrushWidget Id="SCMapStatusIcon" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" VerticalAlignment="Center" IconBrush="MapBar.Right.Icons" IconID="@VisualId" UseStylesFromSourceIcon="true" />
                         <MapBarCustomValueTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" MinWidth="20" MaxWidth="52" SuggestedHeight="40" VerticalAlignment="Center" PositionYOffset="2" Brush="SC.MapTextBrushWithAnim" Brush.FontSize="20" IsWarning="@HasWarning" NormalColor="!NormalMapBarTextColor" Text="@Value" ValueAsInt="@IntValue" WarningColor="!WarningMapBarTextColor" />
                         <HintWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" />
                       </Children>
@@ -174,7 +174,7 @@
                   <ItemTemplate>
                     <ListPanel DoNotPassEventsToChildren="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="5" MarginRight="5" GamepadNavigationIndex="0">
                       <Children>
-                        <IconBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" VerticalAlignment="Center" IconBrush="MapBar.Right.Icons" IconID="@VisualId" UseStylesFromSourceIcon="true" />
+                        <IconBrushWidget Id="SCMapStatusIcon" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" VerticalAlignment="Center" IconBrush="MapBar.Right.Icons" IconID="@VisualId" UseStylesFromSourceIcon="true" />
                         <MapBarCustomValueTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" MinWidth="20" MaxWidth="52" SuggestedHeight="40" VerticalAlignment="Center" PositionYOffset="2" Brush="SC.MapTextBrushWithAnim" Brush.FontSize="20" IsWarning="@HasWarning" NormalColor="!NormalMapBarTextColor" Text="@Value" ValueAsInt="@IntValue" WarningColor="!WarningMapBarTextColor" />
                         <HintWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" />
                       </Children>

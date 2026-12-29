@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base type="decal_set">
+  <decal_sets>
+    <decal_set name="sc_blaster_scorch_set"
+      total_decal_life_base="20.000000"
+      visible_decal_life_base="8.000000"
+      maximum_decal_count_per_grid="2"
+      min_visibility_area="0.0, 0.0"
+      adaptive_time_limit="true"
+      fade_out_delete="true" />
+  </decal_sets>
+</base>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item id="sw_hut_thug_armor" name="Cartel Thug Tabard" mesh="sw_hut_thug_body" culture="Culture.hutt" weight="3.0" appearance="2" Type="BodyArmor" is_merchandise="false">
     <ItemComponent>
@@ -6,12 +6,7 @@
     </ItemComponent>
     <Flags Civilian="true" />
   </Item>
-  <Item id="sw_hut_thug_helmet" name="Cartel Headwrap" mesh="sw_hut_thug_helmet" culture="Culture.hutt" weight="0.3" appearance="2" Type="HeadArmor" is_merchandise="false">
-    <ItemComponent>
-      <Armor head_armor="7" covers_head="false" hair_cover_type="type2" beard_cover_type="none" modifier_group="cloth" material_type="Cloth" />
-    </ItemComponent>
-    <Flags Civilian="true" />
-  </Item>
+  
   <Item id="sw_hut_thug_gloves" name="Cartel Wrapped Gloves" mesh="sw_hut_thug_gloves" culture="Culture.hutt" weight="0.3" appearance="2" Type="HandArmor" is_merchandise="false">
     <ItemComponent>
       <Armor arm_armor="3" covers_hands="true" modifier_group="cloth" material_type="Cloth" />
@@ -84,12 +79,7 @@
     </ItemComponent>
     <Flags />
   </Item>
-  <Item id="sw_hut_enf_helmet" name="Cartel Enforcer Hood" mesh="sw_hut_enf_helmet" culture="Culture.hutt" weight="1.6" appearance="2" Type="HeadArmor" is_merchandise="false">
-    <ItemComponent>
-      <Armor head_armor="24" covers_head="false" hair_cover_type="all" beard_cover_type="none" modifier_group="leather" material_type="Leather" />
-    </ItemComponent>
-    <Flags />
-  </Item>
+  
   <Item id="sw_hut_enf_gloves" name="Cartel Enforcer Gloves" mesh="sw_hut_enf_gloves" culture="Culture.hutt" weight="1.0" appearance="2" Type="HandArmor" is_merchandise="false">
     <ItemComponent>
       <Armor arm_armor="14" covers_hands="true" modifier_group="leather" material_type="Leather" />
@@ -110,7 +100,7 @@
   </Item>
   <Item id="sw_hut_hvy_helmet" name="Cartel Heavy Visor Helmet" mesh="sw_hut_hvy_helmet" culture="Culture.hutt" weight="3.0" appearance="2" Type="HeadArmor" is_merchandise="false">
     <ItemComponent>
-      <Armor head_armor="40" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+      <Armor head_armor="40" covers_head="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
     </ItemComponent>
     <Flags />
   </Item>
@@ -408,12 +398,7 @@
     </ItemComponent>
     <Flags />
   </Item>
-  <Item id="sw_hut_dengar_helmet" name="Dengar's Head Wrap and Visor" mesh="sw_hut_dengar_helmet" culture="Culture.hutt" weight="1.8" appearance="2" is_merchandise="false" Type="HeadArmor">
-    <ItemComponent>
-      <Armor head_armor="34" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="leather" material_type="Leather" />
-    </ItemComponent>
-    <Flags />
-  </Item>
+  
   <Item id="sw_hut_dengar_gloves" name="Dengar's Gloves" mesh="sw_hut_dengar_gloves" culture="Culture.hutt" weight="0.6" appearance="2" is_merchandise="false" Type="HandArmor">
     <ItemComponent>
       <Armor arm_armor="16" covers_hands="true" modifier_group="leather" material_type="Leather" />
@@ -1100,9 +1085,9 @@
     </ItemComponent>
     <Flags />
   </Item>
-  <Item id="sw_jawa_ionblaster" name="Jawa Ion Blaster" value="600" body_name="bo_cross_bow_heavy" mesh="sw_jawa_ionblaster" culture="Culture.hutt" weight="2.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.294, 0.008, -0.045" is_merchandise="false">
+  <Item id="sw_jawa_ionblaster" name="Jawa Ion Blaster" value="900" body_name="bo_cross_bow_heavy" mesh="sw_jawa_ionblaster" culture="Culture.hutt" weight="2.8" appearance="0.8" difficulty="0" Type="Crossbow" AmmoOffset="0.0, 0.065, 0.36" item_holsters="crossbow_back:bow_hip:mace_right_hip:bow_hip_2" holster_position_shift="-0.294, 0.008, -0.045" is_merchandise="false">
     <ItemComponent>
-      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="70" speed_rating="80" missile_speed="180" weapon_length="61" accuracy="86" thrust_damage="66" thrust_damage_type="Pierce" item_usage="swsc_hemp_original_rifle" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, -0.075, 0.06" rotation="0, 0, 0">
+      <Weapon weapon_class="Crossbow" ammo_class="Bolt" ammo_limit="30" thrust_speed="28" speed_rating="32" missile_speed="180" weapon_length="61" accuracy="86" thrust_damage="66" thrust_damage_type="Pierce" item_usage="swsc_hemp_original_rifle" physics_material="wood_weapon" center_of_mass="0,0,0.1" position="0, -0.075, 0.06" rotation="0, 0, 0">
         <WeaponFlags RangedWeapon="true" HasString="true" CanPenetrateShield="true" NotUsableWithOneHand="false" TwoHandIdleOnMount="true" MultiplePenetration="true" />
       </Weapon>
     </ItemComponent>
@@ -1115,7 +1100,7 @@
     <Flags />
   </Item><Item id="sc_hut_hvy_helmet_visual" name="Cartel Enforcer Helmet" mesh="sw_hut_hvy_helmet" culture="Culture.hutt" weight="0" appearance="2" Type="HeadArmor" is_merchandise="false">
     <ItemComponent>
-      <Armor head_armor="0" covers_head="true" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
+      <Armor head_armor="0" covers_head="false" hair_cover_type="all" beard_cover_type="all" modifier_group="plate" material_type="Plate" />
     </ItemComponent>
     <Flags />
   </Item></Items>
