@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
-	<NPCCharacter id="swsc_b2_super_battle_droid" race="b2_droid" default_group="Ranged" level="31" name="B2 Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
+	<NPCCharacter id="swsc_b2_super_battle_droid" race="b2_droid" default_group="Ranged" level="36" name="B2 Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
 		<face>
 			<face_key_template value="BodyProperty.fighter_empire" />
 		</face>
@@ -35,7 +35,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="swsc_b2_damaged" race="b2_droid" default_group="Ranged" level="23" name="B2 Damaged Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
+	<NPCCharacter id="swsc_b2_damaged" race="b2_droid" default_group="Ranged" level="26" name="B2 Damaged Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
 		<face>
 			<face_key_template value="BodyProperty.fighter_empire" />
 		</face>
@@ -73,7 +73,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="swsc_b2_standard" race="b2_droid" default_group="Ranged" level="27" name="B2 Standard Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
+	<NPCCharacter id="swsc_b2_standard" race="b2_droid" default_group="Ranged" level="31" name="B2 Standard Super Battle Droid" occupation="Soldier" culture="Culture.separatist">
 		<face>
 			<face_key_template value="BodyProperty.fighter_empire" />
 		</face>

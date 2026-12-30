@@ -34,11 +34,11 @@
         <!--Character & Party Lists Toggle-->
         <Widget Id="ToggleButton" VisualDefinition="CharacterPartyExtension" DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" PositionXOffset="!RightPanel.Width.Negative.WithPadding" PositionYOffset="-400">
           <Children>
-            <SettlementMenuPartyCharacterListsButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="348" SuggestedHeight="55" Sprite="BlankWhiteSquare_9" CharacterListButtonBrush="SC.Reskin.SettlementOverlay.CharacterList.Button" CharactersList="..\..\TopListPanel\RightPanel\CharacterList" ChildCharactersList="ChildCharactersList" ChildPartiesList="ChildPartiesList" MaxNumOfVisuals="7" PartiesList="..\..\TopListPanel\RightPanel\PartyList" PartyListButtonBrush="SC.Reskin.SettlementOverlay.PartyList.Button" VisualsList="VisualsList" GamepadNavigationIndex="7" Color="#202831EC">
+            <SettlementMenuPartyCharacterListsButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="348" SuggestedHeight="55" Sprite="BlankWhiteSquare_9" CharacterListButtonBrush="SC.Reskin.SettlementOverlay.CharacterList.Button" CharactersList="..\..\TopListPanel\RightPanel\CharacterList" ChildCharactersList="ChildCharactersList" ChildPartiesList="ChildPartiesList" MaxNumOfVisuals="7" PartiesList="..\..\TopListPanel\RightPanel\PartyList" PartyListButtonBrush="SC.Reskin.SettlementOverlay.PartyList.Button" VisualsList="VisualsList" GamepadNavigationIndex="7" Color="#191919F5">
               <Children>
                 <ListPanel Id="ChildPartiesList" DataSource="{PartyList}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="10" ClipContents="true" StackLayout.LayoutMethod="HorizontalLeftToRight">
                   <ItemTemplate>
-                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" VerticalAlignment="Center" MarginLeft="!CharacterParties.List.Item.HorizontalMargin" MarginRight="!CharacterParties.List.Item.HorizontalMargin" MarginTop="0" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="#090C10FF">
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" VerticalAlignment="Center" MarginLeft="!CharacterParties.List.Item.HorizontalMargin" MarginRight="!CharacterParties.List.Item.HorizontalMargin" MarginTop="0" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="#191919FF">
                       <Children>
                         <ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" />
                         <!-- Quest Markers -->
@@ -53,7 +53,7 @@
                 </ListPanel>
                 <ListPanel Id="ChildCharactersList" DataSource="{CharacterList}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="10" ClipContents="true" StackLayout.LayoutMethod="HorizontalLeftToRight">
                   <ItemTemplate>
-                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" VerticalAlignment="Center" MarginLeft="!CharacterParties.List.Item.HorizontalMargin" MarginRight="!CharacterParties.List.Item.HorizontalMargin" MarginTop="0" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="#090C10FF">
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" VerticalAlignment="Center" MarginLeft="!CharacterParties.List.Item.HorizontalMargin" MarginRight="!CharacterParties.List.Item.HorizontalMargin" MarginTop="0" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="#191919FF">
                       <Children>
                         <ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" />
                         <!-- Quest Markers -->
@@ -74,8 +74,9 @@
         <ListPanel Id="TopListPanel" VisualDefinition="TopPanel" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" PositionYOffset="-400">
           <Children>
             <!--Left Panel-->
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!LeftPanel.Height" HorizontalAlignment="Left" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#202831EC">
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="!LeftPanel.Height" HorizontalAlignment="Left" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#191919F5">
               <Children>
+<Widget DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="sc_ui_frame_standard_9_slice" Color="#E7E7E7FF" AlphaFactor="0.50" /><Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="3" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="14" MarginBottom="4" Sprite="BlankWhiteSquare_9" Color="#E7E7E7FF" AlphaFactor="0.75" /><Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="3" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="47" MarginBottom="4" Sprite="BlankWhiteSquare_9" Color="#E7E7E7FF" AlphaFactor="0.60" />
                 <NavigationScopeTargeter ScopeID="SettlementOverlayTooltipsScope" ScopeParent="..\SettlementOverlayTooltips" ScopeMovements="Horizontal" RightNavigationScope="SettlementOverlayToggleScope" ExtendDiscoveryAreaRight="-350" />
                 <Widget Id="SettlementOverlayTooltips" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="16">
                   <Children>
@@ -86,7 +87,7 @@
                         <!--Walls Label-->
                         <ListPanel Id="WallsLevel" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" IsVisible="@IsFortification" HorizontalAlignment="Center" MarginTop="8" StackLayout.LayoutMethod="VerticalTopToBottom" SuggestedWidth="56" VerticalAlignment="Top" MarginLeft="12">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true">
                               <Children>
                                 <SettlementOverlayWallIconBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Brush="SC.City.WallsIcon" WallsLevel="@WallsLevel" GamepadNavigationIndex="0" VerticalAlignment="Center" />
                               </Children>
@@ -98,7 +99,7 @@
                         <!--Shipyard-->
                         <ListPanel Id="ShipyardLevel" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" IsVisible="@IsShipyardEnabled" HorizontalAlignment="Center" MarginTop="8" MarginLeft="12" StackLayout.LayoutMethod="VerticalTopToBottom" SuggestedWidth="56" VerticalAlignment="Top">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true">
                               <Children>
                                 <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_6" GamepadNavigationIndex="1" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -110,7 +111,7 @@
                         <!--Garrison Label-->
                         <ListPanel DataSource="{GarrisonHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" MarginTop="8" SuggestedWidth="56" VerticalAlignment="Top" HorizontalAlignment="Center">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
                               <Children>
                                 <Widget DataSource="{..}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_1" IsVisible="@IsFortification" GamepadNavigationIndex="2" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -127,7 +128,7 @@
                         <!--Militia Label-->
                         <ListPanel DataSource="{MilitasHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" StackLayout.LayoutMethod="VerticalTopToBottom" MarginTop="8" SuggestedWidth="56" VerticalAlignment="Top" HorizontalAlignment="Center">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true">
                               <Children>
                                 <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_3" GamepadNavigationIndex="3" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -143,7 +144,7 @@
                         <!--Food Label-->
                         <ListPanel DataSource="{RemainingFoodHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" MarginTop="8" SuggestedWidth="56" VerticalAlignment="Top" HorizontalAlignment="Center">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
                               <Children>
                                 <Widget DataSource="{..}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_2" IsVisible="@IsFortification" GamepadNavigationIndex="4" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -159,7 +160,7 @@
                         <!--Prosperity Label-->
                         <ListPanel DataSource="{ProsperityHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" MarginTop="8" SuggestedWidth="56" VerticalAlignment="Top" HorizontalAlignment="Center">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true">
                               <Children>
                                 <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_0" GamepadNavigationIndex="5" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -175,7 +176,7 @@
                         <!--Loyalty Label-->
                         <ListPanel DataSource="{LoyaltyHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" MarginTop="8" SuggestedWidth="56" VerticalAlignment="Top" HorizontalAlignment="Center">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
                               <Children>
                                 <Widget DataSource="{..}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_7" IsVisible="@IsFortification" GamepadNavigationIndex="6" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -191,7 +192,7 @@
                         <!--Security Label-->
                         <ListPanel DataSource="{SecurityHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" MarginTop="8" SuggestedWidth="56" VerticalAlignment="Top" HorizontalAlignment="Center">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
+                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true" IsVisible="@IsFortification">
                               <Children>
                                 <Widget DataSource="{..}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_4" IsVisible="@IsFortification" GamepadNavigationIndex="7" Color="#FFFFFFFF" VerticalAlignment="Center" />
                               </Children>
@@ -209,7 +210,7 @@
                           <Children>
                             <ListPanel DataSource="{CrimeHint}" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" SuggestedWidth="56" VerticalAlignment="Top" MarginTop="8">
                               <Children>
-                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#090C10FF" DoNotAcceptEvents="true">
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#191919FF" DoNotAcceptEvents="true">
                                   <Children>
                                     <Widget DataSource="{..}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" HorizontalAlignment="Center" Sprite="sc_maphud_icon_4" GamepadNavigationIndex="8" Color="#FFFFFFFF" VerticalAlignment="Center" />
                                   </Children>
@@ -233,8 +234,9 @@
             </Widget>
             <!--Right Panel-->
             <NavigationScopeTargeter ScopeID="SettlementOverlayPartiesScope" ScopeParent="..\RightPanel" ScopeMovements="Horizontal" IsDefaultNavigationScope="true" NavigateFromScopeEdges="true" LeftNavigationScope="SettlementOverlayToggleScope" />
-            <Widget Id="RightPanel" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!RightPanel.Width" SuggestedHeight="!RightPanel.Height" HorizontalAlignment="Right" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#202831EC">
+            <Widget Id="RightPanel" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!RightPanel.Width" SuggestedHeight="!RightPanel.Height" HorizontalAlignment="Right" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#191919F5">
               <Children>
+<Widget DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="sc_ui_frame_standard_9_slice" Color="#E7E7E7FF" AlphaFactor="0.50" /><Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="3" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="14" MarginBottom="4" Sprite="BlankWhiteSquare_9" Color="#E7E7E7FF" AlphaFactor="0.75" /><Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="3" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="47" MarginBottom="4" Sprite="BlankWhiteSquare_9" Color="#E7E7E7FF" AlphaFactor="0.60" />
                 <ContainerPageControlWidget Id="CharacterList" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="150" MarginLeft="60" MarginTop="10" Container="CharacterList" ItemPerPage="6" LoopNavigation="true" NextPageButton="NextButton" PageText="PageText">
                   <Children>
                     <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren">

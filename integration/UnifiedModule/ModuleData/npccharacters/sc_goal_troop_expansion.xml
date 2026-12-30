@@ -407,7 +407,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_saboteur" name="BX Saboteur Droid" race="bx_droid" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_saboteur" name="BX Saboteur Droid" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -439,7 +439,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_assassin" name="BX Assassin Droid" race="bx_droid" level="30" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_assassin" name="BX Assassin Droid" race="bx_droid" level="36" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -471,7 +471,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_captain" name="BX Commando Droid Captain" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_captain" name="BX Commando Droid Captain" race="bx_droid" level="41" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -501,7 +501,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_security" name="BX Security Droid" race="bx_droid" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_security" name="BX Security Droid" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -533,7 +533,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_diplomat" name="BX Diplomat Droid" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_diplomat" name="BX Diplomat Droid" race="bx_droid" level="36" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -563,7 +563,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_scout" name="BX Scout Droid" race="bx_droid" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_scout" name="BX Scout Droid" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -595,7 +595,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_bx_scout_veteran" name="BX Scout Droid Veteran" race="bx_droid" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
+  <NPCCharacter id="sc_goal_bx_scout_veteran" name="BX Scout Droid Veteran" race="bx_droid" level="36" default_group="Ranged" occupation="Soldier" culture="Culture.separatist">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1143,7 +1143,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_merc_1" name="Veteran Mercenary" level="15" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_merc_1" name="Veteran Mercenary" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1179,7 +1179,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_merc_2" name="Elite Mercenary" level="19" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_merc_2" name="Elite Mercenary" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1212,7 +1212,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_merc_3" name="Bounty Hunter" level="23" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_merc_3" name="Bounty Hunter" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1247,7 +1247,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_merc_4" name="Veteran Bounty Hunter" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_merc_4" name="Veteran Bounty Hunter" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1282,7 +1282,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_merc_5" name="Class One Bounty Hunter" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_merc_5" name="Class One Bounty Hunter" level="36" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1350,7 +1350,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_assassin_1" name="Veteran Assassin" level="24" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_assassin_1" name="Veteran Assassin" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1385,7 +1385,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_assassin_2" name="Elite Assassin" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_assassin_2" name="Elite Assassin" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1420,7 +1420,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_assassin_3" name="Master Assassin" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_assassin_3" name="Master Assassin" level="36" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1488,7 +1488,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_black_sun_1" name="Black Sun Guard" level="15" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_black_sun_1" name="Black Sun Guard" level="16" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1523,7 +1523,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_black_sun_2" name="Black Sun Guard Veteran" level="19" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_black_sun_2" name="Black Sun Guard Veteran" level="21" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1558,7 +1558,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_black_sun_3" name="Black Sun Enforcer" level="23" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_black_sun_3" name="Black Sun Enforcer" level="26" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1593,7 +1593,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_black_sun_4" name="Black Sun Enforcer Veteran" level="27" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_black_sun_4" name="Black Sun Enforcer Veteran" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
@@ -1628,7 +1628,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_goal_black_sun_5" name="Black Sun Champion" level="31" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
+  <NPCCharacter id="sc_goal_black_sun_5" name="Black Sun Champion" level="36" default_group="Ranged" occupation="Soldier" culture="Culture.hutt">
     <face>
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>

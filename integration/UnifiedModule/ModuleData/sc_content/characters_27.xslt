@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
   <xsl:output method="xml" omit-xml-declaration="yes" />
   <xsl:template match="@*|node()">
@@ -19,7 +19,7 @@
         <skill id="Riding" value="20" />
         <skill id="Throwing" value="70" />
         <skill id="TwoHanded" value="60" />
-      </skills>
+      <skill id="Crossbow" value="48" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
         <upgrade_target id="NPCCharacter.weequay_pirates_chief" />
@@ -36,45 +36,45 @@
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -91,7 +91,7 @@
         <skill id="Riding" value="20" />
         <skill id="Throwing" value="70" />
         <skill id="TwoHanded" value="60" />
-      </skills>
+      <skill id="Crossbow" value="48" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
         <upgrade_target id="NPCCharacter.weequay_pirates_chief" />
@@ -108,45 +108,45 @@
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -163,7 +163,7 @@
         <skill id="Riding" value="30" />
         <skill id="Throwing" value="30" />
         <skill id="TwoHanded" value="10" />
-      </skills>
+      <skill id="Crossbow" value="33" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -174,80 +174,80 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -264,7 +264,7 @@
         <skill id="Riding" value="20" />
         <skill id="Throwing" value="70" />
         <skill id="TwoHanded" value="60" />
-      </skills>
+      <skill id="Crossbow" value="48" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
         <upgrade_target id="NPCCharacter.weequay_pirates_chief" />
@@ -281,45 +281,45 @@
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -336,7 +336,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -348,60 +348,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -418,7 +418,7 @@
         <skill id="Riding" value="30" />
         <skill id="Throwing" value="30" />
         <skill id="TwoHanded" value="10" />
-      </skills>
+      <skill id="Crossbow" value="33" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -429,80 +429,80 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -519,7 +519,7 @@
         <skill id="Riding" value="20" />
         <skill id="Throwing" value="70" />
         <skill id="TwoHanded" value="60" />
-      </skills>
+      <skill id="Crossbow" value="48" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
         <upgrade_target id="NPCCharacter.weequay_pirates_chief" />
@@ -536,45 +536,45 @@
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -591,7 +591,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -603,60 +603,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -673,7 +673,7 @@
         <skill id="Riding" value="30" />
         <skill id="Throwing" value="30" />
         <skill id="TwoHanded" value="10" />
-      </skills>
+      <skill id="Crossbow" value="33" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -684,80 +684,80 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -774,7 +774,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -786,60 +786,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -856,7 +856,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -868,60 +868,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -938,7 +938,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -950,60 +950,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1020,7 +1020,7 @@
         <skill id="Riding" value="20" />
         <skill id="Throwing" value="70" />
         <skill id="TwoHanded" value="60" />
-      </skills>
+      <skill id="Crossbow" value="48" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
         <upgrade_target id="NPCCharacter.weequay_pirates_chief" />
@@ -1037,45 +1037,45 @@
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1092,7 +1092,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -1104,60 +1104,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1173,7 +1173,7 @@
         <skill id="TwoHanded" value="50" />
         <skill id="Polearm" value="50" />
         <skill id="Bow" value="60" />
-        <skill id="Crossbow" value="20" />
+        <skill id="Crossbow" value="78" />
         <skill id="Throwing" value="150" />
       </skills>
       <upgrade_targets />
@@ -1184,16 +1184,16 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.ancient_vibrosword" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1209,7 +1209,7 @@
         <skill id="TwoHanded" value="50" />
         <skill id="Polearm" value="50" />
         <skill id="Bow" value="60" />
-        <skill id="Crossbow" value="20" />
+        <skill id="Crossbow" value="78" />
         <skill id="Throwing" value="150" />
       </skills>
       <upgrade_targets />
@@ -1220,16 +1220,16 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.ancient_vibrosword" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1245,7 +1245,7 @@
         <skill id="TwoHanded" value="50" />
         <skill id="Polearm" value="50" />
         <skill id="Bow" value="60" />
-        <skill id="Crossbow" value="20" />
+        <skill id="Crossbow" value="78" />
         <skill id="Throwing" value="150" />
       </skills>
       <upgrade_targets />
@@ -1256,16 +1256,16 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.ancient_vibrosword" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1282,7 +1282,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -1294,60 +1294,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1363,7 +1363,7 @@
         <skill id="TwoHanded" value="50" />
         <skill id="Polearm" value="50" />
         <skill id="Bow" value="60" />
-        <skill id="Crossbow" value="20" />
+        <skill id="Crossbow" value="78" />
         <skill id="Throwing" value="150" />
       </skills>
       <upgrade_targets />
@@ -1374,16 +1374,16 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item2" id="Item.ancient_vibrosword" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1400,7 +1400,7 @@
         <skill id="Riding" value="30" />
         <skill id="Throwing" value="30" />
         <skill id="TwoHanded" value="10" />
-      </skills>
+      <skill id="Crossbow" value="33" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -1411,80 +1411,80 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1501,7 +1501,7 @@
         <skill id="Riding" value="120" />
         <skill id="Throwing" value="120" />
         <skill id="TwoHanded" value="100" />
-      </skills>
+      <skill id="Crossbow" value="63" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.sc_guard_mandalorian" />
       </upgrade_targets>
@@ -1513,60 +1513,60 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item2" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item3" id="Item.ancient_vibrosword" />
+          
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Cape" id="Item.dw_pauldrons_t3" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>

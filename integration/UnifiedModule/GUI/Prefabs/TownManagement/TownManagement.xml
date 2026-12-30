@@ -22,7 +22,7 @@
 					<Children>
 
 						<!--Title Text Widget-->
-						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="590" SuggestedHeight="155" HorizontalAlignment="Center" VerticalAlignment="Top" PositionXOffset="6" PositionYOffset="-18" Sprite="sc_ui_frame_standard_9_slice" IsDisabled="true" Color="#E3ECF3FF">
+						<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="590" SuggestedHeight="155" HorizontalAlignment="Center" VerticalAlignment="Top" PositionXOffset="6" PositionYOffset="-18" Sprite="sc_ui_frame_standard_9_slice" IsDisabled="true" Color="#E7E7E7FF">
 							<Children>
 								<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-25" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="46" IsDisabled="true" Text="@ManageText" />
 							</Children>
@@ -98,7 +98,7 @@
 																<ListPanel Id="GovernorListPanel" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" StackLayout.LayoutMethod="VerticalTopToBottom">
 																	<Children>
 																		<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="SC.Reskin.TownManagement.Item.Title.Text" Text="@GovernorText" Brush.FontColor="#f4e1c4ff" />
-																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="341" SuggestedHeight="7" Sprite="BlankWhiteSquare_9" Color="#788B9DFF" />
+																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="341" SuggestedHeight="7" Sprite="BlankWhiteSquare_9" Color="#888888FF" />
 
 																		<!--Governor Button-->
 																		<NavigationScopeTargeter ScopeID="GovernorPanelScope" ScopeParent="..\GovernorSelectionButtonParent" IsDefaultNavigationScope="true" RightNavigationScope="ReserveScope" />
@@ -134,7 +134,7 @@
 																	</Children>
 																</ListPanel>
 
-																<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Top.VerticalDivider.Width" SuggestedHeight="!Top.VerticalDivider.Height" HorizontalAlignment="Right" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.5" Color="#788B9DFF" />
+																<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Top.VerticalDivider.Width" SuggestedHeight="!Top.VerticalDivider.Height" HorizontalAlignment="Right" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.5" Color="#888888FF" />
 															</Children>
 														</Widget>
 
@@ -165,7 +165,7 @@
 																		</Widget>
 
 																		<!--Vertical Seperator-->
-																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Top.VerticalDivider.Thin.Width" SuggestedHeight="!Top.VerticalDivider.Height" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" AlphaFactor="0.44" Color="#788B9DFF" />
+																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Top.VerticalDivider.Thin.Width" SuggestedHeight="!Top.VerticalDivider.Height" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" AlphaFactor="0.44" Color="#888888FF" />
 
 																		<!--Middle Right Panel-->
 																		<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
@@ -197,13 +197,13 @@
 														<Widget Id="ReservePanel" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="413" DataSource="{ReserveControl}" MarginTop="5">
 															<Children>
 
-																<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Top.VerticalDivider.Width" SuggestedHeight="!Top.VerticalDivider.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" AlphaFactor="0.5" Color="#788B9DFF" />
+																<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Top.VerticalDivider.Width" SuggestedHeight="!Top.VerticalDivider.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" AlphaFactor="0.5" Color="#888888FF" />
 
 																<ListPanel Id="ReserveListPanel" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" StackLayout.LayoutMethod="VerticalTopToBottom">
 																	<Children>
 
 																		<TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="SC.Reskin.TownManagement.Item.Title.Text" Text="@ReserveText" Brush.FontColor="#f4e1c4ff" />
-																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="341" SuggestedHeight="7" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#788B9DFF" />
+																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="341" SuggestedHeight="7" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#888888FF" />
 
 																		<ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="0">
 																			<Children>
@@ -229,7 +229,7 @@
 												</ListPanel>
 
 
-												<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="14" VerticalAlignment="Bottom" PositionYOffset="7" Sprite="BlankWhiteSquare_9" Color="#788B9DFF" />
+												<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="14" VerticalAlignment="Bottom" PositionYOffset="7" Sprite="BlankWhiteSquare_9" Color="#888888FF" />
 											</Children>
 										</Widget>
 
@@ -271,7 +271,7 @@
 
 																		<ScrollbarWidget Id="VerticalScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" VerticalAlignment="Center" MarginTop="15" MarginBottom="15" AlignmentAxis="Vertical" Handle="VerticalScrollbarHandle" IsVisible="false" MaxValue="100" MinValue="0">
 																			<Children>
-																				<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#5C7184FF" />
+																				<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#555555FF" />
 																				<ImageWidget Id="VerticalScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="10" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" IsVisible="false" />
 																			</Children>
 																		</ScrollbarWidget>
@@ -303,7 +303,7 @@
 																		</ScrollablePanel>
 																		<ScrollbarWidget Id="VerticalScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" VerticalAlignment="Center" MarginTop="15" MarginBottom="15" AlignmentAxis="Vertical" Handle="VerticalScrollbarHandle" IsVisible="false" MaxValue="100" MinValue="0">
 																			<Children>
-																				<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#5C7184FF" />
+																				<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#555555FF" />
 																				<ImageWidget Id="VerticalScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="10" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" IsVisible="false" />
 																			</Children>
 																		</ScrollbarWidget>
@@ -318,7 +318,7 @@
 														</ListPanel>
 
 														<!--Vertical Seperator-->
-														<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Top.VerticalDivider.Thin.Width" HorizontalAlignment="Right" VerticalAlignment="Top" PositionYOffset="-7" Sprite="BlankWhiteSquare_9" AlphaFactor="0.7" VerticalFlip="true" Color="#788B9DFF" />
+														<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Top.VerticalDivider.Thin.Width" HorizontalAlignment="Right" VerticalAlignment="Top" PositionYOffset="-7" Sprite="BlankWhiteSquare_9" AlphaFactor="0.7" VerticalFlip="true" Color="#888888FF" />
 
 														<ListPanel DataSource="{CurrentSelectedProject}" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="390" HorizontalAlignment="Right" StackLayout.LayoutMethod="VerticalTopToBottom">
 															<Children>
@@ -365,7 +365,7 @@
 														</ListPanel>
 
 														<!--Vertical Seperator-->
-														<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Top.VerticalDivider.Thin.Width" HorizontalAlignment="Right" VerticalAlignment="Top" PositionYOffset="-7" Sprite="BlankWhiteSquare_9" AlphaFactor="0.7" VerticalFlip="true" Color="#788B9DFF" />
+														<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Top.VerticalDivider.Thin.Width" HorizontalAlignment="Right" VerticalAlignment="Top" PositionYOffset="-7" Sprite="BlankWhiteSquare_9" AlphaFactor="0.7" VerticalFlip="true" Color="#888888FF" />
 
 														<!--Queue Vertical List-->
 														<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="95" HorizontalAlignment="Right" MarginRight="5">
@@ -439,7 +439,7 @@
 
 																<ScrollbarWidget Id="VerticalScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" VerticalAlignment="Center" MarginTop="15" MarginBottom="15" AlignmentAxis="Vertical" Handle="VerticalScrollbarHandle" IsVisible="false" MaxValue="100" MinValue="0">
 																	<Children>
-																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#5C7184FF" />
+																		<Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" AlphaFactor="0.2" Color="#555555FF" />
 																		<ImageWidget Id="VerticalScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="10" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" IsVisible="false" />
 																	</Children>
 																</ScrollbarWidget>
@@ -465,7 +465,7 @@
 				<ReservePopup Id="ReservePopup" DataSource="{ReserveControl}" DoNotAcceptEvents="true" IsVisible="@IsEnabled" />
 				<GovernorSelectionPopup Id="GovernorSelectionPopup" Parameter.PopupDataSource="{GovernorSelection}" DoNotAcceptEvents="true" IsVisible="@IsSelectingGovernor" PopupParentWidget="..\TownManagementPopup\InnerPanel\ManagementPlacementList\TopHalf\TopHalfListPanel\GovernorPanel\GovernorListPanel\GovernorSelectionButtonParent\GovernorSelectionButton" />
 
-				<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" AlphaFactor="!Reference.AlphaFactor" IsEnabled="false" Color="#465767F5" />
+				<Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" AlphaFactor="!Reference.AlphaFactor" IsEnabled="false" Color="#292929F5" />
 			</Children>
 		</Widget>
 	</Window>

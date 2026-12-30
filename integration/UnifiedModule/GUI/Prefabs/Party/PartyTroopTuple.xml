@@ -78,7 +78,7 @@
 				<InventoryTupleExtensionControlsWidget Id="Extension" VisualDefinition="Extension" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Toggle.Width" SuggestedHeight="!Extension.Hidden.Height" HorizontalAlignment="Center" MarginTop="!Extension.Hidden.MarginTop" ClipContents="true" IsDisabled="true" IsHidden="@IsMainHero" DoNotAcceptNavigation="true" TransferSlider="ExtensionCarrier\SliderParent\TransferSlider" IncreaseDecreaseButtonsParent="ExtensionCarrier\SliderParent\BottomLeftStack" ButtonCarrier="ExtensionCarrier\ButtonCarrier" NavigationParent="..\Main">
           <Children>
 
-            <Widget Id="ExtensionCarrier" DataSource="{TradeData}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Extension.Width" SuggestedHeight="!Extension.Height" HorizontalAlignment="Center" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" ExtendLeft="16" ExtendRight="16" Color="#465767F5">
+            <Widget Id="ExtensionCarrier" DataSource="{TradeData}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Extension.Width" SuggestedHeight="!Extension.Height" HorizontalAlignment="Center" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" ExtendLeft="16" ExtendRight="16" Color="#292929F5">
               <Children>
 
                 <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Button.Transfer.Width" SuggestedHeight="!Button.Transfer.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="9" MarginBottom="26" Brush="Party.TroopTuple.Extension.TransferButton" Command.Click="ExecuteApplyTransaction" IsEnabled="@IsExchangeAvailable" IsVisible="false" />
@@ -112,9 +112,9 @@
                     <InventoryTwoWaySliderWidget Id="TransferSlider" DoNotUpdateHandleSize="true" IsDiscrete="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" MarginTop="15" SuggestedHeight="21" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="80" BaseValueInt="@InitialThisStock" ChangeFillWidget="ChangeFill" MinValueInt="0" MaxValueInt="@TotalStock" ValueInt="@ThisStock" Handle="SliderHandle" Filler="Filler" Command.OnValueChange="ExecuteApplyTransaction" IncreaseStockButtonWidget="..\BottomLeftStack\IncreaseStockButtonWidget" DecreaseStockButtonWidget="..\BottomLeftStack\DecreaseStockButtonWidget" UpdateValueOnScroll="False" IsEnabled="@IsTransfarable" Command.RemoveZeroCounts="ExecuteRemoveZeroCounts">
                       <Children>
                         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" VerticalAlignment="Center" Sprite="slider_fill_white_9" Color="#1D1D1BFF" />
-                        <Widget Id="Filler" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" VerticalAlignment="Center" Sprite="slider_fill_white_9" Color="#526D82FF" />
+                        <Widget Id="Filler" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" VerticalAlignment="Center" Sprite="slider_fill_white_9" Color="#555555FF" />
                         <BrushWidget Id="ChangeFill" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedHeight="21" VerticalAlignment="Center" Brush="Inventory.Tuple.Slider.ChangeFill" />
-                        <Widget Id="SliderHandle" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="21" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="SPGeneral\InventoryPartyExtension\Extension\SliderSeperator" Color="#E3ECF3FF" GamepadNavigationIndex="0" />
+                        <Widget Id="SliderHandle" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="21" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="SPGeneral\InventoryPartyExtension\Extension\SliderSeperator" Color="#E7E7E7FF" GamepadNavigationIndex="0" />
                         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" VerticalAlignment="Center" Sprite="SPGeneral\InventoryPartyExtension\Extension\slider_frame_slick" ExtendLeft="4" ExtendTop="4" ExtendRight="4" ExtendBottom="4" />
                       </Children>
                     </InventoryTwoWaySliderWidget>
@@ -171,7 +171,7 @@
                         <!-- Conformity Fillbar -->
                         <FillBarVerticalWidget Id="PrisonerConformityBarWidget" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" SuggestedHeight="40" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginLeft="10" MarginRight="-5" MarginTop="5" MarginBottom="20" Sprite="BlankWhiteSquare_9" Color="#00000066" FillWidget="FillWidget" CurrentAmount="@CurrentConformity" InitialAmount="@CurrentConformity" IsDirectionUpward="true" IsVisible="@IsRecruitablePrisoner" MaxAmount="@MaxConformity">
                           <Children>
-                            <Widget Id="FillWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" Color="#9CC5DCFF" />
+                            <Widget Id="FillWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" Color="#D1D1D1FF" />
                             <HintWidget DataSource="{TroopConformityTooltip}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false" />
                           </Children>
                         </FillBarVerticalWidget>
@@ -212,7 +212,7 @@
                         <!--XP Bar-->
                         <FillBarVerticalWidget Id="TroopXPBarWidget" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" SuggestedHeight="40" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginLeft="10" MarginTop="5" MarginBottom="20" Sprite="BlankWhiteSquare_9" Color="#00000066" FillWidget="FillWidget" InitialAmount="@CurrentXP" IsDirectionUpward="true" IsVisible="@IsUpgradableTroop" MaxAmount="@MaxXP">
                           <Children>
-                            <Widget Id="FillWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" Color="#9CC5DCFF" />
+                            <Widget Id="FillWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" Color="#D1D1D1FF" />
                             <HintWidget DataSource="{TroopXPTooltip}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false" />
                           </Children>
                         </FillBarVerticalWidget>
@@ -240,7 +240,7 @@
                             <!-- Scrollbar -->
                             <ScrollbarWidget Id="HorizontalScrollbar" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="7" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginLeft="10" MarginRight="10" MarginBottom="5" AlignmentAxis="Horizontal" Handle="HorizontalScrollbarHandle" MaxValue="100" MinValue="0">
                               <Children>
-                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" Sprite="BlankWhiteSquare" AlphaFactor="0.5" Color="#465767FF" ColorFactor="1.8" PositionYOffset="2" />
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" Sprite="BlankWhiteSquare" AlphaFactor="0.5" Color="#292929FF" ColorFactor="1.8" PositionYOffset="2" />
                                 <ImageWidget Id="HorizontalScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" MarginTop="1" MarginBottom="1" HorizontalAlignment="Center" Brush="Party.Scrollbar.Handle" />
                               </Children>
                             </ScrollbarWidget>

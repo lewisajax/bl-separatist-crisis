@@ -284,37 +284,37 @@
         <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
         <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
         <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_scout_armor" />
         <equipment slot="Head" id="Item.sw_tsk_scout_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_scout_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_hemp_tusken_raider" />
@@ -349,37 +349,37 @@
         <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
         <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
         <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_raider_armor" />
         <equipment slot="Head" id="Item.sw_tsk_raider_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_raider_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_hemp_tusken_warrior" />
@@ -415,37 +415,37 @@
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_hemp_tusken_chief" />
@@ -463,7 +463,7 @@
       <skill id="Riding" value="75" />
       <skill id="Throwing" value="75" />
       <skill id="TwoHanded" value="75" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
     </skills>
     <Equipments>
       <EquipmentRoster civilian="true">
@@ -478,29 +478,29 @@
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_warrior_armor" />
         <equipment slot="Head" id="Item.sw_tsk_warrior_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_warrior_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
     </Equipments>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.sc_hemp_tusken_chief" />
@@ -535,37 +535,37 @@
         <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
         <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
         <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
       <EquipmentRoster>
         <equipment slot="Body" id="Item.sw_tsk_chief_armor" />
         <equipment slot="Head" id="Item.sw_tsk_chief_mask" />
         <equipment slot="Leg" id="Item.sw_tsk_chief_boots" />
         <equipment slot="Gloves" id="Item.sw_tsk_gloves" />
-        <equipment slot="Item0" id="Item.a_280_rifle" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
-        <equipment slot="Item2" id="Item.sw_gaffi_1h" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.sw_gaffi_1h" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="sc_hemp_wookiee_recruit" name="Wookiee Recruit" level="11" occupation="Soldier" default_group="Ranged" culture="Culture.republic" race="wookiee">
@@ -710,7 +710,7 @@
       <face_key_template value="BodyProperty.fighter_empire" />
     </face>
     <skills>
-      <skill id="Crossbow" value="15" />
+      <skill id="Crossbow" value="20" />
       <skill id="OneHanded" value="15" />
       <skill id="Athletics" value="15" />
     </skills>
@@ -720,10 +720,10 @@
         <equipment slot="Head" id="Item.sw_jawa_hood_brown" />
         <equipment slot="Leg" id="Item.sw_jawa_boots" />
         <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
-        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
-        <equipment slot="Item2" id="Item.swept_vibrodagger" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_blue" /><equipment slot="Item2" id="Item.sw_jawa_ionblaster" /><equipment slot="Item3" id="Item.swept_vibrodagger" /></EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_jawa_robe_brown" />
         <equipment slot="Head" id="Item.sw_jawa_hood_brown" />
@@ -753,10 +753,10 @@
         <equipment slot="Head" id="Item.sw_jawa_hood_tan" />
         <equipment slot="Leg" id="Item.sw_jawa_boots" />
         <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
-        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
-        <equipment slot="Item2" id="Item.swept_vibrodagger" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_blue" /><equipment slot="Item2" id="Item.sw_jawa_ionblaster" /><equipment slot="Item3" id="Item.swept_vibrodagger" /></EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_jawa_robe_tan" />
         <equipment slot="Head" id="Item.sw_jawa_hood_tan" />
@@ -786,10 +786,10 @@
         <equipment slot="Head" id="Item.sw_jawa_hood_dark" />
         <equipment slot="Leg" id="Item.sw_jawa_boots" />
         <equipment slot="Gloves" id="Item.sw_jawa_gloves" />
-        <equipment slot="Item0" id="Item.sw_jawa_ionblaster" />
-        <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
-        <equipment slot="Item2" id="Item.swept_vibrodagger" />
-      </EquipmentRoster>
+        
+        
+        
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_blue" /><equipment slot="Item2" id="Item.sw_jawa_ionblaster" /><equipment slot="Item3" id="Item.swept_vibrodagger" /></EquipmentRoster>
       <EquipmentRoster civilian="true">
         <equipment slot="Body" id="Item.sw_jawa_robe_dark" />
         <equipment slot="Head" id="Item.sw_jawa_hood_dark" />

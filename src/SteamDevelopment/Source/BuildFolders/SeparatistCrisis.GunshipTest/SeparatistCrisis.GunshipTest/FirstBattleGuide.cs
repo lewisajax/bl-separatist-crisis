@@ -14,18 +14,30 @@ using TaleWorlds.MountAndBlade;
 namespace SeparatistCrisis.GunshipTest;
 
 // The native inquiry dialog handles input and pauses the active game state.
-// A local acknowledgement applies across campaigns and custom battles.
+// Acknowledgement is scoped to the unique campaign ID; custom battles have a separate marker.
 internal sealed class FirstBattleGuide : MissionLogic
 {
     private static bool acknowledged;
-    private static readonly string Marker = Path.Combine(
+    private static string Marker = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
         "SeparatistCrisis", "battle-guide-v1.acknowledged");
     private float readyTime;
     private bool offered, excluded;
 
+    private static void RefreshMarker()
+    {
+        var id = Campaign.Current?.UniqueGameId;
+        if (string.IsNullOrEmpty(id)) id = "custom";
+        var path = Path.Combine(Path.GetDirectoryName(Marker), "battle-guide-v2-" + id + ".acknowledged");
+        if (Marker != path)
+        {
+            Marker = path;
+            acknowledged = false;
+        }
+    }
     private static bool HasAcknowledged()
     {
+        RefreshMarker();
         if (acknowledged) return true;
         try { acknowledged = File.Exists(Marker); }
         catch (Exception ex) { Debug.Print("[SC Battle Guide] Read acknowledgement: " + ex.Message); }
@@ -53,6 +65,7 @@ internal sealed class FirstBattleGuide : MissionLogic
     }
     private static void Acknowledge()
     {
+        RefreshMarker();
         acknowledged = true;
         try
         {

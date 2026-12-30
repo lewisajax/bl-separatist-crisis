@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
   <xsl:output method="xml" omit-xml-declaration="yes" />
   <xsl:template match="@*|node()">
@@ -1654,7 +1654,7 @@
         <skill id="Riding" value="0" />
         <skill id="Throwing" value="40" />
         <skill id="TwoHanded" value="20" />
-      </skills>
+      <skill id="Crossbow" value="20" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -1667,97 +1667,97 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.swept_vibrodagger" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.swept_vibrodagger" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
+        <EquipmentRoster>
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1774,7 +1774,7 @@
         <skill id="Riding" value="0" />
         <skill id="Throwing" value="40" />
         <skill id="TwoHanded" value="20" />
-      </skills>
+      <skill id="Crossbow" value="20" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -1787,97 +1787,97 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.swept_vibrodagger" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.swept_vibrodagger" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
+        <EquipmentRoster>
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -1894,7 +1894,7 @@
         <skill id="Riding" value="0" />
         <skill id="Throwing" value="40" />
         <skill id="TwoHanded" value="20" />
-      </skills>
+      <skill id="Crossbow" value="20" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -1907,97 +1907,97 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.swept_vibrodagger" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.swept_vibrodagger" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
+        <EquipmentRoster>
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -2014,7 +2014,7 @@
         <skill id="Riding" value="0" />
         <skill id="Throwing" value="40" />
         <skill id="TwoHanded" value="20" />
-      </skills>
+      <skill id="Crossbow" value="20" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -2027,97 +2027,97 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.swept_vibrodagger" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.swept_vibrodagger" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
+        <EquipmentRoster>
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -2134,7 +2134,7 @@
         <skill id="Riding" value="0" />
         <skill id="Throwing" value="40" />
         <skill id="TwoHanded" value="20" />
-      </skills>
+      <skill id="Crossbow" value="20" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -2147,97 +2147,97 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.swept_vibrodagger" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.swept_vibrodagger" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
+        <EquipmentRoster>
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -2254,7 +2254,7 @@
         <skill id="Riding" value="0" />
         <skill id="Throwing" value="40" />
         <skill id="TwoHanded" value="20" />
-      </skills>
+      <skill id="Crossbow" value="20" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -2267,97 +2267,97 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.swept_vibrodagger" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.swept_vibrodagger" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
-          <equipment slot="Item2" id="Item.blaster_bolt_medium_red" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
+        <EquipmentRoster>
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.bd1_cutter_vibroax" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.bd1_cutter_vibroax" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>
@@ -2437,7 +2437,7 @@
         <skill id="Riding" value="30" />
         <skill id="Throwing" value="30" />
         <skill id="TwoHanded" value="10" />
-      </skills>
+      <skill id="Crossbow" value="33" /></skills>
       <upgrade_targets>
         <upgrade_target id="NPCCharacter.republic_clone_riot_police" />
       </upgrade_targets>
@@ -2448,80 +2448,80 @@
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
-          <equipment slot="Body" id="Item.sc_civilian_suit" />
-          <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
-        <EquipmentRoster>
-          <equipment slot="Item0" id="Item.ancient_vibrosword" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-        </EquipmentRoster>
+          <equipment slot="Head" id="Item.sc_civilian_cap" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.ancient_vibrosword" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.clone_riot_baton" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          <equipment slot="Body" id="Item.sc_civilian_suit" />
+          <equipment slot="Leg" id="Item.sc_civilian_boots" />
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /></EquipmentRoster>
+        <EquipmentRoster>
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.clone_riot_baton" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.mandalorian_energy_shield" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /><equipment slot="Item3" id="Item.mandalorian_energy_shield" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.rally_master_lance" />
-          <equipment slot="Item1" id="Item.thermal_detonator" />
+          
+          
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
           <equipment slot="Head" id="Item.sc_civilian_cap" />
-        </EquipmentRoster>
+        <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.rally_master_lance" /></EquipmentRoster>
       </Equipments>
     </NPCCharacter>
   </xsl:template>

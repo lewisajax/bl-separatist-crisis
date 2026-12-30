@@ -5,16 +5,16 @@
     </Layers>
     <Styles>
       <Style Name="Default" FontSize="25">
-        <BrushLayer Name="Default" AlphaFactor="0.35" Color="#27313BFF" />
+        <BrushLayer Name="Default" AlphaFactor="0.35" Color="#303030FF" />
       </Style>
       <Style Name="Hovered">
-        <BrushLayer Name="Default" AlphaFactor="0.9" Color="#4A5C6DFF" />
+        <BrushLayer Name="Default" AlphaFactor="0.9" Color="#555555FF" />
       </Style>
       <Style Name="Pressed">
-        <BrushLayer Name="Default" AlphaFactor="1" Color="#354757FF" />
+        <BrushLayer Name="Default" AlphaFactor="1" Color="#404040FF" />
       </Style>
       <Style Name="Disabled">
-        <BrushLayer Name="Default" AlphaFactor="0.35" Color="#252932FF" />
+        <BrushLayer Name="Default" AlphaFactor="0.35" Color="#292929FF" />
       </Style>
     </Styles>
   </Brush>
@@ -40,14 +40,14 @@
       <Style Name="Default" FontColor="#FFFFFFFF" TextAlphaFactor="1" TextBlur="0" TextColorFactor="1.2" TextGlowColor="#EEE0C7FF" TextGlowRadius="0" TextOutlineAmount="0" TextOutlineColor="#EEE0C7FF" />
     </Styles>
   </Brush>
-  <Brush Name="SC.City.Items.Text.Pressed" Font="FiraSansExtraCondensed-Regular" FontSize="24" TextHorizontalAlignment="Left" TextVerticalAlignment="Center" FontColor="#D3DFEAFF">
+  <Brush Name="SC.City.Items.Text.Pressed" Font="FiraSansExtraCondensed-Regular" FontSize="24" TextHorizontalAlignment="Left" TextVerticalAlignment="Center" FontColor="#DFDFDFFF">
     <Styles>
-      <Style Name="Default" FontColor="#D3DFEAFF" TextAlphaFactor="0.5" TextBlur="0" TextColorFactor="1.4" TextGlowColor="#EEE0C7FF" TextGlowRadius="0" TextOutlineAmount="0" TextOutlineColor="#EEE0C7FF" />
+      <Style Name="Default" FontColor="#DFDFDFFF" TextAlphaFactor="0.5" TextBlur="0" TextColorFactor="1.4" TextGlowColor="#EEE0C7FF" TextGlowRadius="0" TextOutlineAmount="0" TextOutlineColor="#EEE0C7FF" />
     </Styles>
   </Brush>
-  <Brush Name="SC.City.Items.Text.Disabled" Font="FiraSansExtraCondensed-Regular" FontSize="24" TextHorizontalAlignment="Left" TextVerticalAlignment="Center" FontColor="#9AA3ADFF">
+  <Brush Name="SC.City.Items.Text.Disabled" Font="FiraSansExtraCondensed-Regular" FontSize="24" TextHorizontalAlignment="Left" TextVerticalAlignment="Center" FontColor="#A3A3A3FF">
     <Styles>
-      <Style Name="Default" FontColor="#9AA3ADFF" TextColorFactor="0.8" TextBlur="0" TextGlowColor="#EEE0C7FF" TextGlowRadius="0" TextOutlineAmount="0" TextOutlineColor="#EEE0C7FF" />
+      <Style Name="Default" FontColor="#A3A3A3FF" TextColorFactor="0.8" TextBlur="0" TextGlowColor="#EEE0C7FF" TextGlowRadius="0" TextOutlineAmount="0" TextOutlineColor="#EEE0C7FF" />
     </Styles>
   </Brush>
   <Brush Name="SC.City.WallsIcon">

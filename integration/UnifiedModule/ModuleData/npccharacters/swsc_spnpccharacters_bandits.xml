@@ -12,7 +12,7 @@
       <skill id="Riding" value="0" />
       <skill id="Throwing" value="40" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -24,97 +24,97 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_2haxe_1_t1" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_2haxe_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_hatchet_1_t1" />
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v2" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_hatchet_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.seax" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.bandit_leather_water_flask" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Gloves" id="Item.armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.seax" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_pickaxe_1_t1" />
+        
         <equipment slot="Body" id="Item.vlandia_bandit_c" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_pickaxe_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_hatchet_1_t1" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.torn_bandit_clothes" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_hatchet_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_pickaxe_1_t1" />
+        
         <equipment slot="Body" id="Item.bandit_gambeson" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.pilgrim_hood" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_pickaxe_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_sickle_1_t1" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Head" id="Item.pilgrim_hood" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_sickle_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v2" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_pitchfork_2_t1" />
+        
         <equipment slot="Body" id="Item.vlandia_bandit_c" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_pitchfork_2_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.small_spurred_axe_t2" />
+        
         <equipment slot="Body" id="Item.torn_bandit_clothes" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.small_spurred_axe_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.throwing_stone" />
+        
+        
         <equipment slot="Body" id="Item.bandit_gambeson" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_pitchfork_2_t1" />
-        <equipment slot="Item1" id="Item.throwing_stone" />
+        
+        
         <equipment slot="Body" id="Item.tattered_rags" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_pitchfork_2_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_hatchet_1_t1" />
-        <equipment slot="Item1" id="Item.throwing_stone" />
+        
+        
         <equipment slot="Body" id="Item.tattered_rags" />
         <equipment slot="Head" id="Item.pilgrim_hood" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Gloves" id="Item.armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_hatchet_1_t1" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.peasant_pickaxe_1_t1" />
-        <equipment slot="Item1" id="Item.throwing_stone" />
+        
+        
         <equipment slot="Body" id="Item.tattered_rags" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.peasant_pickaxe_1_t1" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="deserter" default_group="Infantry" name="{=C8DE6L73}Deserter" level="6" occupation="Bandit" culture="Culture.looters">
@@ -129,7 +129,7 @@
       <skill id="Riding" value="30" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="10" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -140,80 +140,80 @@
         <equipment slot="Horse" id="Item.sumpter_horse" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.iron_spatha_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v2" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.iron_spatha_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
-        <equipment slot="Item1" id="Item.western_riders_kite_shield" />
+        
+        
         <equipment slot="Body" id="Item.bandit_leather_water_flask" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Gloves" id="Item.armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.iron_spatha_sword_t2" /><equipment slot="Item3" id="Item.western_riders_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_mace_1_t2" />
-        <equipment slot="Item1" id="Item.western_riders_kite_shield" />
+        
+        
         <equipment slot="Body" id="Item.vlandia_bandit_c" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_mace_1_t2" /><equipment slot="Item3" id="Item.western_riders_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+        
         <equipment slot="Body" id="Item.torn_bandit_clothes" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.iron_spatha_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_mace_1_t2" />
-        <equipment slot="Item1" id="Item.western_riders_kite_shield" />
+        
+        
         <equipment slot="Body" id="Item.bandit_gambeson" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.pilgrim_hood" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_mace_1_t2" /><equipment slot="Item3" id="Item.western_riders_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.iron_spatha_sword_t2" />
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v1" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Head" id="Item.pilgrim_hood" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.iron_spatha_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_mace_1_t2" />
+        
         <equipment slot="Body" id="Item.bandit_envelope_dress_v2" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_mace_1_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_mace_1_t2" />
-        <equipment slot="Item1" id="Item.western_riders_kite_shield" />
+        
+        
         <equipment slot="Body" id="Item.bandit_leather_water_flask" />
         <equipment slot="Head" id="Item.pilgrim_hood" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Gloves" id="Item.armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_mace_1_t2" /><equipment slot="Item3" id="Item.western_riders_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.western_spear_1_t2" />
-        <equipment slot="Item1" id="Item.western_riders_kite_shield" />
+        
+        
         <equipment slot="Body" id="Item.vlandia_bandit_c" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_1_t2" /><equipment slot="Item3" id="Item.western_riders_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.western_spear_1_t2" />
+        
         <equipment slot="Body" id="Item.torn_bandit_clothes" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_1_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.western_spear_1_t2" />
-        <equipment slot="Item1" id="Item.throwing_stone" />
+        
+        
         <equipment slot="Body" id="Item.bandit_gambeson" />
         <equipment slot="Leg" id="Item.leather_shoes" />
         <equipment slot="Head" id="Item.wrapped_headcloth" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_1_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="weequay_pirates_bandit" default_group="Infantry" name="{=9laVlEH9}Pirate" level="6" occupation="Bandit" culture="Culture.sea_raiders">
@@ -228,7 +228,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.weequay_pirates_raider" />
     </upgrade_targets>
@@ -244,42 +244,42 @@
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="weequay_pirates_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.sea_raiders">
@@ -311,48 +311,48 @@
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="weequay_pirates_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders">
+  <NPCCharacter id="weequay_pirates_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="21" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.sea_raiders">
     <face>
       <face_key_template value="BodyProperty.fighter_weequay_pirates" />
     </face>
@@ -364,7 +364,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="63" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -377,10 +377,10 @@
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -388,12 +388,12 @@
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -401,12 +401,12 @@
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -414,12 +414,12 @@
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -427,12 +427,12 @@
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -440,7 +440,7 @@
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="weequay_pirates_boss" default_group="Infantry" name="{=ziOBJSzR}Weequay Pirates Boss" level="21" occupation="Bandit" culture="Culture.sea_raiders">
@@ -454,7 +454,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -468,16 +468,16 @@
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Body" id="Item.sw_hut_rdr_armor" />
         <equipment slot="Head" id="Item.sw_hut_weequay_head" />
         <equipment slot="Gloves" id="Item.sw_hut_rdr_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_rdr_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="zygerrian_slavers_bandit" default_group="Infantry" name="{=9laVlEH9}Slaver" level="6" occupation="Bandit" culture="Culture.desert_bandits">
@@ -492,7 +492,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.zygerrian_slavers_raider" />
     </upgrade_targets>
@@ -506,34 +506,34 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.armored_baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sleeveless_studded_fur_armor" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.studded_fur_armor" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="zygerrian_slavers_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.desert_bandits">
@@ -565,45 +565,45 @@
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.wrapped_headcloth" />
         <equipment slot="Body" id="Item.fur_coat_over_tunic" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.nordic_fur_cap" />
         <equipment slot="Body" id="Item.patched_gambeson" />
         <equipment slot="Leg" id="Item.ragged_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.northern_fur_cap" />
         <equipment slot="Body" id="Item.battania_woodland_outfit" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.long_fur_coat" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.roughhide_cap" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="zygerrian_slavers_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.desert_bandits">
@@ -618,7 +618,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="48" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -629,10 +629,10 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.banded_leather_over_mail" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
@@ -640,12 +640,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.battania_woodland_chainmail" />
         <equipment slot="Leg" id="Item.ragged_boots" />
@@ -653,12 +653,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.buckled_wildsman_armor" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
@@ -666,12 +666,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.empire_horseman_armor" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -679,12 +679,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.western_scale_mail" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -692,7 +692,7 @@
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="zygerrian_slavers_boss" default_group="Infantry" name="{=ziOBJSzR}Zygerrian Slaver Boss" level="21" occupation="Bandit" culture="Culture.desert_bandits">
@@ -706,7 +706,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -718,16 +718,16 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.veteran_mercenary_armor" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.reinforced_padded_mitten" />
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="trandoshan_slavers_bandit" default_group="Infantry" name="{=9laVlEH9}Slaver" level="6" occupation="Bandit" culture="Culture.mountain_bandits">
@@ -742,7 +742,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.trandoshan_slavers_raider" />
     </upgrade_targets>
@@ -758,42 +758,42 @@
         <equipment slot="Leg" id="Item.sw_hut_bossk_olive_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_olive_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_olive_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_olive_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_olive_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_olive_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_olive_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_olive_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_olive_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="trandoshan_slavers_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.mountain_bandits">
@@ -825,45 +825,45 @@
         <equipment slot="Leg" id="Item.sw_hut_bossk_yellow_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_yellow_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_yellow_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_yellow_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_yellow_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_yellow_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_yellow_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.sw_hut_bossk_yellow_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_yellow_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="trandoshan_slavers_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.mountain_bandits">
@@ -878,7 +878,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="48" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -891,10 +891,10 @@
         <equipment slot="Leg" id="Item.sw_hut_bossk_grey_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -902,12 +902,12 @@
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_grey_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -915,12 +915,12 @@
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_grey_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -928,12 +928,12 @@
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_grey_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -941,12 +941,12 @@
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_grey_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
@@ -954,7 +954,7 @@
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_grey_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="trandoshan_slavers_boss" default_group="Infantry" name="{=ziOBJSzR}Trandoshan Slaver Boss" level="21" occupation="Bandit" culture="Culture.mountain_bandits">
@@ -968,7 +968,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -982,16 +982,16 @@
         <equipment slot="Leg" id="Item.sw_hut_bossk_rust_boots" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Body" id="Item.sw_hut_bossk_rust_armor" />
         <equipment slot="Head" id="Item.sw_hut_bossk_head" />
         <equipment slot="Gloves" id="Item.sw_hut_bossk_gloves" />
         <equipment slot="Leg" id="Item.sw_hut_bossk_rust_boots" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_dl_18_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="commerce_raiders_bandit" default_group="Infantry" name="{=9laVlEH9}Slaver" level="6" occupation="Bandit" culture="Culture.steppe_bandits">
@@ -1006,7 +1006,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.commerce_raiders_raider" />
     </upgrade_targets>
@@ -1020,34 +1020,34 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.armored_baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sleeveless_studded_fur_armor" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.studded_fur_armor" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="commerce_raiders_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.steppe_bandits">
@@ -1079,45 +1079,45 @@
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.wrapped_headcloth" />
         <equipment slot="Body" id="Item.fur_coat_over_tunic" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.nordic_fur_cap" />
         <equipment slot="Body" id="Item.patched_gambeson" />
         <equipment slot="Leg" id="Item.ragged_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.northern_fur_cap" />
         <equipment slot="Body" id="Item.battania_woodland_outfit" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.long_fur_coat" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.roughhide_cap" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="commerce_raiders_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.steppe_bandits">
@@ -1132,7 +1132,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="48" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -1143,10 +1143,10 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.banded_leather_over_mail" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
@@ -1154,12 +1154,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.battania_woodland_chainmail" />
         <equipment slot="Leg" id="Item.ragged_boots" />
@@ -1167,12 +1167,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.buckled_wildsman_armor" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
@@ -1180,12 +1180,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.empire_horseman_armor" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1193,12 +1193,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.western_scale_mail" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1206,7 +1206,7 @@
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="commerce_raiders_boss" default_group="Infantry" name="{=ziOBJSzR}Commerce Raiders Boss" level="21" occupation="Bandit" culture="Culture.steppe_bandits">
@@ -1220,7 +1220,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -1232,16 +1232,16 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.veteran_mercenary_armor" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.reinforced_padded_mitten" />
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_q2_blaster_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="quarren_raiders_bandit" default_group="Infantry" name="{=9laVlEH9}Slaver" level="6" occupation="Bandit" culture="Culture.forest_bandits">
@@ -1256,7 +1256,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.quarren_raiders_raider" />
     </upgrade_targets>
@@ -1270,34 +1270,34 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.armored_baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sleeveless_studded_fur_armor" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.studded_fur_armor" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="quarren_raiders_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.forest_bandits">
@@ -1329,45 +1329,45 @@
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.wrapped_headcloth" />
         <equipment slot="Body" id="Item.fur_coat_over_tunic" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.nordic_fur_cap" />
         <equipment slot="Body" id="Item.patched_gambeson" />
         <equipment slot="Leg" id="Item.ragged_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.northern_fur_cap" />
         <equipment slot="Body" id="Item.battania_woodland_outfit" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.long_fur_coat" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.roughhide_cap" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="quarren_raiders_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.forest_bandits">
@@ -1382,7 +1382,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="48" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -1393,10 +1393,10 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.banded_leather_over_mail" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
@@ -1404,12 +1404,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.battania_woodland_chainmail" />
         <equipment slot="Leg" id="Item.ragged_boots" />
@@ -1417,12 +1417,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.buckled_wildsman_armor" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
@@ -1430,12 +1430,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.empire_horseman_armor" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1443,12 +1443,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.western_scale_mail" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1456,7 +1456,7 @@
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="quarren_raiders_boss" default_group="Infantry" name="{=ziOBJSzR}Quarren Raiders Boss" level="21" occupation="Bandit" culture="Culture.forest_bandits">
@@ -1470,7 +1470,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -1482,16 +1482,16 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.veteran_mercenary_armor" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.reinforced_padded_mitten" />
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="rogue_navy_bandit" default_group="Infantry" name="{=9laVlEH9}Bandit" level="6" occupation="Bandit" culture="Culture.looters">
@@ -1506,7 +1506,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.rogue_navy_raider" />
     </upgrade_targets>
@@ -1520,34 +1520,34 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.armored_baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sleeveless_studded_fur_armor" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.studded_fur_armor" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="rogue_navy_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.looters">
@@ -1579,45 +1579,45 @@
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.wrapped_headcloth" />
         <equipment slot="Body" id="Item.fur_coat_over_tunic" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.nordic_fur_cap" />
         <equipment slot="Body" id="Item.patched_gambeson" />
         <equipment slot="Leg" id="Item.ragged_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.northern_fur_cap" />
         <equipment slot="Body" id="Item.battania_woodland_outfit" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.long_fur_coat" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.roughhide_cap" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="rogue_navy_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.looters">
@@ -1632,7 +1632,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="48" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -1643,10 +1643,10 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.banded_leather_over_mail" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
@@ -1654,12 +1654,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.battania_woodland_chainmail" />
         <equipment slot="Leg" id="Item.ragged_boots" />
@@ -1667,12 +1667,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.buckled_wildsman_armor" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
@@ -1680,12 +1680,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.empire_horseman_armor" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1693,12 +1693,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.western_scale_mail" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1706,7 +1706,7 @@
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="rogue_navy_boss" default_group="Infantry" name="{=ziOBJSzR}Rogue Navy Boss" level="21" occupation="Bandit" culture="Culture.looters">
@@ -1720,7 +1720,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -1732,16 +1732,16 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.veteran_mercenary_armor" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.reinforced_padded_mitten" />
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="revenants_bandit" default_group="Infantry" name="{=9laVlEH9}Bandit" level="6" occupation="Bandit" culture="Culture.looters">
@@ -1756,7 +1756,7 @@
       <skill id="Riding" value="15" />
       <skill id="Throwing" value="30" />
       <skill id="TwoHanded" value="20" />
-    </skills>
+    <skill id="Crossbow" value="20" /></skills>
     <upgrade_targets>
       <upgrade_target id="NPCCharacter.revenants_raider" />
     </upgrade_targets>
@@ -1770,34 +1770,34 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
-        <equipment slot="Item3" id="Item.eastern_spear_1_t2" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.armored_baggy_trunks" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.sleeveless_studded_fur_armor" />
         <equipment slot="Leg" id="Item.wrapped_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.falchion_sword_t2" />
-        <equipment slot="Item1" id="Item.sling_wool" />
-        <equipment slot="Item2" id="Item.sling_stoneammo" />
+        
+        
+        
         <equipment slot="Body" id="Item.studded_fur_armor" />
         <equipment slot="Leg" id="Item.leather_shoes" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.falchion_sword_t2" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="revenants_raider" default_group="Infantry" name="{=ZKdiaaFo}Brigand" level="11" occupation="Bandit" culture="Culture.looters">
@@ -1829,45 +1829,45 @@
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.wrapped_headcloth" />
         <equipment slot="Body" id="Item.fur_coat_over_tunic" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.nordic_fur_cap" />
         <equipment slot="Body" id="Item.patched_gambeson" />
         <equipment slot="Leg" id="Item.ragged_boots" />
         <equipment slot="Gloves" id="Item.buttoned_leather_bracers" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.northern_fur_cap" />
         <equipment slot="Body" id="Item.battania_woodland_outfit" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.vlandia_axe_1_t3" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.a_280_rifle_sc_v16_worn" />
-        <equipment slot="Item3" id="Item.blaster_bolt_medium_red" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.long_fur_coat" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.roughhide_cap" />
         <equipment slot="Gloves" id="Item.guarded_armwraps" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol_sc_v16_recruit" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.vlandia_axe_1_t3" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="revenants_chief" default_group="Cavalry" name="{=P6Md9DpR}Highwayman" level="16" upgrade_requires="ItemCategory.horse" occupation="Bandit" culture="Culture.looters">
@@ -1882,7 +1882,7 @@
       <skill id="Riding" value="120" />
       <skill id="Throwing" value="120" />
       <skill id="TwoHanded" value="100" />
-    </skills>
+    <skill id="Crossbow" value="48" /></skills>
     <upgrade_targets>
     </upgrade_targets>
     <Equipments>
@@ -1893,10 +1893,10 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.banded_leather_over_mail" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
@@ -1904,12 +1904,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.old_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.battania_woodland_chainmail" />
         <equipment slot="Leg" id="Item.ragged_boots" />
@@ -1917,12 +1917,12 @@
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.old_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.buckled_wildsman_armor" />
         <equipment slot="Leg" id="Item.highland_leg_wrappings" />
@@ -1930,12 +1930,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.empire_horseman_armor" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1943,12 +1943,12 @@
         <equipment slot="Cape" id="Item.battania_cloak_furr" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item2" id="Item.western_spear_5_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item0" id="Item.vlandia_axe_2_t4" />
-        <equipment slot="Item3" id="Item.northern_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Body" id="Item.western_scale_mail" />
         <equipment slot="Leg" id="Item.highland_boots" />
         <equipment slot="Head" id="Item.leather_studdedhelm_over_headcloth" />
@@ -1956,7 +1956,7 @@
         <equipment slot="Cape" id="Item.battania_woodland_cloak" />
         <equipment slot="Horse" id="Item.battania_horse" />
         <equipment slot="HorseHarness" id="Item.battania_horse_harness" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.western_spear_5_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
   <NPCCharacter id="revenants_boss" default_group="Infantry" name="{=ziOBJSzR}Revenants Boss" level="21" occupation="Bandit" culture="Culture.looters">
@@ -1970,7 +1970,7 @@
       <skill id="TwoHanded" value="50" />
       <skill id="Polearm" value="50" />
       <skill id="Bow" value="60" />
-      <skill id="Crossbow" value="20" />
+      <skill id="Crossbow" value="63" />
       <skill id="Throwing" value="150" />
     </skills>
     <upgrade_targets>
@@ -1982,16 +1982,16 @@
         <equipment slot="Leg" id="Item.wrapped_shoes" />
       </EquipmentRoster>
       <EquipmentRoster>
-        <equipment slot="Item0" id="Item.empire_sword_4_t4" />
-        <equipment slot="Item1" id="Item.battered_kite_shield" />
-        <equipment slot="Item2" id="Item.western_javelin_3_t4" />
-        <equipment slot="Item3" id="Item.western_javelin_3_t4" />
+        
+        
+        
+        
         <equipment slot="Head" id="Item.leather_studdedhelm_over_thinhide" />
         <equipment slot="Body" id="Item.veteran_mercenary_armor" />
         <equipment slot="Leg" id="Item.rough_tied_boots" />
         <equipment slot="Gloves" id="Item.reinforced_padded_mitten" />
         <equipment slot="Cape" id="Item.battania_shoulder_furr" />
-      </EquipmentRoster>
+      <equipment slot="Item0" id="Item.swsc_gingy_rg_4d_pistol_sc_v16_worn" /><equipment slot="Item1" id="Item.blaster_bolt_medium_red" /><equipment slot="Item2" id="Item.empire_sword_4_t4" /><equipment slot="Item3" id="Item.battered_kite_shield" /></EquipmentRoster>
     </Equipments>
   </NPCCharacter>
 </NPCCharacters>

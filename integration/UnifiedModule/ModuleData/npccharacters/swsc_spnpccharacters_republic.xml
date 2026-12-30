@@ -827,7 +827,7 @@
       <EquipmentSet id="republic_clone_arc_civilian_template_t2" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_arc_captain" default_group="Ranged" level="31" name="Clone ARC Captain" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_arc_captain" default_group="Ranged" level="36" name="Clone ARC Captain" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1014,7 +1014,7 @@
       </EquipmentRoster>
       <EquipmentSet id="republic_clone_arc_civilian_template_t2" equipmentType="Civilian" />
     </Equipments>
-  </NPCCharacter><NPCCharacter id="republic_clone_arc_infiltrator_captain" default_group="Ranged" level="31" name="Clone ARC Infiltrator Captain" occupation="Soldier" culture="Culture.republic">
+  </NPCCharacter><NPCCharacter id="republic_clone_arc_infiltrator_captain" default_group="Ranged" level="36" name="Clone ARC Infiltrator Captain" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>
@@ -1170,7 +1170,7 @@
       <EquipmentSet id="republic_clone_commando_civilian_template_t1" equipmentType="Civilian" />
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="republic_clone_commando_veteran" default_group="Ranged" level="31" name="Clone Commando Veteran" occupation="Soldier" culture="Culture.republic">
+  <NPCCharacter id="republic_clone_commando_veteran" default_group="Ranged" level="36" name="Clone Commando Veteran" occupation="Soldier" culture="Culture.republic">
     <face>
       <face_key_template value="BodyProperty.clone_base" />
     </face>

@@ -105,7 +105,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_jedi_guardian" is_female="false" name="Jedi Guardian" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+  <NPCCharacter id="sc_jedi_guardian" is_female="false" name="Jedi Guardian" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="36">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -131,7 +131,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_jedi_consular" is_female="false" name="Jedi Consular" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+  <NPCCharacter id="sc_jedi_consular" is_female="false" name="Jedi Consular" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="36">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -155,7 +155,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_jedi_sentinel" is_female="false" name="Jedi Sentinel" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+  <NPCCharacter id="sc_jedi_sentinel" is_female="false" name="Jedi Sentinel" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="36">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -179,7 +179,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_jedi_master" is_female="false" name="Jedi Master" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="31">
+  <NPCCharacter id="sc_jedi_master" is_female="false" name="Jedi Master" default_group="Infantry" occupation="Soldier" culture="Culture.jedi" level="41">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -309,7 +309,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_sith_guardian" is_female="false" name="Sith Guardian" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+  <NPCCharacter id="sc_sith_guardian" is_female="false" name="Sith Guardian" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="36">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -335,7 +335,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_sith_consular" is_female="false" name="Sith Consular" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+  <NPCCharacter id="sc_sith_consular" is_female="false" name="Sith Consular" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="36">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -359,7 +359,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_sith_sentinel" is_female="false" name="Sith Sentinel" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+  <NPCCharacter id="sc_sith_sentinel" is_female="false" name="Sith Sentinel" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="36">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>
@@ -383,7 +383,7 @@
       </EquipmentRoster>
     </Equipments>
   </NPCCharacter>
-  <NPCCharacter id="sc_sith_master" is_female="false" name="Sith Master" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="31">
+  <NPCCharacter id="sc_sith_master" is_female="false" name="Sith Master" default_group="Infantry" occupation="Soldier" culture="Culture.separatist" level="41">
     <face>
       <face_key_template value="BodyProperty.fighter_empire_veteran" />
     </face>

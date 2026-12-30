@@ -149,7 +149,7 @@
                         </ButtonWidget>
                       </Children>
                     </NavigatableListPanel>
-                    <Widget Id="CharacterSelection" DataSource="{CharacterList}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="62" HorizontalAlignment="Center" Sprite="sc_ui_title_bar_slice" Color="#D6DFE8EE">
+                    <Widget Id="CharacterSelection" DataSource="{CharacterList}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="62" HorizontalAlignment="Center" Sprite="sc_ui_title_bar_slice" Color="#E0E0E0EE">
                       <Children>
                         <!--Previous Character Button-->
                         <ButtonWidget Id="PreviousCharacterButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="37" SuggestedHeight="42" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="23" MarginTop="12" Brush="Inventory.Tabbard.PreviousCharacter" Command.Click="ExecuteSelectPreviousItem" IsDisabled="@HasSingleItem">

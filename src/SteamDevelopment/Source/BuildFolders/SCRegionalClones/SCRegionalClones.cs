@@ -14,7 +14,7 @@ namespace SCRegionalClones {
  public sealed class SubModule : MBSubModuleBase {
   protected override void OnSubModuleLoad() {
    base.OnSubModuleLoad();
-   RelationGuard.Install(); SkillGlyphs.Install(); CreditsIcon.Install(); DecimatorRender.Install(); CampaignPresentation.Install(); SettlementProjects.Install(); BountyAndServiceFix.Install(); PresentationHooks.Install(); InventoryQualityColors.Install(); HeroExecutionFix.Install(); Issue105Repairs.Install();
+   RelationGuard.Install(); SkillGlyphs.Install(); RankGlyphs.Install(); CreditsIcon.Install(); DecimatorRender.Install(); CampaignPresentation.Install(); SettlementProjects.Install(); BountyAndServiceFix.Install(); PresentationHooks.Install(); InventoryQualityColors.Install(); HeroExecutionFix.Install(); Issue105Repairs.Install();
    var h=new Harmony("sc.regional.clones.v16"); SiegeRepair.Install(h);
    var r=AccessTools.Method(AccessTools.TypeByName("SeparatistCrisis.Behaviors.SCRecruitmentBehavior"),"Refresh");
    if(r!=null) h.Patch(r,prefix:new HarmonyMethod(typeof(Logic),nameof(Logic.Refresh)));

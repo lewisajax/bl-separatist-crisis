@@ -1,98 +1,159 @@
 <Prefab>
   <Window>
-    <Widget HeightSizePolicy="StretchToParent" WidthSizePolicy="StretchToParent">
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
       <Children>
-        <BrushWidget WidthSizePolicy="Fixed" SuggestedWidth="1100" HeightSizePolicy="Fixed" SuggestedHeight="800" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Recruitment.Frame" Brush.SaturationFactor="-100">
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000C8" />
+        <Widget WidthSizePolicy="Fixed" SuggestedWidth="1444" HeightSizePolicy="Fixed" SuggestedHeight="824" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#565656FF">
           <Children>
-            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom">
+            <Widget WidthSizePolicy="Fixed" SuggestedWidth="1440" HeightSizePolicy="Fixed" SuggestedHeight="820" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#111111FF">
               <Children>
-                <!--Title-->
-                <TextWidget Text="@TitleText" HorizontalAlignment="Center" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" MarginTop="15" MarginBottom="10" />
-                <!--Divider under title-->
-                <Widget WidthSizePolicy="Fixed" SuggestedWidth="700" HorizontalAlignment="Center" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" MarginBottom="10" />
-                <!--Two-column body-->
-                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" StackLayout.LayoutMethod="HorizontalLeftToRight" MarginBottom="10" SuggestedHeight="600">
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="22" MarginRight="22" MarginTop="14" MarginBottom="14">
                   <Children>
-                    <!--LEFT: name list-->
-                    <ScrollablePanel WidthSizePolicy="Fixed" SuggestedWidth="320" HeightSizePolicy="StretchToParent" MarginLeft="15" AutoHideScrollBars="true" ClipRect="NameClipRect" InnerPanel="NameClipRect\NameListPanel" VerticalScrollbar="..\NameScrollbarContainer\NameScrollbar">
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="66">
                       <Children>
-                        <Widget Id="NameClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                        <TextWidget Text="@TitleText" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SC.UI.Title" Brush.FontSize="36" Brush.TextHorizontalAlignment="Left" Brush.FontColor="#F5F5F5FF" MarginLeft="4" />
+                        <TextWidget Text="CONTRACTS / QUEST JOURNAL" WidthSizePolicy="Fixed" SuggestedWidth="340" HeightSizePolicy="StretchToParent" HorizontalAlignment="Right" Brush="SC.UI.Text.Label" Brush.FontSize="18" Brush.TextHorizontalAlignment="Right" Brush.FontColor="#ADADADFF" MarginRight="4" />
+                      </Children>
+                    </Widget>
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#D5D5D5FF" MarginBottom="12" />
+                    <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="626" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                      <Children>
+                        <Widget WidthSizePolicy="Fixed" SuggestedWidth="358" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#191919FF">
                           <Children>
-                            <ListPanel Id="NameListPanel" DataSource="{Bounties}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
-                              <ItemTemplate>
-                                <ButtonWidget ButtonType="Toggle" IsSelected="@IsSelected" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" MarginBottom="5" Brush="Popup.Done.Button.NineGrid" Brush.SaturationFactor="-100" Command.Click="ExecuteSelection">
+                            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="12" MarginRight="12" MarginTop="12" MarginBottom="12">
+                              <Children>
+                                <TextWidget Text="AVAILABLE CONTRACTS" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" Brush="SC.UI.Text.Label" Brush.FontSize="20" Brush.FontColor="#DFDFDFFF" Brush.TextHorizontalAlignment="Left" MarginLeft="4" />
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" Sprite="BlankWhiteSquare_9" Color="#555555FF" MarginBottom="10" />
+                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="548" StackLayout.LayoutMethod="HorizontalLeftToRight">
                                   <Children>
-                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="@HeroName" />
+                                    <ScrollablePanel WidthSizePolicy="Fixed" SuggestedWidth="316" HeightSizePolicy="StretchToParent" ClipRect="ContractClip" InnerPanel="ContractClip\ContractList" VerticalScrollbar="..\ContractScrollbarHost\ContractScrollbar" AutoHideScrollBars="true">
+                                      <Children>
+                                        <Widget Id="ContractClip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                                          <Children>
+                                            <ListPanel Id="ContractList" DataSource="{Bounties}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                              <ItemTemplate>
+                                                <ButtonWidget ButtonType="Toggle" IsSelected="@IsSelected" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="88" MarginBottom="6" Brush="SC.Bounty.Row" Command.Click="ExecuteSelection">
+                                                  <Children>
+                                                    <Widget WidthSizePolicy="Fixed" SuggestedWidth="3" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#BCBCBCFF" IsVisible="@IsSelected" />
+                                                    <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="13" MarginRight="10" MarginTop="8">
+                                                      <Children>
+                                                        <TextWidget Text="@HeroName" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="29" Brush="SC.UI.Text.Label" Brush.FontSize="23" Brush.FontColor="#F4F4F4FF" Brush.TextHorizontalAlignment="Left" />
+                                                        <TextWidget Text="@BountyValueText" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="23" Brush="SC.UI.Text.Value" Brush.FontSize="19" Brush.FontColor="#E0E0E0FF" Brush.TextHorizontalAlignment="Left" />
+                                                        <TextWidget Text="@StatusText" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" Brush="SC.UI.Text.Description" Brush.FontSize="16" Brush.FontColor="#B3B3B3FF" Brush.TextHorizontalAlignment="Left" />
+                                                      </Children>
+                                                    </ListPanel>
+                                                  </Children>
+                                                </ButtonWidget>
+                                              </ItemTemplate>
+                                            </ListPanel>
+                                          </Children>
+                                        </Widget>
+                                      </Children>
+                                    </ScrollablePanel>
+                                    <Widget Id="ContractScrollbarHost" WidthSizePolicy="Fixed" SuggestedWidth="12" HeightSizePolicy="StretchToParent" MarginLeft="5">
+                                      <Children>
+                                        <ScrollbarWidget Id="ContractScrollbar" WidthSizePolicy="Fixed" SuggestedWidth="8" HeightSizePolicy="StretchToParent" AlignmentAxis="Vertical" Handle="ContractScrollbarHandle" MaxValue="100" MinValue="0">
+                                          <Children>
+                                            <Widget WidthSizePolicy="Fixed" SuggestedWidth="3" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#444444FF" />
+                                            <ImageWidget Id="ContractScrollbarHandle" WidthSizePolicy="Fixed" SuggestedWidth="8" HeightSizePolicy="Fixed" SuggestedHeight="16" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" />
+                                          </Children>
+                                        </ScrollbarWidget>
+                                      </Children>
+                                    </Widget>
                                   </Children>
-                                </ButtonWidget>
-                              </ItemTemplate>
+                                </ListPanel>
+                              </Children>
                             </ListPanel>
                           </Children>
                         </Widget>
-                      </Children>
-                    </ScrollablePanel>
-                    <Widget Id="NameScrollbarContainer" WidthSizePolicy="Fixed" SuggestedWidth="15" HeightSizePolicy="StretchToParent">
-                      <Children>
-                        <ScrollbarWidget Id="NameScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" VerticalAlignment="Top" AlignmentAxis="Vertical" Handle="NameScrollbarHandle" MaxValue="100" MinValue="0">
+                        <Widget WidthSizePolicy="Fixed" SuggestedWidth="442" HeightSizePolicy="StretchToParent" MarginLeft="14" Sprite="BlankWhiteSquare_9" Color="#1B1B1BFF">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" AlphaFactor="0.2" />
-                            <ImageWidget Id="NameScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedHeight="10" SuggestedWidth="8" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" />
-                          </Children>
-                        </ScrollbarWidget>
-                      </Children>
-                    </Widget>
-                    <!--Vertical divider between columns-->
-                    <Widget WidthSizePolicy="Fixed" SuggestedWidth="2" HeightSizePolicy="StretchToParent" MarginLeft="10" MarginRight="10" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" />
-                    <!--RIGHT: detail panel for selected bounty-->
-                    <ScrollablePanel WidthSizePolicy="Fixed" SuggestedWidth="665" HeightSizePolicy="StretchToParent" MarginRight="15" AutoHideScrollBars="true" ClipRect="DetailClipRect" InnerPanel="DetailClipRect\DetailListPanel" VerticalScrollbar="..\DetailScrollbarContainer\DetailScrollbar">
-                      <Children>
-                        <Widget Id="DetailClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
-                          <Children>
-                            <ListPanel Id="DetailListPanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="42" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#252525FF">
                               <Children>
-                                <TextWidget IsVisible="@IsDetailVisibleNegated" Text="Select a target from the list." HorizontalAlignment="Center" VerticalAlignment="Center" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="400" MarginTop="0" />
-                                <Widget IsVisible="@IsDetailVisible" WidthSizePolicy="Fixed" SuggestedWidth="645" HorizontalAlignment="Center" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" MarginBottom="15" />
-                                <TextWidget IsVisible="@IsDetailVisible" Text="Description" HorizontalAlignment="Left" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="25" MarginLeft="10" MarginBottom="5" />
-                                <TextWidget IsVisible="@IsDetailVisible" Text="@DetailDescriptionText" HorizontalAlignment="Left" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="180" MarginLeft="10" MarginRight="10" MarginBottom="15" />
-                                <Widget IsVisible="@IsDetailVisible" WidthSizePolicy="Fixed" SuggestedWidth="645" HorizontalAlignment="Center" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" MarginBottom="15" />
-                                <TextWidget IsVisible="@IsDetailVisible" Text="Reward" HorizontalAlignment="Center" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="25" MarginBottom="5" />
-                                <TextWidget IsVisible="@IsDetailVisible" Text="@DetailRewardText" HorizontalAlignment="Center" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" MarginBottom="15" />
-                                <Widget IsVisible="@IsDetailVisible" WidthSizePolicy="Fixed" SuggestedWidth="645" HorizontalAlignment="Center" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" MarginBottom="15" />
-                                <ButtonWidget IsVisible="@IsDetailVisible" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" SuggestedWidth="220" HeightSizePolicy="Fixed" SuggestedHeight="45" HorizontalAlignment="Center" MarginBottom="20" Brush="Popup.Done.Button.NineGrid" Command.Click="ExecuteAcceptOrTurnIn">
+                                <TextWidget Text="TARGET IDENTIFICATION" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SC.UI.Text.Label" Brush.FontSize="19" Brush.FontColor="#D9D9D9FF" Brush.TextHorizontalAlignment="Center" />
+                              </Children>
+                            </Widget>
+                            <Widget IsVisible="@IsDetailVisible" WidthSizePolicy="Fixed" SuggestedWidth="418" HeightSizePolicy="Fixed" SuggestedHeight="560" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="10" ClipContents="true" Sprite="General\CharacterCreation\character_creation_background_gradient">
+                              <Children>
+                                <EncyclopediaCharacterTableauWidget DataSource="{HeroCharacter}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" BodyProperties="@BodyProperties" IsFemale="@IsFemale" EquipmentCode="@EquipmentCode" CharStringId="@CharStringId" StanceIndex="@StanceIndex" BannerCodeText="@BannerCodeText" MountCreationKey="@MountCreationKey" IsEnabled="false" IsDead="@IsDead" ArmorColor1="@ArmorColor1" ArmorColor2="@ArmorColor2" IdleAction="@IdleAction" IdleFaceAnim="@IdleFaceAnim" Race="@Race" IsHidden="@IsHidden" />
+                              </Children>
+                            </Widget>
+                            <TextWidget IsVisible="@IsDetailVisibleNegated" Text="No target selected" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" VerticalAlignment="Center" Brush="SC.UI.Text.Description" Brush.FontSize="22" Brush.FontColor="#A5A5A5FF" Brush.TextHorizontalAlignment="Center" />
+                          </Children>
+                        </Widget>
+                        <Widget WidthSizePolicy="Fixed" SuggestedWidth="568" HeightSizePolicy="StretchToParent" MarginLeft="14" Sprite="BlankWhiteSquare_9" Color="#191919FF">
+                          <Children>
+                            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="18" MarginRight="18" MarginTop="12" MarginBottom="12">
+                              <Children>
+                                <TextWidget Text="CONTRACT DETAILS" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" Brush="SC.UI.Text.Label" Brush.FontSize="20" Brush.FontColor="#DFDFDFFF" Brush.TextHorizontalAlignment="Left" />
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" Sprite="BlankWhiteSquare_9" Color="#555555FF" MarginBottom="12" />
+                                <TextWidget IsVisible="@IsDetailVisibleNegated" Text="Choose a contract to review its target, briefing and reward." WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="90" Brush="SC.UI.Text.Description" Brush.FontSize="22" Brush.FontColor="#ABABABFF" Brush.TextHorizontalAlignment="Left" />
+                                <Widget IsVisible="@IsDetailVisible" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="100" Sprite="BlankWhiteSquare_9" Color="#262626FF" MarginBottom="16">
                                   <Children>
-                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="@DetailButtonText" />
+                                    <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" MarginLeft="14" MarginRight="14" MarginTop="12">
+                                      <Children>
+                                        <TextWidget Text="CONTRACT REWARD" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="27" Brush="SC.UI.Text.Label" Brush.FontSize="17" Brush.FontColor="#B3B3B3FF" Brush.TextHorizontalAlignment="Left" />
+                                        <TextWidget Text="@DetailRewardText" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" Brush="SC.UI.Text.Value" Brush.FontSize="34" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Left" />
+                                      </Children>
+                                    </ListPanel>
                                   </Children>
-                                </ButtonWidget>
+                                </Widget>
+                                <TextWidget IsVisible="@IsDetailVisible" Text="BRIEFING" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" Brush="SC.UI.Text.Label" Brush.FontSize="18" Brush.FontColor="#DADADAFF" Brush.TextHorizontalAlignment="Left" MarginBottom="6" />
+                                <ListPanel IsVisible="@IsDetailVisible" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="344" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                  <Children>
+                                    <ScrollablePanel WidthSizePolicy="Fixed" SuggestedWidth="520" HeightSizePolicy="StretchToParent" ClipRect="DossierClip" InnerPanel="DossierClip\DossierText" VerticalScrollbar="..\DossierScrollbarHost\DossierScrollbar" AutoHideScrollBars="true">
+                                      <Children>
+                                        <Widget Id="DossierClip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                                          <Children>
+                                            <ListPanel Id="DossierText" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginRight="8">
+                                              <Children>
+                                                <TextWidget Text="@DetailDescriptionText" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="SC.UI.Text.Description" Brush.FontSize="23" Brush.FontColor="#EBEBEBFF" Brush.TextHorizontalAlignment="Left" />
+                                              </Children>
+                                            </ListPanel>
+                                          </Children>
+                                        </Widget>
+                                      </Children>
+                                    </ScrollablePanel>
+                                    <Widget Id="DossierScrollbarHost" WidthSizePolicy="Fixed" SuggestedWidth="12" HeightSizePolicy="StretchToParent">
+                                      <Children>
+                                        <ScrollbarWidget Id="DossierScrollbar" WidthSizePolicy="Fixed" SuggestedWidth="8" HeightSizePolicy="StretchToParent" AlignmentAxis="Vertical" Handle="DossierScrollbarHandle" MaxValue="100" MinValue="0">
+                                          <Children>
+                                            <Widget WidthSizePolicy="Fixed" SuggestedWidth="3" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#444444FF" />
+                                            <ImageWidget Id="DossierScrollbarHandle" WidthSizePolicy="Fixed" SuggestedWidth="8" HeightSizePolicy="Fixed" SuggestedHeight="16" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" />
+                                          </Children>
+                                        </ScrollbarWidget>
+                                      </Children>
+                                    </Widget>
+                                  </Children>
+                                </ListPanel>
                               </Children>
                             </ListPanel>
                           </Children>
                         </Widget>
                       </Children>
-                    </ScrollablePanel>
-                    <Widget Id="DetailScrollbarContainer" WidthSizePolicy="Fixed" SuggestedWidth="15" HeightSizePolicy="StretchToParent">
+                    </ListPanel>
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" Sprite="BlankWhiteSquare_9" Color="#555555FF" MarginTop="12" MarginBottom="10" />
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="55">
                       <Children>
-                        <ScrollbarWidget Id="DetailScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" VerticalAlignment="Top" AlignmentAxis="Vertical" Handle="DetailScrollbarHandle" MaxValue="100" MinValue="0">
+                        <ButtonWidget WidthSizePolicy="Fixed" SuggestedWidth="160" HeightSizePolicy="Fixed" SuggestedHeight="46" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="SC.Bounty.Row" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteClose">
                           <Children>
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" AlphaFactor="0.2" />
-                            <ImageWidget Id="DetailScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedHeight="10" SuggestedWidth="8" HorizontalAlignment="Center" Brush="FaceGen.Scrollbar.Handle" />
+                            <TextWidget Text="Close" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SC.UI.Text.Action" Brush.FontSize="22" Brush.FontColor="#F1F1F1FF" Brush.TextHorizontalAlignment="Center" />
                           </Children>
-                        </ScrollbarWidget>
+                        </ButtonWidget>
+                        <TextWidget Text="Accepted contracts appear in the quest journal." IsVisible="@IsDetailVisible" WidthSizePolicy="Fixed" SuggestedWidth="660" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" Brush="SC.UI.Text.Description" Brush.FontSize="18" Brush.FontColor="#ACACACFF" Brush.TextHorizontalAlignment="Center" />
+                        <ButtonWidget IsVisible="@IsDetailVisible" WidthSizePolicy="Fixed" SuggestedWidth="254" HeightSizePolicy="Fixed" SuggestedHeight="46" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="SC.Bounty.Primary" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteAcceptOrTurnIn">
+                          <Children>
+                            <TextWidget Text="@DetailButtonText" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SC.UI.Text.Action" Brush.FontSize="23" Brush.FontColor="#101010FF" Brush.TextHorizontalAlignment="Center" />
+                          </Children>
+                        </ButtonWidget>
                       </Children>
                     </Widget>
                   </Children>
                 </ListPanel>
-                <!--Divider above close-->
-                <Widget WidthSizePolicy="Fixed" SuggestedWidth="700" HorizontalAlignment="Center" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#BDBDBDFF" MarginBottom="10" />
-                <!--Close-->
-                <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" SuggestedWidth="150" HeightSizePolicy="Fixed" SuggestedHeight="40" HorizontalAlignment="Center" MarginBottom="15" Brush="Popup.Done.Button.NineGrid" Brush.SaturationFactor="-100" Command.Click="ExecuteClose">
-                  <Children>
-                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Close" />
-                  </Children>
-                </ButtonWidget>
               </Children>
-            </ListPanel>
+            </Widget>
           </Children>
-        </BrushWidget>
+        </Widget>
       </Children>
     </Widget>
   </Window>
