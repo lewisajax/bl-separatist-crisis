@@ -1,0 +1,749 @@
+{
+    "xmlOrder":  [
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "Filters/spcultures"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Heroes",
+                         "path":  "Filters/heroes"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "Filters/lords"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "Filters/npccharacters"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "Filters/spspecialcharacters"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Factions",
+                         "path":  "Filters/spclans"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Kingdoms",
+                         "path":  "Filters/spkingdoms"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "EquipmentSets/"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SkillSets",
+                         "path":  "swsc_skill_sets"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "BodyProperties",
+                         "path":  "swsc_bodyproperties"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "swsc_b2_troops"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "NPCCharacters/"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "PartyTemplates/"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "Lords/"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Heroes",
+                         "path":  "Heroes/"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "swsc_spcultures"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Factions",
+                         "path":  "SPClans/"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Kingdoms",
+                         "path":  "swsc_spkingdoms"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Blasters",
+                         "path":  "Additional/swsc_blaster_types"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Abilities",
+                         "path":  "Additional/swsc_ability_types"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "AbilityHeroes",
+                         "path":  "Additional/swsc_hero_abilities"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SettlementGroups",
+                         "path":  "Additional/swsc_settlement_groups"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "AssignedSets",
+                         "path":  "Additional/swsc_assigned_sets"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SpaceShips",
+                         "path":  "Additional/swsc_space_ships"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "AssignedSpaceShips",
+                         "path":  "Additional/swsc_assigned_space_ships"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "GameText",
+                         "path":  "sc_culture_strings"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "GameText",
+                         "path":  "sc_wanderer_strings"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "BannerIcons",
+                         "path":  "sc_faction_banner_colors"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_0"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_1"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_2"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_3"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_4"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_5"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_6"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_7"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_8"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_9"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_10"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_11"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_12"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_13"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_14"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_15"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_16"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_17"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_18"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_19"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_20"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_21"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_22"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_23"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_24"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_25"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_26"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_27"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_28"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_29"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_30"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_31"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_32"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_content/characters_33"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_0"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_1"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_2"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_3"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_4"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_5"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_6"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_7"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_8"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_9"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_10"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_11"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_12"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_13"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_14"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "SPCultures",
+                         "path":  "sc_content/cultures_15"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_0"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_1"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_2"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_3"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_4"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_5"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_6"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_7"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_8"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_9"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_10"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_11"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_12"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_13"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_14"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "EquipmentRosters",
+                         "path":  "sc_content/equipment_15"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_0"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_1"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_2"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_3"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_4"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_5"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_6"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_7"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_8"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_9"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_10"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_11"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_12"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_13"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_14"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "partyTemplates",
+                         "path":  "sc_content/parties_15"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "LocationComplexTemplates",
+                         "path":  "sc_jedi_archives_locations"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "Settlements",
+                         "path":  "sc_content/settlements"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "GameText",
+                         "path":  "swsc_equipment_strings"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "Filters/banner_preview_shield"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "Items/"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "CraftingPieces",
+                         "path":  "swsc_crafting_pieces"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "WeaponDescriptions",
+                         "path":  "swsc_weapon_descriptions"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "CraftingTemplates",
+                         "path":  "swsc_crafting_templates"
+                     },
+                     {
+                         "owner":  "scenes",
+                         "id":  "Settlements",
+                         "path":  "settlements"
+                     },
+                     {
+                         "owner":  "scenes",
+                         "id":  "CustomBattleScenes",
+                         "path":  "custom_battle_scenes"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "swsc_test_items"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "swsc_gunship_crew"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "swsc_laat_mount_items"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Monsters",
+                         "path":  "swsc_laat_monsters"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Monsters",
+                         "path":  "dka_monsters"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "dka_items"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "dka_troops"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Monsters",
+                         "path":  "swsc_barc_monsters"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "swsc_barc_mount_items"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "swsc_barc_troops"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Items",
+                         "path":  "swsc_b2_items"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Monsters",
+                         "path":  "swsc_b2_monsters"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Monsters",
+                         "path":  "swsc_b1_monsters"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_force_troops"
+                     },
+                     {
+                         "owner":  "items",
+                         "id":  "Monsters",
+                         "path":  "sc_hemp_race_monsters"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "NPCCharacters",
+                         "path":  "sc_droid_companions"
+                     },
+                     {
+                         "owner":  "code",
+                         "id":  "GameText",
+                         "path":  "sc_combat_key_strings"
+                     }
+                 ],
+    "submoduleOrder":  [
+                           "SeparatistCrisis.ShaderSync.Entry",
+                           "SeparatistCrisis.Items.SubModule",
+                           "SeparatistCrisis.Scenes.SubModule",
+                           "SeparatistCrisis.SubModule",
+                           "SeparatistCrisis.GunshipTest.SubModule",
+                           "SeparatistCrisis.BlasterPreview.SubModule",
+                           "SeparatistCrisis.Droideka.SubModule",
+                           "SeparatistCrisis.BlasterCooldownFx.SubModule",
+                           "SeparatistCrisis.CloneTiming.Entry",
+                           "SeparatistCrisis.BlasterAudio.Entry",
+                           "SeparatistCrisis.Barc.Entry",
+                           "SeparatistCrisis.Force.Entry",
+                           "SeparatistCrisis.ForceTroops.Entry",
+                           "SeparatistCrisis.MapLighting.Entry",
+                           "SeparatistCrisis.CommandAudio.AudioEntry",
+                           "SeparatistCrisis.LoadoutArt.Entry",
+                           "SeparatistCrisis.Takeover.Entry",
+                           "SeparatistCrisis.JediSabers.Entry",
+                           "SeparatistCrisis.BarcAudio.Entry",
+                           "SeparatistCrisis.NativeGuard.Entry",
+                           "SeparatistCrisis.CityServices.Entry",
+                           "SeparatistCrisis.NotableNames.Entry",
+                           "SeparatistCrisis.LoadingRotation.Entry",
+                           "SeparatistCrisis.BountyScore.Entry",
+                           "SeparatistCrisis.RapidFire.Entry",
+                           "SeparatistCrisis.RemainingFixes.Entry",
+                           "SeparatistCrisis.WageGuard.Entry",
+                           "SeparatistCrisis.BountyBoardGuard.Entry",
+                           "SeparatistCrisis.DroidekaPreview.Entry",
+                           "SeparatistCrisis.CombatFix.Entry",
+                           "SeparatistCrisis.BountyPatrol.Entry",
+                           "SeparatistCrisis.CloneTree.Entry",
+                           "SeparatistCrisis.RearDeployment.RearDeployment",
+                           "SeparatistCrisis.Flight.FlightEntry",
+                           "SeparatistCrisis.Walker.WalkerEntry",
+                           "SeparatistCrisis.SiegeDefence.Entry",
+                           "SeparatistCrisis.DroidEconomy.Entry",
+                           "SeparatistCrisis.AIBountyBoard.Entry",
+                           "SeparatistCrisis.DroidekaTableauFix.Entry",
+                           "SeparatistCrisis.Stance.Entry",
+                           "SeparatistCrisis.HideoutCulture.Entry",
+                           "SeparatistCrisis.RegionalClones.SubModule",
+                           "SeparatistCrisis.BountyBoardRestore.Entry",
+                           "SeparatistCrisis.ProtonAudioFix.Entry"
+                       ],
+    "dependencies":  [
+                         "Bannerlord.Harmony",
+                         "Bannerlord.ButterLib",
+                         "Bannerlord.UIExtenderEx",
+                         "Bannerlord.MBOptionScreen",
+                         "Native",
+                         "SandBoxCore",
+                         "Sandbox",
+                         "CustomBattle",
+                         "StoryMode"
+                     ],
+    "moduleId":  "SeparatistCrisis",
+    "moduleName":  "Separatist Crisis - Conversion Module 2",
+    "version":  "v1.0.0"
+}

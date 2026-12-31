@@ -1,10 +1,20 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!-- Ship Objects -->
 <!-- If we start to have very large ships with possible interiors, then we will need mesh variants for map icons and regular scenes -->
 <SpaceShips>
-	<SpaceShip id="v_wing" name="V-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" culture="Culture.republic"/>
-	<SpaceShip id="x_wing" name="X-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" culture="Culture.republic"
-			   base_fee="100" base_cost="1000" base_speed="2" troop_capacity="5" prisoner_capacity="2" cargo_load="500"/>
-	<SpaceShip id="z_wing" name="Z-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25"
-			   base_fee="50" base_cost="1500" base_speed="4" troop_capacity="10" prisoner_capacity="4" cargo_load="750"/>
+  <SpaceShip id="v_wing" name="V-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" culture="Culture.republic" escape_chance="0" cargo_load="350" base_speed="1" base_cost="375" prisoner_capacity="2" troop_capacity="5" base_fee="50" />
+  <SpaceShip id="x_wing" name="X-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" culture="Culture.republic" base_fee="100" base_cost="500" base_speed="2" troop_capacity="5" prisoner_capacity="2" cargo_load="500" escape_chance="0" />
+  <SpaceShip id="z_wing" name="Z-Wing" mesh="v_wing" type="Fighter" scale_multiplier="0.25" base_fee="50" base_cost="750" base_speed="4" troop_capacity="10" prisoner_capacity="4" cargo_load="750" escape_chance="0" />
+  <SpaceShip id="laat_gunship" name="LAAT/i Gunship" mesh="swsc_laat_vehicle_visual" type="Gunship" scale_multiplier="0.14" culture="Culture.republic" escape_chance="0" cargo_load="1200" base_speed="3.0" base_cost="45000" prisoner_capacity="10" troop_capacity="30" base_fee="250" />
+  <SpaceShip id="sc_decimator" name="VT-49 Decimator" mesh="sc_map_decimator" type="Gunship" scale_multiplier="0.68" escape_chance="0" cargo_load="4500" base_speed="2.2" base_cost="90000" prisoner_capacity="35" troop_capacity="110" base_fee="650" />
+  <SpaceShip id="sc_fleet_venator" name="Venator" mesh="sc_map_fleet_venator" type="Capital ship" scale_multiplier="0.300" culture="Culture.republic" escape_chance="0" cargo_load="12500" base_speed="1.7" base_cost="360000" prisoner_capacity="80" troop_capacity="260" base_fee="2000" />
+  <SpaceShip id="sc_fleet_acclamator" name="Acclamator" mesh="sc_map_fleet_acclamator" type="Assault ship" scale_multiplier="0.244" culture="Culture.republic" escape_chance="0" cargo_load="10000" base_speed="2.0" base_cost="220000" prisoner_capacity="60" troop_capacity="200" base_fee="1250" />
+  <SpaceShip id="sc_fleet_arquitens" name="Arquitens" mesh="sc_map_fleet_arquitens" type="Light cruiser" scale_multiplier="0.160" culture="Culture.republic" escape_chance="0" cargo_load="5500" base_speed="2.5" base_cost="125000" prisoner_capacity="40" troop_capacity="125" base_fee="750" />
+  <SpaceShip id="sc_fleet_gozanti" name="Gozanti" mesh="sc_map_fleet_gozanti" type="Freighter" scale_multiplier="0.085" culture="Culture.republic" escape_chance="0" cargo_load="3500" base_speed="2.8" base_cost="65000" prisoner_capacity="15" troop_capacity="65" base_fee="350" />
+  <SpaceShip id="sc_fleet_dreadnaught" name="Republic Dreadnaught" mesh="sc_map_fleet_dreadnaught" type="Heavy cruiser" scale_multiplier="0.218" culture="Culture.republic" escape_chance="0" cargo_load="8000" base_speed="2.1" base_cost="175000" prisoner_capacity="50" troop_capacity="175" base_fee="1000" />
+  <SpaceShip id="sc_fleet_munificent" name="Munificent" mesh="sc_map_fleet_munificent" type="Frigate" scale_multiplier="0.256" culture="Culture.separatist" escape_chance="0" cargo_load="10000" base_speed="2.0" base_cost="240000" prisoner_capacity="65" troop_capacity="210" base_fee="1400" />
+  <SpaceShip id="sc_fleet_providence" name="Providence" mesh="sc_map_fleet_providence" type="Capital ship" scale_multiplier="0.293" culture="Culture.separatist" escape_chance="0" cargo_load="16000" base_speed="1.5" base_cost="440000" prisoner_capacity="100" troop_capacity="325" base_fee="2500" />
+  <SpaceShip id="sc_fleet_invisible_hand" name="Invisible Hand" mesh="sc_map_fleet_invisible_hand" type="Flagship" scale_multiplier="0.293" culture="Culture.separatist" escape_chance="0" cargo_load="16000" base_speed="1.5" base_cost="600000" prisoner_capacity="100" troop_capacity="325" base_fee="2500" />
+  <SpaceShip id="sc_fleet_recusant" name="Recusant" mesh="sc_map_fleet_recusant" type="Destroyer" scale_multiplier="0.307" culture="Culture.separatist" escape_chance="0" cargo_load="11000" base_speed="2.0" base_cost="280000" prisoner_capacity="70" troop_capacity="225" base_fee="1600" />
+  <SpaceShip id="sc_fleet_lucrehulk" name="Lucrehulk" mesh="sc_map_fleet_lucrehulk" type="Battleship" scale_multiplier="0.500" culture="Culture.separatist" escape_chance="0" cargo_load="25000" base_speed="1.2" base_cost="850000" prisoner_capacity="150" troop_capacity="450" base_fee="4500" />
 </SpaceShips>

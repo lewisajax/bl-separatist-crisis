@@ -3,7 +3,7 @@
 	<xs:element name="Blasters">
 		<xs:complexType>
 			<xs:sequence>
-				<xs:element maxOccurs="unbounded" name="Blaster">
+				<xs:element minOccurs="0" maxOccurs="unbounded" name="Blaster">
 					<xs:complexType>
 						<xs:attribute name="id" type="xs:string" use="required" />
 						<xs:attribute name="weapon_id" type="xs:string" use="required" />

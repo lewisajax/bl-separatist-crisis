@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <EquipmentRosters>
     <EquipmentRoster id="republic_clone_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15a_rifle" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
@@ -13,7 +13,7 @@
 	</EquipmentRoster>
     <EquipmentRoster id="republic_clone_arc_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_arc_trooper" />
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_trooper" />
@@ -25,7 +25,7 @@
 	<!-- We could do with a arc sergeant armour set -->
     <EquipmentRoster id="republic_clone_arc_civilian_template_t2" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" /> <!-- westar_m5_rifle-->
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" /> <!-- westar_m5_rifle-->
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_arc_lieutenant" />
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_lieutenant" />
@@ -36,7 +36,7 @@
 	</EquipmentRoster>
     <EquipmentRoster id="republic_clone_arc_civilian_template_t3" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" /> <!-- dual_westar_35_pistols-->
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" /> <!-- dual_westar_35_pistols-->
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_arc_captain" />
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_arc_captain" />
@@ -47,17 +47,17 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_officer_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.mandalorian_pistol" /> <!-- Need dc_17_hand_blaster -->
+			<Equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" /> <!-- Need dc_17_hand_blaster -->
 			<Equipment slot="Item1" id="Item.blaster_bolt_short_blue" />
 			<Equipment slot="Head" id="Item.republic_officer_hat" />
 			<Equipment slot="Body" id="Item.republic_officer_second_lt" /> <!-- We probably shouldnt have 5 different uniforms just to change the insignia -->
 			<!-- <Equipment slot="Gloves" id="Item.republic_officer_gloves" /> --> <!-- Need the gloves -->
-			<!-- <Equipment slot="Leg" id="Item.republic_officer_boots" /> --> <!-- Need the boots -->
+			<Equipment slot="Leg" id="Item.republic_officer_boots" /> <!-- Need the boots -->
 		</EquipmentSet>
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_senate_commando_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15a_rifle" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Item2" id="Item.bothan_stun_stick" />
 			<Equipment slot="Head" id="Item.senate_commando_helmet" />
@@ -69,7 +69,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_senate_commando_civilian_template_t2" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15a_rifle" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Item2" id="Item.bothan_stun_stick" />
 			<Equipment slot="Head" id="Item.senate_commando_helmet_captain" />
@@ -81,7 +81,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="212_clone_airborne_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" /> <!-- p1_clone_airborne_helmet -->
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" /> <!-- p1_clone_winged_jetpack -->
@@ -92,7 +92,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="104_clone_flame_trooper_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" /> <!-- p1_clone_flame_trooper_helmet -->
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" /> <!-- p1_clone_flame_trooper_pauldrons -->
@@ -103,7 +103,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="327_clone_barc_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" /> <!-- p1_clone_barc_helmet -->
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" /> <!-- p1_clone_barc_pauldrons -->
@@ -114,7 +114,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="21_galactic_marine_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" /> <!-- p1_clone_galactic_marine_helmet -->
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" /> <!-- p1_clone_galactic_marine_pauldrons -->
@@ -125,7 +125,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="9_clone_arf_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" />
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" />
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" /> <!-- p1_clone_arf_helmet -->
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" /> <!-- p1_clone_arf_pauldrons -->
@@ -136,7 +136,7 @@
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_clone_commando_civilian_template_t1" culture="Culture.republic">
 		<EquipmentSet equipmentType="Civilian">
-			<Equipment slot="Item0" id="Item.dc_15s_carbine" /> <!-- DC-17M Rifle Config -->
+			<Equipment slot="Item0" id="Item.swsc_gingy_dc_15s_carbine" /> <!-- DC-17M Rifle Config -->
 			<Equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
 			<Equipment slot="Head" id="Item.p1_clone_helmet_trooper" /> <!-- clone_commando_helmet -->
 			<Equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" /> <!-- clone_commando_backpack -->
@@ -283,8 +283,7 @@
 			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
 			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
 		</EquipmentSet>
-		<Flags
-			IsLordTemplate="true" />
+		<Flags IsLordTemplate="true" />
 	</EquipmentRoster>
 	<EquipmentRoster id="republic_template_heavy" culture="Culture.republic">
 		<EquipmentSet>
@@ -331,7 +330,6 @@
 			<Equipment slot="Horse" id="Item.noble_horse_imperial" />
 			<Equipment slot="HorseHarness" id="Item.imperial_scale_barding" />
 		</EquipmentSet>
-		<Flags
-			IsLordTemplate="true" />
+		<Flags IsLordTemplate="true" />
 	</EquipmentRoster>
 </EquipmentRosters>

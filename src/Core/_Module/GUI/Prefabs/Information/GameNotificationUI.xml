@@ -1,0 +1,32 @@
+<Prefab>
+  <Variables>
+  </Variables>
+  <Constants>
+    <Constant Name="GameNotification.Background.Width" Value="600" />
+    <Constant Name="GameNotification.Background.Height" Value="56" />
+    <Constant Name="GameNotification.Text.HorizontalMargins" Value="10" />
+  </Constants>
+  <VisualDefinitions>
+  </VisualDefinitions>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsDisabled="true">
+      <Children>
+        <GameNotificationWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="600" SuggestedHeight="56" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="105" Brush="SC.Notification.Panel" AlphaFactor="1" IsVisible="@GotNotification" NotificationId="@NotificationId" TextWidget="LayoutListPanel\TextWidget" AnnouncerImageIdentifier="LayoutListPanel\AnnouncerImageIdentifier" IsPaused="@IsPaused" NotificationDurationInSeconds="@CurrentNotificationDurationInSeconds" RampUpInSeconds="0.2" RampDownInSeconds="0.2" MustFadeOutCurrentNotification="@MustFadeOutCurrentNotification" NotificationFadeOutDelayInSeconds="@CurrentNotificationFadeOutDelayInSeconds" Command.NotificationFinished="SkipCurrentNotification">
+          <Children>
+            <Widget Id="SCNotificationAccent" Sprite="BlankWhiteSquare_9" HorizontalAlignment="Left" Color="#D5D5D5FF" IsDisabled="true" HeightSizePolicy="StretchToParent" SuggestedWidth="4" WidthSizePolicy="Fixed" />
+            <ListPanel Id="LayoutListPanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" MarginRight="24" MarginLeft="24">
+              <Children>
+                <ImageIdentifierWidget Id="AnnouncerImageIdentifier" HideWhenNull="true" DataSource="{CurrentNotification\Announcer}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="48" SuggestedHeight="48" VerticalAlignment="Center" PositionYOffset="0" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" IsDisabled="true" MarginRight="15">
+                  <Children>
+                    <RichTextWidget DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="GameNotification.AnnouncerName.Text" HorizontalAlignment="Center" PositionYOffset="30" VerticalAlignment="Bottom" Text="@CharacterNameText" Sprite="BlankWhiteSquare_9" Brush.Color="#00000044" />
+                  </Children>
+                </ImageIdentifierWidget>
+                <RichTextWidget Id="TextWidget" DataSource="{CurrentNotification}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" MarginTop="0" MarginBottom="0" MarginRight="12" Brush="SC.Notification.Text" Text="@GameNotificationText" />
+              </Children>
+            </ListPanel>
+          </Children>
+        </GameNotificationWidget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

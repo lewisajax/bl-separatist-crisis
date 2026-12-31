@@ -16,6 +16,15 @@ The Jedi Archives scene and quest are still in progress. The navmesh and NPC pat
 
 This is a source-development branch, not a playable package. Core compilation against 1.5.8 passed; gameplay, existing saves, scene navigation and release packaging still require testing. Assets belong to bl-sc-items and bl-sc-scenes; preserve module resource paths and matching source/RDC files.
 
+## Repository layout
+
+- **Code:** `src/SeparatistCrisis.sln` and `src/Core/<Feature>`; gameplay XML, animation definitions and GUI layouts live in `src/Core/_Module`.
+- **Items (`bl-sc-items`):** item assets, their source files and RDCs, item/audio/skin XML and GUI artwork in the module root. Its root `SubModule.xml` registers its own XML.
+- **Scenes (`bl-sc-scenes`):** scene assets, their sources/RDCs, scenes, scene editor data and map XML in the module root. Its root `SubModule.xml` registers its own XML.
+
+The old `integration/UnifiedModule` and nested Items `SeparatistCrisis.Core` were deployment snapshots, not source directories. Do not recreate them. Build normal C# changes through the solution. For a unified Steam development package, use the existing optional `build/Build-Conversion.ps1` with fully checked-out Items and Scenes repositories (`-ItemsRepo`, `-ScenesRepo`) and a new `-StageFolder` outside the live game. The build assembles the canonical sources into `Modules/SeparatistCrisis.Core`, retaining `SeparatistCrisis` as the module ID and the existing resource paths. The order file preserves the current XML/submodule registration order; update it when adding or removing registrations. With no asset checkout arguments, the wrapper builds code only, not a playable conversion.
+
+Editor import names and asset metadata are not automatically rewritten. Keep each TPAC, matching source and RDC together, and validate material references and scene navmeshes in the editor before publishing.
 See [Changelog](changelog.txt) for historical changes.
 
 ## Acknowledgement

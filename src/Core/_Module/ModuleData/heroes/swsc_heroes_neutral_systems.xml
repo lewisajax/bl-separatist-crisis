@@ -17,7 +17,7 @@
   <Hero id="dagoyan_order_placeholder_1" faction="Faction.bahktov_council" text="Queen Julia serves with Bahk-tov Council during the Clone Wars." />
   <Hero id="bogano_placeholder_1" faction="Faction.bogano" text="Kelan Selan is an original Separatist Crisis regional representative serving Bogano during the Clone Wars." />
   <Hero id="dqar_placeholder_1" faction="Faction.dqar" text="Kira Korr is an original Separatist Crisis regional representative serving D'Qar during the Clone Wars." />
-  <Hero id="dannamore_placeholder_1" faction="Faction.dqar" text="Doran Kest is an original Separatist Crisis regional representative serving D'Qar during the Clone Wars." />
+  <Hero id="dannamore_placeholder_1" faction="Faction.dannamore" text="Doran Kest is an original Separatist Crisis regional representative serving D'Qar during the Clone Wars." />
   <Hero id="nightsisters_placeholder_1" faction="Faction.nightsisters" text="Mother Talzin serves with Mother Talzin's Clan during the Clone Wars." />
   <Hero id="eiram_placeholder_1" faction="Faction.eiram" text="Venn Selan is an original Separatist Crisis regional representative serving Eiram during the Clone Wars." />
   <Hero id="gree_placeholder_1" faction="Faction.gree" text="Tessa Merin is an original Separatist Crisis regional representative serving Gree Remnants during the Clone Wars." />

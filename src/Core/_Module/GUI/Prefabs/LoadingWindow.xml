@@ -1,0 +1,23 @@
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="false" DoNotPassEventsToChildren="true" Sprite="BlankWhiteSquare_9" Color="#000000FF" IsVisible="false" DoNotUseCustomScale="true">
+      <Children>
+        <LoadingWindowWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1920" SuggestedHeight="1080" ImageName="@LoadingImageName" IsVisible="false" HorizontalAlignment="Center" VerticalAlignment="Center" IsActive="@Enabled" AnimWidget="LoadingAnimWidget" DoNotUseCustomScale="true">
+          <Children>
+            <Widget Id="LoadingAnimWidget" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="75" SuggestedHeight="75" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="60" MarginBottom="40" IsVisible="true" DoNotAcceptEvents="true" />
+            <Widget Id="SCLoadingLogo0" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="82" PositionXOffset="3" />
+            <Widget Id="SCLoadingLogo1" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="82" PositionXOffset="5" />
+            <Widget Id="SCLoadingLogo2" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="82" PositionXOffset="7" />
+            <Widget Id="SCLoadingLogo3" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="80" PositionXOffset="3" />
+            <Widget Id="SCLoadingLogo4" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="80" PositionXOffset="7" />
+            <Widget Id="SCLoadingLogo5" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="78" PositionXOffset="3" />
+            <Widget Id="SCLoadingLogo6" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="78" PositionXOffset="5" />
+            <Widget Id="SCLoadingLogo7" Color="#000000FF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="78" PositionXOffset="7" />
+            <Widget Id="SCLoadingLogo8" Color="#FFFFFFFF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Center" SuggestedHeight="131" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" SuggestedWidth="448" IsVisible="false" MarginBottom="80" PositionXOffset="5" />
+            <Widget MarginRight="60" Id="SCLoadingWheel" Color="#FFFFFFFF" WidthSizePolicy="Fixed" VerticalAlignment="Bottom" HorizontalAlignment="Right" SuggestedHeight="75" PivotX="0.5" DoNotAcceptEvents="true" HeightSizePolicy="Fixed" DoNotUseCustomScale="true" PivotY="0.5" SuggestedWidth="75" IsVisible="false" MarginBottom="40" />
+          </Children>
+        </LoadingWindowWidget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

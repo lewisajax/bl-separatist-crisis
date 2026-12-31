@@ -1,2 +1,0 @@
-# Keep BARC on native collision audio; other vehicle defaults are unchanged.
-barc=0

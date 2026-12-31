@@ -20,7 +20,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -28,7 +28,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -49,7 +49,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -57,7 +57,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -79,7 +79,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -87,7 +87,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -109,7 +109,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -117,7 +117,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -139,7 +139,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -147,7 +147,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -169,7 +169,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -177,7 +177,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -200,7 +200,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -208,7 +208,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -232,7 +232,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -240,7 +240,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -261,7 +261,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -269,7 +269,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -292,7 +292,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -300,7 +300,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -322,7 +322,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -330,7 +330,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -353,7 +353,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -361,7 +361,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -384,7 +384,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -392,7 +392,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -415,7 +415,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -423,7 +423,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -446,7 +446,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -454,7 +454,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -475,7 +475,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -483,7 +483,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -504,7 +504,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -512,7 +512,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -533,7 +533,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -541,7 +541,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -564,7 +564,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -572,7 +572,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -593,7 +593,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -601,7 +601,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -622,7 +622,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -630,7 +630,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -651,7 +651,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -659,7 +659,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -682,7 +682,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -690,7 +690,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -713,7 +713,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -721,7 +721,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -744,7 +744,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -752,7 +752,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -775,7 +775,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -783,7 +783,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -806,7 +806,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -814,7 +814,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -837,7 +837,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -845,7 +845,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -868,7 +868,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -876,7 +876,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -899,7 +899,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -907,7 +907,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -930,7 +930,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -938,7 +938,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -961,7 +961,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -969,7 +969,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -992,7 +992,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1000,7 +1000,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1023,7 +1023,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1031,7 +1031,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1054,7 +1054,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1062,7 +1062,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1085,7 +1085,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1093,7 +1093,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1116,7 +1116,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1124,7 +1124,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1147,7 +1147,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1155,7 +1155,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1178,7 +1178,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1186,7 +1186,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1209,7 +1209,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1217,7 +1217,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1240,7 +1240,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1248,7 +1248,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1271,7 +1271,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1279,7 +1279,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1304,7 +1304,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1312,7 +1312,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1333,7 +1333,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1341,7 +1341,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1362,7 +1362,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1370,7 +1370,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1391,7 +1391,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1399,7 +1399,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1422,7 +1422,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1430,7 +1430,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1453,7 +1453,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1461,7 +1461,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1484,7 +1484,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1492,7 +1492,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1515,7 +1515,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1523,7 +1523,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1546,7 +1546,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1554,7 +1554,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1575,7 +1575,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1583,7 +1583,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1604,7 +1604,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1612,7 +1612,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1633,7 +1633,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1641,7 +1641,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1664,7 +1664,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1672,7 +1672,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1693,7 +1693,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1701,7 +1701,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1722,7 +1722,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1730,7 +1730,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1751,7 +1751,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>
@@ -1759,7 +1759,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.clone_riot_baton" />
         </EquipmentRoster>

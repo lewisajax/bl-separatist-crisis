@@ -59,7 +59,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -67,7 +67,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -102,7 +102,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -143,7 +143,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -171,7 +171,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -179,7 +179,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -203,7 +203,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -213,7 +213,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -237,7 +237,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -247,7 +247,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -269,7 +269,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -277,7 +277,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -304,7 +304,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -313,7 +313,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -340,7 +340,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -349,7 +349,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -371,7 +371,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -379,7 +379,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -403,7 +403,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -413,7 +413,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -437,7 +437,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -447,7 +447,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -469,7 +469,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -477,7 +477,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -504,7 +504,7 @@
       </upgrade_targets>
       <Equipments>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
           <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
@@ -514,7 +514,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -547,7 +547,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
           <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -556,7 +556,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_sergeant" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_sergeant" />
           <equipment slot="Leg" id="Item.p1_clone_boots_sergeant" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -578,7 +578,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -586,7 +586,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -610,7 +610,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -620,7 +620,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -644,7 +644,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -654,7 +654,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -676,7 +676,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -684,7 +684,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -710,7 +710,7 @@
 		</upgrade_targets>
       <Equipments>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
           <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
@@ -720,7 +720,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -752,7 +752,7 @@
 		</upgrade_targets>
       <Equipments>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
           <equipment slot="Head" id="Item.p1_clone_helmet_trooper" />
@@ -762,7 +762,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -790,7 +790,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -798,7 +798,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -822,7 +822,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -832,7 +832,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -856,7 +856,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -866,7 +866,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -888,7 +888,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -896,7 +896,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -918,7 +918,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -926,7 +926,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -948,7 +948,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -956,7 +956,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -978,7 +978,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -986,7 +986,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1010,7 +1010,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1020,7 +1020,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1044,7 +1044,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1054,7 +1054,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1078,7 +1078,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1088,7 +1088,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1112,7 +1112,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1122,7 +1122,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1149,7 +1149,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1158,7 +1158,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1185,7 +1185,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1194,7 +1194,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1230,7 +1230,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -1272,7 +1272,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -1305,7 +1305,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1314,7 +1314,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_trooper" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_trooper" />
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1341,7 +1341,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1350,7 +1350,7 @@
           <equipment slot="Cape" id="Item.p1_clone_pauldrons_corporal" />
           <equipment slot="Gloves" id="Item.p1_clone_gauntlets_corporal" />
           <equipment slot="Leg" id="Item.p1_clone_boots_corporal" />
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1386,7 +1386,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -1428,7 +1428,7 @@
           <equipment slot="Leg" id="Item.p1_clone_boots_trooper" />
         </EquipmentRoster>
         <EquipmentRoster>
-          <equipment slot="Item0" id="Item.dc_15a_rifle" />
+          <equipment slot="Item0" id="Item.swsc_gingy_dc_15a_rifle_commando" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_blue" />
           <equipment slot="Item2" id="Item.bothan_stun_stick" />
           <equipment slot="Head" id="Item.p1_clone_helmet_shadow_trooper" />
@@ -1458,7 +1458,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1468,7 +1468,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1492,7 +1492,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1502,7 +1502,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1526,7 +1526,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1536,7 +1536,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1560,7 +1560,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1570,7 +1570,7 @@
           <equipment slot="Cape" id="Item.dw_pauldrons_t4" />
           <equipment slot="Gloves" id="Item.dw_gauntlets_t4" />
           <equipment slot="Leg" id="Item.dw_boots_t4" />
-          <equipment slot="Item0" id="Item.mandalorian_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_mandalorian_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.aran_beskad_durasteel" />
         </EquipmentRoster>
@@ -1592,7 +1592,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1600,7 +1600,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1622,7 +1622,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1630,7 +1630,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1652,7 +1652,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1660,7 +1660,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1682,7 +1682,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>
@@ -1690,7 +1690,7 @@
           <equipment slot="Body" id="Item.sc_civilian_suit" />
           <equipment slot="Gloves" id="Item.sc_civilian_gloves" />
           <equipment slot="Leg" id="Item.sc_civilian_boots" />
-          <equipment slot="Item0" id="Item.model_73_pistol" />
+          <equipment slot="Item0" id="Item.swsc_gingy_model_73_pistol" />
           <equipment slot="Item1" id="Item.blaster_bolt_medium_red" />
           <equipment slot="Item2" id="Item.swept_vibrodagger" />
         </EquipmentRoster>

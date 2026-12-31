@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<Factions>
-  <Faction id="house_vizsla" initial_home_settlement="Settlement.town_GR1" name="House Vizsla" tier="6" owner="Hero.vizsla" culture="Culture.death_watch" super_faction="Kingdom.death_watch" is_noble="true" banner_key="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
-  <Faction id="house_kryze" initial_home_settlement="Settlement.town_GR1" name="House Kryze" tier="6" owner="Hero.katan" culture="Culture.death_watch" super_faction="Kingdom.death_watch" is_noble="true" banner_key="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
-  <Faction id="clan_wren" initial_home_settlement="Settlement.town_GR1" name="Clan Wren" tier="5" owner="Hero.ursa" culture="Culture.death_watch" super_faction="Kingdom.death_watch" banner_key="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
-  <Faction id="clan_fett" initial_home_settlement="Settlement.town_GR1" name="Clan Fett" tier="5" owner="Hero.boba" culture="Culture.death_watch" super_faction="Kingdom.death_watch" banner_key="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
-  <Faction id="house_kast" initial_home_settlement="Settlement.town_GR1" name="House Kast" tier="5" owner="Hero.rook" culture="Culture.death_watch" super_faction="Kingdom.death_watch" banner_key="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
-  <Faction id="clan_saxon" initial_home_settlement="Settlement.town_GR1" name="Clan Saxon" tier="5" owner="Hero.gar" culture="Culture.death_watch" super_faction="Kingdom.death_watch" banner_key="11.9038.9038.4345.4345.764.764.1.0.0.9206.9047.9047.512.512.764.764.1.0.0" />
-</Factions>

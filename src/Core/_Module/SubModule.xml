@@ -382,6 +382,14 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
+      <XmlName id="NPCCharacters" path="swsc_b2_troops" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
       <XmlName id="NPCCharacters" path="NPCCharacters/" />
       <IncludedGameTypes>
         <GameType value="Campaign" />
@@ -505,6 +513,13 @@
     </XmlNode>
     <XmlNode>
       <XmlName id="GameText" path="sc_culture_strings" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="sc_wanderer_strings" />
       <IncludedGameTypes>
         <GameType value="Campaign" />
         <GameType value="CampaignStoryMode" />
@@ -1261,10 +1276,29 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
-      <XmlName id="LocationComplexTemplates" path="sc_jedi_archives_locations" />
+      <XmlName id="NPCCharacters" path="swsc_gunship_crew" />
       <IncludedGameTypes>
         <GameType value="Campaign" />
         <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+        <GameType value="EditorGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="dka_troops" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="swsc_barc_troops" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+        <GameType value="CustomGame" />
+        <GameType value="EditorGame" />
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
@@ -1273,6 +1307,23 @@
         <GameType value="Campaign" />
         <GameType value="CampaignStoryMode" />
         <GameType value="CustomGame" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="sc_droid_companions" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="sc_combat_key_strings" />
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="LocationComplexTemplates" path="sc_jedi_archives_locations" />
+      <IncludedGameTypes>
+        <GameType value="Campaign" />
+        <GameType value="CampaignStoryMode" />
       </IncludedGameTypes>
     </XmlNode>
   </Xmls>
