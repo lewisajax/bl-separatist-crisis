@@ -311,19 +311,19 @@
   </Item>
   <Item id="sc_command_beacon_dragon_banner_center" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
     <ItemComponent>
-      <Banner banner_level="1" effect="dragon_banner_effect" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+      <Banner banner_level="1" effect="DecreasedMoraleShock" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
     </ItemComponent>
     <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
   </Item>
   <Item id="sc_command_beacon_dragon_banner_dragonhead" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
     <ItemComponent>
-      <Banner banner_level="1" effect="dragon_banner_effect" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+      <Banner banner_level="1" effect="DecreasedMoraleShock" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
     </ItemComponent>
     <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
   </Item>
   <Item id="sc_command_beacon_dragon_banner_handle" name="Tactical Command Beacon" is_merchandise="false" body_name="bo_mace_a" recalculate_body="true" mesh="beskar_ingot" using_tableau="false" value="4" weight="0.2" Type="Banner" item_holsters="abdomen_left">
     <ItemComponent>
-      <Banner banner_level="1" effect="dragon_banner_effect" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
+      <Banner banner_level="1" effect="DecreasedMoraleShock" weapon_class="Banner" weapon_balance="100" thrust_speed="78" speed_rating="97" missile_speed="0" weapon_length="30" swing_damage="6" swing_damage_type="Blunt" item_usage="banner" physics_material="metal_weapon" position="0.0, 0.0, 0.0" />
     </ItemComponent>
     <Flags DropOnWeaponChange="true" ForceAttachOffHandPrimaryItemBone="true" HeldInOffHand="true" HasToBeHeldUp="true" CanBePickedUpFromCorpse="false" />
   </Item>

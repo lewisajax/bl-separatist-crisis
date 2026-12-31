@@ -1,0 +1,225 @@
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="410" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="12" MarginTop="15" Sprite="BlankWhiteSquare_9" Color="#11212EF5" IsVisible="@InspectorVisible">
+          <Children>
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="12" MarginRight="12" MarginTop="10" MarginBottom="10" StackLayout.LayoutMethod="VerticalTopToBottom">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" Text="SCENE EDITOR" Brush="ArenaPracticeFight.Text" Brush.FontSize="25" Brush.FontColor="#A5E9DFFF" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="23" Text="@SceneName" Brush="ArenaPracticeFight.Text" Brush.FontSize="15" Brush.FontColor="#B9D8E9FF" />
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="123" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteNpcs" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="NPCs here" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="123" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteJedi" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Add Jedi" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="123" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteAll" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Add NPC" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="91" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteObjects" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Objects" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="91" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteAssets" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Add mesh" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="91" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteSpawns" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Spawns" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="91" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteSiege" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Siege" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="23" Text="@FilterText" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" Brush.FontColor="#B9D8E9FF" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" Sprite="BlankWhiteSquare_9" Color="#172C3BFF">
+                  <Children>
+                    <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="7" RealText="@Search" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" />
+                  </Children>
+                </Widget>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" Text="Search name or type" Brush="ArenaPracticeFight.Text" Brush.FontSize="13" Brush.FontColor="#B9D8E9FF" />
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="206" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Rows}">
+                  <ItemTemplate>
+                    <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" MarginBottom="2" Command.Click="ExecuteChoose" DoNotPassEventsToChildren="true" Sprite="BlankWhiteSquare_9" Color="#253A4BFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="8" Text="@Label" Brush="ArenaPracticeFight.Text" Brush.FontSize="15" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </ItemTemplate>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="83" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecutePrev" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Prev" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="83" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteNext" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Next" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="105" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteRefresh" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Refresh" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" Text="@PageText" Brush="ArenaPracticeFight.Text" Brush.FontSize="13" Brush.FontColor="#B9D8E9FF" />
+                  </Children>
+                </ListPanel>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="31" Text="@Selection" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" Brush.FontColor="#E9F8FFFF" />
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="42" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="253" SuggestedHeight="39" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteCursor" Sprite="BlankWhiteSquare_9" Color="#80D8CAFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Place at cursor" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="115" SuggestedHeight="39" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteFocus" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Focus" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="80" HeightSizePolicy="StretchToParent" Text="X" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#BDD8E9FF" />
+                    <Widget WidthSizePolicy="Fixed" SuggestedWidth="282" HeightSizePolicy="Fixed" SuggestedHeight="29" Sprite="BlankWhiteSquare_9" Color="#162B3BFF">
+                      <Children>
+                        <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" RealText="@X" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" />
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="80" HeightSizePolicy="StretchToParent" Text="Y" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#BDD8E9FF" />
+                    <Widget WidthSizePolicy="Fixed" SuggestedWidth="282" HeightSizePolicy="Fixed" SuggestedHeight="29" Sprite="BlankWhiteSquare_9" Color="#162B3BFF">
+                      <Children>
+                        <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" RealText="@Y" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" />
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="80" HeightSizePolicy="StretchToParent" Text="Z" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#BDD8E9FF" />
+                    <Widget WidthSizePolicy="Fixed" SuggestedWidth="282" HeightSizePolicy="Fixed" SuggestedHeight="29" Sprite="BlankWhiteSquare_9" Color="#162B3BFF">
+                      <Children>
+                        <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" RealText="@Z" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" />
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="80" HeightSizePolicy="StretchToParent" Text="Yaw" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#BDD8E9FF" />
+                    <Widget WidthSizePolicy="Fixed" SuggestedWidth="282" HeightSizePolicy="Fixed" SuggestedHeight="29" Sprite="BlankWhiteSquare_9" Color="#162B3BFF">
+                      <Children>
+                        <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" RealText="@Yaw" Brush="ArenaPracticeFight.Text" Brush.FontSize="17" />
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="117" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteApply" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Apply XYZ" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="117" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteAtPlayer" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="At player" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="117" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteReset" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Reset" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteIdle" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="@IdleText" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecutePreview" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Preview NPC" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" Text="@Info" Brush="ArenaPracticeFight.Text" Brush.FontSize="14" Brush.FontColor="#B9D8E9FF" />
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="41" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="253" SuggestedHeight="38" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteSave" Sprite="BlankWhiteSquare_9" Color="#80D8CAFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="SAVE SCENE" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="115" SuggestedHeight="38" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteClose" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Close" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteCamera" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Camera" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="32" MarginRight="4" DoNotPassEventsToChildren="true" Command.Click="ExecuteReturnToMap" Sprite="BlankWhiteSquare_9" Color="#E3E8EBFF">
+                      <Children>
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Text="Return to map" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#152633FF" />
+                      </Children>
+                    </ButtonWidget>
+                  </Children>
+                </ListPanel>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="23" Text="RMB + WASD fly | Z rotate | T height" Brush="ArenaPracticeFight.Text" Brush.FontSize="13" Brush.FontColor="#B9D8E9FF" />
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="610" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="18" Sprite="BlankWhiteSquare_9" Color="#11212EDC" IsVisible="@PlacementVisible">
+          <Children>
+            <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="12" MarginRight="12" MarginTop="6" MarginBottom="6" StackLayout.LayoutMethod="VerticalTopToBottom">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" Text="@Selection" Brush="ArenaPracticeFight.Text" Brush.FontSize="22" Brush.FontColor="#A5E9DFFF" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" Text="Left click: place  |  Z: rotate  |  T: height  |  Esc: cancel" Brush="ArenaPracticeFight.Text" Brush.FontSize="16" Brush.FontColor="#E9F8FFFF" />
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

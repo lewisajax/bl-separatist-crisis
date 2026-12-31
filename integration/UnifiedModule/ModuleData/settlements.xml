@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Settlements>
   <!-- Republic -->
   <Settlement id="town_GR1" name="{=Settlements.Settlement.name.town_GR1}Coruscant" owner="Faction.galactic_senate" posX="872.67" posY="1158.67" culture="Culture.republic" gate_posX="869.258" gate_posY="1158.677" text="{=LqPJY4s9}Coruscant, the shining ecumenopolis at the heart of the Core Worlds, serves as the political capital of the Galactic Republic and the seat of the Galactic Senate and Jedi Temple.">
@@ -19,7 +19,8 @@
         </Buildings>
       </Town>
     </Components>
-    <Locations complex_template="LocationComplexTemplate.town_complex">
+    <Locations complex_template="LocationComplexTemplate.sc_jedi_archives_town_complex">
+      <Location id="sc_jedi_archives" scene_name="scn_jedi_archives_city" scene_name_1="scn_jedi_archives_city" scene_name_2="scn_jedi_archives_city" scene_name_3="scn_jedi_archives_city" />
       <Location id="center" scene_name="sc_battle_forest_stronghold_01" scene_name_1="sc_battle_forest_stronghold_01" scene_name_2="sc_battle_forest_stronghold_01" scene_name_3="sc_battle_forest_stronghold_01" />
       <Location id="arena" scene_name="sc_arena_a" />
       <Location id="tavern" scene_name="empire_house_c_tavern_a" />

@@ -486,4 +486,95 @@
       <AgeRange min="25" max="45" />
     </HeroTemplate>
   </BountyDefinition>
+  <BountyDefinition id="sc_procedural_weequay_pirates_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="weequay_pirates_raider" count="29" />
+    <HeroTemplate>
+      <CharacterTemplateId>weequay_pirates_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
+  <BountyDefinition id="sc_procedural_zygerrian_slavers_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="zygerrian_slavers_raider" count="31" />
+    <HeroTemplate>
+      <CharacterTemplateId>zygerrian_slavers_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
+  <BountyDefinition id="sc_procedural_trandoshan_slavers_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="trandoshan_slavers_raider" count="33" />
+    <HeroTemplate>
+      <CharacterTemplateId>trandoshan_slavers_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
+  <BountyDefinition id="sc_procedural_commerce_raiders_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="commerce_raiders_raider" count="35" />
+    <HeroTemplate>
+      <CharacterTemplateId>commerce_raiders_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
+  <BountyDefinition id="sc_procedural_quarren_raiders_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="quarren_raiders_raider" count="37" />
+    <HeroTemplate>
+      <CharacterTemplateId>quarren_raiders_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
+  <BountyDefinition id="sc_procedural_rogue_navy_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="rogue_navy_raider" count="39" />
+    <HeroTemplate>
+      <CharacterTemplateId>rogue_navy_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
+  <BountyDefinition id="sc_procedural_revenants_boss_large" spawnType="PatrolParty">
+    <Name>Wanted Fugitive - Large Patrol</Name>
+    <Description>A wanted fugitive leads a substantial raiding party. Capture the leader or collect proof of death.</Description>
+    <ValueRange min="6500" max="9000" />
+    <ExpiryDaysRange min="21" max="45" />
+    <PatrolRadius>14</PatrolRadius>
+    <Troop id="revenants_raider" count="34" />
+    <HeroTemplate>
+      <CharacterTemplateId>revenants_boss</CharacterTemplateId>
+      <NameText>Unidentified Fugitive</NameText>
+      <AgeRange min="25" max="45" />
+    </HeroTemplate>
+  </BountyDefinition>
 </BountyDefinitions>

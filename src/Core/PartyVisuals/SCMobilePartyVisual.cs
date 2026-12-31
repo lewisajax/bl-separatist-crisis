@@ -1,4 +1,4 @@
-﻿using Helpers;
+using Helpers;
 using SandBox.View.Map;
 using SandBox.View.Map.Managers;
 using SandBox.View.Map.Visuals;
@@ -778,7 +778,7 @@ namespace SeparatistCrisis.PartyVisuals
                 {
                     Material material = meshAtIndex.GetMaterial();
                     Material tableauMaterial = null;
-                    Tuple<Material, Banner> key = new Tuple<Material, Banner>(material, banner);
+                    Tuple<Material, string> key = new Tuple<Material, string>(material, banner.BannerCode);
                     if (MapScreen.Instance.CharacterBannerMaterialCache.ContainsKey(key))
                     {
                         tableauMaterial = MapScreen.Instance.CharacterBannerMaterialCache[key];

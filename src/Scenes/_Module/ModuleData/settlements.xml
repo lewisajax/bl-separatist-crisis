@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Settlements>
   <!-- Republic -->
   <Settlement id="town_GR1" name="{=Settlements.Settlement.name.town_GR1}Argoron" owner="Faction.galactic_senate" posX="872.67" posY="1158.67" culture="Culture.republic" gate_posX="871.692" gate_posY="1158.672" text="{=LqPJY4s9}The city of Argoron sits where the cold, slow moving Nevys River meets Lake Laconis. This was once the land of the Laconians, who saw the Empire as a protector against the more warlike Palaic peoples. They welcomed and intermarried with imperial settlers and their chiefs joined the Senate, and their old language and customs faded away.">
@@ -19,7 +19,8 @@
         </Buildings>
       </Town>
     </Components>
-    <Locations complex_template="LocationComplexTemplate.town_complex">
+    <Locations complex_template="LocationComplexTemplate.sc_jedi_archives_town_complex">
+      <Location id="sc_jedi_archives" scene_name="scn_jedi_archives_city" scene_name_1="scn_jedi_archives_city" scene_name_2="scn_jedi_archives_city" scene_name_3="scn_jedi_archives_city" />
       <Location id="center" scene_name="empire_town_a" scene_name_1="empire_town_a" scene_name_2="empire_town_a" scene_name_3="empire_town_a" />
       <Location id="arena" scene_name="arena_empire_a" />
       <Location id="tavern" scene_name="empire_house_c_tavern_a" />

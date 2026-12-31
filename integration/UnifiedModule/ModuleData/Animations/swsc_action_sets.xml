@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <action_sets>
   <action_set id="as_human_warrior" skeleton="human_skeleton" movement_system="bipedal">
     <action type="act_inventory_idle" animation="inventory_idle" />
@@ -573,14 +573,14 @@
     <action type="act_swsc_tripo_mon_calamari_spear_a_release_native_650" animation="swsc_next_mon_calamari_spear_a_aim_157_clip" />
     <action type="act_swsc_tripo_quarren_spear_a_release_native_650" animation="swsc_next_quarren_spear_a_aim_157_clip" />
     <action type="act_swsc_tripo_relby_k23_pistol_release_native_650" animation="swsc_next_relby_k23_pistol_aim_157_clip" />
-    <action type="act_swsc_tripo_dl18_pistol_release_native_650" animation="swsc_snd_11" />
-    <action type="act_swsc_tripo_worn_galactic_pistol_release_native_650" animation="swsc_next_worn_galactic_pistol_aim_157_clip" />
+    <action type="act_swsc_tripo_dl18_pistol_release_native_650" animation="swsc_next_dl18_pistol_aim_157_clip" />
+    <action type="act_swsc_tripo_worn_galactic_pistol_release_native_650" animation="sc_pistol_shared_release_shot_callback_clip" />
     <action type="act_swsc_tripo_q2_pistol_release_native_650" animation="swsc_next_q2_pistol_aim_157_clip" />
     <action type="act_swsc_barc_rider_drive" animation="swsc_barc_rider_drive_clip" />
     <action type="act_swsc_barc_rider_carry" animation="swsc_barc_rider_carry_clip" />
     <action type="act_swsc_barc_rider_ready" animation="swsc_barc_rider_ready_clip" />
     <action type="act_swsc_barc_rider_aim" animation="swsc_barc_rider_aim_clip" />
-    <action type="act_swsc_barc_rider_release" animation="swsc_snd_04" />
+    <action type="act_swsc_barc_rider_release" animation="swsc_barc_rider_release_clip" />
     <action type="act_swsc_barc_rider_lower" animation="swsc_barc_rider_lower_clip" />
     <action type="act_swsc_barc_rider_reload" animation="swsc_barc_rider_reload_clip" />
     <action type="act_swsc_barc_rider_reload_continue" animation="swsc_barc_rider_reload_continue_clip" />

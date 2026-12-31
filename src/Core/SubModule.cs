@@ -69,6 +69,8 @@ namespace SeparatistCrisis
             SeparatistCrisis.GUI.SCSharedUITheme.Install();
             SeparatistCrisis.GUI.SCBannerCatalog.Install();
             PatchManager.ApplyMainPatches(MainHarmonyDomain);
+            try { FieldMaps.Entry.Install(); }
+            catch (Exception ex) { TaleWorlds.Library.Debug.Print("[SC FieldMaps] Vanilla fallback " + ex.Message); }
             SeparatistCrisis.Patches.SCMenuMusic.Install();
             SeparatistCrisis.Patches.SCBannerPreviewSafety.Install();
             SeparatistCrisis.Patches.SCPreviewDiagnostics.Install();
@@ -78,7 +80,8 @@ namespace SeparatistCrisis
             //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs 
             Harmony swHarmony = new Harmony(SaberHarmonyDomain);
             swHarmony.UnpatchAll(swHarmony.Id);
-            swHarmony.PatchAll();
+            foreach (var patchType in AccessTools.GetTypesFromAssembly(typeof(SubModule).Assembly).Where(t => t.Namespace != typeof(BountyScore.Entry).Namespace))
+                swHarmony.CreateClassProcessor(patchType).Patch();
             //-----------------------------------------------------------------
 
 
@@ -117,6 +120,13 @@ namespace SeparatistCrisis
         public override void OnMissionBehaviorInitialize(Mission mission)
         {
             base.OnMissionBehaviorInitialize(mission);
+            if (Campaign.Current != null && mission != null)
+            {
+                if (Campaign.Current.GetCampaignBehavior<SeparatistCrisis.RegionalClones.CampaignLifeBehavior>() != null && mission.GetMissionBehavior<SeparatistCrisis.RegionalClones.ServiceCombatBehavior>() == null)
+                    mission.AddMissionBehavior(new SeparatistCrisis.RegionalClones.ServiceCombatBehavior());
+                if (Campaign.Current.GetCampaignBehavior<SeparatistCrisis.MilitaryCareer.PersistentInjuryBehavior>()?.Enabled == true)
+                    mission.AddMissionBehavior(new SeparatistCrisis.MilitaryCareer.PersistentInjuryMission());
+            }
             mission.AddMissionBehavior(new LightsaberBehavior());   //Temporarily added to load Harmony Domain for LightsaberBehaviors.cs
 
             //if (mission != null)
@@ -284,6 +294,9 @@ namespace SeparatistCrisis
         private void AddBehaviors(CampaignGameStarter gameStarter, Game game)
         {
             gameStarter.AddBehavior(new SeparatistCrisis.Character.SCCreationFallbackBehavior());
+            if (!gameStarter.CampaignBehaviors.Any(b => b.GetType().FullName == "SeparatistCrisis.RegionalClones.CampaignLifeBehavior" || b.GetType().FullName == "SCRegionalClones.CampaignLifeBehavior"))
+                gameStarter.AddBehavior(new SeparatistCrisis.RegionalClones.CampaignLifeBehavior());
+            gameStarter.AddBehavior(new SeparatistCrisis.MilitaryCareer.PersistentInjuryBehavior());
             gameStarter.AddBehavior(new SCMarketStockBehavior());
             gameStarter.AddBehavior(new SCSettlementGuardBehavior());
             gameStarter.AddBehavior(new SCRecruitmentBehavior());
@@ -336,6 +349,7 @@ namespace SeparatistCrisis
         {
             base.OnApplicationTick(dt);
             SeparatistCrisis.GUI.SCLayoutRuntimeOverrides.Tick(dt);
+            Campaign.Current?.GetCampaignBehavior<SeparatistCrisis.RegionalClones.CampaignLifeBehavior>()?.ServiceTick(dt);
         }
 }
 }

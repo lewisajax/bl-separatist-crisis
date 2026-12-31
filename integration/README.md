@@ -1,21 +1,9 @@
 # Unified conversion integration
 
-The code solution is at `src/SeparatistCrisis.sln`. The Core, Items, Scenes and combat-runtime projects are editable C# projects. The `integration/UnifiedModule` directory contains the merged module descriptor, item, animation, equipment, campaign and GUI text configuration. It is an overlay for the installed unified conversion, not a standalone asset distribution. Models, textures, sounds, compiled scene assets and runtime caches are intentionally not duplicated here; retain the corresponding item and scene repository assets.
+The source solution is src/SeparatistCrisis.sln. Core gameplay features compile into SeparatistCrisis.dll; the two remaining asset-module projects are Items and Scenes. The UnifiedModule directory is a text configuration overlay, not a complete mod or an installer.
 
-## Build safely
+Items owns GUI source images. Scenes owns scene resources. Assemble the corresponding asset repositories with the existing module IDs and relative resource paths intact; do not move TPAC or RDC data between module folders. A small set of conflicting GUI variants remains in the code overlay until their intended versions are reviewed.
 
-The team's existing build targets automatically copy output into the GameFolder's Modules directory, and can replace the existing binary directory. Do not point a full solution build at a live unified conversion. Use the staging build script:
+Use the normal solution and a separate staging game folder for development builds. The existing optional Build-Conversion.ps1 wrapper is for staged builds only. Never point full solution deployment at the working Steam installation. For a source-only compile check, run dotnet msbuild on each project using /t:Compile, /p:TargetFramework=net472 and /p:OverrideGameVersion=v1.5.8 with the correct GameFolder and UIExtender folder properties.
 
-```powershell
-.\build\Build-Conversion.ps1 -GameFolder 'path to Bannerlord' -HarmonyDll 'path to 0Harmony.dll' -UIExtenderFolder 'path to UIExtenderEx module' -StageFolder 'path to a new staging directory'
-```
-
-The script uses junctions only for the game's dependencies, creates separate output module folders, and never installs them over the live conversion.
-
-## Integration notes
-
-- The custom blaster definitions supersede old weapon equipment references; old item IDs remain compatibility records.
-- Character creation uses Worn Galactic Blaster. Rifle usage sets disallow mounted firing.
-- SWScopedReticle keeps the targeting reticle visible for registered blasters regardless of ammunition or reload state, while honoring the reticle setting.
-- The existing CloneTiming DLL remains a separate legacy dependency; its corresponding source project has not been located or rebuilt in this snapshot.
-- Compile success is not an in-game regression test. Validate the reticle, mounted weapon restrictions, character creation, field battles and attacker/defender sieges before release.
+The consolidated source and XML declarations are a development candidate. Do not distribute the old compiled DLLs or deploy this overlay as a release. Validate new and existing saves, character creation, battles, sieges, bounty and execution behavior, Jedi Archives NPC pathing, and the merged assets before packaging.

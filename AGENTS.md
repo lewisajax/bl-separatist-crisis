@@ -1,0 +1,7 @@
+# Separatist Crisis development conventions
+- The normal solution is src/SeparatistCrisis.sln. Place new gameplay features under src/Core/<Feature> using SeparatistCrisis.<Feature>. Do not create a separate project per feature.
+- Keep code, XML definitions and build configuration in the code repository. Store art, GUI images, audio and other source assets in the owning Items or Scenes repository. Preserve existing editor module IDs and resource paths.
+- For editable Assets/*.tpac, retain its matching AssetSources source; RDC is generated cache, not the authoritative source. AssetPackages are distribution outputs. Never move or duplicate TPAC files merely to reorganize folders.
+- Keep the root clean. Use existing project/MSBuild tooling; avoid external script dependencies. Store temporary logs, backups, handoff notes and AI reports outside the repositories.
+- Preserve save IDs, serialized types and Harmony lifecycle behavior during consolidation. Verify against the exact target native game version and smoke-test campaign, battle and loading before shipping.
+- Work only on BurntUpChip unless explicitly instructed otherwise. Do not rewrite history, alter other branches or push incomplete migrations.

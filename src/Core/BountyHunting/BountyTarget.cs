@@ -93,6 +93,8 @@ namespace SeparatistCrisis.BountyHunting
         [SaveableField(29)]
         public MBList<string> ThugCharacterIds = new MBList<string>();
 
+        public bool TurnInRewardPending;
+
         /// <summary>
         /// Creates a new active bounty targeting the given hero.
         /// </summary>

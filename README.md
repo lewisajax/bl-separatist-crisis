@@ -8,15 +8,15 @@ Nexus - [https://www.nexusmods.com/mountandblade2bannerlord/mods/3488](https://w
 # How to contribute
 When other people start contributing to this repo, we'll switch over to feature branching for assigned issues. Which will then be used with pull requests.
 
-## Progress
+## Development status
 
-Most recent version: **1.0**
-```
-Game Versions: v1.2.x
-- Nothing yet
-```
+**Bannerlord 1.5.8 (Steam PC), BurntUpChip development branch.** The solution at src/SeparatistCrisis.sln contains Core, Items and Scenes. New gameplay features live under src/Core/<Feature> in the SeparatistCrisis namespace. See AGENTS.md for repository conventions.
 
-See [Changelog](changelog.txt) for more changes
+The Jedi Archives scene and quest are still in progress. The navmesh and NPC pathing need further changes and validation in the editor. Do not treat the Archives as release-ready.
+
+This is a source-development branch, not a playable package. Core compilation against 1.5.8 passed; gameplay, existing saves, scene navigation and release packaging still require testing. Assets belong to bl-sc-items and bl-sc-scenes; preserve module resource paths and matching source/RDC files.
+
+See [Changelog](changelog.txt) for historical changes.
 
 ## Acknowledgement
 
